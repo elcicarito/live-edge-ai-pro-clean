@@ -1,0 +1,51 @@
+name: Migrate Flashscore football and live archives to clean repository
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/migrate-live-archive.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: migrate-live-archive
+  cancel-in-progress: false
+
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout clean repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Read original live data only
+        uses: actions/checkout@v4
+        with:
+          repository: elcicarito/live-edge-ai-pro.
+          ref: live-data-v2
+          path: source-live
+          fetch-depth: 1
+          sparse-checkout: |
+            data
+          sparse-checkout-cone-mode: true
+
+      - name: Transfer preserved Flashscore archives
+        run: |
+          git fetch origin live-data-v2
+          git switch --force-create live-data-v2 origin/live-data-v2
+          rm -rf data
+          cp -a source-live/data data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- data/
+          if git diff --cached --quiet; then
+            echo "Live archive is already current."
+            exit 0
+          fi
+          git commit -m "Import preserved Flashscore live and football archives"
+          git push origin HEAD:live-data-v2
