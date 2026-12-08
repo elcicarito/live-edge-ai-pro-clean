@@ -7,7 +7,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: live-data-v2-basketball-writer
+  group: live-data-v2-football-writer
   cancel-in-progress: false
 
 jobs:
@@ -20,8 +20,8 @@ jobs:
 
       - name: Restore latest live data snapshot
         run: |
-          git fetch --depth=1 origin basketball-data-v2
-          git checkout origin/basketball-data-v2 -- data/
+          git fetch --depth=1 origin live-data-v2
+          git checkout origin/live-data-v2 -- data/
 
       - name: Collect LIVE basketball data
         run: |
@@ -698,12 +698,14 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git fetch --depth=1 origin basketball-data-v2
-          git reset --mixed origin/basketball-data-v2
+          git fetch --depth=1 origin live-data-v2
+          git reset --mixed origin/live-data-v2
           git add data/basketball-current.json data/basketball-history.jsonl data/basketball-archive.json data/basketball-predictions.json data/basketball-collector-metrics.jsonl
           if git diff --cached --quiet; then
             echo "Basketball data unchanged after branch sync."
             exit 0
           fi
-          git commit -m "Update LIVE basketball data"
-          git push origin HEAD:basketball-data-v2
+          git checkout --orphan live-data-snapshot
+          git add -A -- data/
+          git commit -m "Update LIVE basketball data snapshot"
+          git push --force origin HEAD:live-data-v2
