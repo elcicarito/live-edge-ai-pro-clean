@@ -1,6 +1,6 @@
 "use strict";
 (() => {
-  const ROOT = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./";
+  const ROOT = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/";
   const URLS = {
     btts: ROOT + "live-data-v2/data/flashscore-btts-signal-archive.json",
     model: ROOT + "live-data-v2/data/ai-edge-live-model.json",
