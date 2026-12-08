@@ -93,8 +93,10 @@ jobs:
           git reset --mixed origin/hockey-data-v2
           git add data/
           if git diff --cached --quiet; then
-            echo "No Flashscore data changes."
+            echo "No Flashscore hockey data changes."
             exit 0
           fi
-          git commit -m "Update Flashscore hockey live and League Power data"
-          git push origin HEAD:hockey-data-v2
+          git checkout --orphan hockey-data-snapshot
+          git add -A -- data/
+          git commit -m "Update Flashscore hockey data snapshot"
+          git push --force origin HEAD:hockey-data-v2
