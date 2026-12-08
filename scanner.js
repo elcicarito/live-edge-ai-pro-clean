@@ -3,7 +3,7 @@
   // Načítaj dáta priamo z samostatnej vetvy live-data. GitHub Pages build sa
   // pri častých zberoch môže zrušiť novším commitom; raw súbory sa aktualizujú
   // hneď po commite collectora a nie sú závislé od dokončenia Pages deploya.
-  const DATA_BASE_URL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./live-data-v2/data/";
+  const DATA_BASE_URL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/";
   // Main LIVE display now reads the Flashscore-only canonical candidate. The legacy combined feed remains available for rollback during the migration.
   const CURRENT_URL = DATA_BASE_URL + "flashscore-primary-current.json";
   const OUTCOMES_URL = DATA_BASE_URL + "flashscore-confirmed-outcomes.json";
@@ -293,10 +293,10 @@
 
   async function getJSON(url) {
     const fallbackUrl = url.replace(
-      "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./live-data-v2/",
-      "https://cdn.jsdelivr.net/gh/elcicarito/live-edge-ai-pro.@live-data-v2/"
+      "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/",
+      "https://cdn.jsdelivr.net/gh/elcicarito/live-edge-ai-pro-clean@live-data-v2/"
     );
-    const apiBase = "https://api.github.com/repos/elcicarito/live-edge-ai-pro.";
+    const apiBase = "https://api.github.com/repos/elcicarito/live-edge-ai-pro-clean";
     const apiPath = url === CURRENT_URL ? "data/flashscore-primary-current.json" : "";
     const apiUrl = apiPath ? apiBase + "/contents/" + apiPath + "?ref=live-data-v2" : "";
     const candidates = [...new Set([url, fallbackUrl, apiUrl].filter(Boolean))];
@@ -392,10 +392,10 @@
     }
     const rawUrl = DATA_BASE_URL + file;
     const cdnUrl = rawUrl.replace(
-      "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./live-data-v2/",
-      "https://cdn.jsdelivr.net/gh/elcicarito/live-edge-ai-pro.@live-data-v2/"
+      "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/",
+      "https://cdn.jsdelivr.net/gh/elcicarito/live-edge-ai-pro-clean@live-data-v2/"
     );
-    const apiBase = "https://api.github.com/repos/elcicarito/live-edge-ai-pro.";
+    const apiBase = "https://api.github.com/repos/elcicarito/live-edge-ai-pro-clean";
     const failures = [];
     const decodeGzip = async compressed => {
       if (!compressed || !compressed.byteLength) throw new Error("Prázdny archívny súbor");
