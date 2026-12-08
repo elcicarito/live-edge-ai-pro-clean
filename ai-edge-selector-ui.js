@@ -1,11 +1,11 @@
 "use strict";
 (() => {
-  const FEED = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./live-data-v2/data/flashscore-primary-current.json";
+  const FEED = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/flashscore-primary-current.json";
   let activeTopFilter = "ALL";
-  const SIMULATION = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./live-data-v2/data/ai-edge-strategy-simulation.json";
-  const LATE_FT_MODEL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./live-data-v2/data/ai-edge-live-late-ft-model.json";
-  const CORNERS_MODEL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./live-data-v2/data/ai-edge-live-corners-under-model.json";
-  const CARDS_MODEL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./live-data-v2/data/ai-edge-live-cards-under-model.json";
+  const SIMULATION = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/ai-edge-strategy-simulation.json";
+  const LATE_FT_MODEL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/ai-edge-live-late-ft-model.json";
+  const CORNERS_MODEL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/ai-edge-live-corners-under-model.json";
+  const CARDS_MODEL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/ai-edge-live-cards-under-model.json";
   const $ = id => document.getElementById(id);
   const esc = value => String(value ?? "—").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
   const fmt = value => Number.isFinite(Number(value)) ? Number(value).toLocaleString("sk-SK") : "—";
@@ -76,7 +76,7 @@
   }
 
   async function loadModel(){
-    const url="https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./live-data-v2/data/ai-edge-live-model.json?t="+Date.now();
+    const url="https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/ai-edge-live-model.json?t="+Date.now();
     const res=await fetch(url,{cache:"no-store",headers:{Accept:"application/json"}});
     if(res.status===404)return null;
     if(!res.ok)throw new Error("LIVE model HTTP "+res.status);
@@ -249,7 +249,7 @@
   }
 
   async function loadLedger(){
-    const url="https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./live-data-v2/data/ai-edge-prediction-live.json?t="+Date.now();
+    const url="https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/ai-edge-prediction-live.json?t="+Date.now();
     const res=await fetch(url,{cache:"no-store",headers:{Accept:"application/json"}});
     if(res.status===404)return null;
     if(!res.ok)throw new Error("Predikčná história HTTP "+res.status);
@@ -258,7 +258,7 @@
     return data;
   }
   async function loadTopLedger(){
-    const url="https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./live-data-v2/data/ai-edge-top-opportunity-live.json?t="+Date.now();
+    const url="https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/ai-edge-top-opportunity-live.json?t="+Date.now();
     const res=await fetch(url,{cache:"no-store",headers:{Accept:"application/json"}});
     if(res.status===404)return null;
     if(!res.ok)throw new Error("TOP história HTTP "+res.status);
