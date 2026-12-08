@@ -1,6 +1,6 @@
 "use strict";
 (() => {
-  const MODEL_URL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./live-data-v2/data/ai-edge-live-cards-under-model.json";
+  const MODEL_URL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/ai-edge-live-cards-under-model.json";
   const root = document.getElementById("yellow-cards-under-lab");
   const overview = document.getElementById("yellow-cards-under-overview");
   const meta = document.getElementById("yellow-cards-under-meta");
