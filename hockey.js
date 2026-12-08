@@ -1,6 +1,6 @@
 (() => {
-  const FLASH_CURRENT_URL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./hockey-data-v2/data/hockey-flashscore-current.json";
-  const FLASH_ARCHIVE_URL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./hockey-data-v2/data/hockey-flashscore-archive.json";
+  const FLASH_CURRENT_URL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/hockey-data-v2/data/hockey-flashscore-current.json";
+  const FLASH_ARCHIVE_URL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/hockey-data-v2/data/hockey-flashscore-archive.json";
   const root = document.getElementById("hockey-view");
   if (!root) return;
   const liveList = document.getElementById("hockey-matches");
@@ -176,7 +176,7 @@
       const flashCurrent = await flashCurrentResponse.json();
       const flashArchiveResponse = await fetch(FLASH_ARCHIVE_URL + "?t=" + Date.now(), { cache:"no-store" }).catch(() => null);
       const flashArchive = flashArchiveResponse?.ok ? await flashArchiveResponse.json().catch(() => ({matches:[]})) : { matches:[] };
-      const powerResponse = await fetch("https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro./hockey-data-v2/data/hockey-league-power.json?t="+Date.now(),{cache:"no-store"}).catch(()=>null);
+      const powerResponse = await fetch("https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/hockey-data-v2/data/hockey-league-power.json?t="+Date.now(),{cache:"no-store"}).catch(()=>null);
       leaguePowerData = powerResponse?.ok ? await powerResponse.json() : null;
       archiveMatches = Array.isArray(flashArchive) ? flashArchive : (flashArchive.matches || []);
       const leagues = [...new Map(archiveMatches.map(m => [m.league_slug, m.league_name || m.league_slug])).entries()];
