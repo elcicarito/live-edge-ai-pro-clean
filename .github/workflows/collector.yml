@@ -157,8 +157,10 @@ jobs:
           if git diff --cached --quiet; then
             echo "No new Flashscore data changes."
           else
-            git commit -m "Update Flashscore LIVE data"
-            git push origin HEAD:live-data-v2
+            git checkout --orphan live-data-snapshot
+            git add -A -- data/
+            git commit -m "Update Flashscore LIVE data snapshot"
+            git push --force origin HEAD:live-data-v2
           fi
 
       - name: Stop Flashscore API
