@@ -1,0 +1,100 @@
+name: FLASHSCORE HOCKEY LIVE COLLECTOR
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/hockey-league-power-model.mjs"
+      - "hockey.js"
+      - "hockey-prematch.js"
+      - "scripts/hockey-flashscore-collector.mjs"
+      - ".github/workflows/hockey-collector.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live-data-v2-hockey-writer
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Restore latest Flashscore data snapshot
+        run: |
+          git fetch --depth=1 origin hockey-data-v2
+          git checkout origin/hockey-data-v2 -- data/
+
+      - name: Checkout pinned Flashscore scraper source
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: omkarcloud/flashscore-scraper
+          ref: af784a918fc94339fd2c8ff0fadc1da69a6139d8
+          path: .flashscore-scraper
+
+      - name: Build isolated Flashscore API
+        continue-on-error: true
+        run: |
+          if [ -f .flashscore-scraper/Dockerfile ]; then
+            docker build -t live-edge-hockey-flashscore .flashscore-scraper
+          else
+            echo "Flashscore scraper unavailable; keeping the last successful Flashscore snapshot."
+            exit 1
+          fi
+
+      - name: Start Flashscore API
+        continue-on-error: true
+        run: |
+          docker run -d --rm --name live-edge-hockey-flashscore -p 127.0.0.1:8000:8000 live-edge-hockey-flashscore
+          for attempt in $(seq 1 30); do
+            if curl --silent --fail http://127.0.0.1:8000/health -o /tmp/hockey-flashscore-health.json; then
+              cat /tmp/hockey-flashscore-health.json
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "Flashscore API did not become healthy; keeping the last successful Flashscore snapshot."
+          exit 1
+
+      - name: Validate Flashscore hockey scripts
+        run: |
+          node --check scripts/hockey-flashscore-collector.mjs
+          node --check scripts/hockey-league-power-model.mjs
+          node --check hockey.js
+          node --check hockey-prematch.js
+
+      - name: Collect Flashscore LIVE hockey and timestamped statistics
+        run: |
+          if curl --silent --fail http://127.0.0.1:8000/health >/dev/null; then
+            node scripts/hockey-flashscore-collector.mjs
+          else
+            echo "Flashscore hockey unavailable in this run; keeping the last successful Flashscore snapshot."
+          fi
+
+      - name: Build league standings power forecasts and 60-minute ROI ledger
+        run: node scripts/hockey-league-power-model.mjs
+
+      - name: Stop Flashscore API
+        if: always()
+        run: docker logs live-edge-hockey-flashscore 2>&1 | tail -n 80 || true
+
+      - name: Commit Flashscore hockey data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth=1 origin hockey-data-v2
+          git reset --mixed origin/hockey-data-v2
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No Flashscore data changes."
+            exit 0
+          fi
+          git commit -m "Update Flashscore hockey live and League Power data"
+          git push origin HEAD:hockey-data-v2

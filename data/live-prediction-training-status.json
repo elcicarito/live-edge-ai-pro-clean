@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "dataset_version": "remainder-development-v1",
+  "updated_at": "2026-11-10T09:39:24.333Z",
+  "source_observations": 82384,
+  "confirmed_outcomes": 1818,
+  "unique_observations": 82384,
+  "matched_observations": 77727,
+  "unmatched_observations": 4657,
+  "invalid_labels": 328,
+  "training_samples": 77399,
+  "source_counts": {
+    "ESPN": 65132,
+    "unknown": 12267
+  },
+  "unmatched_source_counts": {
+    "Flashscore": 3535,
+    "ESPN": 967,
+    "unknown": 155
+  },
+  "label_counts": {
+    "BOTH_TEAMS_SCORE_AGAIN": 20054,
+    "HOME_ONLY_SCORES_AGAIN": 20342,
+    "NO_MORE_GOALS": 21925,
+    "AWAY_ONLY_SCORES_AGAIN": 15078
+  },
+  "target_horizon": "REMAINDER_OF_MATCH",
+  "target_classes": [
+    "HOME_ONLY_SCORES_AGAIN",
+    "AWAY_ONLY_SCORES_AGAIN",
+    "BOTH_TEAMS_SCORE_AGAIN",
+    "NO_MORE_GOALS"
+  ],
+  "note": "Label opisuje góly od času LIVE snímky do potvrdeného konca zápasu; nejde o predikciu gólu v najbližších 10 minútach ani o kalibrovanú pravdepodobnosť."
+}
