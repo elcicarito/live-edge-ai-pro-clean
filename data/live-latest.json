@@ -1,0 +1,4165 @@
+{
+  "collected_at": "2026-11-10T09:38:55.656Z",
+  "collection_started_at": "2026-11-10T09:38:47.665Z",
+  "source": "ESPN",
+  "source_providers": [
+    "ESPN",
+    "Flashscore"
+  ],
+  "collector_version": "9.2",
+  "feed_state": "NO_LIVE",
+  "data_status": "complete",
+  "collection_complete": true,
+  "archive_safe": true,
+  "fixture_count": 0,
+  "espn_live_count": 0,
+  "flashscore_live_count": 2,
+  "combined_live_count": 2,
+  "live_count": 2,
+  "saved_count": 2,
+  "source_status": {
+    "ESPN": {
+      "complete": true,
+      "live_count": 0,
+      "errors": 0
+    },
+    "Flashscore": {
+      "complete": true,
+      "live_count": 2,
+      "flashscore_only_count": 2,
+      "matched_count": 0,
+      "stats_available_count": 1,
+      "stats_enriched_count": 0,
+      "errors": []
+    }
+  },
+  "errors": [],
+  "records": [
+    {
+      "collected_at": "2026-11-10T09:38:53.461Z",
+      "match": {
+        "id": "vmdQRCp9",
+        "tracker": {
+          "id": "flashscore:vmdQRCp9"
+        },
+        "slug": "flashscore:vmdQRCp9",
+        "url": "https://www.flashscore.com/match/vmdQRCp9/",
+        "home": "Deren",
+        "away": "FC Ulaanbaatar",
+        "competition": "Premier League",
+        "league": "Premier League",
+        "status": "live",
+        "status_text": "2nd Half",
+        "live_minute": 80,
+        "live_clock": "80:50",
+        "minute_source": "Flashscore eventStageStartTime",
+        "start_time": "2026-11-10T08:00:00Z",
+        "home_score": 3,
+        "away_score": 0,
+        "stats": [],
+        "flashscore_stats": [],
+        "stats_source": null,
+        "goal_events": [],
+        "source": "Flashscore"
+      }
+    },
+    {
+      "collected_at": "2026-11-10T09:38:53.461Z",
+      "match": {
+        "id": "l2g6a3Qa",
+        "tracker": {
+          "id": "flashscore:l2g6a3Qa"
+        },
+        "slug": "flashscore:l2g6a3Qa",
+        "url": "https://www.flashscore.com/match/l2g6a3Qa/",
+        "home": "Qatar U23",
+        "away": "Singapore U23",
+        "competition": "Friendly International",
+        "league": "Friendly International",
+        "status": "live",
+        "status_text": "2nd Half",
+        "live_minute": 81,
+        "live_clock": "81:41",
+        "minute_source": "Flashscore eventStageStartTime",
+        "start_time": "2026-11-10T08:00:00Z",
+        "home_score": 0,
+        "away_score": 0,
+        "stats": [],
+        "flashscore_stats": [
+          {
+            "label": "Possession",
+            "home": 64,
+            "away": 36,
+            "suffix": "%",
+            "source": "Flashscore",
+            "period": "Match"
+          },
+          {
+            "label": "Total shots",
+            "home": 7,
+            "away": 1,
+            "suffix": "",
+            "source": "Flashscore",
+            "period": "Match"
+          },
+          {
+            "label": "Shots on target",
+            "home": 4,
+            "away": 1,
+            "suffix": "",
+            "source": "Flashscore",
+            "period": "Match"
+          },
+          {
+            "label": "Corners",
+            "home": 4,
+            "away": 0,
+            "suffix": "",
+            "source": "Flashscore",
+            "period": "Match"
+          },
+          {
+            "label": "Yellow cards",
+            "home": 3,
+            "away": 2,
+            "suffix": "",
+            "source": "Flashscore",
+            "period": "Match"
+          },
+          {
+            "label": "Shots off target",
+            "home": 3,
+            "away": 0,
+            "suffix": "",
+            "source": "Flashscore",
+            "period": "Match"
+          },
+          {
+            "label": "Offsides",
+            "home": 3,
+            "away": 0,
+            "suffix": "",
+            "source": "Flashscore",
+            "period": "Match"
+          },
+          {
+            "label": "Fouls",
+            "home": 12,
+            "away": 17,
+            "suffix": "",
+            "source": "Flashscore",
+            "period": "Match"
+          }
+        ],
+        "stats_source": "Flashscore",
+        "goal_events": [],
+        "source": "Flashscore"
+      }
+    }
+  ],
+  "collector_metrics": {
+    "started_at": "2026-11-10T09:38:47.608Z",
+    "request_count": 221,
+    "success_count": 221,
+    "failure_count": 0,
+    "http_429_count": 0,
+    "http_5xx_count": 0,
+    "retry_count": 0,
+    "network_error_count": 0,
+    "parse_error_count": 0,
+    "endpoint_counts": {
+      "espn_directory": {
+        "requests": 3,
+        "successes": 3,
+        "failures": 0
+      },
+      "espn_scoreboard": {
+        "requests": 218,
+        "successes": 218,
+        "failures": 0
+      }
+    },
+    "api_response_diagnostics": [
+      {
+        "endpoint": "espn_directory",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=utf-8",
+          "cache-control": "max-age=900, stale-while-revalidate=7200"
+        },
+        "payload_keys": [
+          "count",
+          "pageIndex",
+          "pageSize",
+          "pageCount",
+          "items"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_directory",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=utf-8",
+          "cache-control": "max-age=900, stale-while-revalidate=7200"
+        },
+        "payload_keys": [
+          "count",
+          "pageIndex",
+          "pageSize",
+          "pageCount",
+          "items"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_directory",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=utf-8",
+          "cache-control": "max-age=900, stale-while-revalidate=7200"
+        },
+        "payload_keys": [
+          "count",
+          "pageIndex",
+          "pageSize",
+          "pageCount",
+          "items"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:48 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:49 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:50 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:51 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      },
+      {
+        "endpoint": "espn_scoreboard",
+        "http_status": 200,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 09:38:52 GMT",
+          "content-type": "application/json;charset=UTF-8",
+          "cache-control": "max-age=10"
+        },
+        "payload_keys": [
+          "leagues",
+          "season",
+          "day",
+          "events",
+          "provider"
+        ],
+        "matches_count": null,
+        "match_statuses": null
+      }
+    ],
+    "finished_at": "2026-11-10T09:38:56.052Z",
+    "duration_ms": 8444
+  }
+}
