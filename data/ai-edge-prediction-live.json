@@ -3,32 +3,32 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-28T21:24:42.272Z",
-  "feed_collected_at": "2026-12-28T21:19:23.919Z",
-  "total_predictions": 462661,
+  "updated_at": "2026-12-28T21:29:05.675Z",
+  "feed_collected_at": "2026-12-28T21:25:23.106Z",
+  "total_predictions": 462667,
   "counts": {
-    "HIT": 219974,
+    "HIT": 219978,
     "MISS": 203179,
     "UNRESOLVED": 39501,
-    "OPEN": 7
+    "OPEN": 9
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 63436,
+      "total": 63437,
       "HIT": 24582,
       "MISS": 32932,
       "UNRESOLVED": 5922,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 57514,
       "accuracy": 0.427408978683451,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8163,
+        "total": 8164,
         "HIT": 3014,
         "MISS": 4529,
         "UNRESOLVED": 620,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 7543,
         "accuracy": 0.3995757656104998
       },
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 62009,
+      "total": 62010,
       "HIT": 33757,
       "MISS": 23687,
       "UNRESOLVED": 4564,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 57444,
       "accuracy": 0.5876505814358332,
       "match_level": {
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 40655,
-      "HIT": 13407,
+      "total": 40656,
+      "HIT": 13409,
       "MISS": 19283,
       "UNRESOLVED": 7962,
-      "OPEN": 3,
-      "decided": 32690,
-      "accuracy": 0.41012542061792595,
+      "OPEN": 2,
+      "decided": 32692,
+      "accuracy": 0.41016150740242263,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 2810,
@@ -95,13 +95,13 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 111949,
-      "HIT": 57007,
+      "total": 111950,
+      "HIT": 57009,
       "MISS": 41596,
       "UNRESOLVED": 13343,
-      "OPEN": 3,
-      "decided": 98603,
-      "accuracy": 0.5781467095321643,
+      "OPEN": 2,
+      "decided": 98605,
+      "accuracy": 0.578155265960144,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8243,
@@ -497,20 +497,20 @@
     },
     "FT": {
       "label": "Gól do konca zápasu",
-      "total": 8412,
+      "total": 8413,
       "HIT": 6778,
       "MISS": 1420,
       "UNRESOLVED": 214,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 8198,
       "accuracy": 0.826787021224689,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8412,
+        "total": 8413,
         "HIT": 6778,
         "MISS": 1420,
         "UNRESOLVED": 214,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 8198,
         "accuracy": 0.826787021224689
       },
@@ -519,20 +519,20 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 78983,
+      "total": 78984,
       "HIT": 29772,
       "MISS": 45928,
       "UNRESOLVED": 3283,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 75700,
       "accuracy": 0.3932892998678996,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8400,
+        "total": 8401,
         "HIT": 4005,
         "MISS": 4082,
         "UNRESOLVED": 313,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 8087,
         "accuracy": 0.49523927290713493
       },
@@ -585,6 +585,453 @@
     }
   },
   "predictions": [
+    {
+      "id": "bueWOgEj|MODEL_15|7:2:1",
+      "matchId": "bueWOgEj",
+      "source": "Flashscore",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "competition": "Liga Portugal",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 37,
+      "deadlineMinute": 57,
+      "actionableAfterMinute": 42,
+      "createdAt": 1798493123106,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 5,
+          "away": 2
+        },
+        "off": {
+          "home": 2,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        },
+        "possession": {
+          "home": 71,
+          "away": 29
+        },
+        "xg": {
+          "home": 0.51,
+          "away": 0.27
+        },
+        "xgot": {
+          "home": 1.97,
+          "away": 0.8
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 14,
+          "away": 2
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.2264333333333335,
+        "ready": true
+      },
+      "pressureHome": 85,
+      "pressureAway": 29,
+      "pressure": 85,
+      "pressureSide": "FC Porto",
+      "status": "OPEN",
+      "modelProbability": 0.412247,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 509.7189,
+      "modelCalibrationError": 0.0018,
+      "modelMinimumOdds": 2.56,
+      "simulationMinimumOdds": 2.56,
+      "simulationOddsLockedAt": 1798493123106,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T21:27:59.867Z",
+      "modelValidationMatches": 1615,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "bueWOgEj|MODEL_25|7:2:1",
+      "matchId": "bueWOgEj",
+      "source": "Flashscore",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "competition": "Liga Portugal",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 37,
+      "deadlineMinute": 67,
+      "actionableAfterMinute": 42,
+      "createdAt": 1798493123106,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 5,
+          "away": 2
+        },
+        "off": {
+          "home": 2,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        },
+        "possession": {
+          "home": 71,
+          "away": 29
+        },
+        "xg": {
+          "home": 0.51,
+          "away": 0.27
+        },
+        "xgot": {
+          "home": 1.97,
+          "away": 0.8
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 14,
+          "away": 2
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.2264333333333335,
+        "ready": true
+      },
+      "pressureHome": 85,
+      "pressureAway": 29,
+      "pressure": 85,
+      "pressureSide": "FC Porto",
+      "status": "OPEN",
+      "modelProbability": 0.635842,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 581.943,
+      "modelCalibrationError": 0.0016,
+      "modelMinimumOdds": 1.66,
+      "simulationMinimumOdds": 1.66,
+      "simulationOddsLockedAt": 1798493123106,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T21:27:59.867Z",
+      "modelValidationMatches": 1604,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0286
+    },
+    {
+      "id": "bueWOgEj|15|7:2:1",
+      "matchId": "bueWOgEj",
+      "source": "Flashscore",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "competition": "Liga Portugal",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 37,
+      "deadlineMinute": 57,
+      "actionableAfterMinute": 42,
+      "createdAt": 1798493123106,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 5,
+          "away": 2
+        },
+        "off": {
+          "home": 2,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        },
+        "possession": {
+          "home": 71,
+          "away": 29
+        },
+        "xg": {
+          "home": 0.51,
+          "away": 0.27
+        },
+        "xgot": {
+          "home": 1.97,
+          "away": 0.8
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 14,
+          "away": 2
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.2264333333333335,
+        "ready": true
+      },
+      "pressureHome": 85,
+      "pressureAway": 29,
+      "pressure": 85,
+      "pressureSide": "FC Porto",
+      "status": "OPEN"
+    },
+    {
+      "id": "bueWOgEj|25|7:2:1",
+      "matchId": "bueWOgEj",
+      "source": "Flashscore",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "competition": "Liga Portugal",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 37,
+      "deadlineMinute": 67,
+      "actionableAfterMinute": 42,
+      "createdAt": 1798493123106,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 5,
+          "away": 2
+        },
+        "off": {
+          "home": 2,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        },
+        "possession": {
+          "home": 71,
+          "away": 29
+        },
+        "xg": {
+          "home": 0.51,
+          "away": 0.27
+        },
+        "xgot": {
+          "home": 1.97,
+          "away": 0.8
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 14,
+          "away": 2
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.2264333333333335,
+        "ready": true
+      },
+      "pressureHome": 85,
+      "pressureAway": 29,
+      "pressure": 85,
+      "pressureSide": "FC Porto",
+      "status": "OPEN"
+    },
+    {
+      "id": "bueWOgEj|FT|FT",
+      "matchId": "bueWOgEj",
+      "source": "Flashscore",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "competition": "Liga Portugal",
+      "target": "FT",
+      "targetLabel": "Gól do konca zápasu",
+      "startMinute": 37,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 42,
+      "createdAt": 1798493123106,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 5,
+          "away": 2
+        },
+        "off": {
+          "home": 2,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        },
+        "possession": {
+          "home": 71,
+          "away": 29
+        },
+        "xg": {
+          "home": 0.51,
+          "away": 0.27
+        },
+        "xgot": {
+          "home": 1.97,
+          "away": 0.8
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 14,
+          "away": 2
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.2264333333333335,
+        "ready": true
+      },
+      "pressureHome": 85,
+      "pressureAway": 29,
+      "pressure": 85,
+      "pressureSide": "FC Porto",
+      "status": "OPEN"
+    },
+    {
+      "id": "bueWOgEj|NEXT_TEAM|7:2:1",
+      "matchId": "bueWOgEj",
+      "source": "Flashscore",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "competition": "Liga Portugal",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 37,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 42,
+      "createdAt": 1798493123106,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 5,
+          "away": 2
+        },
+        "off": {
+          "home": 2,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        },
+        "possession": {
+          "home": 71,
+          "away": 29
+        },
+        "xg": {
+          "home": 0.51,
+          "away": 0.27
+        },
+        "xgot": {
+          "home": 1.97,
+          "away": 0.8
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 14,
+          "away": 2
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.2264333333333335,
+        "ready": true
+      },
+      "pressureHome": 85,
+      "pressureAway": 29,
+      "pressure": 85,
+      "pressureSide": "FC Porto",
+      "status": "OPEN",
+      "predictedTeam": "FC Porto"
+    },
     {
       "id": "bueWOgEj|MODEL_15|6:1:1",
       "matchId": "bueWOgEj",
@@ -889,7 +1336,7 @@
       "pressureAway": 29,
       "pressure": 32,
       "pressureSide": "FC Porto",
-      "status": "OPEN",
+      "status": "HIT",
       "modelProbability": 0.377304,
       "modelStatus": "SHADOW_VALIDATED",
       "modelCalibrationBin": "30-40",
@@ -902,7 +1349,10 @@
       "modelUpdatedAt": "2026-12-28T21:18:24.394Z",
       "modelValidationMatches": 1615,
       "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152
+      "modelRelativeBrierGain": 0.0152,
+      "checkedAt": 1798492989520,
+      "resultMinute": 34,
+      "resultScore": "2:1"
     },
     {
       "id": "bueWOgEj|MODEL_25|5:1:1",
@@ -972,7 +1422,7 @@
       "pressureAway": 29,
       "pressure": 32,
       "pressureSide": "FC Porto",
-      "status": "OPEN",
+      "status": "HIT",
       "modelProbability": 0.586805,
       "modelStatus": "SHADOW_VALIDATED",
       "modelCalibrationBin": "50-60",
@@ -985,7 +1435,10 @@
       "modelUpdatedAt": "2026-12-28T21:18:24.394Z",
       "modelValidationMatches": 1604,
       "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0286
+      "modelRelativeBrierGain": 0.0286,
+      "checkedAt": 1798492989520,
+      "resultMinute": 34,
+      "resultScore": "2:1"
     },
     {
       "id": "bueWOgEj|MODEL_15|4:1:0",
@@ -1055,7 +1508,7 @@
       "pressureAway": 31,
       "pressure": 31,
       "pressureSide": "Nacional",
-      "status": "OPEN",
+      "status": "HIT",
       "modelProbability": 0.357071,
       "modelStatus": "SHADOW_VALIDATED",
       "modelCalibrationBin": "30-40",
@@ -1068,7 +1521,10 @@
       "modelUpdatedAt": "2026-12-28T21:13:41.691Z",
       "modelValidationMatches": 1615,
       "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152
+      "modelRelativeBrierGain": 0.0152,
+      "checkedAt": 1798492989520,
+      "resultMinute": 34,
+      "resultScore": "2:1"
     },
     {
       "id": "bueWOgEj|MODEL_25|4:1:0",
@@ -1138,7 +1594,7 @@
       "pressureAway": 31,
       "pressure": 31,
       "pressureSide": "Nacional",
-      "status": "OPEN",
+      "status": "HIT",
       "modelProbability": 0.556561,
       "modelStatus": "SHADOW_VALIDATED",
       "modelCalibrationBin": "50-60",
@@ -1151,7 +1607,10 @@
       "modelUpdatedAt": "2026-12-28T21:13:41.691Z",
       "modelValidationMatches": 1604,
       "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0286
+      "modelRelativeBrierGain": 0.0286,
+      "checkedAt": 1798492989520,
+      "resultMinute": 34,
+      "resultScore": "2:1"
     },
     {
       "id": "bueWOgEj|MODEL_15|3:1:0",
@@ -8865,406 +9324,6 @@
       "modelRelativeBrierGain": 0.0152,
       "checkedAt": 1798489399463,
       "resultScore": "3:0"
-    },
-    {
-      "id": "rsWnJvAd|MODEL_25|13:3:0",
-      "matchId": "rsWnJvAd",
-      "source": "Flashscore",
-      "home": "Ironi Nesher",
-      "away": "Beit Shean",
-      "competition": "Liga Alef North",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 69,
-      "deadlineMinute": 99,
-      "actionableAfterMinute": 74,
-      "createdAt": 1798488106093,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 2
-        },
-        "shots": {
-          "home": 10,
-          "away": 4
-        },
-        "off": {
-          "home": 4,
-          "away": 2
-        },
-        "corners": {
-          "home": 4,
-          "away": 2
-        },
-        "possession": {
-          "home": 69,
-          "away": 31
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 77,
-      "pressureAway": 28,
-      "pressure": 77,
-      "pressureSide": "Ironi Nesher",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.670933,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 581.3704,
-      "modelCalibrationError": 0.0021,
-      "modelMinimumOdds": 1.57,
-      "simulationMinimumOdds": 1.57,
-      "simulationOddsLockedAt": 1798488106093,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T20:04:46.622Z",
-      "modelValidationMatches": 1603,
-      "modelRelativeLogLossGain": 0.0219,
-      "modelRelativeBrierGain": 0.0286,
-      "resultScore": "3:0",
-      "checkedAt": 1798490170590
-    },
-    {
-      "id": "rsWnJvAd|MODEL_FT|13:3:0",
-      "matchId": "rsWnJvAd",
-      "source": "Flashscore",
-      "home": "Ironi Nesher",
-      "away": "Beit Shean",
-      "competition": "Liga Alef North",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 69,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 74,
-      "createdAt": 1798488106093,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 2
-        },
-        "shots": {
-          "home": 10,
-          "away": 4
-        },
-        "off": {
-          "home": 4,
-          "away": 2
-        },
-        "corners": {
-          "home": 4,
-          "away": 2
-        },
-        "possession": {
-          "home": 69,
-          "away": 31
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 77,
-      "pressureAway": 28,
-      "pressure": 77,
-      "pressureSide": "Ironi Nesher",
-      "status": "MISS",
-      "modelProbability": 0.555076,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 284.65,
-      "modelCalibrationError": 0.021,
-      "modelMinimumOdds": 1.97,
-      "simulationMinimumOdds": 1.97,
-      "simulationOddsLockedAt": 1798488106093,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T20:05:41.225Z",
-      "modelValidationMatches": 1397,
-      "modelRelativeLogLossGain": 0.1029,
-      "modelRelativeBrierGain": 0.1346,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "3:0",
-      "checkedAt": 1798490170590
-    },
-    {
-      "id": "rsWnJvAd|MODEL_FT_69|13:3:0",
-      "matchId": "rsWnJvAd",
-      "source": "Flashscore",
-      "home": "Ironi Nesher",
-      "away": "Beit Shean",
-      "competition": "Liga Alef North",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 69,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 74,
-      "createdAt": 1798488106093,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 2
-        },
-        "shots": {
-          "home": 10,
-          "away": 4
-        },
-        "off": {
-          "home": 4,
-          "away": 2
-        },
-        "corners": {
-          "home": 4,
-          "away": 2
-        },
-        "possession": {
-          "home": 69,
-          "away": 31
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 77,
-      "pressureAway": 28,
-      "pressure": 77,
-      "pressureSide": "Ironi Nesher",
-      "status": "MISS",
-      "modelProbability": 0.555076,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 284.65,
-      "modelCalibrationError": 0.021,
-      "modelMinimumOdds": 1.97,
-      "simulationMinimumOdds": 1.97,
-      "simulationOddsLockedAt": 1798488106093,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T20:05:41.225Z",
-      "modelValidationMatches": 1397,
-      "modelRelativeLogLossGain": 0.1029,
-      "modelRelativeBrierGain": 0.1346,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "resultScore": "3:0",
-      "checkedAt": 1798490170590
-    },
-    {
-      "id": "rsWnJvAd|15|13:3:0",
-      "matchId": "rsWnJvAd",
-      "source": "Flashscore",
-      "home": "Ironi Nesher",
-      "away": "Beit Shean",
-      "competition": "Liga Alef North",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 69,
-      "deadlineMinute": 89,
-      "actionableAfterMinute": 74,
-      "createdAt": 1798488106093,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 2
-        },
-        "shots": {
-          "home": 10,
-          "away": 4
-        },
-        "off": {
-          "home": 4,
-          "away": 2
-        },
-        "corners": {
-          "home": 4,
-          "away": 2
-        },
-        "possession": {
-          "home": 69,
-          "away": 31
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 77,
-      "pressureAway": 28,
-      "pressure": 77,
-      "pressureSide": "Ironi Nesher",
-      "status": "MISS",
-      "checkedAt": 1798489399463,
-      "resultScore": "3:0"
-    },
-    {
-      "id": "rsWnJvAd|NEXT_TEAM|13:3:0",
-      "matchId": "rsWnJvAd",
-      "source": "Flashscore",
-      "home": "Ironi Nesher",
-      "away": "Beit Shean",
-      "competition": "Liga Alef North",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 69,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 74,
-      "createdAt": 1798488106093,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 2
-        },
-        "shots": {
-          "home": 10,
-          "away": 4
-        },
-        "off": {
-          "home": 4,
-          "away": 2
-        },
-        "corners": {
-          "home": 4,
-          "away": 2
-        },
-        "possession": {
-          "home": 69,
-          "away": 31
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 77,
-      "pressureAway": 28,
-      "pressure": 77,
-      "pressureSide": "Ironi Nesher",
-      "status": "MISS",
-      "predictedTeam": "Ironi Nesher",
-      "resultScore": "3:0",
-      "checkedAt": 1798490170590
-    },
-    {
-      "id": "6qXWSPON|MODEL_15|11:0:1",
-      "matchId": "6qXWSPON",
-      "source": "Flashscore",
-      "home": "M. Ironi Ashdod",
-      "away": "Hapoel Azor",
-      "competition": "Liga Alef South",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 57,
-      "deadlineMinute": 77,
-      "actionableAfterMinute": 62,
-      "createdAt": 1798488106093,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 3
-        },
-        "shots": {
-          "home": 4,
-          "away": 7
-        },
-        "off": {
-          "home": 3,
-          "away": 4
-        },
-        "corners": {
-          "home": 0,
-          "away": 3
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 18,
-      "pressureAway": 46,
-      "pressure": 46,
-      "pressureSide": "Hapoel Azor",
-      "status": "MISS",
-      "modelProbability": 0.387982,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1087.7701,
-      "modelCalibrationError": 0.0051,
-      "modelMinimumOdds": 2.75,
-      "simulationMinimumOdds": 2.75,
-      "simulationOddsLockedAt": 1798488106093,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T20:04:46.622Z",
-      "modelValidationMatches": 1614,
-      "modelRelativeLogLossGain": 0.0113,
-      "modelRelativeBrierGain": 0.0152,
-      "checkedAt": 1798489399463,
-      "resultMinute": 78,
-      "resultScore": "1:1"
     }
   ]
 }
