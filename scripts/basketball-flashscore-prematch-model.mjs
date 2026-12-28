@@ -77,7 +77,7 @@ function main() {
   existingSettled.forEach(p=>byKey.set(p.prediction_id,p));
 
   let created=0, skippedSample=0, skippedStarted=0;
-  const future=fixtures.filter(m=>m?.id&&Number.isFinite(Date.parse(m.start_time))&&Date.parse(m.start_time)>now.getTime()+5*60*1000)
+  const future=fixtures.filter(m=>m?.id&&Number.isFinite(Date.parse(m.start_time))&&Date.parse(m.start_time)>now.getTime())
     .sort((a,b)=>Date.parse(a.start_time)-Date.parse(b.start_time));
   for(const fixture of future) {
     const kickoff=Date.parse(fixture.start_time), league=leagueOf(fixture);
