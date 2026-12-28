@@ -1,0 +1,89 @@
+name: FLASHSCORE BASKETBALL COLLECTOR
+
+on:
+  workflow_dispatch:
+  # One isolated smoke run from the feature branch; regular schedule starts after merge.
+  push:
+    branches:
+      - feature/basketball-flashscore
+  schedule:
+    - cron: "*/15 * * * *"
+
+permissions:
+  contents: write
+
+# Keep basketball runs independent. Publish uses a fast-forward-only push, so a concurrent writer cannot overwrite another sport's snapshot.
+concurrency:
+  group: basketball-flashscore-writer
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Restore latest data snapshot
+        run: |
+          git fetch --depth=1 origin live-data-v2
+          git checkout origin/live-data-v2 -- data/
+          mkdir -p data
+
+      - name: Checkout pinned Flashscore scraper
+        uses: actions/checkout@v4
+        with:
+          repository: omkarcloud/flashscore-scraper
+          ref: af784a918fc94339fd2c8ff0fadc1da69a6139d8
+          path: .flashscore-scraper
+
+      - name: Build and start isolated Flashscore API
+        run: |
+          docker build -t live-edge-basketball-flashscore .flashscore-scraper
+          docker run -d --rm --name live-edge-basketball-flashscore -p 127.0.0.1:8000:8000 live-edge-basketball-flashscore
+          for attempt in $(seq 1 30); do
+            if curl --silent --fail http://127.0.0.1:8000/health; then
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "Flashscore API did not become healthy."
+          exit 1
+
+      - name: Validate and collect Flashscore basketball
+        run: |
+          node --check scripts/basketball-flashscore-collector.mjs
+          node scripts/basketball-flashscore-collector.mjs
+
+      - name: Publish isolated basketball Flashscore snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth=1 origin live-data-v2
+          publish_dir="$(mktemp -d)"
+          cleanup_publish() {
+            git worktree remove --force "$publish_dir" 2>/dev/null || true
+            rm -rf "$publish_dir"
+          }
+          trap cleanup_publish EXIT
+          git worktree add --detach "$publish_dir" origin/live-data-v2
+          mkdir -p "$publish_dir/data"
+          cp data/basketball-flashscore-current.json "$publish_dir/data/"
+          cp data/basketball-flashscore-archive.json "$publish_dir/data/"
+          git -C "$publish_dir" config user.name "github-actions[bot]"
+          git -C "$publish_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$publish_dir" add data/basketball-flashscore-current.json data/basketball-flashscore-archive.json
+          if git -C "$publish_dir" diff --cached --quiet; then
+            echo "No basketball Flashscore changes."
+            exit 0
+          fi
+          git -C "$publish_dir" commit -m "Update permanent Flashscore basketball snapshot"
+          # Fast-forward only: never force-push or replace another sport's archive.
+          git -C "$publish_dir" push origin HEAD:live-data-v2
+
+      - name: Stop Flashscore API
+        if: always()
+        run: |
+          docker logs live-edge-basketball-flashscore 2>&1 | tail -n 60 || true
+          docker stop live-edge-basketball-flashscore 2>/dev/null || true
