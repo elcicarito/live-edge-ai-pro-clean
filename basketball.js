@@ -10,9 +10,10 @@
   const predictorList = document.getElementById("basketball-predictor-list");
   const livePredictorMeta = document.getElementById("basketball-live-predictor-meta");
   const livePredictorList = document.getElementById("basketball-live-predictor-list");
+  let predictionRows = [];
   function syncLivePredictions() {
-    if (livePredictorMeta && predictorMeta) livePredictorMeta.textContent = predictorMeta.textContent;
-    if (livePredictorList && predictorList) livePredictorList.replaceChildren(...Array.from(predictorList.childNodes, node => node.cloneNode(true)));
+    if (livePredictorMeta) livePredictorMeta.textContent = "Uzamknuté predzápasové odhady sa pripájajú priamo ku konkrétnym LIVE zápasom.";
+    if (livePredictorList) livePredictorList.textContent = "Pri LIVE zápase sa zobrazí jeho pôvodná predikcia, ak bola uložená pred začiatkom. Kompletný zoznam budúcich zápasov nájdeš v sekcii PREMATCH.";
   }
   const performanceContent = document.getElementById("basketball-model-performance-content");
   const basketballPanels = {
@@ -163,6 +164,56 @@
     });
     wrap.appendChild(table); card.appendChild(wrap);
   }
+  function addPrematchPrediction(card, match) {
+    const matchId = textOf(match?.id, match?.match_id, match?.event_id);
+    if (!matchId) return;
+    const items = predictionRows.filter(p => String(p.match_id) === String(matchId) && !p.settled_at);
+    if (!items.length) return;
+    items.sort((a,b) => a.market === "FULL_GAME" ? -1 : b.market === "FULL_GAME" ? 1 : a.market.localeCompare(b.market));
+    const wrap = document.createElement("section");
+    wrap.style.cssText = "margin-top:11px;padding:10px;border:1px solid #34745f;border-left:3px solid #39e6a5;border-radius:9px;background:#10251f";
+    const heading = document.createElement("div");
+    heading.textContent = "🔒 UZAMKNUTÁ PREMATCH PREDIKCIA";
+    heading.style.cssText = "font-size:11px;font-weight:900;color:#6ce8b6;margin-bottom:5px";
+    const stamp = document.createElement("div");
+    stamp.textContent = "Vytvorená pred začiatkom · počas LIVE sa nemení";
+    stamp.style.cssText = "font-size:9px;color:#9bb9ad;margin-bottom:7px";
+    wrap.append(heading, stamp);
+    items.forEach(p => {
+      const details = document.createElement("details");
+      details.open = p.market === "FULL_GAME";
+      details.style.cssText = "border-top:1px solid #285344;padding:7px 0 2px";
+      const summary = document.createElement("summary");
+      const marketName = p.market === "FULL_GAME" ? "CELÝ ZÁPAS" : p.market === "Q1" ? "1. ŠTVRTINA" : p.market === "Q2" ? "2. ŠTVRTINA" : p.market === "Q3" ? "3. ŠTVRTINA" : p.market === "Q4" ? "4. ŠTVRTINA" : p.market;
+      summary.textContent = marketName + " · odhad " + Number(p.projected_total).toFixed(1) + " b. · vzorka " + Number(p.training_sample || 0);
+      summary.style.cssText = "font-size:10px;font-weight:900;color:#8ee9d0;cursor:pointer";
+      details.appendChild(summary);
+      const grid = document.createElement("div");
+      grid.style.cssText = "display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:7px";
+      (p.lines || []).forEach(line => {
+        const cell = document.createElement("div");
+        cell.style.cssText = "background:#173329;border-radius:6px;padding:6px 4px;text-align:center;min-width:0";
+        const threshold = document.createElement("div");
+        threshold.textContent = "Hranica " + line.line;
+        threshold.style.cssText = "font-size:9px;color:#c5ded5;font-weight:800";
+        const over = document.createElement("div");
+        over.textContent = "O " + Math.round(Number(line.over_probability) * 100) + "% · " + Number(line.over_fair_odds).toFixed(2);
+        over.style.cssText = "font-size:9px;color:#65e5aa;margin-top:4px;font-weight:800";
+        const under = document.createElement("div");
+        under.textContent = "U " + Math.round(Number(line.under_probability) * 100) + "% · " + Number(line.under_fair_odds).toFixed(2);
+        under.style.cssText = "font-size:9px;color:#f2c66d;margin-top:3px;font-weight:800";
+        cell.append(threshold, over, under);
+        grid.appendChild(cell);
+      });
+      details.appendChild(grid);
+      wrap.appendChild(details);
+    });
+    const note = document.createElement("div");
+    note.textContent = "Fair kurzy sú modelové, nie bookmakerové.";
+    note.style.cssText = "font-size:9px;color:#9bb9ad;margin-top:7px";
+    wrap.appendChild(note);
+    card.appendChild(wrap);
+  }
   function makeCard(match, archived=false) {
     const card=document.createElement("div");
     card.style.cssText="background:#101b2b;border:1px solid #2d435c;border-radius:12px;padding:14px;margin:10px 0";
@@ -174,7 +225,7 @@
     row.style.cssText="display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;margin:6px 0";
     const names=document.createElement("div"); names.style.cssText="font-weight:700;line-height:1.5;white-space:pre-line"; names.textContent=teamName(match,"home")+"\n"+teamName(match,"away");
     const scores=document.createElement("div"); scores.style.cssText="font-size:20px;font-weight:800;text-align:right;line-height:1.5;font-variant-numeric:tabular-nums;white-space:pre-line"; scores.textContent=scoreOf(match,"home")+"\n"+scoreOf(match,"away");
-    row.append(names,scores); card.append(header,row); addQuarterTable(card,match); return card;
+    row.append(names,scores); card.append(header,row); addQuarterTable(card,match); if (!archived) addPrematchPrediction(card,match); return card;
   }
   function renderArchiveQuality(matches, target, leagueName) {
     const total=matches.length;
@@ -401,6 +452,7 @@
       if (!response.ok) throw new Error("HTTP " + response.status);
       const data = await response.json();
       const rows = Array.isArray(data.predictions) ? data.predictions : [];
+      predictionRows = rows;
       const open = rows.filter(p => !p.settled_at).sort((a,b)=>String(a.start_time).localeCompare(String(b.start_time)));
       const settled = rows.filter(p => p.settled_at && p.actual_total !== null && p.actual_total !== undefined);
       const mae = settled.length ? settled.reduce((sum,p)=>sum+Math.abs(Number(p.actual_total)-Number(p.projected_total)),0)/settled.length : null;
@@ -483,6 +535,7 @@
         });
       }
       syncLivePredictions();
+      load();
     } catch (error) {
       predictorMeta.textContent = "Predzápasový model čaká na prvý úspešný výpočet.";
       predictorList.textContent = "Predikcie zatiaľ nie sú dostupné: " + error.message;
