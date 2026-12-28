@@ -9,25 +9,34 @@
   const predictorMeta = document.getElementById("basketball-predictor-meta");
   const predictorList = document.getElementById("basketball-predictor-list");
   const performanceContent = document.getElementById("basketball-model-performance-content");
-  const livePanel = document.getElementById("basketball-live-panel");
-  const archivePanel = document.getElementById("basketball-archive-panel");
-  const liveTab = document.getElementById("basketball-live-tab");
-  const archiveTab = document.getElementById("basketball-archive-tab");
+  const basketballPanels = {
+    live: document.getElementById("basketball-live-panel"),
+    prematch: document.getElementById("basketball-prematch-panel"),
+    performance: document.getElementById("basketball-performance-panel"),
+    archive: document.getElementById("basketball-archive-panel")
+  };
+  const basketballTabs = {
+    live: document.getElementById("basketball-live-tab"),
+    prematch: document.getElementById("basketball-prematch-tab"),
+    performance: document.getElementById("basketball-performance-tab"),
+    archive: document.getElementById("basketball-archive-tab")
+  };
   function selectBasketballView(view) {
-    const showArchive = view === "archive";
-    if (livePanel) livePanel.style.display = showArchive ? "none" : "block";
-    if (archivePanel) archivePanel.style.display = showArchive ? "block" : "none";
-    if (liveTab) {
-      liveTab.classList.toggle("active", !showArchive);
-      liveTab.setAttribute("aria-pressed", String(!showArchive));
-    }
-    if (archiveTab) {
-      archiveTab.classList.toggle("active", showArchive);
-      archiveTab.setAttribute("aria-pressed", String(showArchive));
-    }
+    Object.entries(basketballPanels).forEach(([key, panel]) => {
+      if (panel) panel.style.display = key === view ? "block" : "none";
+    });
+    Object.entries(basketballTabs).forEach(([key, tab]) => {
+      if (!tab) return;
+      const active = key === view;
+      tab.classList.toggle("active", active);
+      tab.setAttribute("aria-selected", String(active));
+      tab.setAttribute("aria-pressed", String(active));
+    });
   }
-  liveTab?.addEventListener("click", () => selectBasketballView("live"));
-  archiveTab?.addEventListener("click", () => selectBasketballView("archive"));
+  Object.entries(basketballTabs).forEach(([view, tab]) => {
+    tab?.addEventListener("click", () => selectBasketballView(view));
+  });
+  selectBasketballView("live");
   if (!root || !list || !meta) return;
 
   const textOf = (...values) => {
@@ -413,11 +422,11 @@
       const groups=new Map();
       open.forEach(p=>{if(!groups.has(p.match_id))groups.set(p.match_id,[]);groups.get(p.match_id).push(p);});
       const heading=document.createElement("div");
-      heading.textContent="🔒 UZAMKNUTÉ PREMATCH ODHADY";
+      heading.textContent="🔒 NAJBLIŽŠIE UZAMKNUTÉ PREMATCH ODHADY · "+groups.size+" zápasov";
       heading.style.cssText="font-size:12px;font-weight:900;color:#39e6a5;margin:12px 0 7px";
       predictorList.appendChild(heading);
       if(!groups.size){const empty=document.createElement("p");empty.textContent="Momentálne nie sú dostupné nové predzápasové projekcie s dostatočnou historickou vzorkou.";predictorList.appendChild(empty);}
-      [...groups.values()].slice(0,30).forEach(items=>{
+      [...groups.values()].slice(0,20).forEach(items=>{
         const p=items[0], card=document.createElement("div");
         card.style.cssText="background:#0d1929;border:1px solid #354d69;border-radius:10px;padding:12px;margin:9px 0";
         const title=document.createElement("div");
@@ -429,11 +438,12 @@
         card.append(title,kick);
         items.sort((a,b)=>a.market==="FULL_GAME"?-1:b.market==="FULL_GAME"?1:a.market.localeCompare(b.market));
         items.forEach(m=>{
-          const section=document.createElement("div");
-          section.style.cssText="border-top:1px solid #263b55;padding:9px 0 3px";
-          const market=document.createElement("div");
-          market.textContent=(m.market==="FULL_GAME"?"CELÝ ZÁPAS":m.market.replace("Q","")+". ŠTVRTINA")+" · odhad "+m.projected_total.toFixed(1)+" bodu · n="+m.training_sample;
-          market.style.cssText="font-size:11px;font-weight:900;color:#55d9f4;margin-bottom:6px";
+          const section=document.createElement("details");
+          section.open=m.market==="FULL_GAME";
+          section.style.cssText="border-top:1px solid #263b55;padding:8px 0 3px";
+          const market=document.createElement("summary");
+          market.textContent=(m.market==="FULL_GAME"?"CELÝ ZÁPAS":m.market==="Q1"?"1. ŠTVRTINA":m.market==="Q2"?"2. ŠTVRTINA":m.market==="Q3"?"3. ŠTVRTINA":m.market==="Q4"?"4. ŠTVRTINA":m.market)+" · "+m.projected_total.toFixed(1)+" b. · vzorka "+m.training_sample;
+          market.style.cssText="font-size:11px;font-weight:900;color:#75dff2;padding:5px 2px;cursor:pointer";
           section.appendChild(market);
           const table=document.createElement("div");
           table.style.cssText="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px";
