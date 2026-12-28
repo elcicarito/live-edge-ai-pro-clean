@@ -12,6 +12,7 @@
   const livePredictorList = document.getElementById("basketball-live-predictor-list");
   let predictionRows = [];
   let liveMatches = [];
+  let latestLiveData = null;
   function syncLivePredictions() {
     if (!livePredictorMeta || !livePredictorList) return;
     const matched = liveMatches.filter(match => predictionsForMatch(match).length);
@@ -331,6 +332,7 @@
   }
   function render(data) {
     if (!data || data.sport !== "basketball") { meta.textContent="Basketbalové dáta zatiaľ nie sú dostupné."; list.textContent="Zatiaľ sa nepodarilo načítať prvý zber."; return; }
+    latestLiveData = data;
     const collected=Date.parse(data.collected_at||"");
     const age=Number.isFinite(collected)?Math.max(0,Math.round((Date.now()-collected)/1000)):null;
     const all=Array.isArray(data.matches)?data.matches:[];
@@ -583,7 +585,9 @@
           row.append(label,value);predictorList.appendChild(row);
         });
       }
-      syncLivePredictions();
+      // Predikcie sa často načítajú až po prvom LIVE renderi; prekresli karty, aby sa uzamknuté tipy zobrazili aj priamo pri zápase.
+      if (latestLiveData) render(latestLiveData);
+      else syncLivePredictions();
     } catch (error) {
       predictorMeta.textContent = "Predzápasový model čaká na prvý úspešný výpočet.";
       predictorList.textContent = "Predikcie zatiaľ nie sú dostupné: " + error.message;
