@@ -186,26 +186,47 @@
     });
     wrap.appendChild(table); card.appendChild(wrap);
   }
-  const normalizeTeam = value => String(value || "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  const normalizeTeam = value => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  const eventIdFromUrl = value => {
+    const match = String(value || "").match(/\/match\/([a-z0-9]+)/i);
+    return match ? match[1] : "";
+  };
   function predictionsForMatch(match) {
-    const ids = [match?.id, match?.match_id, match?.event_id, match?.fixture_id]
-      .filter(value => value !== undefined && value !== null && value !== "")
-      .map(String);
-    let items = predictionRows.filter(p => ids.includes(String(p.match_id)) && !p.settled_at);
-    if (items.length) return items;
-    // Fallback for Flashscore payload variants where the event ID is nested or renamed.
+    // Match by the canonical Flashscore event ID first. Support payload variants
+    // where the same ID is stored in a URL, nested event, or prediction_id.
+    const rawIds = [
+      match?.id, match?.match_id, match?.event_id, match?.fixture_id,
+      match?.event?.id, match?.fixture?.id, eventIdFromUrl(match?.link || match?.url)
+    ];
+    const ids = new Set(rawIds.filter(value => value !== undefined && value !== null && value !== "").map(String));
+    const rows = predictionRows.filter(p => {
+      if (p.settled_at) return false;
+      const predictionIds = [
+        p.match_id, p.event_id, p.fixture_id, p.match_key,
+        String(p.prediction_id || "").split(":")[0],
+        eventIdFromUrl(p.link || p.url)
+      ].filter(value => value !== undefined && value !== null && value !== "").map(String);
+      return predictionIds.some(id => ids.has(id));
+    });
+    if (rows.length) return rows;
+
+    // Safe fallback for historical Flashscore variants without a shared event ID:
+    // exact home/away order, compatible league, and a close scheduled start time.
     const home = normalizeTeam(teamName(match, "home"));
     const away = normalizeTeam(teamName(match, "away"));
     const league = normalizeTeam(leagueOf(match));
     const start = Date.parse(match?.start_time || match?.time || match?.date || "");
-    if (!home || !away) return [];
-    items = predictionRows.filter(p => {
-      if (p.settled_at || normalizeTeam(p.home) !== home || normalizeTeam(p.away) !== away) return false;
-      if (league && normalizeTeam(p.league) && !league.includes(normalizeTeam(p.league)) && !normalizeTeam(p.league).includes(league)) return false;
+    if (!home || !away || !Number.isFinite(start)) return [];
+    return predictionRows.filter(p => {
+      if (p.settled_at || p.locked === false) return false;
+      if (normalizeTeam(p.home) !== home || normalizeTeam(p.away) !== away) return false;
+      const predictionLeague = normalizeTeam(p.league);
+      if (league && predictionLeague && !league.includes(predictionLeague) && !predictionLeague.includes(league)) return false;
       const predictedStart = Date.parse(p.start_time || "");
-      return !Number.isFinite(start) || !Number.isFinite(predictedStart) || Math.abs(start - predictedStart) <= 36 * 60 * 60 * 1000;
+      if (!Number.isFinite(predictedStart) || Math.abs(start - predictedStart) > 6 * 60 * 60 * 1000) return false;
+      const lockedAt = Date.parse(p.locked_at || p.created_at || "");
+      return !Number.isFinite(lockedAt) || lockedAt <= start;
     });
-    return items;
   }
   function addPrematchPrediction(card, match) {
     const items = predictionsForMatch(match);
