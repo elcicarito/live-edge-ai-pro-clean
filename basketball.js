@@ -523,8 +523,12 @@
       info.textContent="Modely používajú iba dokončené zápasy rovnakej ligy. Zobrazené kurzy sú férové modelové kurzy odvodené z historického rozdelenia bodov; nie sú to kurzy bookmakerov. Každý riadok ukazuje alternatívne hranice, aby sa dali porovnať s kurzovou ponukou.";
       info.style.cssText="font-size:11px;color:#a9bdd4;line-height:1.5;margin:8px 0 12px";
       predictorList.appendChild(info);
+      const future = open.filter(p => {
+        const start = Date.parse(p.start_time || "");
+        return Number.isFinite(start) && start > Date.now();
+      });
       const groups=new Map();
-      open.forEach(p=>{if(!groups.has(p.match_id))groups.set(p.match_id,[]);groups.get(p.match_id).push(p);});
+      future.forEach(p=>{if(!groups.has(p.match_id))groups.set(p.match_id,[]);groups.get(p.match_id).push(p);});
       const heading=document.createElement("div");
       heading.textContent="🔒 NAJBLIŽŠIE UZAMKNUTÉ PREMATCH ODHADY · "+groups.size+" zápasov";
       heading.style.cssText="font-size:12px;font-weight:900;color:#39e6a5;margin:12px 0 7px";
