@@ -21,6 +21,7 @@ jobs:
       - name: Restore latest Flashscore data
         run: |
           git fetch --depth=1 origin live-data-v2
+          echo "DATA_BASE_SHA=$(git rev-parse origin/live-data-v2)" >> "$GITHUB_ENV"
           git checkout origin/live-data-v2 -- data/
           mkdir -p data
           # Remove the temporary oversized browser export; the app reads the permanent gzip timeline directly.
@@ -102,16 +103,6 @@ jobs:
       - name: Settle confirmed Flashscore final results
         run: node scripts/flashscore-outcome-settlement.js
 
-      - name: Train independent forward-only yellow-card O/U shadow model
-        run: |
-          node scripts/test-ai-edge-live-cards-under-trainer.js
-          node scripts/ai-edge-live-cards-under-trainer.js
-
-      - name: Train independent forward-only total corners UNDER shadow model
-        run: |
-          node scripts/test-ai-edge-live-corners-under-trainer.js
-          node scripts/ai-edge-live-corners-under-trainer.js
-
       - name: Capture and settle Flashscore BTTS signals
         if: always()
         run: |
@@ -122,30 +113,8 @@ jobs:
             exit 1
           fi
 
-      - name: Test retrospective BTTS 70+ archive evaluation
-        run: node scripts/test-flashscore-btts-archive-evaluation.js
-      - name: Build retrospective BTTS 70+ archive evaluation
-        run: node scripts/flashscore-btts-archive-evaluation.js
       - name: Normalize Flashscore primary feed
         run: node scripts/flashscore-primary-adapter.js
-
-      - name: Train forward-only AI Edge model from new LIVE captures
-        run: |
-          node scripts/test-ai-edge-live-online-trainer.js
-          node scripts/ai-edge-live-online-trainer.js
-          node scripts/test-ai-edge-live-late-ft-trainer.js
-          node scripts/ai-edge-live-late-ft-trainer.js
-          node scripts/test-ai-edge-ft-early-shadow-trainer.js
-          # Build once from the locked November 26 historical FT 45-55 audit, then keep the model frozen.
-          node scripts/ai-edge-ft-early-shadow-trainer.js
-
-      - name: Build permanent AI Edge prediction history
-        run: |
-          node scripts/test-ai-edge-live-prediction-ledger.js
-          node scripts/ai-edge-live-prediction-ledger.js
-          node scripts/test-ai-edge-market-top-predictions.js
-          node scripts/test-ai-edge-top-opportunity-ledger.js
-          node scripts/ai-edge-top-opportunity-ledger.js
 
       - name: Save Flashscore data without replacing shared branch history
         run: |
@@ -180,6 +149,57 @@ jobs:
             sleep 2
           done
           echo "Could not publish Flashscore data after 5 safe retries."
+          exit 1
+      - name: Save only changed Flashscore collector files without replacing model outputs
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          changed_file_list="$(mktemp)"
+          {
+            git diff --name-only "$DATA_BASE_SHA" -- data/
+            git ls-files --others --exclude-standard data/
+          } | sort -u > "$changed_file_list"
+          if [ ! -s "$changed_file_list" ]; then
+            echo "No changed Flashscore collector files to publish."
+            exit 0
+          fi
+          publish_dir="$(mktemp -d)"
+          cleanup_publish() {
+            git worktree remove --force "$publish_dir" 2>/dev/null || true
+            rm -rf "$publish_dir" "$changed_file_list"
+          }
+          trap cleanup_publish EXIT
+          git fetch origin live-data-v2:refs/remotes/origin/live-data-v2
+          git worktree add --detach "$publish_dir" origin/live-data-v2
+          git -C "$publish_dir" config user.name "github-actions[bot]"
+          git -C "$publish_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin live-data-v2:refs/remotes/origin/live-data-v2
+            git -C "$publish_dir" reset --hard origin/live-data-v2
+            while IFS= read -r file; do
+              [ -n "$file" ] || continue
+              if [ -f "$file" ]; then
+                mkdir -p "$publish_dir/$(dirname "$file")"
+                cp -a "$file" "$publish_dir/$file"
+              else
+                rm -f "$publish_dir/$file"
+              fi
+            done < "$changed_file_list"
+            git -C "$publish_dir" add -A -- data/
+            if git -C "$publish_dir" diff --cached --quiet; then
+              echo "Collector changes are already present in the shared data branch."
+              exit 0
+            fi
+            git -C "$publish_dir" commit -m "Update Flashscore LIVE collector snapshot"
+            if git -C "$publish_dir" push origin HEAD:live-data-v2; then
+              echo "Published only collector-owned changes; model and prediction files were preserved."
+              exit 0
+            fi
+            echo "Shared data branch moved during publish; retrying (attempt $attempt/5)."
+            sleep 2
+          done
+          echo "Could not publish Flashscore collector data after 5 safe retries."
           exit 1
       - name: Stop Flashscore API
         if: always()
