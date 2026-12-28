@@ -3,32 +3,32 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-28T18:32:00.683Z",
-  "feed_collected_at": "2026-12-28T18:27:29.384Z",
-  "total_predictions": 462212,
+  "updated_at": "2026-12-28T18:36:10.882Z",
+  "feed_collected_at": "2026-12-28T18:31:36.884Z",
+  "total_predictions": 462224,
   "counts": {
     "HIT": 219781,
-    "MISS": 202939,
+    "MISS": 202941,
     "UNRESOLVED": 39467,
-    "OPEN": 25
+    "OPEN": 35
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 63386,
+      "total": 63388,
       "HIT": 24564,
       "MISS": 32902,
       "UNRESOLVED": 5920,
-      "OPEN": 0,
+      "OPEN": 2,
       "decided": 57466,
       "accuracy": 0.42745275467232796,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8157,
+        "total": 8158,
         "HIT": 3010,
         "MISS": 4527,
         "UNRESOLVED": 620,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 7537,
         "accuracy": 0.3993631418336208
       },
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 61966,
+      "total": 61968,
       "HIT": 33734,
       "MISS": 23671,
       "UNRESOLVED": 4560,
-      "OPEN": 1,
+      "OPEN": 3,
       "decided": 57405,
       "accuracy": 0.5876491594808815,
       "match_level": {
@@ -59,47 +59,47 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 40547,
+      "total": 40550,
       "HIT": 13372,
-      "MISS": 19221,
+      "MISS": 19223,
       "UNRESOLVED": 7944,
-      "OPEN": 10,
-      "decided": 32593,
-      "accuracy": 0.41027214432546866,
+      "OPEN": 11,
+      "decided": 32595,
+      "accuracy": 0.41024697039423225,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 2805,
         "HIT": 915,
-        "MISS": 1643,
+        "MISS": 1644,
         "UNRESOLVED": 246,
-        "OPEN": 1,
-        "decided": 2558,
-        "accuracy": 0.3577013291634089
+        "OPEN": 0,
+        "decided": 2559,
+        "accuracy": 0.35756154747948415
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
         "total": 2734,
         "HIT": 890,
-        "MISS": 1574,
+        "MISS": 1575,
         "UNRESOLVED": 269,
-        "OPEN": 1,
-        "decided": 2464,
-        "accuracy": 0.3612012987012987,
+        "OPEN": 0,
+        "decided": 2465,
+        "accuracy": 0.36105476673427994,
         "stake_per_pick": 1,
-        "total_staked": 2464,
-        "net_profit": 328.88,
-        "roi": 13.35,
-        "average_minimum_odds": 3.149
+        "total_staked": 2465,
+        "net_profit": 327.88,
+        "roi": 13.3,
+        "average_minimum_odds": 3.15
       },
       "probability_thresholds": null
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 111863,
+      "total": 111866,
       "HIT": 56964,
       "MISS": 41555,
       "UNRESOLVED": 13333,
-      "OPEN": 11,
+      "OPEN": 14,
       "decided": 98519,
       "accuracy": 0.5782031892325338,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 78921,
+      "total": 78923,
       "HIT": 29747,
       "MISS": 45890,
       "UNRESOLVED": 3283,
-      "OPEN": 1,
+      "OPEN": 3,
       "decided": 75637,
       "accuracy": 0.39328635456192074,
       "match_level": {
@@ -585,6 +585,926 @@
     }
   },
   "predictions": [
+    {
+      "id": "fq6hWyMG|MODEL_15|6:0:0",
+      "matchId": "fq6hWyMG",
+      "source": "Flashscore",
+      "home": "Maritimo",
+      "away": "Braga",
+      "competition": "Liga Portugal",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 32,
+      "deadlineMinute": 52,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798482696884,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 7,
+          "away": 5
+        },
+        "off": {
+          "home": 6,
+          "away": 1
+        },
+        "corners": {
+          "home": 2,
+          "away": 2
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": {
+          "home": 0.48,
+          "away": 0.99
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.13
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 9,
+          "away": 11
+        },
+        "big": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 5,
+        "minutes": 2.3234,
+        "ready": true
+      },
+      "pressureHome": 28,
+      "pressureAway": 46,
+      "pressure": 46,
+      "pressureSide": "Braga",
+      "status": "OPEN",
+      "modelProbability": 0.369537,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1087.7701,
+      "modelCalibrationError": 0.0051,
+      "modelMinimumOdds": 2.89,
+      "simulationMinimumOdds": 2.89,
+      "simulationOddsLockedAt": 1798482696884,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T18:34:53.706Z",
+      "modelValidationMatches": 1614,
+      "modelRelativeLogLossGain": 0.0113,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "fq6hWyMG|MODEL_25|6:0:0",
+      "matchId": "fq6hWyMG",
+      "source": "Flashscore",
+      "home": "Maritimo",
+      "away": "Braga",
+      "competition": "Liga Portugal",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 32,
+      "deadlineMinute": 62,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798482696884,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 7,
+          "away": 5
+        },
+        "off": {
+          "home": 6,
+          "away": 1
+        },
+        "corners": {
+          "home": 2,
+          "away": 2
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": {
+          "home": 0.48,
+          "away": 0.99
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.13
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 9,
+          "away": 11
+        },
+        "big": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 5,
+        "minutes": 2.3234,
+        "ready": true
+      },
+      "pressureHome": 28,
+      "pressureAway": 46,
+      "pressure": 46,
+      "pressureSide": "Braga",
+      "status": "OPEN",
+      "modelProbability": 0.580148,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 941.323,
+      "modelCalibrationError": 0.0075,
+      "modelMinimumOdds": 1.84,
+      "simulationMinimumOdds": 1.84,
+      "simulationOddsLockedAt": 1798482696884,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T18:34:53.706Z",
+      "modelValidationMatches": 1603,
+      "modelRelativeLogLossGain": 0.0219,
+      "modelRelativeBrierGain": 0.0286
+    },
+    {
+      "id": "fq6hWyMG|15|6:0:0",
+      "matchId": "fq6hWyMG",
+      "source": "Flashscore",
+      "home": "Maritimo",
+      "away": "Braga",
+      "competition": "Liga Portugal",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 32,
+      "deadlineMinute": 52,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798482696884,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 7,
+          "away": 5
+        },
+        "off": {
+          "home": 6,
+          "away": 1
+        },
+        "corners": {
+          "home": 2,
+          "away": 2
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": {
+          "home": 0.48,
+          "away": 0.99
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.13
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 9,
+          "away": 11
+        },
+        "big": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 5,
+        "minutes": 2.3234,
+        "ready": true
+      },
+      "pressureHome": 28,
+      "pressureAway": 46,
+      "pressure": 46,
+      "pressureSide": "Braga",
+      "status": "OPEN"
+    },
+    {
+      "id": "fq6hWyMG|25|6:0:0",
+      "matchId": "fq6hWyMG",
+      "source": "Flashscore",
+      "home": "Maritimo",
+      "away": "Braga",
+      "competition": "Liga Portugal",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 32,
+      "deadlineMinute": 62,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798482696884,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 7,
+          "away": 5
+        },
+        "off": {
+          "home": 6,
+          "away": 1
+        },
+        "corners": {
+          "home": 2,
+          "away": 2
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": {
+          "home": 0.48,
+          "away": 0.99
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.13
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 9,
+          "away": 11
+        },
+        "big": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 5,
+        "minutes": 2.3234,
+        "ready": true
+      },
+      "pressureHome": 28,
+      "pressureAway": 46,
+      "pressure": 46,
+      "pressureSide": "Braga",
+      "status": "OPEN"
+    },
+    {
+      "id": "fq6hWyMG|NEXT_TEAM|6:0:0",
+      "matchId": "fq6hWyMG",
+      "source": "Flashscore",
+      "home": "Maritimo",
+      "away": "Braga",
+      "competition": "Liga Portugal",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 32,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798482696884,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 7,
+          "away": 5
+        },
+        "off": {
+          "home": 6,
+          "away": 1
+        },
+        "corners": {
+          "home": 2,
+          "away": 2
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": {
+          "home": 0.48,
+          "away": 0.99
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.13
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 9,
+          "away": 11
+        },
+        "big": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 5,
+        "minutes": 2.3234,
+        "ready": true
+      },
+      "pressureHome": 28,
+      "pressureAway": 46,
+      "pressure": 46,
+      "pressureSide": "Braga",
+      "status": "OPEN",
+      "predictedTeam": "Braga"
+    },
+    {
+      "id": "2VjeBpmp|MODEL_15|6:0:0",
+      "matchId": "2VjeBpmp",
+      "source": "Flashscore",
+      "home": "Al Ahly",
+      "away": "Al Ittihad",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 30,
+      "deadlineMinute": 50,
+      "actionableAfterMinute": 35,
+      "createdAt": 1798482696884,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 4,
+          "away": 1
+        },
+        "off": {
+          "home": 4,
+          "away": 1
+        },
+        "corners": {
+          "home": 4,
+          "away": 1
+        },
+        "possession": {
+          "home": 62,
+          "away": 38
+        },
+        "xg": {
+          "home": 0.41,
+          "away": 0.2
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0
+        },
+        "box": {
+          "home": 3,
+          "away": 1
+        },
+        "touches": {
+          "home": 8,
+          "away": 1
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3234,
+        "ready": true
+      },
+      "pressureHome": 27,
+      "pressureAway": 8,
+      "pressure": 27,
+      "pressureSide": "Al Ahly",
+      "status": "OPEN",
+      "modelProbability": 0.353347,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1087.7701,
+      "modelCalibrationError": 0.0051,
+      "modelMinimumOdds": 3.02,
+      "simulationMinimumOdds": 3.02,
+      "simulationOddsLockedAt": 1798482696884,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T18:34:53.706Z",
+      "modelValidationMatches": 1614,
+      "modelRelativeLogLossGain": 0.0113,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "2VjeBpmp|MODEL_25|6:0:0",
+      "matchId": "2VjeBpmp",
+      "source": "Flashscore",
+      "home": "Al Ahly",
+      "away": "Al Ittihad",
+      "competition": "Premier League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 30,
+      "deadlineMinute": 60,
+      "actionableAfterMinute": 35,
+      "createdAt": 1798482696884,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 4,
+          "away": 1
+        },
+        "off": {
+          "home": 4,
+          "away": 1
+        },
+        "corners": {
+          "home": 4,
+          "away": 1
+        },
+        "possession": {
+          "home": 62,
+          "away": 38
+        },
+        "xg": {
+          "home": 0.41,
+          "away": 0.2
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0
+        },
+        "box": {
+          "home": 3,
+          "away": 1
+        },
+        "touches": {
+          "home": 8,
+          "away": 1
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3234,
+        "ready": true
+      },
+      "pressureHome": 27,
+      "pressureAway": 8,
+      "pressure": 27,
+      "pressureSide": "Al Ahly",
+      "status": "OPEN",
+      "modelProbability": 0.554501,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 941.323,
+      "modelCalibrationError": 0.0075,
+      "modelMinimumOdds": 1.92,
+      "simulationMinimumOdds": 1.92,
+      "simulationOddsLockedAt": 1798482696884,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T18:34:53.706Z",
+      "modelValidationMatches": 1603,
+      "modelRelativeLogLossGain": 0.0219,
+      "modelRelativeBrierGain": 0.0286
+    },
+    {
+      "id": "bZ1HISfA|MODEL_15|6:0:0",
+      "matchId": "bZ1HISfA",
+      "source": "Flashscore",
+      "home": "Al Qanah",
+      "away": "Petrojet",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 30,
+      "deadlineMinute": 50,
+      "actionableAfterMinute": 35,
+      "createdAt": 1798482696884,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 0,
+          "away": 6
+        },
+        "off": {
+          "home": 0,
+          "away": 2
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 41,
+          "away": 59
+        },
+        "xg": {
+          "home": 0,
+          "away": 0.96
+        },
+        "xgot": {
+          "home": 0,
+          "away": 1.16
+        },
+        "box": {
+          "home": 0,
+          "away": 5
+        },
+        "touches": {
+          "home": 1,
+          "away": 6
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3234,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 71,
+      "pressure": 71,
+      "pressureSide": "Petrojet",
+      "status": "OPEN",
+      "modelProbability": 0.36418,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1087.7701,
+      "modelCalibrationError": 0.0051,
+      "modelMinimumOdds": 2.93,
+      "simulationMinimumOdds": 2.93,
+      "simulationOddsLockedAt": 1798482696884,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T18:34:53.706Z",
+      "modelValidationMatches": 1614,
+      "modelRelativeLogLossGain": 0.0113,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "bZ1HISfA|MODEL_25|6:0:0",
+      "matchId": "bZ1HISfA",
+      "source": "Flashscore",
+      "home": "Al Qanah",
+      "away": "Petrojet",
+      "competition": "Premier League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 30,
+      "deadlineMinute": 60,
+      "actionableAfterMinute": 35,
+      "createdAt": 1798482696884,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 0,
+          "away": 6
+        },
+        "off": {
+          "home": 0,
+          "away": 2
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 41,
+          "away": 59
+        },
+        "xg": {
+          "home": 0,
+          "away": 0.96
+        },
+        "xgot": {
+          "home": 0,
+          "away": 1.16
+        },
+        "box": {
+          "home": 0,
+          "away": 5
+        },
+        "touches": {
+          "home": 1,
+          "away": 6
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3234,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 71,
+      "pressure": 71,
+      "pressureSide": "Petrojet",
+      "status": "OPEN",
+      "modelProbability": 0.57051,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 941.323,
+      "modelCalibrationError": 0.0075,
+      "modelMinimumOdds": 1.87,
+      "simulationMinimumOdds": 1.87,
+      "simulationOddsLockedAt": 1798482696884,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T18:34:53.706Z",
+      "modelValidationMatches": 1603,
+      "modelRelativeLogLossGain": 0.0219,
+      "modelRelativeBrierGain": 0.0286
+    },
+    {
+      "id": "bZ1HISfA|15|6:0:0",
+      "matchId": "bZ1HISfA",
+      "source": "Flashscore",
+      "home": "Al Qanah",
+      "away": "Petrojet",
+      "competition": "Premier League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 30,
+      "deadlineMinute": 50,
+      "actionableAfterMinute": 35,
+      "createdAt": 1798482696884,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 0,
+          "away": 6
+        },
+        "off": {
+          "home": 0,
+          "away": 2
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 41,
+          "away": 59
+        },
+        "xg": {
+          "home": 0,
+          "away": 0.96
+        },
+        "xgot": {
+          "home": 0,
+          "away": 1.16
+        },
+        "box": {
+          "home": 0,
+          "away": 5
+        },
+        "touches": {
+          "home": 1,
+          "away": 6
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3234,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 71,
+      "pressure": 71,
+      "pressureSide": "Petrojet",
+      "status": "OPEN"
+    },
+    {
+      "id": "bZ1HISfA|25|6:0:0",
+      "matchId": "bZ1HISfA",
+      "source": "Flashscore",
+      "home": "Al Qanah",
+      "away": "Petrojet",
+      "competition": "Premier League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 30,
+      "deadlineMinute": 60,
+      "actionableAfterMinute": 35,
+      "createdAt": 1798482696884,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 0,
+          "away": 6
+        },
+        "off": {
+          "home": 0,
+          "away": 2
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 41,
+          "away": 59
+        },
+        "xg": {
+          "home": 0,
+          "away": 0.96
+        },
+        "xgot": {
+          "home": 0,
+          "away": 1.16
+        },
+        "box": {
+          "home": 0,
+          "away": 5
+        },
+        "touches": {
+          "home": 1,
+          "away": 6
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3234,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 71,
+      "pressure": 71,
+      "pressureSide": "Petrojet",
+      "status": "OPEN"
+    },
+    {
+      "id": "bZ1HISfA|NEXT_TEAM|6:0:0",
+      "matchId": "bZ1HISfA",
+      "source": "Flashscore",
+      "home": "Al Qanah",
+      "away": "Petrojet",
+      "competition": "Premier League",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 30,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 35,
+      "createdAt": 1798482696884,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 0,
+          "away": 6
+        },
+        "off": {
+          "home": 0,
+          "away": 2
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 41,
+          "away": 59
+        },
+        "xg": {
+          "home": 0,
+          "away": 0.96
+        },
+        "xgot": {
+          "home": 0,
+          "away": 1.16
+        },
+        "box": {
+          "home": 0,
+          "away": 5
+        },
+        "touches": {
+          "home": 1,
+          "away": 6
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3234,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 71,
+      "pressure": 71,
+      "pressureSide": "Petrojet",
+      "status": "OPEN",
+      "predictedTeam": "Petrojet"
+    },
     {
       "id": "fq6hWyMG|MODEL_15|5:0:0",
       "matchId": "fq6hWyMG",
@@ -2662,89 +3582,6 @@
       "actualTeam": "Petrojet"
     },
     {
-      "id": "fq6hWyMG|MODEL_15|2:0:0",
-      "matchId": "fq6hWyMG",
-      "source": "Flashscore",
-      "home": "Maritimo",
-      "away": "Braga",
-      "competition": "Liga Portugal",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 10,
-      "deadlineMinute": 30,
-      "actionableAfterMinute": 15,
-      "createdAt": 1798481354818,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 0
-        },
-        "shots": {
-          "home": 2,
-          "away": 0
-        },
-        "off": {
-          "home": 1,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 1
-        },
-        "possession": {
-          "home": 42,
-          "away": 58
-        },
-        "xg": {
-          "home": 0.21,
-          "away": 0
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0
-        },
-        "box": {
-          "home": 2,
-          "away": 0
-        },
-        "touches": {
-          "home": 4,
-          "away": 1
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 2,
-        "minutes": 5.10615,
-        "ready": true
-      },
-      "pressureHome": 9,
-      "pressureAway": 5,
-      "pressure": 9,
-      "pressureSide": "Maritimo",
-      "status": "OPEN",
-      "modelProbability": 0.334016,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1087.7701,
-      "modelCalibrationError": 0.0051,
-      "modelMinimumOdds": 3.2,
-      "simulationMinimumOdds": 3.2,
-      "simulationOddsLockedAt": 1798481354818,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T18:11:13.537Z",
-      "modelValidationMatches": 1614,
-      "modelRelativeLogLossGain": 0.0113,
-      "modelRelativeBrierGain": 0.0152
-    },
-    {
       "id": "fq6hWyMG|MODEL_25|2:0:0",
       "matchId": "fq6hWyMG",
       "source": "Flashscore",
@@ -2828,89 +3665,6 @@
       "modelRelativeBrierGain": 0.0286
     },
     {
-      "id": "2VjeBpmp|MODEL_15|1:0:0",
-      "matchId": "2VjeBpmp",
-      "source": "Flashscore",
-      "home": "Al Ahly",
-      "away": "Al Ittihad",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 7,
-      "deadlineMinute": 27,
-      "actionableAfterMinute": 12,
-      "createdAt": 1798481354818,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 0
-        },
-        "shots": {
-          "home": 1,
-          "away": 1
-        },
-        "off": {
-          "home": 1,
-          "away": 1
-        },
-        "corners": {
-          "home": 0,
-          "away": 1
-        },
-        "possession": {
-          "home": 64,
-          "away": 36
-        },
-        "xg": {
-          "home": 0.06,
-          "away": 0.2
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0
-        },
-        "box": {
-          "home": 1,
-          "away": 1
-        },
-        "touches": {
-          "home": 1,
-          "away": 1
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 6,
-      "pressureAway": 8,
-      "pressure": 8,
-      "pressureSide": "Al Ittihad",
-      "status": "OPEN",
-      "modelProbability": 0.332745,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1087.7701,
-      "modelCalibrationError": 0.0051,
-      "modelMinimumOdds": 3.21,
-      "simulationMinimumOdds": 3.21,
-      "simulationOddsLockedAt": 1798481354818,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T18:11:13.537Z",
-      "modelValidationMatches": 1614,
-      "modelRelativeLogLossGain": 0.0113,
-      "modelRelativeBrierGain": 0.0152
-    },
-    {
       "id": "2VjeBpmp|MODEL_25|1:0:0",
       "matchId": "2VjeBpmp",
       "source": "Flashscore",
@@ -2992,6 +3746,176 @@
       "modelValidationMatches": 1603,
       "modelRelativeLogLossGain": 0.0219,
       "modelRelativeBrierGain": 0.0286
+    },
+    {
+      "id": "fq6hWyMG|MODEL_15|2:0:0",
+      "matchId": "fq6hWyMG",
+      "source": "Flashscore",
+      "home": "Maritimo",
+      "away": "Braga",
+      "competition": "Liga Portugal",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 10,
+      "deadlineMinute": 30,
+      "actionableAfterMinute": 15,
+      "createdAt": 1798481354818,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 2,
+          "away": 0
+        },
+        "off": {
+          "home": 1,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 42,
+          "away": 58
+        },
+        "xg": {
+          "home": 0.21,
+          "away": 0
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0
+        },
+        "box": {
+          "home": 2,
+          "away": 0
+        },
+        "touches": {
+          "home": 4,
+          "away": 1
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 2,
+        "minutes": 5.10615,
+        "ready": true
+      },
+      "pressureHome": 9,
+      "pressureAway": 5,
+      "pressure": 9,
+      "pressureSide": "Maritimo",
+      "status": "MISS",
+      "modelProbability": 0.334016,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1087.7701,
+      "modelCalibrationError": 0.0051,
+      "modelMinimumOdds": 3.2,
+      "simulationMinimumOdds": 3.2,
+      "simulationOddsLockedAt": 1798481354818,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T18:11:13.537Z",
+      "modelValidationMatches": 1614,
+      "modelRelativeLogLossGain": 0.0113,
+      "modelRelativeBrierGain": 0.0152,
+      "checkedAt": 1798482696884,
+      "resultScore": "0:0"
+    },
+    {
+      "id": "2VjeBpmp|MODEL_15|1:0:0",
+      "matchId": "2VjeBpmp",
+      "source": "Flashscore",
+      "home": "Al Ahly",
+      "away": "Al Ittihad",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 7,
+      "deadlineMinute": 27,
+      "actionableAfterMinute": 12,
+      "createdAt": 1798481354818,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 1,
+          "away": 1
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 64,
+          "away": 36
+        },
+        "xg": {
+          "home": 0.06,
+          "away": 0.2
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0
+        },
+        "box": {
+          "home": 1,
+          "away": 1
+        },
+        "touches": {
+          "home": 1,
+          "away": 1
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 6,
+      "pressureAway": 8,
+      "pressure": 8,
+      "pressureSide": "Al Ittihad",
+      "status": "MISS",
+      "modelProbability": 0.332745,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1087.7701,
+      "modelCalibrationError": 0.0051,
+      "modelMinimumOdds": 3.21,
+      "simulationMinimumOdds": 3.21,
+      "simulationOddsLockedAt": 1798481354818,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T18:11:13.537Z",
+      "modelValidationMatches": 1614,
+      "modelRelativeLogLossGain": 0.0113,
+      "modelRelativeBrierGain": 0.0152,
+      "checkedAt": 1798482696884,
+      "resultScore": "0:0"
     },
     {
       "id": "bZ1HISfA|MODEL_15|1:0:0",
@@ -8343,810 +9267,6 @@
       "modelRelativeBrierGain": 0.0157,
       "checkedAt": 1798478030170,
       "resultScore": "0:0"
-    },
-    {
-      "id": "ULAlo7vh|MODEL_25|12:0:0",
-      "matchId": "ULAlo7vh",
-      "source": "Flashscore",
-      "home": "Tzeirei Tira",
-      "away": "M. Ironi Kiryat Malachi",
-      "competition": "Liga Alef South",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 62,
-      "deadlineMinute": 92,
-      "actionableAfterMinute": 67,
-      "createdAt": 1798476696891,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 0
-        },
-        "shots": {
-          "home": 5,
-          "away": 4
-        },
-        "off": {
-          "home": 2,
-          "away": 4
-        },
-        "corners": {
-          "home": 4,
-          "away": 3
-        },
-        "possession": {
-          "home": 49,
-          "away": 51
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 5,
-        "away": 0,
-        "minutes": 6.313816666666667,
-        "ready": true
-      },
-      "pressureHome": 46,
-      "pressureAway": 18,
-      "pressure": 46,
-      "pressureSide": "Tzeirei Tira",
-      "status": "MISS",
-      "modelProbability": 0.60148,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 579.636,
-      "modelCalibrationError": 0.002,
-      "modelMinimumOdds": 1.76,
-      "simulationMinimumOdds": 1.76,
-      "simulationOddsLockedAt": 1798476696891,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T16:53:41.761Z",
-      "modelValidationMatches": 1594,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0286,
-      "checkedAt": 1798478617314,
-      "resultScore": "0:0"
-    },
-    {
-      "id": "ULAlo7vh|MODEL_FT|12:0:0",
-      "matchId": "ULAlo7vh",
-      "source": "Flashscore",
-      "home": "Tzeirei Tira",
-      "away": "M. Ironi Kiryat Malachi",
-      "competition": "Liga Alef South",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 62,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 67,
-      "createdAt": 1798476696891,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 0
-        },
-        "shots": {
-          "home": 5,
-          "away": 4
-        },
-        "off": {
-          "home": 2,
-          "away": 4
-        },
-        "corners": {
-          "home": 4,
-          "away": 3
-        },
-        "possession": {
-          "home": 49,
-          "away": 51
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 5,
-        "away": 0,
-        "minutes": 6.313816666666667,
-        "ready": true
-      },
-      "pressureHome": 46,
-      "pressureAway": 18,
-      "pressure": 46,
-      "pressureSide": "Tzeirei Tira",
-      "status": "MISS",
-      "modelProbability": 0.607191,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 283.4167,
-      "modelCalibrationError": 0.0281,
-      "modelMinimumOdds": 1.82,
-      "simulationMinimumOdds": 1.82,
-      "simulationOddsLockedAt": 1798476696891,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T16:54:27.917Z",
-      "modelValidationMatches": 1388,
-      "modelRelativeLogLossGain": 0.1033,
-      "modelRelativeBrierGain": 0.1349,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "0:0",
-      "checkedAt": 1798478979663
-    },
-    {
-      "id": "ULAlo7vh|15|12:0:0",
-      "matchId": "ULAlo7vh",
-      "source": "Flashscore",
-      "home": "Tzeirei Tira",
-      "away": "M. Ironi Kiryat Malachi",
-      "competition": "Liga Alef South",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 62,
-      "deadlineMinute": 82,
-      "actionableAfterMinute": 67,
-      "createdAt": 1798476696891,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 0
-        },
-        "shots": {
-          "home": 5,
-          "away": 4
-        },
-        "off": {
-          "home": 2,
-          "away": 4
-        },
-        "corners": {
-          "home": 4,
-          "away": 3
-        },
-        "possession": {
-          "home": 49,
-          "away": 51
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 5,
-        "away": 0,
-        "minutes": 6.313816666666667,
-        "ready": true
-      },
-      "pressureHome": 46,
-      "pressureAway": 18,
-      "pressure": 46,
-      "pressureSide": "Tzeirei Tira",
-      "status": "MISS",
-      "checkedAt": 1798478030170,
-      "resultScore": "0:0"
-    },
-    {
-      "id": "ULAlo7vh|25|12:0:0",
-      "matchId": "ULAlo7vh",
-      "source": "Flashscore",
-      "home": "Tzeirei Tira",
-      "away": "M. Ironi Kiryat Malachi",
-      "competition": "Liga Alef South",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 62,
-      "deadlineMinute": 92,
-      "actionableAfterMinute": 67,
-      "createdAt": 1798476696891,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 0
-        },
-        "shots": {
-          "home": 5,
-          "away": 4
-        },
-        "off": {
-          "home": 2,
-          "away": 4
-        },
-        "corners": {
-          "home": 4,
-          "away": 3
-        },
-        "possession": {
-          "home": 49,
-          "away": 51
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 5,
-        "away": 0,
-        "minutes": 6.313816666666667,
-        "ready": true
-      },
-      "pressureHome": 46,
-      "pressureAway": 18,
-      "pressure": 46,
-      "pressureSide": "Tzeirei Tira",
-      "status": "MISS",
-      "checkedAt": 1798478617314,
-      "resultScore": "0:0"
-    },
-    {
-      "id": "ULAlo7vh|NEXT_TEAM|12:0:0",
-      "matchId": "ULAlo7vh",
-      "source": "Flashscore",
-      "home": "Tzeirei Tira",
-      "away": "M. Ironi Kiryat Malachi",
-      "competition": "Liga Alef South",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 62,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 67,
-      "createdAt": 1798476696891,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 0
-        },
-        "shots": {
-          "home": 5,
-          "away": 4
-        },
-        "off": {
-          "home": 2,
-          "away": 4
-        },
-        "corners": {
-          "home": 4,
-          "away": 3
-        },
-        "possession": {
-          "home": 49,
-          "away": 51
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 5,
-        "away": 0,
-        "minutes": 6.313816666666667,
-        "ready": true
-      },
-      "pressureHome": 46,
-      "pressureAway": 18,
-      "pressure": 46,
-      "pressureSide": "Tzeirei Tira",
-      "status": "MISS",
-      "predictedTeam": "Tzeirei Tira",
-      "resultScore": "0:0",
-      "checkedAt": 1798478979663
-    },
-    {
-      "id": "hhsIhzCr|MODEL_15|18:1:1",
-      "matchId": "hhsIhzCr",
-      "source": "Flashscore",
-      "home": "Altrincham",
-      "away": "Barrow",
-      "competition": "National League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 90,
-      "deadlineMinute": 110,
-      "actionableAfterMinute": 95,
-      "createdAt": 1798476696891,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 2
-        },
-        "shots": {
-          "home": 10,
-          "away": 5
-        },
-        "off": {
-          "home": 5,
-          "away": 3
-        },
-        "corners": {
-          "home": 2,
-          "away": 6
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 2,
-        "minutes": 6.313816666666667,
-        "ready": true
-      },
-      "pressureHome": 80,
-      "pressureAway": 41,
-      "pressure": 80,
-      "pressureSide": "Altrincham",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.435886,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 506.5022,
-      "modelCalibrationError": 0.002,
-      "modelMinimumOdds": 2.43,
-      "simulationMinimumOdds": 2.43,
-      "simulationOddsLockedAt": 1798476696891,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T16:53:41.761Z",
-      "modelValidationMatches": 1605,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0157,
-      "resultScore": "1:1",
-      "checkedAt": 1798477024043
-    },
-    {
-      "id": "O2MD1VfD|MODEL_15|17:2:5",
-      "matchId": "O2MD1VfD",
-      "source": "Flashscore",
-      "home": "Tamworth",
-      "away": "Kidderminster",
-      "competition": "National League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 89,
-      "deadlineMinute": 109,
-      "actionableAfterMinute": 94,
-      "createdAt": 1798476696891,
-      "startHome": 2,
-      "startAway": 5,
-      "startGoals": 7,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 6
-        },
-        "shots": {
-          "home": 6,
-          "away": 6
-        },
-        "off": {
-          "home": 3,
-          "away": 0
-        },
-        "corners": {
-          "home": 5,
-          "away": 2
-        },
-        "possession": {
-          "home": 40,
-          "away": 60
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 6.313816666666667,
-        "ready": true
-      },
-      "pressureHome": 46,
-      "pressureAway": 60,
-      "pressure": 60,
-      "pressureSide": "Kidderminster",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.467775,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 506.5022,
-      "modelCalibrationError": 0.002,
-      "modelMinimumOdds": 2.26,
-      "simulationMinimumOdds": 2.26,
-      "simulationOddsLockedAt": 1798476696891,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T16:53:41.761Z",
-      "modelValidationMatches": 1605,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0157,
-      "resultScore": "2:6",
-      "checkedAt": 1798477024043
-    },
-    {
-      "id": "vmIxIjuf|MODEL_15|17:3:1",
-      "matchId": "vmIxIjuf",
-      "source": "Flashscore",
-      "home": "Worthing",
-      "away": "Aldershot",
-      "competition": "National League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 89,
-      "deadlineMinute": 109,
-      "actionableAfterMinute": 94,
-      "createdAt": 1798476696891,
-      "startHome": 3,
-      "startAway": 1,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 7,
-          "away": 2
-        },
-        "shots": {
-          "home": 16,
-          "away": 3
-        },
-        "off": {
-          "home": 9,
-          "away": 1
-        },
-        "corners": {
-          "home": 3,
-          "away": 3
-        },
-        "possession": {
-          "home": 60,
-          "away": 40
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 15,
-        "minutes": 6.313816666666667,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 42,
-      "pressure": 100,
-      "pressureSide": "Worthing",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.466022,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 506.5022,
-      "modelCalibrationError": 0.002,
-      "modelMinimumOdds": 2.27,
-      "simulationMinimumOdds": 2.27,
-      "simulationOddsLockedAt": 1798476696891,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T16:53:41.761Z",
-      "modelValidationMatches": 1605,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0157,
-      "resultScore": "3:1",
-      "checkedAt": 1798477391955
-    },
-    {
-      "id": "hU2wwy5j|MODEL_15|18:0:3",
-      "matchId": "hU2wwy5j",
-      "source": "Flashscore",
-      "home": "AFC Telford",
-      "away": "Macclesfield",
-      "competition": "National League North",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 90,
-      "deadlineMinute": 110,
-      "actionableAfterMinute": 95,
-      "createdAt": 1798476696891,
-      "startHome": 0,
-      "startAway": 3,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 5
-        },
-        "shots": {
-          "home": 5,
-          "away": 15
-        },
-        "off": {
-          "home": 4,
-          "away": 10
-        },
-        "corners": {
-          "home": 4,
-          "away": 1
-        },
-        "possession": {
-          "home": 60,
-          "away": 40
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 2,
-        "away": 0,
-        "minutes": 6.313816666666667,
-        "ready": true
-      },
-      "pressureHome": 33,
-      "pressureAway": 77,
-      "pressure": 77,
-      "pressureSide": "Macclesfield",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.442607,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 506.5022,
-      "modelCalibrationError": 0.002,
-      "modelMinimumOdds": 2.39,
-      "simulationMinimumOdds": 2.39,
-      "simulationOddsLockedAt": 1798476696891,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T16:53:41.761Z",
-      "modelValidationMatches": 1605,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0157,
-      "resultScore": "0:3",
-      "checkedAt": 1798477391955
-    },
-    {
-      "id": "dprBizKq|MODEL_15|17:3:2",
-      "matchId": "dprBizKq",
-      "source": "Flashscore",
-      "home": "Morecambe",
-      "away": "Marine",
-      "competition": "National League North",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 89,
-      "deadlineMinute": 109,
-      "actionableAfterMinute": 94,
-      "createdAt": 1798476696891,
-      "startHome": 3,
-      "startAway": 2,
-      "startGoals": 5,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 6
-        },
-        "shots": {
-          "home": 8,
-          "away": 12
-        },
-        "off": {
-          "home": 3,
-          "away": 6
-        },
-        "corners": {
-          "home": 7,
-          "away": 4
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 15,
-        "minutes": 6.313816666666667,
-        "ready": true
-      },
-      "pressureHome": 84,
-      "pressureAway": 95,
-      "pressure": 95,
-      "pressureSide": "Marine",
-      "status": "HIT",
-      "modelProbability": 0.49575,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 506.5022,
-      "modelCalibrationError": 0.002,
-      "modelMinimumOdds": 2.13,
-      "simulationMinimumOdds": 2.13,
-      "simulationOddsLockedAt": 1798476696891,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T16:53:41.761Z",
-      "modelValidationMatches": 1605,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0157,
-      "checkedAt": 1798477024043,
-      "resultMinute": 95,
-      "resultScore": "3:3"
-    },
-    {
-      "id": "r1tJkEld|MODEL_15|18:4:0",
-      "matchId": "r1tJkEld",
-      "source": "Flashscore",
-      "home": "Oxford City",
-      "away": "Hereford",
-      "competition": "National League North",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 90,
-      "deadlineMinute": 110,
-      "actionableAfterMinute": 95,
-      "createdAt": 1798476696891,
-      "startHome": 4,
-      "startAway": 0,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 2
-        },
-        "shots": {
-          "home": 6,
-          "away": 7
-        },
-        "off": {
-          "home": 1,
-          "away": 5
-        },
-        "corners": {
-          "home": 4,
-          "away": 5
-        },
-        "possession": {
-          "home": 40,
-          "away": 60
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 6.313816666666667,
-        "ready": true
-      },
-      "pressureHome": 56,
-      "pressureAway": 45,
-      "pressure": 56,
-      "pressureSide": "Oxford City",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.453331,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 506.5022,
-      "modelCalibrationError": 0.002,
-      "modelMinimumOdds": 2.33,
-      "simulationMinimumOdds": 2.33,
-      "simulationOddsLockedAt": 1798476696891,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T16:53:41.761Z",
-      "modelValidationMatches": 1605,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0157,
-      "resultScore": "4:1",
-      "checkedAt": 1798477391955
-    },
-    {
-      "id": "6Buj4D3k|MODEL_15|17:2:0",
-      "matchId": "6Buj4D3k",
-      "source": "Flashscore",
-      "home": "Spalding United",
-      "away": "Harborough",
-      "competition": "National League North",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 85,
-      "deadlineMinute": 105,
-      "actionableAfterMinute": 90,
-      "createdAt": 1798476696891,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 2
-        },
-        "shots": {
-          "home": 6,
-          "away": 7
-        },
-        "off": {
-          "home": 2,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 2
-        },
-        "possession": {
-          "home": 40,
-          "away": 60
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 17,
-        "minutes": 6.313816666666667,
-        "ready": true
-      },
-      "pressureHome": 46,
-      "pressureAway": 56,
-      "pressure": 56,
-      "pressureSide": "Harborough",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.41994,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 506.5022,
-      "modelCalibrationError": 0.002,
-      "modelMinimumOdds": 2.52,
-      "simulationMinimumOdds": 2.52,
-      "simulationOddsLockedAt": 1798476696891,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T16:53:41.761Z",
-      "modelValidationMatches": 1605,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0157,
-      "resultScore": "2:0",
-      "checkedAt": 1798477687881
     }
   ]
 }
