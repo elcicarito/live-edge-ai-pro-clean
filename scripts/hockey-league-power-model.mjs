@@ -5,7 +5,8 @@ const FILES = {
   archive: "data/hockey-flashscore-archive.json",
   standings: "data/hockey-flashscore-standings.json",
   previous: "data/hockey-league-power.json",
-  output: "data/hockey-league-power.json"
+  output: "data/hockey-league-power.json",
+  liveOutput: "data/hockey-live-forecasts.json"
 };
 const read = async (path, fallback) => { try { return JSON.parse(await fs.readFile(path, "utf8")); } catch { return fallback; } };
 const round = (n, d=3) => Number(n.toFixed(d));
@@ -185,6 +186,19 @@ const payload={
     forecasts_with_standings:forecasts.filter(p=>p.data_ready).length}
 };
 await fs.writeFile(FILES.output,JSON.stringify(payload,null,2));
+const liveForecasts = ledger.filter(p => p.status !== "settled").map(p => ({
+  fixture_id:p.fixture_id, fixture_name:p.fixture_name, league_slug:p.league_slug,
+  league_name:p.league_name, kickoff:p.kickoff, status:p.status,
+  expected_home_goals:p.expected_home_goals, expected_away_goals:p.expected_away_goals,
+  expected_total_goals:p.expected_total_goals, regulation_1x2:p.regulation_1x2,
+  markets:(p.markets||[]).map(m=>({
+    side:m.side, line:m.line, probability_pct:m.probability_pct,
+    fair_odds:m.fair_odds, min_odds:m.min_odds
+  }))
+}));
+await fs.writeFile(FILES.liveOutput,JSON.stringify({
+  source:"Flashscore",updated_at:payload.updated_at,model:payload.model,forecasts:liveForecasts
+}));
 console.log("HOCKEY LEAGUE POWER AI",JSON.stringify({
   competitions:payload.competitions_available,forecasts:forecasts.length,
   settled:ledger.filter(p=>p.status==="settled").length,backtest
