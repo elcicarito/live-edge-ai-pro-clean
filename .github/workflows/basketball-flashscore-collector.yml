@@ -12,9 +12,9 @@ on:
 permissions:
   contents: write
 
-# Share the data-branch lock with the football collector to avoid snapshot races.
+# Keep basketball runs independent. Publish uses a fast-forward-only push, so a concurrent writer cannot overwrite another sport's snapshot.
 concurrency:
-  group: live-data-v2-football-writer
+  group: basketball-flashscore-writer
   cancel-in-progress: false
 
 jobs:
@@ -61,17 +61,15 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch --depth=1 origin live-data-v2
-          git reset --mixed origin/live-data-v2
+          git checkout -B basketball-data-publish origin/live-data-v2
           git add data/basketball-flashscore-current.json data/basketball-flashscore-archive.json
           if git diff --cached --quiet; then
             echo "No basketball Flashscore changes."
             exit 0
           fi
-          git checkout --orphan basketball-flashscore-snapshot
-          # Keep every sport's existing snapshot files; publish only new basketball changes.
-          git add -A -- data/
           git commit -m "Update permanent Flashscore basketball snapshot"
-          git push --force origin HEAD:live-data-v2
+          # Fast-forward only: never force-push or replace another sport's archive.
+          git push origin HEAD:live-data-v2
 
       - name: Stop Flashscore API
         if: always()
