@@ -577,6 +577,91 @@
           });
         }
 
+        // Detailné vyhodnotenie: priraď uzavreté predikcie ku skutočnému Flashscore výsledku zápasu.
+        let flashArchiveMatches = [];
+        try {
+          const archiveResponse = await fetch(ARCHIVE_URL + "?t=" + Date.now(), { cache: "no-store" });
+          if (archiveResponse.ok) {
+            const archiveJson = await archiveResponse.json();
+            flashArchiveMatches = Array.isArray(archiveJson.matches) ? archiveJson.matches : [];
+          }
+        } catch (_) {}
+        const settledByMatch = new Map();
+        settled.forEach(p => {
+          const key = String(p.match_id || p.prediction_id || "");
+          if (!settledByMatch.has(key)) settledByMatch.set(key, []);
+          settledByMatch.get(key).push(p);
+        });
+        const detailTitle = document.createElement("div");
+        detailTitle.textContent = "📋 KONKRÉTNE VYHODNOTENÉ ZÁPASY · SKUTOČNÉ SKÓRE";
+        detailTitle.style.cssText = "font-size:11px;font-weight:900;color:#39e6a5;margin:18px 0 7px";
+        performanceContent.appendChild(detailTitle);
+        [...settledByMatch.entries()].sort((a,b) => {
+          const ta = Date.parse(a[1][0]?.start_time || "");
+          const tb = Date.parse(b[1][0]?.start_time || "");
+          return tb - ta;
+        }).forEach(([matchId, items]) => {
+          const p = items[0];
+          const archived = flashArchiveMatches.find(m => String(m.id || m.match_id || "") === matchId);
+          const card = document.createElement("details");
+          card.style.cssText = "background:#0d1929;border:1px solid #354d69;border-radius:9px;padding:9px 10px;margin:8px 0";
+          const summary = document.createElement("summary");
+          const score = archived && archived.home_score !== undefined && archived.away_score !== undefined
+            ? " · KONEČNÉ " + archived.home_score + ":" + archived.away_score
+            : "";
+          summary.textContent = flagOf(p.league) + " " + p.home + " – " + p.away + score + " · " + items.length + " modelov";
+          summary.style.cssText = "cursor:pointer;font-size:11px;font-weight:900;color:#e7f0fb;line-height:1.5";
+          card.appendChild(summary);
+          const meta = document.createElement("div");
+          meta.textContent = p.league + " · " + (p.start_time ? new Date(p.start_time).toLocaleString("sk-SK") : "Dátum neznámy") +
+            (archived ? " · Flashscore: " + (archived.stage || archived.status || "ukončený") : " · detail skóre v archíve zatiaľ chýba");
+          meta.style.cssText = "font-size:9px;color:#8fa4bd;margin:6px 0";
+          card.appendChild(meta);
+          if (archived && Array.isArray(archived.periods) && archived.periods.length) {
+            const periodLine = document.createElement("div");
+            periodLine.textContent = "ŠTVRTINY: " + archived.periods.map((period, index) =>
+              (period.name || ("Q" + (index + 1))) + " " + period.home + ":" + period.away +
+              " (" + (Number(period.home) + Number(period.away)) + " b.)"
+            ).join("  |  ");
+            periodLine.style.cssText = "font-size:9px;color:#75dff2;line-height:1.6;margin:5px 0 8px";
+            card.appendChild(periodLine);
+          }
+          items.sort((a,b) => a.market.localeCompare(b.market));
+          items.forEach(item => {
+            const marketName = item.market === "FULL_GAME" ? "CELÝ ZÁPAS" : item.market;
+            const section = document.createElement("div");
+            section.style.cssText = "border-top:1px solid #263b55;padding:7px 0";
+            const actual = Number(item.actual_total);
+            const projected = Number(item.projected_total);
+            const head = document.createElement("div");
+            head.textContent = marketName + " · odhad " + (Number.isFinite(projected) ? projected.toFixed(1) : "—") +
+              " b. · SKUTOČNOSŤ " + (Number.isFinite(actual) ? actual : "—") + " b. · chyba " +
+              (Number.isFinite(projected) && Number.isFinite(actual) ? Math.abs(actual - projected).toFixed(1) + " b." : "—");
+            head.style.cssText = "font-size:10px;font-weight:900;color:#e7f0fb;margin-bottom:5px";
+            section.appendChild(head);
+            (item.lines || []).forEach(line => {
+              const row = document.createElement("div");
+              row.style.cssText = "display:grid;grid-template-columns:58px 1fr 1fr;gap:5px;padding:4px 0;font-size:9px;border-top:1px solid #1d2c40";
+              const threshold = document.createElement("strong");
+              threshold.textContent = String(line.line);
+              threshold.style.color = "#c8d5e5";
+              const resultLabel = value => {
+                const v = String(value || "").toUpperCase();
+                return v === "WIN" ? "VÝHRA" : v === "LOSS" ? "PREHRA" : v === "PUSH" ? "VRÁTENÉ" : "ČAKÁ";
+              };
+              const over = document.createElement("span");
+              over.textContent = "OVER " + resultLabel(line.over_result);
+              over.style.color = String(line.over_result).toUpperCase() === "WIN" ? "#39e6a5" : "#ff9b83";
+              const under = document.createElement("span");
+              under.textContent = "UNDER " + resultLabel(line.under_result);
+              under.style.color = String(line.under_result).toUpperCase() === "WIN" ? "#39e6a5" : "#f2c66d";
+              row.append(threshold, over, under);
+              section.appendChild(row);
+            });
+            card.appendChild(section);
+          });
+          performanceContent.appendChild(card);
+        });
         const note=document.createElement("p");note.textContent="Presnosť je zatiaľ hodnotená podľa absolútnej chyby projekcie bodov. Úspešnosť stávkových tipov ani ROI sa nevykazujú bez reálnej bookmakerovej hranice a kurzu.";note.style.cssText="font-size:10px;color:#8296ad;line-height:1.5;margin-top:10px";performanceContent.appendChild(note);
       }
       predictorMeta.textContent = "Zdroj: Flashscore · Uzamknuté predzápasové projekcie: " + open.length +
