@@ -540,6 +540,43 @@
         performanceContent.appendChild(grid);
         const byMarket=new Map();settled.forEach(p=>{if(!byMarket.has(p.market))byMarket.set(p.market,[]);byMarket.get(p.market).push(p);});
         [...byMarket.entries()].forEach(([market,items])=>{const row=document.createElement("div");row.style.cssText="display:flex;justify-content:space-between;padding:7px 2px;border-bottom:1px solid #263b55;font-size:11px";const name=document.createElement("span");name.textContent=market;const val=document.createElement("strong");const err=items.reduce((s,p)=>s+Math.abs(Number(p.actual_total)-Number(p.projected_total)),0)/items.length;val.textContent="MAE "+err.toFixed(1)+" b. · n="+items.length;row.append(name,val);performanceContent.appendChild(row);});
+        const lineGroups=new Map();
+        settled.forEach(p=>(p.lines||[]).forEach(line=>{
+          const key=[p.league||"Liga neznáma",p.market,line.line].join("|");
+          if(!lineGroups.has(key)) lineGroups.set(key,{league:p.league||"Liga neznáma",market:p.market,line:line.line,over:{win:0,loss:0,push:0},under:{win:0,loss:0,push:0}});
+          const g=lineGroups.get(key);
+          const over=String(line.over_result||"").toLowerCase(),under=String(line.under_result||"").toLowerCase();
+          if(over==="win")g.over.win++;else if(over==="loss")g.over.loss++;else if(over==="push")g.over.push++;
+          if(under==="win")g.under.win++;else if(under==="loss")g.under.loss++;else if(under==="push")g.under.push++;
+        }));
+        const lineTitle=document.createElement("div");
+        lineTitle.textContent="VÝSLEDKY KAŽDEJ HRANICE · LIGA / OBDOBIE / OVER / UNDER";
+        lineTitle.style.cssText="font-size:11px;font-weight:900;color:#39e6a5;margin:16px 0 7px";
+        performanceContent.appendChild(lineTitle);
+        if(!lineGroups.size){
+          const empty=document.createElement("p");empty.textContent="Vyhodnotenie hraníc sa zobrazí po najbližšom úspešnom zbere a uzavretí zápasov.";empty.style.cssText="font-size:10px;color:#8296ad";performanceContent.appendChild(empty);
+        } else {
+          const leagues=new Map();
+          [...lineGroups.values()].forEach(g=>{if(!leagues.has(g.league))leagues.set(g.league,[]);leagues.get(g.league).push(g);});
+          [...leagues.entries()].sort((a,b)=>a[0].localeCompare(b[0],"sk")).forEach(([league,groups])=>{
+            const details=document.createElement("details");details.style.cssText="background:#0d1929;border:1px solid #263b55;border-radius:8px;padding:8px 10px;margin:7px 0";
+            const summary=document.createElement("summary");summary.textContent=flagOf(league)+" "+league+" · "+groups.length+" hraníc";summary.style.cssText="cursor:pointer;font-size:11px;font-weight:900;color:#e7f0fb";
+            details.appendChild(summary);
+            groups.sort((a,b)=>a.market.localeCompare(b.market)||Number(a.line)-Number(b.line));
+            groups.forEach(g=>{
+              const n=g.over.win+g.over.loss,nu=g.under.win+g.under.loss;
+              const pct=x=>x.win+x.loss?((x.win/(x.win+x.loss))*100).toFixed(1)+"%":"—";
+              const row=document.createElement("div");row.style.cssText="display:grid;grid-template-columns: minmax(0,1fr) minmax(0,1fr);gap:6px;padding:7px 0;border-top:1px solid #263b55";
+              const heading=document.createElement("div");heading.style.cssText="grid-column:1/-1;font-size:10px;font-weight:900;color:#75dff2";
+              heading.textContent=(g.market==="FULL_GAME"?"CELÝ ZÁPAS":g.market)+" · HRANICA "+g.line;
+              const over=document.createElement("div");over.style.cssText="font-size:10px;color:#39e6a5";over.textContent="OVER · "+pct(g.over)+" · "+g.over.win+"W / "+g.over.loss+"L / "+g.over.push+"P";
+              const under=document.createElement("div");under.style.cssText="font-size:10px;color:#f2c66d";under.textContent="UNDER · "+pct(g.under)+" · "+g.under.win+"W / "+g.under.loss+"L / "+g.under.push+"P";
+              row.append(heading,over,under);details.appendChild(row);
+            });
+            performanceContent.appendChild(details);
+          });
+        }
+
         const note=document.createElement("p");note.textContent="Presnosť je zatiaľ hodnotená podľa absolútnej chyby projekcie bodov. Úspešnosť stávkových tipov ani ROI sa nevykazujú bez reálnej bookmakerovej hranice a kurzu.";note.style.cssText="font-size:10px;color:#8296ad;line-height:1.5;margin-top:10px";performanceContent.appendChild(note);
       }
       predictorMeta.textContent = "Zdroj: Flashscore · Uzamknuté predzápasové projekcie: " + open.length +
