@@ -56,6 +56,11 @@ jobs:
           node --check scripts/basketball-flashscore-collector.mjs
           node scripts/basketball-flashscore-collector.mjs
 
+      - name: Build locked prematch projections
+        run: |
+          node --check scripts/basketball-flashscore-prematch-model.mjs
+          node scripts/basketball-flashscore-prematch-model.mjs
+
       - name: Publish isolated basketball Flashscore snapshot
         run: |
           git config user.name "github-actions[bot]"
@@ -71,9 +76,10 @@ jobs:
           mkdir -p "$publish_dir/data"
           cp data/basketball-flashscore-current.json "$publish_dir/data/"
           cp data/basketball-flashscore-archive.json "$publish_dir/data/"
+          cp data/basketball-flashscore-prematch-predictions.json "$publish_dir/data/"
           git -C "$publish_dir" config user.name "github-actions[bot]"
           git -C "$publish_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git -C "$publish_dir" add data/basketball-flashscore-current.json data/basketball-flashscore-archive.json
+          git -C "$publish_dir" add data/basketball-flashscore-current.json data/basketball-flashscore-archive.json data/basketball-flashscore-prematch-predictions.json
           if git -C "$publish_dir" diff --cached --quiet; then
             echo "No basketball Flashscore changes."
             exit 0
