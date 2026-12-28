@@ -11,9 +11,30 @@
   const livePredictorMeta = document.getElementById("basketball-live-predictor-meta");
   const livePredictorList = document.getElementById("basketball-live-predictor-list");
   let predictionRows = [];
+  let liveMatches = [];
   function syncLivePredictions() {
-    if (livePredictorMeta) livePredictorMeta.textContent = "Predzápasové projekcie sa pripájajú podľa ID zápasu Flashscore; LIVE zobrazenie používa pôvodný uzamknutý odhad.";
-    if (livePredictorList) livePredictorList.textContent = "Uzamknuté predikcie sa zobrazujú priamo v kartách LIVE zápasov. Kompletný zoznam je v sekcii PREMATCH.";
+    if (!livePredictorMeta || !livePredictorList) return;
+    const matched = liveMatches.filter(match => predictionsForMatch(match).length);
+    livePredictorMeta.textContent = "Uzamknuté predzápasové predikcie pri LIVE: " + matched.length + " z " + liveMatches.length + " zápasov · vytvorené pred začiatkom, počas LIVE sa nemenia.";
+    livePredictorList.replaceChildren();
+    if (!liveMatches.length) {
+      livePredictorList.textContent = "Momentálne nie sú dostupné LIVE zápasy.";
+      return;
+    }
+    if (!matched.length) {
+      livePredictorList.textContent = "Pre aktuálne LIVE zápasy zatiaľ nie je uložená predzápasová predikcia s dostatočnou historickou vzorkou. Všetky dostupné predikcie nájdeš v sekcii PREMATCH.";
+      return;
+    }
+    matched.forEach(match => {
+      const card = document.createElement("section");
+      card.style.cssText = "background:#101b2b;border:1px solid #34745f;border-radius:10px;padding:10px;margin:9px 0";
+      const title = document.createElement("div");
+      title.textContent = flagOf(leagueOf(match)) + " " + teamName(match,"home") + " – " + teamName(match,"away") + " · LIVE " + scoreOf(match,"home") + ":" + scoreOf(match,"away");
+      title.style.cssText = "font-size:12px;font-weight:900;color:#e7f0fb;line-height:1.45;margin-bottom:6px";
+      card.appendChild(title);
+      addPrematchPrediction(card, match);
+      livePredictorList.appendChild(card);
+    });
   }
   const performanceContent = document.getElementById("basketball-model-performance-content");
   const basketballPanels = {
@@ -314,11 +335,13 @@
     const age=Number.isFinite(collected)?Math.max(0,Math.round((Date.now()-collected)/1000)):null;
     const all=Array.isArray(data.matches)?data.matches:[];
     const live=Array.isArray(data.live_matches)?data.live_matches:all.filter(isLive);
+    liveMatches = live;
     const ageText=age===null?"neznámy":age<60?age+" s":Math.floor(age/60)+" min";
     meta.textContent="Zdroj: Flashscore · Posledný zber: "+(data.collected_at?new Date(data.collected_at).toLocaleString("sk-SK"):"neznámy")+" · Vek dát: "+ageText+" · LIVE: "+live.length+" · Záznamy API: "+Number(data.fixture_count??all.length);
     list.replaceChildren();
-    if (!live.length) { const p=document.createElement("p"); p.textContent="Momentálne nie je dostupný žiadny LIVE basketbalový zápas."; list.appendChild(p); return; }
+    if (!live.length) { const p=document.createElement("p"); p.textContent="Momentálne nie je dostupný žiadny LIVE basketbalový zápas."; list.appendChild(p); syncLivePredictions(); return; }
     live.forEach(m=>list.appendChild(makeCard(m,false)));
+    syncLivePredictions();
   }
   async function loadArchive() {
     if (!archiveList || !archiveMeta) return;
