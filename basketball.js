@@ -382,77 +382,82 @@
   async function loadPredictions() {
     if (!predictorMeta || !predictorList) return;
     try {
-      const [response, archiveResponse] = await Promise.all([
-        fetch("https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/basketball-predictions.json?t=" + Date.now(), { cache: "no-store" }),
-        fetch(ARCHIVE_URL + "?t=" + Date.now(), { cache: "no-store" })
-      ]);
+      const response = await fetch("https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/basketball-flashscore-prematch-predictions.json?t=" + Date.now(), { cache: "no-store" });
       if (!response.ok) throw new Error("HTTP " + response.status);
       const data = await response.json();
-      const archiveData = archiveResponse.ok ? await archiveResponse.json() : { matches: [] };
       const rows = Array.isArray(data.predictions) ? data.predictions : [];
-      const open = rows.filter(p => p.actual_total === null || p.actual_total === undefined)
-        .sort((a,b) => String(b.observed_at).localeCompare(String(a.observed_at)));
-      const settled = rows.filter(p => p.absolute_error !== null && p.absolute_error !== undefined &&
-        Number.isFinite(Number(p.absolute_error)))
-        .sort((a,b) => String(b.settled_at).localeCompare(String(a.settled_at)));
-      const mae = settled.length ? settled.reduce((sum,p) => sum + Number(p.absolute_error),0) / settled.length : null;
-      renderModelPerformance(archiveData, rows, settled);
-      predictorMeta.textContent = "Predikcie sú oddelené od ligových štatistík · História iba z rovnakej ligy · Vyhodnotené predikcie: " + settled.length + (mae === null ? "" : " · Priemerná odchýlka: " + mae.toFixed(1) + " bodu");
+      const open = rows.filter(p => !p.settled_at).sort((a,b)=>String(a.start_time).localeCompare(String(b.start_time)));
+      const settled = rows.filter(p => p.settled_at && p.actual_total !== null && p.actual_total !== undefined);
+      const mae = settled.length ? settled.reduce((sum,p)=>sum+Math.abs(Number(p.actual_total)-Number(p.projected_total)),0)/settled.length : null;
+      predictorMeta.textContent = "Zdroj: Flashscore · Uzamknuté predzápasové projekcie: " + open.length +
+        " · Vyhodnotené: " + settled.length + (mae===null ? "" : " · Priemerná chyba: " + mae.toFixed(1) + " b.");
       predictorList.replaceChildren();
       if (!rows.length) {
-        predictorList.textContent = "Zatiaľ čakáme na vhodné LIVE zápasy a dostatočný počet kompletných historických zápasov.";
+        predictorList.textContent = "Čakám na prvý úspešný beh Flashscore predzápasového modelu. Tipy sa ukladajú pred začiatkom zápasu a po uzamknutí sa nemenia.";
         return;
       }
-      const heading = document.createElement("div");
-      heading.textContent = "AKTUÁLNE ODHADY";
-      heading.style.cssText = "font-size:12px;font-weight:800;color:#39e6a5;margin:12px 0 7px";
+      const info=document.createElement("p");
+      info.textContent="Modely používajú iba dokončené zápasy rovnakej ligy. Zobrazené kurzy sú férové modelové kurzy odvodené z historického rozdelenia bodov; nie sú to kurzy bookmakerov. Každý riadok ukazuje alternatívne hranice, aby sa dali porovnať s kurzovou ponukou.";
+      info.style.cssText="font-size:11px;color:#a9bdd4;line-height:1.5;margin:8px 0 12px";
+      predictorList.appendChild(info);
+      const groups=new Map();
+      open.forEach(p=>{if(!groups.has(p.match_id))groups.set(p.match_id,[]);groups.get(p.match_id).push(p);});
+      const heading=document.createElement("div");
+      heading.textContent="🔒 UZAMKNUTÉ PREMATCH ODHADY";
+      heading.style.cssText="font-size:12px;font-weight:900;color:#39e6a5;margin:12px 0 7px";
       predictorList.appendChild(heading);
-      if (!open.length) {
-        const empty = document.createElement("p"); empty.textContent = "Zatiaľ nie je dostupná predikcia. Vytvorí sa až pri LIVE zápase od Q2 do Q4, keď má daná liga aspoň 10 vlastných dokončených historických zápasov. Dáta z iných líg sa nepoužívajú."; predictorList.appendChild(empty);
-      }
-      open.slice(0,8).forEach(p => {
-        const card = document.createElement("div");
-        card.style.cssText = "background:#0d1929;border:1px solid #354d69;border-radius:9px;padding:11px;margin:8px 0";
-        const name = document.createElement("div");
-        name.textContent = (p.league || "Liga neznáma") + " · " + p.home + " – " + p.away + " · " +
-          (p.model_version===6 ? "FULL GAME · V6 · po Q"+p.checkpoint_period :
-           p.model_version===4 ? "H"+p.target_half+" · V4" :
-           "Q"+p.target_quarter+(p.model_version===5?" · V5 test":" · V3"));
-        name.style.cssText = "font-size:12px;color:#a9bdd4;line-height:1.4";
-        const value = document.createElement("div");
-        value.textContent = p.predicted_total + (p.model_version===6 ? " bodov do konca zápasu" : " bodov");
-        value.style.cssText = "font-size:23px;font-weight:900;color:#fff;margin:5px 0";
-        const range = document.createElement("div");
-        range.textContent = "Orientačné rozpätie " + p.range_low + "–" + p.range_high + " bodov · vzorka n=" + p.training_sample + " (iba rovnaká liga)";
-        range.style.cssText = "font-size:11px;color:#9baabe;line-height:1.4";
-        const note = document.createElement("div");
-        note.textContent = p.model_version===6
-          ? "Shadow test V6: dokončené štvrtiny + historické finálne skóre rovnakej ligy. Aktuálna štvrtina sa bez spoľahlivého času nezapočítava; nejde o stávkový signál."
-          : "Odhad sa počíta iba z ukončených predchádzajúcich štvrtín. Zber môže meškať približne 5 minút.";
-        note.style.cssText = "font-size:10px;color:#8296ad;margin-top:5px";
-        card.append(name,value,range,note);
+      if(!groups.size){const empty=document.createElement("p");empty.textContent="Momentálne nie sú dostupné nové predzápasové projekcie s dostatočnou historickou vzorkou.";predictorList.appendChild(empty);}
+      [...groups.values()].slice(0,30).forEach(items=>{
+        const p=items[0], card=document.createElement("div");
+        card.style.cssText="background:#0d1929;border:1px solid #354d69;border-radius:10px;padding:12px;margin:9px 0";
+        const title=document.createElement("div");
+        title.textContent=flagOf(p.league)+" "+p.league+" · "+p.home+" – "+p.away;
+        title.style.cssText="font-size:12px;font-weight:800;color:#e7f0fb;line-height:1.45";
+        const kick=document.createElement("div");
+        kick.textContent="Začiatok: "+new Date(p.start_time).toLocaleString("sk-SK")+" · 🔒 uzamknuté "+new Date(p.locked_at).toLocaleString("sk-SK");
+        kick.style.cssText="font-size:10px;color:#8fa4bd;margin:5px 0 9px";
+        card.append(title,kick);
+        items.sort((a,b)=>a.market==="FULL_GAME"?-1:b.market==="FULL_GAME"?1:a.market.localeCompare(b.market));
+        items.forEach(m=>{
+          const section=document.createElement("div");
+          section.style.cssText="border-top:1px solid #263b55;padding:9px 0 3px";
+          const market=document.createElement("div");
+          market.textContent=(m.market==="FULL_GAME"?"CELÝ ZÁPAS":m.market.replace("Q","")+". ŠTVRTINA")+" · odhad "+m.projected_total.toFixed(1)+" bodu · n="+m.training_sample;
+          market.style.cssText="font-size:11px;font-weight:900;color:#55d9f4;margin-bottom:6px";
+          section.appendChild(market);
+          const table=document.createElement("div");
+          table.style.cssText="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px";
+          (m.lines||[]).forEach(line=>{
+            const cell=document.createElement("div");
+            cell.style.cssText="background:#132238;border-radius:7px;padding:7px 5px;text-align:center;min-width:0";
+            const l=document.createElement("div");l.textContent="Hranica "+line.line;l.style.cssText="font-size:10px;color:#c5d5e7;font-weight:800";
+            const o=document.createElement("div");o.textContent="O "+Math.round(line.over_probability*100)+"% · "+line.over_fair_odds.toFixed(2);o.style.cssText="font-size:10px;color:#39e6a5;margin-top:5px;font-weight:800";
+            const u=document.createElement("div");u.textContent="U "+Math.round(line.under_probability*100)+"% · "+line.under_fair_odds.toFixed(2);u.style.cssText="font-size:10px;color:#f2c66d;margin-top:3px;font-weight:800";
+            cell.append(l,o,u);table.appendChild(cell);
+          });
+          section.appendChild(table);card.appendChild(section);
+        });
         predictorList.appendChild(card);
       });
-      if (settled.length) {
-        const resultsTitle = document.createElement("div");
-        resultsTitle.textContent = "POSLEDNÉ VYHODNOTENIA";
-        resultsTitle.style.cssText = "font-size:12px;font-weight:800;color:#39e6a5;margin:15px 0 7px";
-        predictorList.appendChild(resultsTitle);
-        settled.slice(0,8).forEach(p => {
-          const row = document.createElement("div");
-          row.style.cssText = "display:flex;justify-content:space-between;gap:10px;padding:8px 2px;border-bottom:1px solid #263b55;font-size:11px";
-          const label = document.createElement("span");
-          label.textContent = p.home + " – " + p.away + " · " +
-            (p.model_version===6 ? "FULL GAME V6" : p.model_version===4 ? "H"+p.target_half : "Q"+p.target_quarter);
-          const result = document.createElement("strong");
-          result.textContent = "Odhad " + p.predicted_total + " / skutočnosť " + p.actual_total + " · ±" + p.absolute_error;
-          result.style.color = p.absolute_error <= 5 ? "#39e6a5" : "#f2c66d";
-          row.append(label,result); predictorList.appendChild(row);
+      if(settled.length){
+        const resultTitle=document.createElement("div");
+        resultTitle.textContent="📊 VYHODNOTENÉ PREMATCH PROJEKCIE";
+        resultTitle.style.cssText="font-size:12px;font-weight:900;color:#39e6a5;margin:16px 0 7px";
+        predictorList.appendChild(resultTitle);
+        settled.slice(0,20).forEach(p=>{
+          const row=document.createElement("div");
+          row.style.cssText="display:flex;justify-content:space-between;gap:8px;padding:7px 2px;border-bottom:1px solid #263b55;font-size:10px";
+          const label=document.createElement("span");
+          label.textContent=p.home+" – "+p.away+" · "+p.market;
+          const value=document.createElement("strong");
+          value.textContent="odhad "+Number(p.projected_total).toFixed(1)+" / výsledok "+p.actual_total+" · chyba "+Math.abs(Number(p.actual_total)-Number(p.projected_total)).toFixed(1);
+          value.style.color=Math.abs(Number(p.actual_total)-Number(p.projected_total))<=5?"#39e6a5":"#f2c66d";
+          row.append(label,value);predictorList.appendChild(row);
         });
       }
     } catch (error) {
-      predictorMeta.textContent = "Prediktor čaká na prvý úspešný výpočet.";
-      predictorList.textContent = "Výsledky prediktora zatiaľ nie sú dostupné: " + error.message;
+      predictorMeta.textContent = "Predzápasový model čaká na prvý úspešný výpočet.";
+      predictorList.textContent = "Predikcie zatiaľ nie sú dostupné: " + error.message;
     }
   }
   async function load() {
