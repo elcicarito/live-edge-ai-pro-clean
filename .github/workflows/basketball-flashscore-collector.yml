@@ -6,6 +6,11 @@ on:
   push:
     branches:
       - feature/basketball-flashscore
+      - main
+    paths:
+      - ".github/workflows/basketball-flashscore-collector.yml"
+      - "scripts/basketball-flashscore-collector.mjs"
+      - "scripts/basketball-flashscore-prematch-model.mjs"
   schedule:
     - cron: "*/5 * * * *"
 
