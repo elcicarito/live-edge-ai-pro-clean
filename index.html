@@ -2272,6 +2272,31 @@ input,select,textarea{border-color:#344b65!important;background:#0d1928!importan
   #ai-edge-top-opportunities .ai-edge-model-numbers span{font-size:8px!important;padding:1px 8px 8px!important}
 }
 
+
+/* Basketball dashboard navigation: four clear, compact destinations. */
+#basketball-view .basketball-view-switch{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:14px 0;
+}
+#basketball-view .basketball-view-tab{
+  min-width:0;min-height:44px;padding:9px 5px;font-size:10px;white-space:nowrap;
+}
+#basketball-view .basketball-tab-panel{min-width:0;scroll-margin-top:12px}
+#basketball-view #basketball-predictor-list>div[style*="background:#0d1929"]{
+  border-color:#35516d!important;box-shadow:0 6px 16px #0002;
+}
+#basketball-view #basketball-predictor-list details>summary{
+  list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;
+}
+#basketball-view #basketball-predictor-list details>summary::-webkit-details-marker{display:none}
+#basketball-view #basketball-predictor-list details>summary:after{
+  content:"＋";flex:0 0 auto;color:#75dff2;font-size:13px;font-weight:900;
+}
+#basketball-view #basketball-predictor-list details[open]>summary:after{content:"−"}
+@media(max-width:520px){
+  #basketball-view .basketball-view-switch{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  #basketball-view .basketball-view-tab{font-size:10px;padding:9px 4px}
+}
+
 </style>\n  <div id="ai-edge-prediction-summary" class="ai-edge-data-meta"><div>Predikčné záznamy sa pripravujú…</div></div>
       <div id="ai-edge-prediction-log" class="ai-edge-live-list"><p>Zatiaľ bez predikčných záznamov.</p></div>
     </div>
@@ -2488,7 +2513,7 @@ OBNOVIŤ SKENER
   const views = { football: document.getElementById("football-view"), basketball: document.getElementById("basketball-view"), hockey: document.getElementById("hockey-view") };
   const tabs = { football: document.getElementById("football-tab"), basketball: document.getElementById("basketball-tab"), hockey: document.getElementById("hockey-tab") };
   const sportModules = {
-    basketball: "./basketball.js?v=15",
+    basketball: "./basketball.js?v=16",
     hockey: "./hockey.js?v=16"
   };
   const sportModuleLoads = new Map();
