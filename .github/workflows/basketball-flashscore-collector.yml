@@ -61,15 +61,26 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch --depth=1 origin live-data-v2
-          git checkout -B basketball-data-publish origin/live-data-v2
-          git add data/basketball-flashscore-current.json data/basketball-flashscore-archive.json
-          if git diff --cached --quiet; then
+          publish_dir="$(mktemp -d)"
+          cleanup_publish() {
+            git worktree remove --force "$publish_dir" 2>/dev/null || true
+            rm -rf "$publish_dir"
+          }
+          trap cleanup_publish EXIT
+          git worktree add --detach "$publish_dir" origin/live-data-v2
+          mkdir -p "$publish_dir/data"
+          cp data/basketball-flashscore-current.json "$publish_dir/data/"
+          cp data/basketball-flashscore-archive.json "$publish_dir/data/"
+          git -C "$publish_dir" config user.name "github-actions[bot]"
+          git -C "$publish_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$publish_dir" add data/basketball-flashscore-current.json data/basketball-flashscore-archive.json
+          if git -C "$publish_dir" diff --cached --quiet; then
             echo "No basketball Flashscore changes."
             exit 0
           fi
-          git commit -m "Update permanent Flashscore basketball snapshot"
+          git -C "$publish_dir" commit -m "Update permanent Flashscore basketball snapshot"
           # Fast-forward only: never force-push or replace another sport's archive.
-          git push origin HEAD:live-data-v2
+          git -C "$publish_dir" push origin HEAD:live-data-v2
 
       - name: Stop Flashscore API
         if: always()
