@@ -58,8 +58,10 @@ function settle(existing, finishedById) {
   return existing.map(p=>{
     if(p.settled_at || !finishedById.has(p.match_id)) return p;
     const match=finishedById.get(p.match_id);
-    const next={...p,actual_total:actualFor(match,p.market),settled_at:iso(now)};
-    if(next.actual_total!==null) next.absolute_error=Number(Math.abs(next.actual_total-p.projected_total).toFixed(2));
+    const actual=actualFor(match,p.market);
+    if(actual===null) return p;
+    const next={...p,actual_total:actual,settled_at:iso(now)};
+    next.absolute_error=Number(Math.abs(next.actual_total-p.projected_total).toFixed(2));
     return next;
   });
 }
