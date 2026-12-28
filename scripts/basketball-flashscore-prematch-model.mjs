@@ -23,7 +23,7 @@ const totalOf = m => {
 const periodsOf = m => Array.isArray(m?.periods)?m.periods:[];
 const periodTotal = (m,q) => {
   const p=periodsOf(m)[q], h=Number(p?.home), a=Number(p?.away);
-  return Number.isFinite(h)&&Number.isFinite(a)&&h+a>0?h+a:null;
+  return Number.isFinite(h)&&Number.isFinite(a)?h+a:null;
 };
 function stats(values) {
   const n=values.length, mean=values.reduce((s,x)=>s+x,0)/n;
@@ -56,12 +56,23 @@ function actualFor(match, market) {
 }
 function settle(existing, finishedById) {
   return existing.map(p=>{
-    if(p.settled_at || !finishedById.has(p.match_id)) return p;
-    const match=finishedById.get(p.match_id);
+    if(!finishedById.has(String(p.match_id))) return p;
+    const match=finishedById.get(String(p.match_id));
     const actual=actualFor(match,p.market);
     if(actual===null) return p;
-    const next={...p,actual_total:actual,settled_at:iso(now)};
-    next.absolute_error=Number(Math.abs(next.actual_total-p.projected_total).toFixed(2));
+    const settledAt=p.settled_at || iso(now);
+    const next={...p,actual_total:actual,settled_at:settledAt};
+    next.absolute_error=Number(Math.abs(actual-Number(p.projected_total)).toFixed(2));
+    // Per-line outcomes are model-evaluation results, not bookmaker bets.
+    next.lines=(Array.isArray(p.lines)?p.lines:[]).map(line=>{
+      const threshold=Number(line.line);
+      if(!Number.isFinite(threshold)) return line;
+      const outcome=actual===threshold?"PUSH":actual>threshold?"OVER_WON":"UNDER_WON";
+      return {...line,actual_total:actual,
+        over_result:outcome==="PUSH"?"PUSH":outcome==="OVER_WON"?"WIN":"LOSS",
+        under_result:outcome==="PUSH"?"PUSH":outcome==="UNDER_WON"?"WIN":"LOSS",
+        settled_at:line.settled_at || settledAt};
+    });
     return next;
   });
 }
@@ -91,7 +102,7 @@ function main() {
       if(byKey.has(predictionId))continue;
       const model=marketProjection(values);
       byKey.set(predictionId,{
-        prediction_id:predictionId,match_id:String(fixture.id),source:"Flashscore",model_version:"PREMATCH_1",
+        prediction_id:predictionId,match_id:String(fixture.id),source:"Flashscore",model_version:"PREMATCH_2",
         league,home:fixture.home?.name||"Domáci",away:fixture.away?.name||"Hostia",
         start_time:fixture.start_time,created_at:iso(now),locked_at:iso(now),locked:true,
         market, ...model,actual_total:null,absolute_error:null,settled_at:null,
@@ -101,11 +112,11 @@ function main() {
     }
   }
   const all=[...byKey.values()].sort((a,b)=>String(b.start_time).localeCompare(String(a.start_time)));
-  write(OUTPUT,{sport:"basketball",source:"Flashscore",model_version:"PREMATCH_1",updated_at:iso(now),
+  write(OUTPUT,{sport:"basketball",source:"Flashscore",model_version:"PREMATCH_2",updated_at:iso(now),
     policy:"locked-before-kickoff; same-league history only; permanent; live data never changes projections",
     min_training_sample:MIN_SAMPLE,prediction_count:all.length,created_this_run:created,
     settled_count:all.filter(p=>p.settled_at).length,predictions:all});
   console.log("BASKETBALL PREMATCH MODEL",JSON.stringify({future_fixtures:future.length,created,locked_total:all.length,
-    settled:all.filter(p=>p.settled_at).length,skipped_insufficient_sample:skippedSample,markets:["FULL_GAME","Q1","Q2","Q3","Q4"]}));
+    settled:all.filter(p=>p.settled_at).length,skipped_insufficient_sample:skippedSample,markets:["FULL_GAME","Q1","Q2","Q3","Q4"],line_outcomes:"per-line OVER/UNDER WIN-LOSS-PUSH"}));
 }
 main();
