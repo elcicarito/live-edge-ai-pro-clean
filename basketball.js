@@ -8,6 +8,12 @@
   const archiveMeta = document.getElementById("basketball-archive-meta");
   const predictorMeta = document.getElementById("basketball-predictor-meta");
   const predictorList = document.getElementById("basketball-predictor-list");
+  const livePredictorMeta = document.getElementById("basketball-live-predictor-meta");
+  const livePredictorList = document.getElementById("basketball-live-predictor-list");
+  function syncLivePredictions() {
+    if (livePredictorMeta && predictorMeta) livePredictorMeta.textContent = predictorMeta.textContent;
+    if (livePredictorList && predictorList) livePredictorList.replaceChildren(...Array.from(predictorList.childNodes, node => node.cloneNode(true)));
+  }
   const performanceContent = document.getElementById("basketball-model-performance-content");
   const basketballPanels = {
     live: document.getElementById("basketball-live-panel"),
@@ -413,6 +419,7 @@
       predictorList.replaceChildren();
       if (!rows.length) {
         predictorList.textContent = "Čakám na prvý úspešný beh Flashscore predzápasového modelu. Tipy sa ukladajú pred začiatkom zápasu a po uzamknutí sa nemenia.";
+        syncLivePredictions();
         return;
       }
       const info=document.createElement("p");
@@ -475,9 +482,11 @@
           row.append(label,value);predictorList.appendChild(row);
         });
       }
+      syncLivePredictions();
     } catch (error) {
       predictorMeta.textContent = "Predzápasový model čaká na prvý úspešný výpočet.";
       predictorList.textContent = "Predikcie zatiaľ nie sú dostupné: " + error.message;
+      syncLivePredictions();
     }
   }
   async function load() {
