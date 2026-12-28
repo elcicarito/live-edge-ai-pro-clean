@@ -389,6 +389,16 @@
       const open = rows.filter(p => !p.settled_at).sort((a,b)=>String(a.start_time).localeCompare(String(b.start_time)));
       const settled = rows.filter(p => p.settled_at && p.actual_total !== null && p.actual_total !== undefined);
       const mae = settled.length ? settled.reduce((sum,p)=>sum+Math.abs(Number(p.actual_total)-Number(p.projected_total)),0)/settled.length : null;
+      if (performanceContent) {
+        performanceContent.replaceChildren();
+        const stats=[["Uzamknuté projekcie",open.length],["Vyhodnotené projekcie",settled.length],["Priemerná absolútna chyba",mae===null?"—":mae.toFixed(1)+" b."],["Model","PREMATCH_1"]];
+        const grid=document.createElement("div");grid.style.cssText="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0";
+        stats.forEach(([label,value])=>{const cell=document.createElement("div");cell.style.cssText="background:#0d1929;border:1px solid #263b55;border-radius:9px;padding:11px";const v=document.createElement("div");v.textContent=String(value);v.style.cssText="font-size:19px;font-weight:900;color:#39e6a5";const l=document.createElement("div");l.textContent=label;l.style.cssText="font-size:10px;color:#a9bdd4;margin-top:5px";cell.append(v,l);grid.appendChild(cell);});
+        performanceContent.appendChild(grid);
+        const byMarket=new Map();settled.forEach(p=>{if(!byMarket.has(p.market))byMarket.set(p.market,[]);byMarket.get(p.market).push(p);});
+        [...byMarket.entries()].forEach(([market,items])=>{const row=document.createElement("div");row.style.cssText="display:flex;justify-content:space-between;padding:7px 2px;border-bottom:1px solid #263b55;font-size:11px";const name=document.createElement("span");name.textContent=market;const val=document.createElement("strong");const err=items.reduce((s,p)=>s+Math.abs(Number(p.actual_total)-Number(p.projected_total)),0)/items.length;val.textContent="MAE "+err.toFixed(1)+" b. · n="+items.length;row.append(name,val);performanceContent.appendChild(row);});
+        const note=document.createElement("p");note.textContent="Presnosť je zatiaľ hodnotená podľa absolútnej chyby projekcie bodov. Úspešnosť stávkových tipov ani ROI sa nevykazujú bez reálnej bookmakerovej hranice a kurzu.";note.style.cssText="font-size:10px;color:#8296ad;line-height:1.5;margin-top:10px";performanceContent.appendChild(note);
+      }
       predictorMeta.textContent = "Zdroj: Flashscore · Uzamknuté predzápasové projekcie: " + open.length +
         " · Vyhodnotené: " + settled.length + (mae===null ? "" : " · Priemerná chyba: " + mae.toFixed(1) + " b.");
       predictorList.replaceChildren();
