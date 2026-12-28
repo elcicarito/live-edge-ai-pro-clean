@@ -116,40 +116,6 @@ jobs:
       - name: Normalize Flashscore primary feed
         run: node scripts/flashscore-primary-adapter.js
 
-      - name: Save Flashscore data without replacing shared branch history
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          publish_dir="$(mktemp -d)"
-          cleanup_publish() {
-            git worktree remove --force "$publish_dir" 2>/dev/null || true
-            rm -rf "$publish_dir"
-          }
-          trap cleanup_publish EXIT
-          git fetch origin live-data-v2:refs/remotes/origin/live-data-v2
-          git worktree add --detach "$publish_dir" origin/live-data-v2
-          git -C "$publish_dir" config user.name "github-actions[bot]"
-          git -C "$publish_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for attempt in 1 2 3 4 5; do
-            git fetch origin live-data-v2:refs/remotes/origin/live-data-v2
-            git -C "$publish_dir" reset --hard origin/live-data-v2
-            mkdir -p "$publish_dir/data"
-            cp -a data/. "$publish_dir/data/"
-            git -C "$publish_dir" add -A -- data/
-            if git -C "$publish_dir" diff --cached --quiet; then
-              echo "No new Flashscore data changes."
-              exit 0
-            fi
-            git -C "$publish_dir" commit -m "Update Flashscore LIVE data snapshot"
-            if git -C "$publish_dir" push origin HEAD:live-data-v2; then
-              echo "Flashscore LIVE data snapshot published safely without deleting other collectors' files."
-              exit 0
-            fi
-            echo "Shared data branch moved during publish; retrying from latest snapshot (attempt $attempt/5)."
-            sleep 2
-          done
-          echo "Could not publish Flashscore data after 5 safe retries."
-          exit 1
       - name: Save only changed Flashscore collector files without replacing model outputs
         run: |
           set -e
