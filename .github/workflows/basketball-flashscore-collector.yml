@@ -64,7 +64,8 @@ jobs:
             exit 0
           fi
           git checkout --orphan basketball-flashscore-snapshot
-          git add data/basketball-flashscore-current.json data/basketball-flashscore-archive.json
+          # Keep every sport's existing snapshot files; publish only new basketball changes.
+          git add -A -- data/
           git commit -m "Update permanent Flashscore basketball snapshot"
           git push --force origin HEAD:live-data-v2
 
