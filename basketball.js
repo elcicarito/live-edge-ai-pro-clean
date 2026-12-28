@@ -211,10 +211,10 @@
     if (!items.length) return;
     items.sort((a,b) => a.market === "FULL_GAME" ? -1 : b.market === "FULL_GAME" ? 1 : a.market.localeCompare(b.market));
     const wrap = document.createElement("section");
-    wrap.style.cssText = "margin-top:11px;padding:10px;border:1px solid #34745f;border-left:3px solid #39e6a5;border-radius:9px;background:#10251f";
+    wrap.style.cssText = "display:block!important;visibility:visible!important;opacity:1!important;margin-top:12px;padding:12px;border:1px solid #39e6a5;border-left:4px solid #39e6a5;border-radius:10px;background:#102b23;color:#e8fff5";
     const heading = document.createElement("div");
-    heading.textContent = "🔒 UZAMKNUTÁ PREMATCH PREDIKCIA";
-    heading.style.cssText = "font-size:11px;font-weight:900;color:#6ce8b6;margin-bottom:5px";
+    heading.textContent = "🔒 PREMATCH PREDIKCIA · UZAMKNUTÁ PRED ZAČIATKOM";
+    heading.style.cssText = "font-size:12px;font-weight:900;color:#6ce8b6;margin-bottom:7px;line-height:1.4";
     const stamp = document.createElement("div");
     stamp.textContent = "Vytvorená pred začiatkom · počas LIVE sa nemení";
     stamp.style.cssText = "font-size:9px;color:#9bb9ad;margin-bottom:7px";
