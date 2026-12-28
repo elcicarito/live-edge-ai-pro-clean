@@ -228,6 +228,14 @@
       return !Number.isFinite(lockedAt) || lockedAt <= start;
     });
   }
+  function formatOddsTarget(probability, fairOdds) {
+    const p = Number(probability);
+    const fair = Number(fairOdds);
+    if (!Number.isFinite(p) || p <= 0 || p > 1) return "pravdep. nedostupná";
+    const fairText = Number.isFinite(fair) && fair > 1 ? fair.toFixed(2) : (1 / p).toFixed(2);
+    const minText = (1.05 / p).toFixed(2);
+    return Math.round(p * 100) + "% · FAIR " + fairText + " · MIN +5% " + minText;
+  }
   function addPrematchPrediction(card, match) {
     const items = predictionsForMatch(match);
     if (!items.length) return;
@@ -259,10 +267,10 @@
         threshold.textContent = "Hranica " + line.line;
         threshold.style.cssText = "font-size:9px;color:#c5ded5;font-weight:800";
         const over = document.createElement("div");
-        over.textContent = "O " + Math.round(Number(line.over_probability) * 100) + "% · " + Number(line.over_fair_odds).toFixed(2);
+        over.textContent = "OVER · " + formatOddsTarget(line.over_probability, line.over_fair_odds);
         over.style.cssText = "font-size:9px;color:#65e5aa;margin-top:4px;font-weight:800";
         const under = document.createElement("div");
-        under.textContent = "U " + Math.round(Number(line.under_probability) * 100) + "% · " + Number(line.under_fair_odds).toFixed(2);
+        under.textContent = "UNDER · " + formatOddsTarget(line.under_probability, line.under_fair_odds);
         under.style.cssText = "font-size:9px;color:#f2c66d;margin-top:3px;font-weight:800";
         cell.append(threshold, over, under);
         grid.appendChild(cell);
@@ -271,7 +279,7 @@
       wrap.appendChild(details);
     });
     const note = document.createElement("div");
-    note.textContent = "Fair kurzy sú modelové, nie bookmakerové.";
+    note.textContent = "FAIR = férový modelový kurz · MIN +5% = minimálny kurz pre očakávanú hodnotu +5%. Bookmaker kurz nie je vo feede dostupný, preto sa aktuálne EV nedá potvrdiť.";
     note.style.cssText = "font-size:9px;color:#9bb9ad;margin-top:7px";
     wrap.appendChild(note);
     card.appendChild(wrap);
@@ -543,7 +551,7 @@
         return;
       }
       const info=document.createElement("p");
-      info.textContent="Modely používajú iba dokončené zápasy rovnakej ligy. Zobrazené kurzy sú férové modelové kurzy odvodené z historického rozdelenia bodov; nie sú to kurzy bookmakerov. Každý riadok ukazuje alternatívne hranice, aby sa dali porovnať s kurzovou ponukou.";
+      info.textContent="Modely používajú iba dokončené zápasy rovnakej ligy. FAIR je férový modelový kurz; MIN +5% je minimálny kurz potrebný na očakávanú hodnotu +5% (1,05 ÷ pravdepodobnosť). Bookmaker kurz nie je vo feede dostupný, preto sa skutočné EV zatiaľ nevypočítava.";
       info.style.cssText="font-size:11px;color:#a9bdd4;line-height:1.5;margin:8px 0 12px";
       predictorList.appendChild(info);
       const future = open.filter(p => {
@@ -582,8 +590,8 @@
             const cell=document.createElement("div");
             cell.style.cssText="background:#132238;border-radius:7px;padding:7px 5px;text-align:center;min-width:0";
             const l=document.createElement("div");l.textContent="Hranica "+line.line;l.style.cssText="font-size:10px;color:#c5d5e7;font-weight:800";
-            const o=document.createElement("div");o.textContent="O "+Math.round(line.over_probability*100)+"% · "+line.over_fair_odds.toFixed(2);o.style.cssText="font-size:10px;color:#39e6a5;margin-top:5px;font-weight:800";
-            const u=document.createElement("div");u.textContent="U "+Math.round(line.under_probability*100)+"% · "+line.under_fair_odds.toFixed(2);u.style.cssText="font-size:10px;color:#f2c66d;margin-top:3px;font-weight:800";
+            const o=document.createElement("div");o.textContent="OVER · "+formatOddsTarget(line.over_probability,line.over_fair_odds);o.style.cssText="font-size:10px;color:#39e6a5;margin-top:5px;font-weight:800";
+            const u=document.createElement("div");u.textContent="UNDER · "+formatOddsTarget(line.under_probability,line.under_fair_odds);u.style.cssText="font-size:10px;color:#f2c66d;margin-top:3px;font-weight:800";
             cell.append(l,o,u);table.appendChild(cell);
           });
           section.appendChild(table);card.appendChild(section);
