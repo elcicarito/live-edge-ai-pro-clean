@@ -1,6 +1,6 @@
 (() => {
-  const DATA_URL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/basketball-current.json";
-  const ARCHIVE_URL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/basketball-archive.json";
+  const DATA_URL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/basketball-flashscore-current.json";
+  const ARCHIVE_URL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/basketball-flashscore-archive.json";
   const root = document.getElementById("basketball-view");
   const list = document.getElementById("basketball-matches");
   const meta = document.getElementById("basketball-meta");
@@ -101,6 +101,9 @@
     const score = match?.score || match?.scores || {};
     const sideScore = score?.[side] && typeof score[side] === "object" ? score[side] : {};
     const periods = match?.periods?.[side] || match?.period_scores?.[side] || match?.[side + "_period_scores"] || match?.[side + "_quarters"];
+    if (Array.isArray(match?.periods) && match.periods.some(p => p && (p.home !== undefined || p.away !== undefined))) {
+      return match.periods.slice(0, periodCount(match)).map(p => p?.[side] ?? "–");
+    }
     if (Array.isArray(periods)) return periods.slice(0, periodCount(match)).map(v => v === null || v === undefined ? "–" : (typeof v === "object" ? (v.score ?? v.points ?? v.value ?? "–") : v));
     const keys = ["period1","period2","period3","period4","overtime1","overtime2","q1","q2","q3","q4","quarter1","quarter2","quarter3","quarter4"];
     const vals = keys.map(k => sideScore[k] ?? score?.[side + "_" + k] ?? match?.[side + "_" + k]);
@@ -227,7 +230,7 @@
     const all=Array.isArray(data.matches)?data.matches:[];
     const live=Array.isArray(data.live_matches)?data.live_matches:all.filter(isLive);
     const ageText=age===null?"neznámy":age<60?age+" s":Math.floor(age/60)+" min";
-    meta.textContent="Zdroj: SportScore · Posledný zber: "+(data.collected_at?new Date(data.collected_at).toLocaleString("sk-SK"):"neznámy")+" · Vek dát: "+ageText+" · LIVE: "+live.length+" · Záznamy API: "+Number(data.fixture_count??all.length);
+    meta.textContent="Zdroj: Flashscore · Posledný zber: "+(data.collected_at?new Date(data.collected_at).toLocaleString("sk-SK"):"neznámy")+" · Vek dát: "+ageText+" · LIVE: "+live.length+" · Záznamy API: "+Number(data.fixture_count??all.length);
     list.replaceChildren();
     if (!live.length) { const p=document.createElement("p"); p.textContent="Momentálne nie je dostupný žiadny LIVE basketbalový zápas."; list.appendChild(p); return; }
     live.forEach(m=>list.appendChild(makeCard(m,false)));
