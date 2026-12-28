@@ -12,8 +12,8 @@
   const livePredictorList = document.getElementById("basketball-live-predictor-list");
   let predictionRows = [];
   function syncLivePredictions() {
-    if (livePredictorMeta) livePredictorMeta.textContent = "Uzamknuté predzápasové odhady sa pripájajú priamo ku konkrétnym LIVE zápasom.";
-    if (livePredictorList) livePredictorList.textContent = "Pri LIVE zápase sa zobrazí jeho pôvodná predikcia, ak bola uložená pred začiatkom. Kompletný zoznam budúcich zápasov nájdeš v sekcii PREMATCH.";
+    if (livePredictorMeta) livePredictorMeta.textContent = "Predzápasové projekcie sa pripájajú podľa ID zápasu Flashscore; LIVE zobrazenie používa pôvodný uzamknutý odhad.";
+    if (livePredictorList) livePredictorList.textContent = "Uzamknuté predikcie sa zobrazujú priamo v kartách LIVE zápasov. Kompletný zoznam je v sekcii PREMATCH.";
   }
   const performanceContent = document.getElementById("basketball-model-performance-content");
   const basketballPanels = {
@@ -164,10 +164,29 @@
     });
     wrap.appendChild(table); card.appendChild(wrap);
   }
+  const normalizeTeam = value => String(value || "").normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  function predictionsForMatch(match) {
+    const ids = [match?.id, match?.match_id, match?.event_id, match?.fixture_id]
+      .filter(value => value !== undefined && value !== null && value !== "")
+      .map(String);
+    let items = predictionRows.filter(p => ids.includes(String(p.match_id)) && !p.settled_at);
+    if (items.length) return items;
+    // Fallback for Flashscore payload variants where the event ID is nested or renamed.
+    const home = normalizeTeam(teamName(match, "home"));
+    const away = normalizeTeam(teamName(match, "away"));
+    const league = normalizeTeam(leagueOf(match));
+    const start = Date.parse(match?.start_time || match?.time || match?.date || "");
+    if (!home || !away) return [];
+    items = predictionRows.filter(p => {
+      if (p.settled_at || normalizeTeam(p.home) !== home || normalizeTeam(p.away) !== away) return false;
+      if (league && normalizeTeam(p.league) && !league.includes(normalizeTeam(p.league)) && !normalizeTeam(p.league).includes(league)) return false;
+      const predictedStart = Date.parse(p.start_time || "");
+      return !Number.isFinite(start) || !Number.isFinite(predictedStart) || Math.abs(start - predictedStart) <= 36 * 60 * 60 * 1000;
+    });
+    return items;
+  }
   function addPrematchPrediction(card, match) {
-    const matchId = textOf(match?.id, match?.match_id, match?.event_id);
-    if (!matchId) return;
-    const items = predictionRows.filter(p => String(p.match_id) === String(matchId) && !p.settled_at);
+    const items = predictionsForMatch(match);
     if (!items.length) return;
     items.sort((a,b) => a.market === "FULL_GAME" ? -1 : b.market === "FULL_GAME" ? 1 : a.market.localeCompare(b.market));
     const wrap = document.createElement("section");
