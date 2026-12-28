@@ -7,11 +7,34 @@ const headers = { accept: "application/json", "user-agent": "LIVE-EDGE-AI-PRO-HO
 const get = async (path, params = {}) => {
   const url = new URL(path, API);
   for (const [key, value] of Object.entries(params)) url.searchParams.set(key, String(value));
-  const response = await fetch(url, { headers, cache: "no-store", signal: AbortSignal.timeout(45000) });
-  if (!response.ok) throw new Error(`Flashscore ${path}: HTTP ${response.status}`);
-  const data = await response.json();
-  if (!data || typeof data !== "object") throw new Error(`Flashscore ${path}: invalid JSON`);
-  return data;
+  let lastError;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const response = await fetch(url, { headers, cache: "no-store", signal: AbortSignal.timeout(45000) });
+      if (!response.ok) {
+        const error = new Error(`Flashscore ${path}: HTTP ${response.status}`);
+        if (![408, 429, 500, 502, 503, 504].includes(response.status)) throw error;
+        lastError = error;
+      } else {
+        const data = await response.json();
+        if (!data || typeof data !== "object") throw new Error(`Flashscore ${path}: invalid JSON`);
+        return data;
+      }
+    } catch (error) {
+      lastError = error;
+      if (error?.name === "AbortError" || error?.name === "TimeoutError" || /HTTP (408|429|500|502|503|504)/.test(error.message || "")) {
+        // Retry transient scraper and upstream failures.
+      } else {
+        throw error;
+      }
+    }
+    if (attempt < 3) {
+      const delay = 1500 * attempt;
+      console.log(`Flashscore ${path}: transient error (attempt ${attempt}/3); retrying in ${delay} ms: ${lastError?.message || lastError}`);
+      await new Promise(resolve => setTimeout(resolve, delay));
+    }
+  }
+  throw lastError || new Error(`Flashscore ${path}: request failed after 3 attempts`);
 };
 const readJson = async (path, fallback) => { try { return JSON.parse(await fs.readFile(path, "utf8")); } catch { return fallback; } };
 const readLines = async path => { try { return (await fs.readFile(path, "utf8")).split("\n").filter(Boolean).map(line => JSON.parse(line)); } catch { return []; } };
@@ -28,7 +51,15 @@ const periodNumber = value => {
   return m ? Number(m[1] || m[2]) : null;
 };
 
-const livePayload = await get("/matches/live", { sport: "hockey" });
+let livePayload;
+try {
+  livePayload = await get("/matches/live", { sport: "hockey" });
+} catch (error) {
+  // A temporary Flashscore outage must never replace a good snapshot with an empty feed.
+  // Exit successfully without touching current/archive/history; the next scheduled run retries.
+  console.log("HOCKEY FLASHSCORE LIVE UNAVAILABLE; preserving the last successful snapshot:", error.message);
+  process.exit(0);
+}
 const liveRows = allMatches(livePayload);
 
 // Upcoming fixtures are collected separately from LIVE snapshots. Only future
