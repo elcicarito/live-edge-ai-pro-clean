@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-28T21:35:19.444Z",
-  "feed_collected_at": "2026-12-28T21:32:00.881Z",
-  "total_predictions": 462672,
+  "updated_at": "2026-12-28T21:40:11.197Z",
+  "feed_collected_at": "2026-12-28T21:35:25.631Z",
+  "total_predictions": 462678,
   "counts": {
     "HIT": 219978,
     "MISS": 203179,
     "UNRESOLVED": 39501,
-    "OPEN": 14
+    "OPEN": 20
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 63438,
+      "total": 63439,
       "HIT": 24582,
       "MISS": 32932,
       "UNRESOLVED": 5922,
-      "OPEN": 2,
+      "OPEN": 3,
       "decided": 57514,
       "accuracy": 0.427408978683451,
       "match_level": {
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 62011,
+      "total": 62012,
       "HIT": 33757,
       "MISS": 23687,
       "UNRESOLVED": 4564,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 57444,
       "accuracy": 0.5876505814358332,
       "match_level": {
@@ -59,11 +59,11 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 40657,
+      "total": 40658,
       "HIT": 13409,
       "MISS": 19283,
       "UNRESOLVED": 7962,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 32692,
       "accuracy": 0.41016150740242263,
       "match_level": {
@@ -95,11 +95,11 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 111951,
+      "total": 111952,
       "HIT": 57009,
       "MISS": 41596,
       "UNRESOLVED": 13343,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 98605,
       "accuracy": 0.578155265960144,
       "match_level": {
@@ -461,30 +461,30 @@
     },
     "FT_EARLY_45_55": {
       "label": "FT EARLY · gól do konca zápasu (45–55)",
-      "total": 11110,
+      "total": 11111,
       "HIT": 8081,
       "MISS": 2689,
       "UNRESOLVED": 340,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 10770,
       "accuracy": 0.7503249767873723,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 5602,
+        "total": 5603,
         "HIT": 4147,
         "MISS": 1272,
         "UNRESOLVED": 183,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 5419,
         "accuracy": 0.7652703450821184
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
-        "total": 5602,
+        "total": 5603,
         "HIT": 4147,
         "MISS": 1272,
         "UNRESOLVED": 183,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 5419,
         "accuracy": 0.7652703450821184,
         "stake_per_pick": 1,
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 78985,
+      "total": 78986,
       "HIT": 29772,
       "MISS": 45928,
       "UNRESOLVED": 3283,
-      "OPEN": 2,
+      "OPEN": 3,
       "decided": 75700,
       "accuracy": 0.3932892998678996,
       "match_level": {
@@ -585,6 +585,472 @@
     }
   },
   "predictions": [
+    {
+      "id": "bueWOgEj|MODEL_15|9:2:1",
+      "matchId": "bueWOgEj",
+      "source": "Flashscore",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "competition": "Liga Portugal",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 47,
+      "deadlineMinute": 67,
+      "actionableAfterMinute": 52,
+      "createdAt": 1798493725631,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 3,
+          "away": 2
+        },
+        "corners": {
+          "home": 6,
+          "away": 1
+        },
+        "possession": {
+          "home": 73,
+          "away": 27
+        },
+        "xg": {
+          "home": 0.55,
+          "away": 0.28
+        },
+        "xgot": {
+          "home": 1.97,
+          "away": 0.8
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 16,
+          "away": 2
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 92,
+      "pressureAway": 32,
+      "pressure": 92,
+      "pressureSide": "FC Porto",
+      "status": "OPEN",
+      "modelProbability": 0.424355,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 509.7189,
+      "modelCalibrationError": 0.0018,
+      "modelMinimumOdds": 2.49,
+      "simulationMinimumOdds": 2.49,
+      "simulationOddsLockedAt": 1798493725631,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T21:38:31.304Z",
+      "modelValidationMatches": 1615,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "bueWOgEj|MODEL_25|9:2:1",
+      "matchId": "bueWOgEj",
+      "source": "Flashscore",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "competition": "Liga Portugal",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 47,
+      "deadlineMinute": 77,
+      "actionableAfterMinute": 52,
+      "createdAt": 1798493725631,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 3,
+          "away": 2
+        },
+        "corners": {
+          "home": 6,
+          "away": 1
+        },
+        "possession": {
+          "home": 73,
+          "away": 27
+        },
+        "xg": {
+          "home": 0.55,
+          "away": 0.28
+        },
+        "xgot": {
+          "home": 1.97,
+          "away": 0.8
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 16,
+          "away": 2
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 92,
+      "pressureAway": 32,
+      "pressure": 92,
+      "pressureSide": "FC Porto",
+      "status": "OPEN",
+      "modelProbability": 0.654114,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 581.943,
+      "modelCalibrationError": 0.0016,
+      "modelMinimumOdds": 1.61,
+      "simulationMinimumOdds": 1.61,
+      "simulationOddsLockedAt": 1798493725631,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T21:38:31.304Z",
+      "modelValidationMatches": 1604,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0286
+    },
+    {
+      "id": "bueWOgEj|FT_EARLY_45_55|9:2:1",
+      "matchId": "bueWOgEj",
+      "source": "Flashscore",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "competition": "Liga Portugal",
+      "target": "FT_EARLY_45_55",
+      "targetLabel": "FT EARLY · gól do konca zápasu (45–55)",
+      "startMinute": 47,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 52,
+      "createdAt": 1798493725631,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 3,
+          "away": 2
+        },
+        "corners": {
+          "home": 6,
+          "away": 1
+        },
+        "possession": {
+          "home": 73,
+          "away": 27
+        },
+        "xg": {
+          "home": 0.55,
+          "away": 0.28
+        },
+        "xgot": {
+          "home": 1.97,
+          "away": 0.8
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 16,
+          "away": 2
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 92,
+      "pressureAway": 32,
+      "pressure": 92,
+      "pressureSide": "FC Porto",
+      "status": "OPEN",
+      "modelProbability": 0.601613,
+      "modelFairOdds": 1.66,
+      "modelStatus": "SHADOW_VALIDATED",
+      "experimentalModel": false,
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 173,
+      "modelCalibrationError": 0.0181,
+      "modelMinimumOdds": 1.8,
+      "simulationMinimumOdds": 1.8,
+      "simulationOddsLockedAt": 1798493725631,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-11-27T17:32:46.676Z",
+      "modelValidationMatches": 364,
+      "modelRelativeLogLossGain": 0.0301,
+      "modelRelativeBrierGain": 0.0347,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "45-55",
+      "separateTracking": true,
+      "historicalAuditSamples": 3437
+    },
+    {
+      "id": "bueWOgEj|15|9:2:1",
+      "matchId": "bueWOgEj",
+      "source": "Flashscore",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "competition": "Liga Portugal",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 47,
+      "deadlineMinute": 67,
+      "actionableAfterMinute": 52,
+      "createdAt": 1798493725631,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 3,
+          "away": 2
+        },
+        "corners": {
+          "home": 6,
+          "away": 1
+        },
+        "possession": {
+          "home": 73,
+          "away": 27
+        },
+        "xg": {
+          "home": 0.55,
+          "away": 0.28
+        },
+        "xgot": {
+          "home": 1.97,
+          "away": 0.8
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 16,
+          "away": 2
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 92,
+      "pressureAway": 32,
+      "pressure": 92,
+      "pressureSide": "FC Porto",
+      "status": "OPEN"
+    },
+    {
+      "id": "bueWOgEj|25|9:2:1",
+      "matchId": "bueWOgEj",
+      "source": "Flashscore",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "competition": "Liga Portugal",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 47,
+      "deadlineMinute": 77,
+      "actionableAfterMinute": 52,
+      "createdAt": 1798493725631,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 3,
+          "away": 2
+        },
+        "corners": {
+          "home": 6,
+          "away": 1
+        },
+        "possession": {
+          "home": 73,
+          "away": 27
+        },
+        "xg": {
+          "home": 0.55,
+          "away": 0.28
+        },
+        "xgot": {
+          "home": 1.97,
+          "away": 0.8
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 16,
+          "away": 2
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 92,
+      "pressureAway": 32,
+      "pressure": 92,
+      "pressureSide": "FC Porto",
+      "status": "OPEN"
+    },
+    {
+      "id": "bueWOgEj|NEXT_TEAM|9:2:1",
+      "matchId": "bueWOgEj",
+      "source": "Flashscore",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "competition": "Liga Portugal",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 47,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 52,
+      "createdAt": 1798493725631,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 3,
+          "away": 2
+        },
+        "corners": {
+          "home": 6,
+          "away": 1
+        },
+        "possession": {
+          "home": 73,
+          "away": 27
+        },
+        "xg": {
+          "home": 0.55,
+          "away": 0.28
+        },
+        "xgot": {
+          "home": 1.97,
+          "away": 0.8
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 16,
+          "away": 2
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 92,
+      "pressureAway": 32,
+      "pressure": 92,
+      "pressureSide": "FC Porto",
+      "status": "OPEN",
+      "predictedTeam": "FC Porto"
+    },
     {
       "id": "bueWOgEj|MODEL_15|8:2:1",
       "matchId": "bueWOgEj",
@@ -8908,426 +9374,6 @@
       "checkedAt": 1798490039459,
       "resultMinute": 93,
       "resultScore": "2:0"
-    },
-    {
-      "id": "2FI2N3no|MODEL_FT|13:0:0",
-      "matchId": "2FI2N3no",
-      "source": "Flashscore",
-      "home": "Maccabi Yavne",
-      "away": "Hapoel Mahane Yehuda",
-      "competition": "Liga Alef South",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 66,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 71,
-      "createdAt": 1798488426431,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 2
-        },
-        "shots": {
-          "home": 7,
-          "away": 4
-        },
-        "off": {
-          "home": 2,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 5
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 56,
-      "pressureAway": 34,
-      "pressure": 56,
-      "pressureSide": "Maccabi Yavne",
-      "status": "HIT",
-      "modelProbability": 0.530821,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 284.3167,
-      "modelCalibrationError": 0.0205,
-      "modelMinimumOdds": 2.06,
-      "simulationMinimumOdds": 2.06,
-      "simulationOddsLockedAt": 1798488426431,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T20:10:21.693Z",
-      "modelValidationMatches": 1397,
-      "modelRelativeLogLossGain": 0.1029,
-      "modelRelativeBrierGain": 0.1346,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "checkedAt": 1798490039459,
-      "resultMinute": 93,
-      "resultScore": "2:0"
-    },
-    {
-      "id": "2FI2N3no|15|13:0:0",
-      "matchId": "2FI2N3no",
-      "source": "Flashscore",
-      "home": "Maccabi Yavne",
-      "away": "Hapoel Mahane Yehuda",
-      "competition": "Liga Alef South",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 66,
-      "deadlineMinute": 86,
-      "actionableAfterMinute": 71,
-      "createdAt": 1798488426431,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 2
-        },
-        "shots": {
-          "home": 7,
-          "away": 4
-        },
-        "off": {
-          "home": 2,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 5
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 56,
-      "pressureAway": 34,
-      "pressure": 56,
-      "pressureSide": "Maccabi Yavne",
-      "status": "MISS",
-      "checkedAt": 1798489628461,
-      "resultScore": "1:0"
-    },
-    {
-      "id": "2FI2N3no|NEXT_TEAM|13:0:0",
-      "matchId": "2FI2N3no",
-      "source": "Flashscore",
-      "home": "Maccabi Yavne",
-      "away": "Hapoel Mahane Yehuda",
-      "competition": "Liga Alef South",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 66,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 71,
-      "createdAt": 1798488426431,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 2
-        },
-        "shots": {
-          "home": 7,
-          "away": 4
-        },
-        "off": {
-          "home": 2,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 5
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 56,
-      "pressureAway": 34,
-      "pressure": 56,
-      "pressureSide": "Maccabi Yavne",
-      "status": "HIT",
-      "predictedTeam": "Maccabi Yavne",
-      "checkedAt": 1798490039459,
-      "resultMinute": 93,
-      "resultScore": "2:0",
-      "actualTeam": "Maccabi Yavne"
-    },
-    {
-      "id": "2FI2N3no|RESULT_1X2|6:0:0",
-      "matchId": "2FI2N3no",
-      "source": "Flashscore",
-      "home": "Maccabi Yavne",
-      "away": "Hapoel Mahane Yehuda",
-      "competition": "Liga Alef South",
-      "target": "RESULT_1X2",
-      "targetLabel": "1X2 · konečný výsledok",
-      "startMinute": 66,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 71,
-      "createdAt": 1798488426431,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 2
-        },
-        "shots": {
-          "home": 7,
-          "away": 4
-        },
-        "off": {
-          "home": 2,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 5
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 56,
-      "pressureAway": 34,
-      "pressure": 56,
-      "pressureSide": "Maccabi Yavne",
-      "status": "HIT",
-      "predictedOutcome": "HOME",
-      "rule": "vyrovnané skóre · výrazný tlak domácich",
-      "pressureGap": 22,
-      "checkedAt": 1798490039459,
-      "resultMinute": 93,
-      "resultScore": "2:0"
-    },
-    {
-      "id": "8S7pYci4|MODEL_15|12:1:1",
-      "matchId": "8S7pYci4",
-      "source": "Flashscore",
-      "home": "Gil Vicente",
-      "away": "Arouca",
-      "competition": "Liga Portugal",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 61,
-      "deadlineMinute": 81,
-      "actionableAfterMinute": 66,
-      "createdAt": 1798488426431,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 4
-        },
-        "shots": {
-          "home": 6,
-          "away": 12
-        },
-        "off": {
-          "home": 2,
-          "away": 5
-        },
-        "corners": {
-          "home": 5,
-          "away": 3
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": {
-          "home": 0.33,
-          "away": 1.31
-        },
-        "xgot": {
-          "home": 0.07,
-          "away": 0.86
-        },
-        "box": {
-          "home": 4,
-          "away": 8
-        },
-        "touches": {
-          "home": 18,
-          "away": 19
-        },
-        "big": {
-          "home": 0,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 29,
-      "pressureAway": 97,
-      "pressure": 97,
-      "pressureSide": "Arouca",
-      "status": "MISS",
-      "modelProbability": 0.43313,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 509.3385,
-      "modelCalibrationError": 0.0015,
-      "modelMinimumOdds": 2.44,
-      "simulationMinimumOdds": 2.44,
-      "simulationOddsLockedAt": 1798488426431,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T20:09:39.378Z",
-      "modelValidationMatches": 1614,
-      "modelRelativeLogLossGain": 0.0113,
-      "modelRelativeBrierGain": 0.0152,
-      "checkedAt": 1798489628461,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "8S7pYci4|MODEL_25|12:1:1",
-      "matchId": "8S7pYci4",
-      "source": "Flashscore",
-      "home": "Gil Vicente",
-      "away": "Arouca",
-      "competition": "Liga Portugal",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 61,
-      "deadlineMinute": 91,
-      "actionableAfterMinute": 66,
-      "createdAt": 1798488426431,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 4
-        },
-        "shots": {
-          "home": 6,
-          "away": 12
-        },
-        "off": {
-          "home": 2,
-          "away": 5
-        },
-        "corners": {
-          "home": 5,
-          "away": 3
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": {
-          "home": 0.33,
-          "away": 1.31
-        },
-        "xgot": {
-          "home": 0.07,
-          "away": 0.86
-        },
-        "box": {
-          "home": 4,
-          "away": 8
-        },
-        "touches": {
-          "home": 18,
-          "away": 19
-        },
-        "big": {
-          "home": 0,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 29,
-      "pressureAway": 97,
-      "pressure": 97,
-      "pressureSide": "Arouca",
-      "status": "MISS",
-      "modelProbability": 0.669604,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 581.896,
-      "modelCalibrationError": 0.0021,
-      "modelMinimumOdds": 1.58,
-      "simulationMinimumOdds": 1.58,
-      "simulationOddsLockedAt": 1798488426431,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T20:09:39.378Z",
-      "modelValidationMatches": 1603,
-      "modelRelativeLogLossGain": 0.0219,
-      "modelRelativeBrierGain": 0.0286,
-      "checkedAt": 1798490381224,
-      "resultScore": "1:1"
     }
   ]
 }
