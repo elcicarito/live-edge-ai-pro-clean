@@ -495,6 +495,9 @@
       const data = await response.json();
       const rows = Array.isArray(data.predictions) ? data.predictions : [];
       predictionRows = rows;
+      // Refresh LIVE cards immediately after the locked predictions arrive.
+      // The first scoreboard request can finish before this separate file loads.
+      load();
       const open = rows.filter(p => !p.settled_at).sort((a,b)=>String(a.start_time).localeCompare(String(b.start_time)));
       const settled = rows.filter(p => p.settled_at && p.actual_total !== null && p.actual_total !== undefined);
       const mae = settled.length ? settled.reduce((sum,p)=>sum+Math.abs(Number(p.actual_total)-Number(p.projected_total)),0)/settled.length : null;
@@ -577,7 +580,6 @@
         });
       }
       syncLivePredictions();
-      load();
     } catch (error) {
       predictorMeta.textContent = "Predzápasový model čaká na prvý úspešný výpočet.";
       predictorList.textContent = "Predikcie zatiaľ nie sú dostupné: " + error.message;
