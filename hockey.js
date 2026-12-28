@@ -1,6 +1,7 @@
 (() => {
   const FLASH_CURRENT_URL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/hockey-data-v2/data/hockey-flashscore-current.json";
   const FLASH_ARCHIVE_URL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/hockey-data-v2/data/hockey-flashscore-archive.json";
+  const POWER_URL = "https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/hockey-data-v2/data/hockey-live-forecasts.json";
   const root = document.getElementById("hockey-view");
   if (!root) return;
   const liveList = document.getElementById("hockey-matches");
@@ -16,6 +17,10 @@
   const liveTab = document.getElementById("hockey-live-tab");
   const archiveTab = document.getElementById("hockey-archive-tab");
   let archiveMatches = [];
+  let archiveLoaded = false;
+  let archiveLoading = false;
+  let currentMatches = [];
+  let powerLoading = false;
   const prematchStyle = document.createElement("style");
   prematchStyle.textContent = `#hockey-view .hockey-live-prematch{margin:9px 0;padding:10px;border:1px solid #31516a;border-radius:10px;background:linear-gradient(135deg,#102b36,#102033)}#hockey-view .hockey-live-prematch-head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#7dd3fc;font-size:10px;margin-bottom:8px}#hockey-view .hockey-live-prematch-head span{color:#9fb4c9;font-size:9px}#hockey-view .hockey-live-prematch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#hockey-view .hockey-live-prematch-grid>div{min-width:0;padding:7px;background:#142b40;border-radius:7px}#hockey-view .hockey-live-prematch-grid small{display:block;color:#9eb2c7;font-size:9px}#hockey-view .hockey-live-prematch-grid strong{display:block;margin-top:4px;color:#67e8b5;font-size:13px;overflow-wrap:anywhere}#hockey-view .hockey-live-prematch-note{display:block;margin-top:8px;color:#9eb2c7;font-size:9px;line-height:1.4}@media(max-width:420px){#hockey-view .hockey-live-prematch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}`;
   document.head.appendChild(prematchStyle);
@@ -140,7 +145,7 @@
     if (evaluationTab) evaluationTab.setAttribute("aria-pressed", String(isEvaluation));
   }
   liveTab.addEventListener("click", () => selectView("live"));
-  archiveTab.addEventListener("click", () => selectView("archive"));
+  archiveTab.addEventListener("click", () => { selectView("archive"); loadArchive(); });
   document.addEventListener("hockey:view", event => selectView(event.detail));
   function renderStats(match, side) {
     const values = match?.stats?.[side] || {};
@@ -168,22 +173,51 @@
     archiveMeta.textContent = `Zápasov v archíve: ${matches.length} · Celkovo uložených: ${archiveMatches.length}`;
     archiveList.innerHTML = matches.length ? matches.slice(0,250).map(m => card(m,true)).join("") : '<p>Pre zvolený filter nie sú v archíve žiadne zápasy.</p>';
   }
+
+  async function loadArchive() {
+    if (archiveLoaded) { renderArchive(); return; }
+    if (archiveLoading) return;
+    archiveLoading = true;
+    archiveMeta.textContent = "Načítavam archív Flashscore na požiadanie…";
+    try {
+      const response = await fetch(FLASH_ARCHIVE_URL + "?t=" + Date.now(), { cache:"no-store" });
+      if (!response.ok) throw new Error("Flashscore archív sa nepodarilo načítať.");
+      const data = await response.json();
+      archiveMatches = Array.isArray(data) ? data : (data.matches || []);
+      const leagues = [...new Map(archiveMatches.map(m => [m.league_slug, m.league_name || m.league_slug])).entries()];
+      const currentValue = leagueFilter.value;
+      leagueFilter.innerHTML = '<option value="">Všetky ligy</option>' + leagues.map(([slug,name]) => `<option value="${esc(slug)}">${esc(name)}</option>`).join("");
+      leagueFilter.value = currentValue;
+      archiveLoaded = true;
+      renderArchive();
+    } catch (error) {
+      archiveMeta.textContent = error.message || "Archív momentálne nie je dostupný.";
+    } finally {
+      archiveLoading = false;
+    }
+  }
+  async function loadPower() {
+    if (leaguePowerData || powerLoading) return;
+    powerLoading = true;
+    try {
+      const response = await fetch(POWER_URL + "?t=" + Date.now(), { cache:"no-store" });
+      if (!response.ok) return;
+      leaguePowerData = await response.json();
+      if (currentMatches.length) liveList.innerHTML = currentMatches.map(m => card(m,false)).join("");
+    } catch (error) {
+      console.warn("Hockey prematch forecasts unavailable:", error);
+    } finally {
+      powerLoading = false;
+    }
+  }
   applyFilter.addEventListener("click", renderArchive);
   async function load() {
     try {
       const flashCurrentResponse = await fetch(FLASH_CURRENT_URL + "?t=" + Date.now(), { cache:"no-store" });
       if (!flashCurrentResponse.ok) throw new Error("Flashscore LIVE hokejové dáta ešte nie sú publikované.");
       const flashCurrent = await flashCurrentResponse.json();
-      const flashArchiveResponse = await fetch(FLASH_ARCHIVE_URL + "?t=" + Date.now(), { cache:"no-store" }).catch(() => null);
-      const flashArchive = flashArchiveResponse?.ok ? await flashArchiveResponse.json().catch(() => ({matches:[]})) : { matches:[] };
-      const powerResponse = await fetch("https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/hockey-data-v2/data/hockey-league-power.json?t="+Date.now(),{cache:"no-store"}).catch(()=>null);
-      leaguePowerData = powerResponse?.ok ? await powerResponse.json() : null;
-      archiveMatches = Array.isArray(flashArchive) ? flashArchive : (flashArchive.matches || []);
-      const leagues = [...new Map(archiveMatches.map(m => [m.league_slug, m.league_name || m.league_slug])).entries()];
-      const currentValue = leagueFilter.value;
-      leagueFilter.innerHTML = '<option value="">Všetky ligy</option>' + leagues.map(([slug,name]) => `<option value="${esc(slug)}">${esc(name)}</option>`).join("");
-      leagueFilter.value = currentValue;
       const matches = flashCurrent.matches || [];
+      currentMatches = matches;
       liveMeta.textContent = `Flashscore · ${matches.length} LIVE zápasov · Zber: ${dateText(flashCurrent.collected_at)}`;
       liveList.innerHTML = matches.length ? matches.map(m => card(m,false)).join("") : '<p>Flashscore momentálne nevracia prebiehajúci hokejový zápas.</p>';
       if (dataQuality) {
@@ -194,14 +228,13 @@
           <div class="hockey-quality-cell"><b>${flashStats}</b><span>Flashscore LIVE zápasy so štatistikami</span></div>
           <div class="hockey-quality-cell"><b>${flashPeriods}/${matches.length}</b><span>Flashscore zápasy s rozpoznanou tretinou</span></div>
           <div class="hockey-quality-cell"><b>${flashClocks}/${matches.length}</b><span>Flashscore zápasy s dostupným časom</span></div>
-        </div><div class="hockey-quality-note">Flashscore archív: ${archiveMatches.length} záznamov Všetky hokejové LIVE aj PREMATCH dáta pochádzajú výhradne z Flashscore.</div>`;
+        </div><div class="hockey-quality-note">Archív sa načítava až po otvorení karty ARCHÍV. Dáta LIVE a PREMATCH pochádzajú výhradne z Flashscore.</div>`;
       }
-      renderArchive();
+      loadPower();
     } catch (error) {
       liveMeta.textContent = error.message;
       liveList.innerHTML = '<p>Čakám na prvý úspešný Flashscore zber hokejových dát.</p>';
       if (dataQuality) dataQuality.innerHTML = '<p class="hockey-meta">Kontrola dát momentálne nie je dostupná.</p>';
-      archiveMeta.textContent = "Archív zatiaľ nie je dostupný.";
     }
   }
   load();
