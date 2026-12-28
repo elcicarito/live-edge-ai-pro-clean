@@ -101,6 +101,26 @@ jobs:
           echo "Could not publish basketball snapshot after 5 safe retries."
           exit 1
 
+      - name: Verify published basketball Flashscore files
+        run: |
+          set -e
+          base="https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data"
+          for file in basketball-flashscore-current.json basketball-flashscore-archive.json basketball-flashscore-prematch-predictions.json; do
+            ok=0
+            for attempt in $(seq 1 10); do
+              if curl --silent --show-error --fail "$base/$file" -o "/tmp/$file" && jq -e . "/tmp/$file" >/dev/null; then
+                echo "Verified $file ($(wc -c < "/tmp/$file") bytes)"
+                ok=1
+                break
+              fi
+              sleep 3
+            done
+            if [ "$ok" -ne 1 ]; then
+              echo "Published file is not available or invalid: $file"
+              exit 1
+            fi
+          done
+
       - name: Stop Flashscore API
         if: always()
         run: |
