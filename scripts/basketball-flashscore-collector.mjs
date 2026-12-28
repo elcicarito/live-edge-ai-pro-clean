@@ -3,8 +3,9 @@
 
 // Flashscore-only basketball collector. Writes to its own files so the legacy
 // SportScore archive remains untouched until the new feed is verified.
-const fs = require("fs");
-const path = require("path");
+import fs from "node:fs";
+import path from "node:path";
+
 const BASE = "http://127.0.0.1:8000";
 const DATA = path.join(process.cwd(), "data");
 const CURRENT = path.join(DATA, "basketball-flashscore-current.json");
@@ -42,10 +43,7 @@ function flatten(payload, requestedDate) {
       if (!row?.id) continue;
       out.push({
         ...row,
-        competition: {
-          ...competition,
-          name: competition.name || "Unknown competition"
-        },
+        competition: { ...competition, name: competition.name || "Unknown competition" },
         requested_date: requestedDate,
         source: "Flashscore"
       });
@@ -57,16 +55,18 @@ function statusOf(match) {
   return String(match?.status || match?.stage || "").toLowerCase();
 }
 function isLive(match) {
-  return /live|in.?progress|1st quarter|2nd quarter|3rd quarter|4th quarter|half.?time|overtime/.test(statusOf(match));
+  return statusOf(match) === "live" ||
+    /in.?progress|1st quarter|2nd quarter|3rd quarter|4th quarter|half.?time|overtime/.test(statusOf(match));
 }
 function isFinished(match) {
-  return /finished|ended|after.?ot|after.?penalties/.test(statusOf(match));
+  return statusOf(match) === "finished" ||
+    /ended|after.?ot|after.?penalties/.test(statusOf(match));
 }
 function keyOf(match) {
-  return String(match.id || match.link || "");
+  return String(match?.id || match?.link || "");
 }
 function validPeriods(match) {
-  const periods = Array.isArray(match.periods) ? match.periods : [];
+  const periods = Array.isArray(match?.periods) ? match.periods : [];
   return periods.filter(p => p && p.home !== null && p.home !== undefined &&
     p.away !== null && p.away !== undefined &&
     Number.isFinite(Number(p.home)) && Number.isFinite(Number(p.away)));
@@ -82,7 +82,7 @@ async function main() {
     const date = dateOffset(offset);
     const url = BASE + "/matches?sport=basketball&date=" + date + "&timezone=Europe%2FBratislava";
     const payload = await getJSON(url);
-    if (payload.sport?.slug !== "basketball" && payload.sport?.id !== 3) {
+    if (payload.sport?.slug !== "basketball" || payload.sport?.id !== 3) {
       throw new Error("Flashscore returned a non-basketball response for " + date);
     }
     days.push(...flatten(payload, date));
@@ -90,7 +90,10 @@ async function main() {
   }
 
   const byId = new Map();
-  for (const match of days) byId.set(keyOf(match), match);
+  for (const match of days) {
+    const id = keyOf(match);
+    if (id) byId.set(id, match);
+  }
   const matches = [...byId.values()].sort((a,b) =>
     String(a.start_time || "").localeCompare(String(b.start_time || "")));
   const live = matches.filter(isLive);
