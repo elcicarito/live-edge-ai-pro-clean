@@ -3,25 +3,25 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-28T19:45:50.949Z",
-  "feed_collected_at": "2026-12-28T19:43:16.132Z",
-  "total_predictions": 462475,
+  "updated_at": "2026-12-28T19:50:41.532Z",
+  "feed_collected_at": "2026-12-28T19:45:19.183Z",
+  "total_predictions": 462485,
   "counts": {
     "HIT": 219865,
-    "MISS": 203007,
+    "MISS": 203009,
     "UNRESOLVED": 39468,
-    "OPEN": 135
+    "OPEN": 143
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
       "total": 63418,
       "HIT": 24574,
-      "MISS": 32912,
+      "MISS": 32913,
       "UNRESOLVED": 5920,
-      "OPEN": 12,
-      "decided": 57486,
-      "accuracy": 0.42747799464217373,
+      "OPEN": 11,
+      "decided": 57487,
+      "accuracy": 0.42747055856106597,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8161,
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 40612,
+      "total": 40614,
       "HIT": 13390,
-      "MISS": 19253,
+      "MISS": 19254,
       "UNRESOLVED": 7944,
-      "OPEN": 25,
-      "decided": 32643,
-      "accuracy": 0.41019514137793706,
+      "OPEN": 26,
+      "decided": 32644,
+      "accuracy": 0.410182575664747,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 2809,
@@ -131,11 +131,11 @@
     },
     "MODEL_FT": {
       "label": "AI Edge · gól do konca zápasu (60–85)",
-      "total": 34474,
+      "total": 34476,
       "HIT": 14256,
       "MISS": 18469,
       "UNRESOLVED": 1737,
-      "OPEN": 12,
+      "OPEN": 14,
       "decided": 32725,
       "accuracy": 0.43563025210084033,
       "match_level": {
@@ -296,11 +296,11 @@
     },
     "MODEL_FT_69": {
       "label": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "total": 15079,
+      "total": 15081,
       "HIT": 5203,
       "MISS": 8995,
       "UNRESOLVED": 875,
-      "OPEN": 6,
+      "OPEN": 8,
       "decided": 14198,
       "accuracy": 0.36646006479785886,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 78959,
+      "total": 78961,
       "HIT": 29757,
       "MISS": 45894,
       "UNRESOLVED": 3283,
-      "OPEN": 25,
+      "OPEN": 27,
       "decided": 75651,
       "accuracy": 0.3933457588134988,
       "match_level": {
@@ -563,11 +563,11 @@
     },
     "RESULT_1X2": {
       "label": "1X2 · konečný výsledok",
-      "total": 26516,
+      "total": 26518,
       "HIT": 23124,
       "MISS": 3163,
       "UNRESOLVED": 222,
-      "OPEN": 7,
+      "OPEN": 9,
       "decided": 26287,
       "accuracy": 0.8796743637539468,
       "match_level": {
@@ -585,6 +585,800 @@
     }
   },
   "predictions": [
+    {
+      "id": "2VjeBpmp|MODEL_15|16:2:0",
+      "matchId": "2VjeBpmp",
+      "source": "Flashscore",
+      "home": "Al Ahly",
+      "away": "Al Ittihad",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 80,
+      "deadlineMinute": 100,
+      "actionableAfterMinute": 85,
+      "createdAt": 1798487119183,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 14,
+          "away": 7
+        },
+        "off": {
+          "home": 6,
+          "away": 4
+        },
+        "corners": {
+          "home": 6,
+          "away": 4
+        },
+        "possession": {
+          "home": 68,
+          "away": 32
+        },
+        "xg": {
+          "home": 1.72,
+          "away": 0.75
+        },
+        "xgot": {
+          "home": 1.64,
+          "away": 0.21
+        },
+        "box": {
+          "home": 7,
+          "away": 5
+        },
+        "touches": {
+          "home": 30,
+          "away": 11
+        },
+        "big": {
+          "home": 2,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.05085,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 39,
+      "pressure": 100,
+      "pressureSide": "Al Ahly",
+      "status": "OPEN",
+      "modelProbability": 0.452077,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 509.1008,
+      "modelCalibrationError": 0.0015,
+      "modelMinimumOdds": 2.34,
+      "simulationMinimumOdds": 2.34,
+      "simulationOddsLockedAt": 1798487119183,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T19:49:01.215Z",
+      "modelValidationMatches": 1614,
+      "modelRelativeLogLossGain": 0.0113,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "2VjeBpmp|MODEL_FT|16:2:0",
+      "matchId": "2VjeBpmp",
+      "source": "Flashscore",
+      "home": "Al Ahly",
+      "away": "Al Ittihad",
+      "competition": "Premier League",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 80,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 85,
+      "createdAt": 1798487119183,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 14,
+          "away": 7
+        },
+        "off": {
+          "home": 6,
+          "away": 4
+        },
+        "corners": {
+          "home": 6,
+          "away": 4
+        },
+        "possession": {
+          "home": 68,
+          "away": 32
+        },
+        "xg": {
+          "home": 1.72,
+          "away": 0.75
+        },
+        "xgot": {
+          "home": 1.64,
+          "away": 0.21
+        },
+        "box": {
+          "home": 7,
+          "away": 5
+        },
+        "touches": {
+          "home": 30,
+          "away": 11
+        },
+        "big": {
+          "home": 2,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.05085,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 39,
+      "pressure": 100,
+      "pressureSide": "Al Ahly",
+      "status": "OPEN",
+      "modelProbability": 0.240698,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 568.95,
+      "modelCalibrationError": 0.0055,
+      "modelMinimumOdds": 4.48,
+      "simulationMinimumOdds": 4.48,
+      "simulationOddsLockedAt": 1798487119183,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T19:49:54.151Z",
+      "modelValidationMatches": 1397,
+      "modelRelativeLogLossGain": 0.1029,
+      "modelRelativeBrierGain": 0.1346,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "2VjeBpmp|MODEL_FT_69|16:2:0",
+      "matchId": "2VjeBpmp",
+      "source": "Flashscore",
+      "home": "Al Ahly",
+      "away": "Al Ittihad",
+      "competition": "Premier League",
+      "target": "MODEL_FT_69",
+      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
+      "startMinute": 80,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 85,
+      "createdAt": 1798487119183,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 14,
+          "away": 7
+        },
+        "off": {
+          "home": 6,
+          "away": 4
+        },
+        "corners": {
+          "home": 6,
+          "away": 4
+        },
+        "possession": {
+          "home": 68,
+          "away": 32
+        },
+        "xg": {
+          "home": 1.72,
+          "away": 0.75
+        },
+        "xgot": {
+          "home": 1.64,
+          "away": 0.21
+        },
+        "box": {
+          "home": 7,
+          "away": 5
+        },
+        "touches": {
+          "home": 30,
+          "away": 11
+        },
+        "big": {
+          "home": 2,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.05085,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 39,
+      "pressure": 100,
+      "pressureSide": "Al Ahly",
+      "status": "OPEN",
+      "modelProbability": 0.240698,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 568.95,
+      "modelCalibrationError": 0.0055,
+      "modelMinimumOdds": 4.48,
+      "simulationMinimumOdds": 4.48,
+      "simulationOddsLockedAt": 1798487119183,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T19:49:54.151Z",
+      "modelValidationMatches": 1397,
+      "modelRelativeLogLossGain": 0.1029,
+      "modelRelativeBrierGain": 0.1346,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "69-85",
+      "separateTracking": true
+    },
+    {
+      "id": "2VjeBpmp|NEXT_TEAM|16:2:0",
+      "matchId": "2VjeBpmp",
+      "source": "Flashscore",
+      "home": "Al Ahly",
+      "away": "Al Ittihad",
+      "competition": "Premier League",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 80,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 85,
+      "createdAt": 1798487119183,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 14,
+          "away": 7
+        },
+        "off": {
+          "home": 6,
+          "away": 4
+        },
+        "corners": {
+          "home": 6,
+          "away": 4
+        },
+        "possession": {
+          "home": 68,
+          "away": 32
+        },
+        "xg": {
+          "home": 1.72,
+          "away": 0.75
+        },
+        "xgot": {
+          "home": 1.64,
+          "away": 0.21
+        },
+        "box": {
+          "home": 7,
+          "away": 5
+        },
+        "touches": {
+          "home": 30,
+          "away": 11
+        },
+        "big": {
+          "home": 2,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.05085,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 39,
+      "pressure": 100,
+      "pressureSide": "Al Ahly",
+      "status": "OPEN",
+      "predictedTeam": "Al Ahly"
+    },
+    {
+      "id": "2VjeBpmp|RESULT_1X2|8:2:0",
+      "matchId": "2VjeBpmp",
+      "source": "Flashscore",
+      "home": "Al Ahly",
+      "away": "Al Ittihad",
+      "competition": "Premier League",
+      "target": "RESULT_1X2",
+      "targetLabel": "1X2 · konečný výsledok",
+      "startMinute": 80,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 85,
+      "createdAt": 1798487119183,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 14,
+          "away": 7
+        },
+        "off": {
+          "home": 6,
+          "away": 4
+        },
+        "corners": {
+          "home": 6,
+          "away": 4
+        },
+        "possession": {
+          "home": 68,
+          "away": 32
+        },
+        "xg": {
+          "home": 1.72,
+          "away": 0.75
+        },
+        "xgot": {
+          "home": 1.64,
+          "away": 0.21
+        },
+        "box": {
+          "home": 7,
+          "away": 5
+        },
+        "touches": {
+          "home": 30,
+          "away": 11
+        },
+        "big": {
+          "home": 2,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.05085,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 39,
+      "pressure": 100,
+      "pressureSide": "Al Ahly",
+      "status": "OPEN",
+      "predictedOutcome": "HOME",
+      "rule": "aktuálne vedenie",
+      "pressureGap": 61
+    },
+    {
+      "id": "bZ1HISfA|MODEL_15|16:0:0",
+      "matchId": "bZ1HISfA",
+      "source": "Flashscore",
+      "home": "Al Qanah",
+      "away": "Petrojet",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 80,
+      "deadlineMinute": 100,
+      "actionableAfterMinute": 85,
+      "createdAt": 1798487119183,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 4
+        },
+        "shots": {
+          "home": 1,
+          "away": 17
+        },
+        "off": {
+          "home": 0,
+          "away": 8
+        },
+        "corners": {
+          "home": 4,
+          "away": 4
+        },
+        "possession": {
+          "home": 39,
+          "away": 61
+        },
+        "xg": {
+          "home": 0.01,
+          "away": 1.7
+        },
+        "xgot": {
+          "home": 0.11,
+          "away": 0.72
+        },
+        "box": {
+          "home": 1,
+          "away": 11
+        },
+        "touches": {
+          "home": 8,
+          "away": 14
+        },
+        "big": {
+          "home": 0,
+          "away": 3
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 2.05085,
+        "ready": true
+      },
+      "pressureHome": 17,
+      "pressureAway": 100,
+      "pressure": 100,
+      "pressureSide": "Petrojet",
+      "status": "OPEN",
+      "modelProbability": 0.422275,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 509.1008,
+      "modelCalibrationError": 0.0015,
+      "modelMinimumOdds": 2.5,
+      "simulationMinimumOdds": 2.5,
+      "simulationOddsLockedAt": 1798487119183,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T19:49:01.215Z",
+      "modelValidationMatches": 1614,
+      "modelRelativeLogLossGain": 0.0113,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "bZ1HISfA|MODEL_FT|16:0:0",
+      "matchId": "bZ1HISfA",
+      "source": "Flashscore",
+      "home": "Al Qanah",
+      "away": "Petrojet",
+      "competition": "Premier League",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 80,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 85,
+      "createdAt": 1798487119183,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 4
+        },
+        "shots": {
+          "home": 1,
+          "away": 17
+        },
+        "off": {
+          "home": 0,
+          "away": 8
+        },
+        "corners": {
+          "home": 4,
+          "away": 4
+        },
+        "possession": {
+          "home": 39,
+          "away": 61
+        },
+        "xg": {
+          "home": 0.01,
+          "away": 1.7
+        },
+        "xgot": {
+          "home": 0.11,
+          "away": 0.72
+        },
+        "box": {
+          "home": 1,
+          "away": 11
+        },
+        "touches": {
+          "home": 8,
+          "away": 14
+        },
+        "big": {
+          "home": 0,
+          "away": 3
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 2.05085,
+        "ready": true
+      },
+      "pressureHome": 17,
+      "pressureAway": 100,
+      "pressure": 100,
+      "pressureSide": "Petrojet",
+      "status": "OPEN",
+      "modelProbability": 0.215509,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 568.95,
+      "modelCalibrationError": 0.0055,
+      "modelMinimumOdds": 5.01,
+      "simulationMinimumOdds": 5.01,
+      "simulationOddsLockedAt": 1798487119183,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T19:49:54.151Z",
+      "modelValidationMatches": 1397,
+      "modelRelativeLogLossGain": 0.1029,
+      "modelRelativeBrierGain": 0.1346,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "bZ1HISfA|MODEL_FT_69|16:0:0",
+      "matchId": "bZ1HISfA",
+      "source": "Flashscore",
+      "home": "Al Qanah",
+      "away": "Petrojet",
+      "competition": "Premier League",
+      "target": "MODEL_FT_69",
+      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
+      "startMinute": 80,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 85,
+      "createdAt": 1798487119183,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 4
+        },
+        "shots": {
+          "home": 1,
+          "away": 17
+        },
+        "off": {
+          "home": 0,
+          "away": 8
+        },
+        "corners": {
+          "home": 4,
+          "away": 4
+        },
+        "possession": {
+          "home": 39,
+          "away": 61
+        },
+        "xg": {
+          "home": 0.01,
+          "away": 1.7
+        },
+        "xgot": {
+          "home": 0.11,
+          "away": 0.72
+        },
+        "box": {
+          "home": 1,
+          "away": 11
+        },
+        "touches": {
+          "home": 8,
+          "away": 14
+        },
+        "big": {
+          "home": 0,
+          "away": 3
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 2.05085,
+        "ready": true
+      },
+      "pressureHome": 17,
+      "pressureAway": 100,
+      "pressure": 100,
+      "pressureSide": "Petrojet",
+      "status": "OPEN",
+      "modelProbability": 0.215509,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 568.95,
+      "modelCalibrationError": 0.0055,
+      "modelMinimumOdds": 5.01,
+      "simulationMinimumOdds": 5.01,
+      "simulationOddsLockedAt": 1798487119183,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T19:49:54.151Z",
+      "modelValidationMatches": 1397,
+      "modelRelativeLogLossGain": 0.1029,
+      "modelRelativeBrierGain": 0.1346,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "69-85",
+      "separateTracking": true
+    },
+    {
+      "id": "bZ1HISfA|NEXT_TEAM|16:0:0",
+      "matchId": "bZ1HISfA",
+      "source": "Flashscore",
+      "home": "Al Qanah",
+      "away": "Petrojet",
+      "competition": "Premier League",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 80,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 85,
+      "createdAt": 1798487119183,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 4
+        },
+        "shots": {
+          "home": 1,
+          "away": 17
+        },
+        "off": {
+          "home": 0,
+          "away": 8
+        },
+        "corners": {
+          "home": 4,
+          "away": 4
+        },
+        "possession": {
+          "home": 39,
+          "away": 61
+        },
+        "xg": {
+          "home": 0.01,
+          "away": 1.7
+        },
+        "xgot": {
+          "home": 0.11,
+          "away": 0.72
+        },
+        "box": {
+          "home": 1,
+          "away": 11
+        },
+        "touches": {
+          "home": 8,
+          "away": 14
+        },
+        "big": {
+          "home": 0,
+          "away": 3
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 2.05085,
+        "ready": true
+      },
+      "pressureHome": 17,
+      "pressureAway": 100,
+      "pressure": 100,
+      "pressureSide": "Petrojet",
+      "status": "OPEN",
+      "predictedTeam": "Petrojet"
+    },
+    {
+      "id": "bZ1HISfA|RESULT_1X2|8:0:0",
+      "matchId": "bZ1HISfA",
+      "source": "Flashscore",
+      "home": "Al Qanah",
+      "away": "Petrojet",
+      "competition": "Premier League",
+      "target": "RESULT_1X2",
+      "targetLabel": "1X2 · konečný výsledok",
+      "startMinute": 80,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 85,
+      "createdAt": 1798487119183,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 4
+        },
+        "shots": {
+          "home": 1,
+          "away": 17
+        },
+        "off": {
+          "home": 0,
+          "away": 8
+        },
+        "corners": {
+          "home": 4,
+          "away": 4
+        },
+        "possession": {
+          "home": 39,
+          "away": 61
+        },
+        "xg": {
+          "home": 0.01,
+          "away": 1.7
+        },
+        "xgot": {
+          "home": 0.11,
+          "away": 0.72
+        },
+        "box": {
+          "home": 1,
+          "away": 11
+        },
+        "touches": {
+          "home": 8,
+          "away": 14
+        },
+        "big": {
+          "home": 0,
+          "away": 3
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 2.05085,
+        "ready": true
+      },
+      "pressureHome": 17,
+      "pressureAway": 100,
+      "pressure": 100,
+      "pressureSide": "Petrojet",
+      "status": "OPEN",
+      "predictedOutcome": "AWAY",
+      "rule": "vyrovnané skóre · výrazný tlak hostí",
+      "pressureGap": -83
+    },
     {
       "id": "rsWnJvAd|MODEL_15|10:2:0",
       "matchId": "rsWnJvAd",
@@ -6824,89 +7618,6 @@
       "predictedTeam": "Braga"
     },
     {
-      "id": "2VjeBpmp|MODEL_15|11:2:0",
-      "matchId": "2VjeBpmp",
-      "source": "Flashscore",
-      "home": "Al Ahly",
-      "away": "Al Ittihad",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 59,
-      "deadlineMinute": 79,
-      "actionableAfterMinute": 64,
-      "createdAt": 1798485821059,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 1
-        },
-        "shots": {
-          "home": 8,
-          "away": 3
-        },
-        "off": {
-          "home": 4,
-          "away": 2
-        },
-        "corners": {
-          "home": 5,
-          "away": 3
-        },
-        "possession": {
-          "home": 66,
-          "away": 34
-        },
-        "xg": {
-          "home": 1.41,
-          "away": 0.34
-        },
-        "xgot": {
-          "home": 1.64,
-          "away": 0.21
-        },
-        "box": {
-          "home": 4,
-          "away": 2
-        },
-        "touches": {
-          "home": 16,
-          "away": 3
-        },
-        "big": {
-          "home": 1,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 81,
-      "pressureAway": 25,
-      "pressure": 81,
-      "pressureSide": "Al Ahly",
-      "status": "OPEN",
-      "modelProbability": 0.421644,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 509.1008,
-      "modelCalibrationError": 0.0015,
-      "modelMinimumOdds": 2.51,
-      "simulationMinimumOdds": 2.51,
-      "simulationOddsLockedAt": 1798485821059,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T19:26:11.703Z",
-      "modelValidationMatches": 1614,
-      "modelRelativeLogLossGain": 0.0113,
-      "modelRelativeBrierGain": 0.0152
-    },
-    {
       "id": "2VjeBpmp|MODEL_25|11:2:0",
       "matchId": "2VjeBpmp",
       "source": "Flashscore",
@@ -6988,76 +7699,6 @@
       "modelValidationMatches": 1603,
       "modelRelativeLogLossGain": 0.0219,
       "modelRelativeBrierGain": 0.0286
-    },
-    {
-      "id": "2VjeBpmp|15|11:2:0",
-      "matchId": "2VjeBpmp",
-      "source": "Flashscore",
-      "home": "Al Ahly",
-      "away": "Al Ittihad",
-      "competition": "Premier League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 59,
-      "deadlineMinute": 79,
-      "actionableAfterMinute": 64,
-      "createdAt": 1798485821059,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 1
-        },
-        "shots": {
-          "home": 8,
-          "away": 3
-        },
-        "off": {
-          "home": 4,
-          "away": 2
-        },
-        "corners": {
-          "home": 5,
-          "away": 3
-        },
-        "possession": {
-          "home": 66,
-          "away": 34
-        },
-        "xg": {
-          "home": 1.41,
-          "away": 0.34
-        },
-        "xgot": {
-          "home": 1.64,
-          "away": 0.21
-        },
-        "box": {
-          "home": 4,
-          "away": 2
-        },
-        "touches": {
-          "home": 16,
-          "away": 3
-        },
-        "big": {
-          "home": 1,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 81,
-      "pressureAway": 25,
-      "pressure": 81,
-      "pressureSide": "Al Ahly",
-      "status": "OPEN"
     },
     {
       "id": "2VjeBpmp|25|11:2:0",
@@ -7651,6 +8292,163 @@
       "status": "MISS",
       "checkedAt": 1798486996132,
       "resultScore": "0:2"
+    },
+    {
+      "id": "2VjeBpmp|MODEL_15|11:2:0",
+      "matchId": "2VjeBpmp",
+      "source": "Flashscore",
+      "home": "Al Ahly",
+      "away": "Al Ittihad",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 59,
+      "deadlineMinute": 79,
+      "actionableAfterMinute": 64,
+      "createdAt": 1798485821059,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 8,
+          "away": 3
+        },
+        "off": {
+          "home": 4,
+          "away": 2
+        },
+        "corners": {
+          "home": 5,
+          "away": 3
+        },
+        "possession": {
+          "home": 66,
+          "away": 34
+        },
+        "xg": {
+          "home": 1.41,
+          "away": 0.34
+        },
+        "xgot": {
+          "home": 1.64,
+          "away": 0.21
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 16,
+          "away": 3
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 81,
+      "pressureAway": 25,
+      "pressure": 81,
+      "pressureSide": "Al Ahly",
+      "status": "MISS",
+      "modelProbability": 0.421644,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 509.1008,
+      "modelCalibrationError": 0.0015,
+      "modelMinimumOdds": 2.51,
+      "simulationMinimumOdds": 2.51,
+      "simulationOddsLockedAt": 1798485821059,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-28T19:26:11.703Z",
+      "modelValidationMatches": 1614,
+      "modelRelativeLogLossGain": 0.0113,
+      "modelRelativeBrierGain": 0.0152,
+      "checkedAt": 1798487119183,
+      "resultScore": "2:0"
+    },
+    {
+      "id": "2VjeBpmp|15|11:2:0",
+      "matchId": "2VjeBpmp",
+      "source": "Flashscore",
+      "home": "Al Ahly",
+      "away": "Al Ittihad",
+      "competition": "Premier League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 59,
+      "deadlineMinute": 79,
+      "actionableAfterMinute": 64,
+      "createdAt": 1798485821059,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 8,
+          "away": 3
+        },
+        "off": {
+          "home": 4,
+          "away": 2
+        },
+        "corners": {
+          "home": 5,
+          "away": 3
+        },
+        "possession": {
+          "home": 66,
+          "away": 34
+        },
+        "xg": {
+          "home": 1.41,
+          "away": 0.34
+        },
+        "xgot": {
+          "home": 1.64,
+          "away": 0.21
+        },
+        "box": {
+          "home": 4,
+          "away": 2
+        },
+        "touches": {
+          "home": 16,
+          "away": 3
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 81,
+      "pressureAway": 25,
+      "pressure": 81,
+      "pressureSide": "Al Ahly",
+      "status": "MISS",
+      "checkedAt": 1798487119183,
+      "resultScore": "2:0"
     },
     {
       "id": "bZ1HISfA|MODEL_15|11:0:0",
@@ -9849,235 +10647,6 @@
       "modelRelativeBrierGain": 0.0152,
       "checkedAt": 1798486996132,
       "resultScore": "0:2"
-    },
-    {
-      "id": "fq6hWyMG|15|12:0:2",
-      "matchId": "fq6hWyMG",
-      "source": "Flashscore",
-      "home": "Maritimo",
-      "away": "Braga",
-      "competition": "Liga Portugal",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 62,
-      "deadlineMinute": 82,
-      "actionableAfterMinute": 67,
-      "createdAt": 1798485579225,
-      "startHome": 0,
-      "startAway": 2,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 5
-        },
-        "shots": {
-          "home": 11,
-          "away": 12
-        },
-        "off": {
-          "home": 9,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 42,
-          "away": 58
-        },
-        "xg": {
-          "home": 0.61,
-          "away": 1.96
-        },
-        "xgot": {
-          "home": 0.04,
-          "away": 1.86
-        },
-        "box": {
-          "home": 5,
-          "away": 6
-        },
-        "touches": {
-          "home": 10,
-          "away": 15
-        },
-        "big": {
-          "home": 0,
-          "away": 3
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 48,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "Braga",
-      "status": "MISS",
-      "checkedAt": 1798486996132,
-      "resultScore": "0:2"
-    },
-    {
-      "id": "2VjeBpmp|MODEL_15|11:1:0",
-      "matchId": "2VjeBpmp",
-      "source": "Flashscore",
-      "home": "Al Ahly",
-      "away": "Al Ittihad",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 55,
-      "deadlineMinute": 75,
-      "actionableAfterMinute": 60,
-      "createdAt": 1798485579225,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 1
-        },
-        "shots": {
-          "home": 7,
-          "away": 3
-        },
-        "off": {
-          "home": 4,
-          "away": 2
-        },
-        "corners": {
-          "home": 4,
-          "away": 3
-        },
-        "possession": {
-          "home": 66,
-          "away": 34
-        },
-        "xg": {
-          "home": 1.28,
-          "away": 0.34
-        },
-        "xgot": {
-          "home": 1.11,
-          "away": 0.21
-        },
-        "box": {
-          "home": 3,
-          "away": 2
-        },
-        "touches": {
-          "home": 12,
-          "away": 3
-        },
-        "big": {
-          "home": 1,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 69,
-      "pressureAway": 25,
-      "pressure": 69,
-      "pressureSide": "Al Ahly",
-      "status": "MISS",
-      "modelProbability": 0.401843,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 509.1008,
-      "modelCalibrationError": 0.0015,
-      "modelMinimumOdds": 2.63,
-      "simulationMinimumOdds": 2.63,
-      "simulationOddsLockedAt": 1798485579225,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T19:22:13.004Z",
-      "modelValidationMatches": 1614,
-      "modelRelativeLogLossGain": 0.0113,
-      "modelRelativeBrierGain": 0.0152,
-      "checkedAt": 1798486996132,
-      "resultScore": "2:0"
-    },
-    {
-      "id": "2VjeBpmp|15|11:1:0",
-      "matchId": "2VjeBpmp",
-      "source": "Flashscore",
-      "home": "Al Ahly",
-      "away": "Al Ittihad",
-      "competition": "Premier League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 55,
-      "deadlineMinute": 75,
-      "actionableAfterMinute": 60,
-      "createdAt": 1798485579225,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 1
-        },
-        "shots": {
-          "home": 7,
-          "away": 3
-        },
-        "off": {
-          "home": 4,
-          "away": 2
-        },
-        "corners": {
-          "home": 4,
-          "away": 3
-        },
-        "possession": {
-          "home": 66,
-          "away": 34
-        },
-        "xg": {
-          "home": 1.28,
-          "away": 0.34
-        },
-        "xgot": {
-          "home": 1.11,
-          "away": 0.21
-        },
-        "box": {
-          "home": 3,
-          "away": 2
-        },
-        "touches": {
-          "home": 12,
-          "away": 3
-        },
-        "big": {
-          "home": 1,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 69,
-      "pressureAway": 25,
-      "pressure": 69,
-      "pressureSide": "Al Ahly",
-      "status": "MISS",
-      "checkedAt": 1798486996132,
-      "resultScore": "2:0"
     },
     {
       "id": "6qXWSPON|MODEL_15|5:0:0",
