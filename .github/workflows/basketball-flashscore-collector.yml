@@ -14,7 +14,7 @@ permissions:
 
 # Keep basketball runs independent. Publish uses a fast-forward-only push, so a concurrent writer cannot overwrite another sport's snapshot.
 concurrency:
-  group: basketball-flashscore-writer
+  group: live-data-v2-football-writer
   cancel-in-progress: false
 
 jobs:
