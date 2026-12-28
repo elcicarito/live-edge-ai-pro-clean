@@ -11,15 +11,13 @@ on:
       - ".github/workflows/basketball-flashscore-collector.yml"
       - "scripts/basketball-flashscore-collector.mjs"
       - "scripts/basketball-flashscore-prematch-model.mjs"
-  schedule:
-    - cron: "*/5 * * * *"
 
 permissions:
   contents: write
 
 # Keep basketball runs independent. Publish uses a fast-forward-only push, so a concurrent writer cannot overwrite another sport's snapshot.
 concurrency:
-  group: live-data-v2-football-writer
+  group: basketball-flashscore-collector
   cancel-in-progress: false
 
 jobs:
@@ -70,28 +68,38 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git fetch --depth=1 origin live-data-v2
           publish_dir="$(mktemp -d)"
           cleanup_publish() {
             git worktree remove --force "$publish_dir" 2>/dev/null || true
             rm -rf "$publish_dir"
           }
           trap cleanup_publish EXIT
+          git fetch origin live-data-v2:refs/remotes/origin/live-data-v2
           git worktree add --detach "$publish_dir" origin/live-data-v2
-          mkdir -p "$publish_dir/data"
-          cp data/basketball-flashscore-current.json "$publish_dir/data/"
-          cp data/basketball-flashscore-archive.json "$publish_dir/data/"
-          cp data/basketball-flashscore-prematch-predictions.json "$publish_dir/data/"
           git -C "$publish_dir" config user.name "github-actions[bot]"
           git -C "$publish_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git -C "$publish_dir" add data/basketball-flashscore-current.json data/basketball-flashscore-archive.json data/basketball-flashscore-prematch-predictions.json
-          if git -C "$publish_dir" diff --cached --quiet; then
-            echo "No basketball Flashscore changes."
-            exit 0
-          fi
-          git -C "$publish_dir" commit -m "Update permanent Flashscore basketball snapshot"
-          # Fast-forward only: never force-push or replace another sport's archive.
-          git -C "$publish_dir" push origin HEAD:live-data-v2
+          for attempt in 1 2 3 4 5; do
+            git fetch origin live-data-v2:refs/remotes/origin/live-data-v2
+            git -C "$publish_dir" reset --hard origin/live-data-v2
+            mkdir -p "$publish_dir/data"
+            cp data/basketball-flashscore-current.json "$publish_dir/data/"
+            cp data/basketball-flashscore-archive.json "$publish_dir/data/"
+            cp data/basketball-flashscore-prematch-predictions.json "$publish_dir/data/"
+            git -C "$publish_dir" add data/basketball-flashscore-current.json data/basketball-flashscore-archive.json data/basketball-flashscore-prematch-predictions.json
+            if git -C "$publish_dir" diff --cached --quiet; then
+              echo "No basketball Flashscore changes."
+              exit 0
+            fi
+            git -C "$publish_dir" commit -m "Update permanent Flashscore basketball snapshot"
+            if git -C "$publish_dir" push origin HEAD:live-data-v2; then
+              echo "Basketball Flashscore snapshot published safely."
+              exit 0
+            fi
+            echo "Shared data branch moved during publish; retrying from latest snapshot (attempt $attempt/5)."
+            sleep 2
+          done
+          echo "Could not publish basketball snapshot after 5 safe retries."
+          exit 1
 
       - name: Stop Flashscore API
         if: always()
