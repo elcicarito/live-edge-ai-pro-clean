@@ -71,6 +71,7 @@ jobs:
           node --check hockey-prematch.js
 
       - name: Collect Flashscore LIVE hockey and timestamped statistics
+        continue-on-error: true
         run: |
           if curl --silent --fail http://127.0.0.1:8000/health >/dev/null; then
             node scripts/hockey-flashscore-collector.mjs
