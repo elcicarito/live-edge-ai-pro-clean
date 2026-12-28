@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "source": "Flashscore",
+  "mode": "FORWARD_ONLY_LIVE_TRAINING_LATE_FT",
+  "target": "At least one goal after the 5-minute effective decision lag until confirmed regular-time full-time",
+  "started_at": "2026-11-15T19:35:08.077Z",
+  "updated_at": "2026-12-28T17:37:07.355Z",
+  "lag_minutes": 5,
+  "observation_minute_range": [
+    60,
+    85
+  ],
+  "sample_policy": "One latest eligible snapshot per five-minute window from 60' to 85', captured after activation. No historical backfill. Goals observed at or crossing the lag boundary and non-regular-time/abandoned matches are excluded.",
+  "feature_version": "late_ft_pressure_v3_60plus: 16 core live features plus score state, time bands, five-minute stat deltas, pressure acceleration and red-card balance; no future snapshots are used.",
+  "validation_policy": {
+    "min_train_matches": 100,
+    "min_validation_matches": 50,
+    "min_relative_log_loss_gain": 0.01,
+    "min_relative_brier_gain": 0.005,
+    "min_effective_match_weight_per_calibration_bin": 8,
+    "min_well_calibrated_bins": 2,
+    "max_absolute_calibration_error": 0.08,
+    "metrics_weighted_per_match": true
+  },
+  "calibration_policy": {
+    "min_effective_match_weight": 8,
+    "max_absolute_error": 0.08,
+    "abstain_outside_reliable_bins": true
+  },
+  "total_labeled_samples": 29835,
+  "total_labeled_matches": 6867,
+  "model": {
+    "status": "SHADOW_VALIDATED",
+    "counts": {
+      "train": 23794,
+      "validation": 6041,
+      "train_matches": 5470,
+      "validation_matches": 1397,
+      "train_positive": 8838,
+      "train_negative": 14956,
+      "validation_positive": 2292,
+      "validation_negative": 3749
+    },
+    "metrics": {
+      "count": 6041,
+      "matches": 1397,
+      "accuracy": 0.6675,
+      "brier": 0.2116,
+      "baseline_brier": 0.2445,
+      "log_loss": 0.612,
+      "baseline_log_loss": 0.6822,
+      "calibration": {
+        "method": "equal_width_probability_bins_match_weighted",
+        "bin_count": 10,
+        "populated_bins": 5,
+        "expected_calibration_error": 0.0139,
+        "maximum_calibration_error": 0.0724,
+        "bins": [
+          {
+            "range": "10-20",
+            "count": 60,
+            "matches_weight": 11.5667,
+            "mean_predicted": 0.1963,
+            "observed_rate": 0.1239,
+            "absolute_error": 0.0724
+          },
+          {
+            "range": "20-30",
+            "count": 2497,
+            "matches_weight": 568.95,
+            "mean_predicted": 0.2372,
+            "observed_rate": 0.2317,
+            "absolute_error": 0.0055
+          },
+          {
+            "range": "40-50",
+            "count": 1086,
+            "matches_weight": 245.95,
+            "mean_predicted": 0.4609,
+            "observed_rate": 0.4525,
+            "absolute_error": 0.0084
+          },
+          {
+            "range": "50-60",
+            "count": 1214,
+            "matches_weight": 284.65,
+            "mean_predicted": 0.5502,
+            "observed_rate": 0.5712,
+            "absolute_error": 0.021
+          },
+          {
+            "range": "60-70",
+            "count": 1184,
+            "matches_weight": 285.8833,
+            "mean_predicted": 0.6315,
+            "observed_rate": 0.6574,
+            "absolute_error": 0.0259
+          }
+        ]
+      },
+      "relative_log_loss_gain": 0.1029,
+      "relative_brier_gain": 0.1346
+    },
+    "calibration_gate": {
+      "passed": true,
+      "reliable_bins": 5,
+      "passing_bins": 5,
+      "failed_bins": 0,
+      "min_passing_bins": 2,
+      "max_reliable_error": 0.0724,
+      "max_passing_error": 0.0724,
+      "reason": null
+    },
+    "validation_note": null,
+    "validation_policy": {
+      "min_train_matches": 100,
+      "min_validation_matches": 50,
+      "min_relative_log_loss_gain": 0.01,
+      "min_relative_brier_gain": 0.005,
+      "min_effective_match_weight_per_calibration_bin": 8,
+      "min_well_calibrated_bins": 2,
+      "max_absolute_calibration_error": 0.08,
+      "metrics_weighted_per_match": true
+    },
+    "weights": [
+      -0.41119098,
+      -0.25145225,
+      0.0982607,
+      0.03259501,
+      0.01497379,
+      0.00876342,
+      0.04647186,
+      -0.04870402,
+      -0.00579679,
+      -0.05704268,
+      0.04122816,
+      0.03305766,
+      0.00194205,
+      0.08042632,
+      0.03110143,
+      0.03054211,
+      0.0263846,
+      -0.04763991,
+      -0.04757027,
+      0.0177494,
+      0.0046743,
+      0.08165058,
+      0.56717864,
+      0.50024814,
+      0.24196613,
+      0.00545095,
+      -0.82512601,
+      0.03157724,
+      0.02525053,
+      0.0281279,
+      0,
+      0.01164012,
+      0.01813273,
+      -0.02610699,
+      -0.0284766,
+      -0.03103335,
+      0.03388053,
+      -0.02639918
+    ]
+  },
+  "status": "SHADOW_VALIDATED"
+}

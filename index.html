@@ -1,0 +1,2525 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>LIVE EDGE AI PRO</title>
+
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080e19;color:#f4f7fb;font-family:Arial,sans-serif;padding:14px;max-width:1100px;margin-inline:auto}
+.app-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 2px 16px}
+.brand{display:flex;flex-direction:column;gap:5px}
+.brand h1{margin:0;color:#39e6a5;font-size:22px;letter-spacing:.4px}
+.brand small{color:#91a2b8;font-size:11px;letter-spacing:1px}
+.live-indicator{display:inline-flex;align-items:center;gap:7px;padding:8px 10px;border:1px solid #23644f;border-radius:999px;background:#10271f;color:#63e6b5;font-size:10px;font-weight:900;white-space:nowrap}
+.live-dot{width:7px;height:7px;border-radius:50%;background:#39e6a5;box-shadow:0 0 10px #39e6a5}
+h1{color:#39e6a5;font-size:25px}
+.card{background:#111c2b;border:1px solid #22344b;padding:15px;border-radius:15px;margin:12px 0;box-shadow:0 8px 22px #0002}
+.card h3{margin:0 0 10px;font-size:16px}
+.dashboard-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:8px 0 14px}
+.metric{min-width:0;padding:13px 11px;border:1px solid #293b52;border-radius:13px;background:linear-gradient(145deg,#152338,#101a29)}
+.metric-value{font-size:24px;font-weight:900;line-height:1.1;color:#f7fbff;overflow-wrap:anywhere}
+.metric-label{margin-top:6px;font-size:10px;color:#91a2b8;font-weight:800;letter-spacing:.45px;text-transform:uppercase}
+.metric.green .metric-value{color:#39e6a5}
+.metric.blue .metric-value{color:#60a5fa}
+.metric-status .metric-value{font-size:14px;padding-top:5px}
+#dashboard-updated{font-size:11px;color:#8294aa;margin:0 2px 8px}
+#live-data-health{margin:0 0 12px;padding:9px 11px;border:1px solid #293b52;border-radius:9px;background:#0d1827}
+.section-kicker{font-size:11px;font-weight:900;letter-spacing:1px;color:#8fa3ba;margin:18px 2px 8px}
+#matches{margin-top:0}
+#signal{font-size:12px;color:#a9bad0}
+#pressure-engine{margin-top:0!important}
+.engine-details{
+  padding:13px 14px;
+  border:1px solid #2c465b;
+  border-left:3px solid #39bfa2;
+  background:linear-gradient(135deg,#142337 0%,#101b2a 100%);
+  box-shadow:0 6px 18px #0002;
+}
+.engine-details summary{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  cursor:pointer;list-style:none;color:#e8f2f7;
+}
+.engine-details summary::-webkit-details-marker{display:none}
+.engine-heading{display:flex;align-items:center;gap:10px;min-width:0}
+.engine-heading-icon{
+  display:flex;align-items:center;justify-content:center;flex:0 0 36px;height:36px;
+  border:1px solid #315c60;border-radius:11px;background:#163b3b;font-size:18px;
+}
+.engine-heading-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+.engine-heading-title{font-size:13px;font-weight:900;letter-spacing:.35px}
+.engine-heading-subtitle{font-size:10px;font-weight:500;color:#8fa8b9}
+.engine-tag{
+  flex:0 0 auto;padding:5px 7px;border:1px solid #31545b;border-radius:20px;
+  background:#142f34;color:#75d9c2;font-size:9px;font-weight:900;letter-spacing:.5px;
+}
+.engine-details summary:after{content:"＋";color:#72cdbb;font-size:18px;margin-left:2px}
+.engine-details[open] summary:after{content:"−"}
+.engine-details #pressure-engine{margin-top:12px!important}
+@media(max-width:420px){
+  .engine-details{padding:11px}
+  .engine-heading-subtitle{font-size:9px}
+  .engine-tag{font-size:8px;padding:4px 6px}
+}
+button{background:#39e6a5;color:#07120f;border:0;padding:14px;border-radius:9px;font-weight:bold;width:100%;cursor:pointer}
+small{color:#9baabe}
+@media(max-width:560px){body{padding:10px}.app-header{padding:8px 2px 12px}.brand h1{font-size:19px}.dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.metric{padding:12px}.metric-value{font-size:22px}}
+h1{
+  color:#39e6a5;
+  font-size:25px
+}
+.card{
+  background:#151f30;
+  padding:17px;
+  border-radius:14px;
+  margin:15px 0
+}
+.status{
+  color:#39e6a5;
+  font-weight:bold
+}
+button{
+  background:#39e6a5;
+  color:#07120f;
+  border:0;
+  padding:14px;
+  border-radius:9px;
+  font-weight:bold;
+  width:100%
+}
+small{
+  color:#9baabe
+}
+.archive-card summary{  display:flex;  align-items:center;  justify-content:space-between;  gap:12px;  cursor:pointer;  list-style:none;  font-weight:800;  font-size:16px;  color:#ffffff;}.archive-card summary::-webkit-details-marker{display:none}.archive-card summary:after{content:"＋";color:#39e6a5;font-size:20px;margin-left:auto}.archive-card[open] summary:after{content:"−"}.archive-count{  display:inline-flex;  align-items:center;  justify-content:center;  min-width:28px;  height:28px;  padding:0 8px;  border-radius:20px;  background:#203d39;  color:#39e6a5;  font-size:13px;}.archive-card #match-archive{margin-top:14px}
+.stats-card{
+  padding:14px 15px;
+  border:1px solid #2b4055;
+  border-left:3px solid #4b91bd;
+  border-radius:13px;
+  background:linear-gradient(135deg,#152438 0%,#111c2b 100%);
+  box-shadow:0 5px 16px #0002;
+}
+#api-data-quality{border-left-color:#4caa9b}
+#system-stats-card{border-left-color:#6589c8}
+.stats-card summary{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  cursor:pointer;list-style:none;font-weight:900;font-size:13px;
+  letter-spacing:.25px;color:#e6f0f7;
+}
+.stats-card summary::-webkit-details-marker{display:none}
+.stats-card summary:after{content:"＋";color:#72cdbb;font-size:18px;margin-left:auto}
+.stats-card[open] summary:after{content:"−"}
+.stats-card[open]{border-color:#38546b}
+.stats-card #api-data-quality-content,.stats-card #system-stats{margin-top:12px}
+@media(max-width:420px){.stats-card{padding:12px}}
+
+/* LIVE match cards: clearer hierarchy without changing signal logic */
+#matches .priority-match-card,
+#matches .compact-match-card,
+#matches .no-signal-match-card{
+  position:relative;
+  overflow:hidden;
+  transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+#matches .priority-match-card{
+  border-left:5px solid #facc15!important;
+  background:linear-gradient(110deg,#49370f 0%,#2b281d 42%,#101b2a 100%)!important;
+  border-top:1px solid #a98525!important;
+  border-right:1px solid #80651f!important;
+  border-bottom:1px solid #80651f!important;
+  box-shadow:0 7px 22px #eab30825, inset 0 1px 0 #fff2a018;
+}
+#matches .priority-match-card:hover{
+  border-left-color:#fde047!important;
+  box-shadow:0 9px 26px #eab30835;
+}
+#matches .compact-match-card{
+  border-left:3px solid #52718f!important;
+  background:linear-gradient(110deg,#122136,#0d1929)!important;
+}
+#matches .no-signal-match-card{
+  border-left:3px solid #46566a!important;
+  background:linear-gradient(110deg,#111d2c,#0d1929)!important;
+}
+#matches .priority-match-card:hover,
+#matches .compact-match-card:hover,
+#matches .no-signal-match-card:hover{
+  border-color:#527d91!important;
+  box-shadow:0 9px 24px #0004;
+}
+#matches .match-team-name{letter-spacing:.05px}
+#matches .match-score{
+  min-width:76px;
+  text-align:center;
+  box-shadow:inset 0 1px 0 #ffffff0c,0 3px 10px #0002;
+}
+#matches .match-quick-stat{
+  padding:5px 8px!important;
+  background:#172a40!important;
+  border-color:#304963!important;
+  color:#dceaf5!important;
+}
+#matches .match-data-stamp{
+  margin:2px 0 8px;
+  font-size:9px;
+  color:#7893aa;
+  letter-spacing:.45px;
+}
+#matches .priority-match-card:focus-visible,
+#matches .compact-match-card:focus-visible,
+#matches .no-signal-match-card:focus-visible{
+  outline:2px solid #39e6a5;
+  outline-offset:2px;
+}
+@media(max-width:420px){
+  #matches .match-team-name{font-size:12px!important}
+  #matches .match-score{font-size:20px!important;min-width:68px;padding:4px 7px!important}
+  #matches .match-quick-stat{font-size:9px!important;padding:4px 6px!important}
+}
+.archive-filters{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:7px;
+  margin:14px 0 16px;
+}
+.archive-filters label{
+  color:#9baabe;
+  font-size:12px;
+  font-weight:700;
+  margin-top:4px;
+}
+.archive-filters select,.archive-filters input{
+  width:100%;
+  box-sizing:border-box;
+  padding:12px;
+  border:1px solid #35465e;
+  border-radius:9px;
+  background:#101b2b;
+  color:#ffffff;
+  font-size:14px;
+  min-height:44px;
+}
+.archive-filters button{
+  width:100%;
+  margin-top:3px;
+  padding:11px;
+  background:#25354a;
+  color:#ffffff;
+  border:1px solid #40536c;
+  border-radius:9px;
+  font-size:12px;
+}
+.sport-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}.sport-tab{background:#1b2a3e;color:#d6e2f0;border:1px solid #3a4d67;padding:13px 8px;border-radius:10px;font-weight:800}.sport-tab.active{background:#39e6a5;color:#07120f;border-color:#39e6a5}.basketball-view-switch{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.basketball-view-tab{background:#1b2a3e;color:#d6e2f0;border:1px solid #3a4d67;padding:12px 8px;border-radius:10px;font-weight:800}.basketball-view-tab.active{background:#39e6a5;color:#07120f;border-color:#39e6a5}#basketball-view .card{border:1px solid #263b55}
+/* LIVE EDGE compact dashboard – vizuálna vrstva bez zásahu do analytiky */
+#matches > section{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:7px 9px!important;
+  margin:8px 0 12px!important;
+  padding:8px!important;
+}
+#matches > section > div:first-child{
+  grid-column:1/-1;
+  margin:0 0 2px!important;
+  padding:2px 2px 7px!important;
+  font-size:12px!important;
+}
+#matches > section > div:not(:first-child){
+  min-width:0;
+  margin:0!important;
+  padding:9px!important;
+  border-radius:10px!important;
+}
+#matches > section > div:not(:first-child) > div:first-child{gap:5px!important;margin-bottom:5px!important}
+#matches > section > div:not(:first-child) > div:first-child > div:first-child{gap:5px!important}
+#matches > section > div:not(:first-child) > div:first-child > div:first-child > div{font-size:12px!important;line-height:1.2!important}
+#matches > section > div:not(:first-child) > div:first-child > div:first-child > div:nth-child(2){font-size:19px!important;padding:3px 8px!important;border-radius:8px!important}
+#matches > section > div:not(:first-child) > div:first-child > span{padding:4px 7px!important;margin:2px 0!important;font-size:10px!important}
+#matches > section > div:not(:first-child) > div[style*="font-size:12px;color:#a8b8cc"]{margin:1px 0 6px!important;font-size:10px!important}
+#matches > section > div:not(:first-child) > div[style*="display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px"]{gap:4px!important;margin-bottom:6px!important}
+#matches > section > div:not(:first-child) > div[style*="display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px"] span{padding:4px 6px!important;border-radius:6px!important;font-size:10px!important}
+#matches > section > div:not(:first-child) > div[style*="margin:0 0 9px"]{margin:0 0 6px!important;padding:4px 7px!important;font-size:9px!important}
+#matches > section > div:not(:first-child) > div[style*="display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px"]{margin-bottom:6px!important}
+#matches > section > div:not(:first-child) > div[style*="display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px"] span{padding:3px 6px!important;font-size:10px!important}
+#matches > section > div:not(:first-child) > details{border-top:1px solid #293b52;padding-top:6px!important}
+#matches > section > div:not(:first-child) > details > summary{padding:5px 2px!important;font-size:11px!important}
+#matches > section > div:not(:first-child) details details{margin:6px 0!important;padding:7px!important}
+#matches > section > div:not(:first-child) details details > summary{font-size:11px!important}
+#matches > section > div:not(:first-child) details p{margin:5px 0!important;font-size:11px!important;line-height:1.4!important}
+#basketball-matches > div{padding:9px!important;margin:7px 0!important;border-radius:10px!important}
+#basketball-matches > div > div:first-child{margin-bottom:6px!important;font-size:10px!important}
+#basketball-matches > div > div:nth-child(2){gap:7px!important;margin:3px 0!important}
+#basketball-matches > div > div:nth-child(2) > div:first-child{font-size:12px!important;line-height:1.35!important}
+#basketball-matches > div > div:nth-child(2) > div:last-child{font-size:17px!important;line-height:1.35!important}
+@media(max-width:700px){
+  body{padding:8px}
+  .app-header{gap:7px;padding:6px 1px 9px}
+  .live-indicator{padding:6px 8px;font-size:9px}
+  .sport-switch{gap:6px;margin:9px 0}
+  .sport-tab{padding:10px 6px;font-size:12px}
+  .dashboard-grid{gap:6px;margin:6px 0 9px}
+  .metric{padding:9px}
+  .metric-value{font-size:19px}
+  .metric-label{font-size:9px;margin-top:4px}
+  #dashboard-updated{margin-bottom:8px;font-size:10px}
+  .section-kicker{margin:12px 2px 6px;font-size:10px}
+  #matches > section{grid-template-columns:minmax(0,1fr);gap:6px!important;padding:6px!important}
+  #matches > section > div:first-child{grid-column:1}
+  #matches > section > div:not(:first-child){padding:8px!important}
+}
+@media(max-width:380px){
+  .brand h1{font-size:17px}
+  .brand small{font-size:9px;letter-spacing:.6px}
+  .live-indicator{font-size:8px;gap:5px}
+  #matches > section > div:not(:first-child) > div:first-child > div:first-child > div{font-size:11px!important}
+  #matches > section > div:not(:first-child) > div:first-child > div:first-child > div:nth-child(2){font-size:17px!important}
+}
+
+/* Oddelenie potvrdených signálov od ostatných LIVE zápasov */
+#matches .compact-match-card{padding:6px!important;margin:4px 0!important;border-radius:8px!important;border-color:#26384e!important;box-shadow:none!important}
+#matches .compact-match-card > div:first-child{gap:4px!important;margin-bottom:3px!important}
+#matches .compact-match-card > div:first-child > div:first-child{gap:4px!important}
+#matches .compact-match-card > div:first-child > div:first-child > div{font-size:11px!important;line-height:1.15!important}
+#matches .compact-match-card > div:first-child > div:first-child > div:nth-child(2){font-size:16px!important;padding:2px 6px!important;border-radius:6px!important}
+#matches .compact-match-card > div:first-child > span{font-size:9px!important;padding:3px 5px!important;margin:0!important}
+#matches .compact-match-card > div:nth-child(2){font-size:9px!important;margin:0 0 3px!important}
+#matches .compact-match-card > div:nth-child(3),
+#matches .compact-match-card > div:nth-child(5){display:none!important}
+#matches .compact-match-card > details{border-top:1px solid #26384e!important;padding-top:2px!important}
+#matches .compact-match-card > details > summary{font-size:9px!important;padding:3px 1px!important}
+
+
+/* Jemne zvýraznená hierarchia úvodnej obrazovky – bez zmeny analytiky. */
+#live-signal-status{
+  margin-top:7px;
+  padding:13px 14px;
+  background:linear-gradient(120deg,#102a28,#111c2b 72%);
+  border:1px solid #28634f;
+  box-shadow:0 5px 16px #0003;
+}
+#signal{margin:0;font-size:13px;line-height:1.5;color:#d7e8e4}
+#matches .match-category-confirmed,
+#matches .match-category-other{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  padding:9px 11px;
+  border-radius:9px;
+  margin:15px 1px 8px;
+  font-size:12px;
+  font-weight:900;
+  letter-spacing:.55px;
+}
+#matches .match-category-confirmed{
+  color:#8fffd0!important;
+  background:#103629;
+  border:1px solid #287b5c;
+  box-shadow:0 3px 12px #0002;
+}
+#matches .match-category-other{
+  color:#a9bad0!important;
+  background:#111c2b;
+  border:1px solid #293b52;
+  margin-top:19px;
+}
+#matches .match-league-confirmed{
+  display:block!important;
+  padding:10px!important;
+  background:#0c1d20!important;
+  border:1px solid #28634f!important;
+}
+#matches .match-league-confirmed .priority-match-card{
+  margin:8px 0!important;
+  padding:13px!important;
+  border:1px solid #347e63!important;
+  background:linear-gradient(145deg,#10291f,#0d1929 72%)!important;
+  box-shadow:0 5px 16px #0003!important;
+}
+#matches .match-league-confirmed .priority-match-card > div:first-child > div:nth-child(2){
+  border-color:#3d806a!important;
+  background:#173a32!important;
+}
+#matches .match-league-other{
+  border-color:#25364b!important;
+}
+#matches .match-league-confirmed > div:first-child{
+  color:#b7e9d5!important;
+  font-size:12px!important;
+  padding-bottom:8px!important;
+}
+@media(max-width:560px){
+  #live-signal-status{padding:11px 12px;margin-top:6px}
+  #matches .match-category-confirmed,
+  #matches .match-category-other{font-size:11px;padding:8px 9px}
+  #matches .match-league-confirmed{padding:8px!important}
+  #matches .match-league-confirmed .priority-match-card{padding:10px!important}
+}
+
+
+
+
+/* Legenda a časová os grafu Momentum – bez zásahu do výpočtu indexu. */
+#matches .momentum-chart-legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 3px}
+#matches .momentum-legend-item{display:inline-flex;align-items:center;gap:5px;padding:5px 8px;background:#132338;border:1px solid #2b4059;border-radius:7px;color:#dbe7f4;font-size:10px}
+#matches .momentum-legend-item i{display:inline-block;width:15px;height:3px;border-radius:3px}
+#matches .momentum-legend-item b{font-weight:800}
+#matches .momentum-chart-range{font-size:9px;color:#8195ad;margin:0 0 8px}
+@media(max-width:380px){#matches .momentum-legend-item{font-size:9px;padding:4px 6px}}
+
+/* Čitateľnejšie futbalové karty: skóre, rýchle štatistiky a čas zberu. */
+#matches .match-card-header{gap:8px!important;margin-bottom:8px!important}
+#matches .match-team-name{font-size:14px!important;line-height:1.25!important;overflow-wrap:anywhere}
+#matches .match-score-group{gap:6px!important}
+#matches .match-score{min-width:64px;text-align:center;font-size:24px!important;letter-spacing:.7px;padding:5px 11px!important;background:linear-gradient(145deg,#1b3049,#132338)!important;border-color:#45617f!important;box-shadow:inset 0 1px 0 #ffffff12,0 3px 8px #0002}
+#matches .match-clock{font-size:11px!important;padding:5px 7px!important;color:#a5e5ff!important;background:#10304a!important;border-color:#286187!important}
+#matches .match-quick-stats{gap:6px!important;margin:5px 0 8px!important}
+#matches .match-quick-stat{display:inline-flex;align-items:center;min-height:25px;padding:4px 8px!important;border-radius:7px!important;background:#14263b!important;border-color:#304a67!important;color:#dceafa!important;font-size:10px!important;letter-spacing:.1px}
+#matches .match-league-line{font-size:11px!important;color:#b2c4d8!important;margin:3px 0 2px!important}
+#matches .match-data-stamp{font-size:9px;font-weight:700;letter-spacing:.35px;color:#7890aa;margin:0 0 8px;padding:0 1px}
+#matches .compact-match-card .match-score{min-width:48px;font-size:17px!important;padding:2px 6px!important}
+#matches .compact-match-card .match-clock{font-size:9px!important;padding:3px 5px!important}
+#matches .compact-match-card .match-team-name{font-size:11px!important}
+#matches .compact-match-card .match-quick-stats{gap:4px!important;margin:3px 0 5px!important}
+#matches .compact-match-card .match-quick-stat{min-height:21px;padding:3px 6px!important;font-size:9px!important}
+#matches .no-signal-match-card .match-score{min-width:44px;font-size:15px!important;padding:1px 5px!important}
+#matches .no-signal-match-card .match-team-name{font-size:10px!important}
+#matches .no-signal-match-card .match-data-stamp{font-size:8px;margin:1px 0 4px}
+@media(max-width:380px){
+  #matches .match-team-name{font-size:11px!important}
+  #matches .match-score{min-width:54px;font-size:20px!important;padding:4px 7px!important}
+  #matches .match-quick-stat{font-size:9px!important;padding:3px 6px!important}
+}
+
+/* Zápasy bez signálu: kompaktný riadok, približne o polovicu nižší. */
+#matches .no-signal-match-card{
+  padding:5px 7px!important;
+  margin:3px 0!important;
+  border-radius:7px!important;
+  background:#0b1625!important;
+  border-color:#1e3045!important;
+  box-shadow:none!important;
+}
+#matches .no-signal-match-card > div:nth-child(1){
+  gap:3px!important;
+  margin-bottom:2px!important;
+}
+#matches .no-signal-match-card > div:nth-child(1) > div:first-child{
+  gap:5px!important;
+}
+#matches .no-signal-match-card > div:nth-child(1) > div:first-child > div{
+  font-size:10px!important;
+  line-height:1.1!important;
+}
+#matches .no-signal-match-card > div:nth-child(1) > div:first-child > div:nth-child(2){
+  font-size:15px!important;
+  padding:1px 5px!important;
+  border-radius:6px!important;
+}
+#matches .no-signal-match-card > div:nth-child(2){
+  font-size:9px!important;
+  margin:1px 0 0!important;
+  color:#8293a8!important;
+}
+#matches .no-signal-match-card:not(.no-signal-expanded) > :nth-child(n+4){display:none!important}
+/* Rýchle LIVE štatistiky ostávajú viditeľné aj pri kompaktných kartách bez signálu. */
+#matches .no-signal-match-card:not(.no-signal-expanded) > .no-signal-quick-stats{
+  display:flex!important;
+  flex-wrap:wrap!important;
+  gap:4px!important;
+  margin:3px 0 5px!important;
+}
+#matches .no-signal-match-card.no-signal-expanded{
+  padding:10px!important;
+  border-color:#38516e!important;
+  box-shadow:0 4px 14px rgba(0,0,0,.18)!important;
+}
+#matches .no-signal-match-card.no-signal-expanded > :nth-child(n+4){display:block!important}
+#matches .no-signal-match-card.no-signal-expanded .no-signal-expand-stats{display:flex!important}
+#matches .no-signal-match-card.no-signal-expanded .no-signal-expand-priority{display:inline-flex!important}
+#matches .no-signal-match-card.no-signal-expanded .no-signal-expand-summary{display:flex!important}
+#matches .no-signal-match-card.no-signal-expanded .no-signal-expand-detail{display:block!important}
+#matches .match-category-no-signal{
+  opacity:.72;
+  margin-top:12px!important;
+}
+
+
+#hockey-view .hockey-match{background:#101b2b;border:1px solid #2d435c;border-radius:12px;padding:12px;margin:9px 0}
+#hockey-view .hockey-match-head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#39e6a5;font-size:11px;margin-bottom:9px}
+#hockey-view .hockey-score-row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;font-size:14px;font-weight:700;line-height:1.7}
+#hockey-view .hockey-score-row strong{font-size:21px;text-align:right;line-height:1.4}
+#hockey-view .hockey-periods{display:flex;flex-direction:column;gap:3px;color:#9baabe;font-size:10px;margin:7px 0}
+#hockey-view details{border-top:1px solid #293b52;padding-top:7px;margin-top:7px}
+#hockey-view summary{cursor:pointer;color:#c9d8e8;font-size:11px;font-weight:700}
+#hockey-view .hockey-stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px;font-size:10px;line-height:1.8}
+#hockey-view .hockey-stat{display:block;color:#a9bad0}
+#hockey-view .hockey-muted{display:block;color:#8293a8;font-size:10px;margin-top:5px}
+@media(max-width:560px){#hockey-view .hockey-match{padding:10px}#hockey-view .hockey-stats-grid{grid-template-columns:1fr 1fr}}
+
+
+/* LIVE EDGE visual refresh v1 — iba prezentácia, bez zásahu do dát a analytiky */
+:root{
+  color-scheme:dark;
+  --page:#080f1c;
+  --surface:#101c2d;
+  --surface-2:#14243a;
+  --surface-3:#1a2d45;
+  --line:#263b55;
+  --text:#edf4fc;
+  --muted:#91a5bd;
+  --blue:#38bdf8;
+  --blue-soft:#102d43;
+  --green:#34d399;
+  --amber:#fbbf24;
+  --red:#fb7185;
+}
+html{background:var(--page);scroll-behavior:smooth}
+body{
+  max-width:1180px;
+  padding:18px;
+  color:var(--text);
+  background:
+    radial-gradient(ellipse at 12% 0%,rgba(56,189,248,.09),transparent 34rem),
+    radial-gradient(ellipse at 92% 8%,rgba(52,211,153,.055),transparent 30rem),
+    var(--page);
+  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  letter-spacing:.01em;
+}
+.app-header{
+  position:relative;
+  padding:15px 17px 18px;
+  margin-bottom:12px;
+  border:1px solid rgba(56,189,248,.18);
+  border-radius:18px;
+  background:linear-gradient(120deg,rgba(20,36,58,.96),rgba(13,25,42,.92));
+  box-shadow:0 12px 32px rgba(0,0,0,.22);
+}
+.brand h1,h1{color:var(--blue);letter-spacing:.045em}
+.brand h1{font-size:clamp(19px,3vw,25px);font-weight:900}
+.brand small{color:#9db2c9;letter-spacing:1.25px}
+.live-indicator{
+  border-color:rgba(52,211,153,.35);
+  background:rgba(16,48,39,.72);
+  color:#6ee7b7;
+}
+.live-dot{background:var(--green);box-shadow:0 0 12px rgba(52,211,153,.7)}
+.sport-switch{
+  position:sticky;top:7px;z-index:20;
+  padding:7px;margin:12px 0 16px;
+  border:1px solid rgba(56,189,248,.14);
+  border-radius:15px;
+  background:rgba(10,21,36,.91);
+  backdrop-filter:blur(14px);
+  box-shadow:0 8px 24px rgba(0,0,0,.2);
+}
+.sport-tab,.basketball-view-tab{
+  min-height:44px;
+  border:1px solid #2b415c;
+  border-radius:10px;
+  background:#14243a;
+  color:#c4d4e6;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease;
+}
+.sport-tab.active,.basketball-view-tab.active{
+  color:#061521;
+  background:linear-gradient(135deg,#38bdf8,#0ea5e9);
+  border-color:#38bdf8;
+  box-shadow:0 4px 14px rgba(14,165,233,.2);
+}
+.card{
+  padding:17px;
+  border:1px solid var(--line);
+  border-radius:16px;
+  background:linear-gradient(145deg,rgba(18,32,51,.98),rgba(13,25,41,.98));
+  box-shadow:0 9px 26px rgba(0,0,0,.2);
+}
+.card h3{color:#eaf4ff}
+.live-filter-bar{display:flex;gap:7px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:thin}
+.live-filter-btn{flex:0 0 auto;border:1px solid #2b4662;background:#0d1929;color:#a9bbcf;border-radius:999px;padding:8px 12px;font-size:11px;font-weight:800;cursor:pointer;white-space:nowrap}
+.live-filter-btn.active{background:#12344b;border-color:#38bdf8;color:#dff6ff;box-shadow:0 0 0 1px #38bdf822}
+.live-filter-btn:focus-visible{outline:2px solid #38bdf8;outline-offset:2px}
+.dashboard-grid{gap:10px}
+.metric{
+  padding:15px;
+  border:1px solid #2b415d;
+  border-radius:14px;
+  background:linear-gradient(145deg,#172b43,#101d30);
+}
+.metric-value{font-variant-numeric:tabular-nums}
+.metric.blue .metric-value{color:var(--blue)}
+.metric.green .metric-value{color:var(--green)}
+.metric-label,.section-kicker{color:#9bb0c8}
+.section-kicker{
+  margin:20px 3px 9px;
+  letter-spacing:1.15px;
+}
+#dashboard-updated{color:#91a5bd}
+#live-pressure-overview{
+  margin:8px 0 14px;padding:12px 13px;border:1px solid #2b4662;border-radius:13px;
+  background:linear-gradient(145deg,#12243a,#0d1929);box-shadow:0 6px 18px rgba(0,0,0,.16);
+}
+@media(max-width:560px){#live-pressure-overview{padding:10px 11px;margin:6px 0 11px}}
+button{
+  border-radius:11px;
+  background:linear-gradient(135deg,#38bdf8,#0ea5e9);
+  color:#061521;
+  box-shadow:0 4px 13px rgba(14,165,233,.15);
+  transition:filter .18s ease,transform .18s ease;
+}
+button:hover{filter:brightness(1.08)}
+button:active{transform:translateY(1px)}
+.archive-filters select,.archive-filters input{
+  border-color:#304966;
+  background:#0d1a2b;
+  border-radius:11px;
+}
+.archive-filters button{
+  border-color:#31516e;
+  background:#19334d;
+  color:#d9efff;
+  box-shadow:none;
+}
+.archive-count{
+  background:#12354a;
+  color:#7dd3fc;
+}
+.archive-card summary:after,.stats-card summary:after,.engine-details summary:after{color:var(--blue)}
+#live-signal-status{
+  background:linear-gradient(120deg,#10332d,#122338 75%);
+  border-color:#286b58;
+}
+#signal{color:#d8f5e9}
+#matches .match-category-confirmed{
+  color:#a7f3d0!important;background:#10382e;border-color:#27765b;
+}
+#matches .match-category-other{
+  color:#b5c7da!important;background:#14243a;border-color:#2a405a;
+}
+#matches .match-league-confirmed{
+  background:#0e2926!important;border-color:#286b58!important;
+}
+#matches .match-league-confirmed .priority-match-card{
+  background:linear-gradient(145deg,#12372e,#10243a 75%)!important;
+  border-color:#347e63!important;
+}
+#matches .match-league-confirmed .priority-match-card > div:first-child > div:nth-child(2){
+  background:#174638!important;border-color:#347e63!important;
+}
+#matches .no-signal-match-card{background:#0e1b2d!important;border-color:#263d57!important}
+#hockey-view .hockey-match{background:#122139;border-color:#2b4562;border-radius:14px}
+#hockey-view .hockey-match-head{color:var(--blue)}
+details>summary{outline-offset:4px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media(max-width:700px){
+  body{padding:10px}
+  .app-header{padding:13px 12px 15px;border-radius:15px}
+  .card{padding:13px;border-radius:14px}
+  .sport-switch{top:4px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
+}
+
+
+/* Mobile-first match statistics: preserve clear home/away comparison on narrow screens. */
+#matches .live-stat-heading,
+#matches .live-stat-values{
+  grid-template-columns:minmax(0,1fr) minmax(72px,1.25fr) minmax(0,1fr)!important;
+}
+#matches .live-stat-heading{gap:5px!important}
+#matches .live-stat-values{gap:5px!important}
+#matches .live-stat-row{min-width:0}
+@media(max-width:560px){
+  #matches .live-stat-heading{
+    font-size:8px!important;
+    letter-spacing:.2px!important;
+    padding:4px 2px 7px!important;
+  }
+  #matches .live-stat-heading span{min-width:0}
+  #matches .live-stat-values{
+    grid-template-columns:minmax(0,.9fr) minmax(88px,1.3fr) minmax(0,.9fr)!important;
+    gap:4px!important;
+    font-size:11px!important;
+  }
+  #matches .live-stat-values strong{
+    padding:7px 4px!important;
+    font-size:12px!important;
+    overflow-wrap:anywhere;
+  }
+  #matches .live-stat-values span{
+    font-size:9px!important;
+    line-height:1.2!important;
+    padding:0 1px;
+  }
+  #matches .live-stat-row{padding:7px!important;margin:5px 0!important}
+}
+@media(max-width:360px){
+  #matches .live-stat-heading,
+  #matches .live-stat-values{
+    grid-template-columns:minmax(0,.85fr) minmax(78px,1.3fr) minmax(0,.85fr)!important;
+  }
+  #matches .live-stat-values strong{font-size:11px!important;padding:6px 3px!important}
+  #matches .live-stat-values span{font-size:8px!important}
+}
+
+
+/* SYSTEM ANALYTICS entry + expanded panel — presentation only */
+#system-stats-card{
+  margin:16px 0;
+  padding:0;
+  overflow:hidden;
+  border:1px solid rgba(56,189,248,.34);
+  border-left:4px solid #38bdf8;
+  border-radius:16px;
+  background:linear-gradient(145deg,#14263d 0%,#0e1b2d 100%);
+  box-shadow:0 10px 26px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.035);
+}
+#system-stats-card summary{
+  min-height:76px;
+  padding:15px 16px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  cursor:pointer;
+  list-style:none;
+  color:#edf7ff;
+}
+#system-stats-card summary::-webkit-details-marker{display:none}
+#system-stats-card summary:after{
+  content:"OTVORIŤ  ＋";
+  flex:0 0 auto;
+  margin-left:auto;
+  padding:8px 10px;
+  border:1px solid rgba(56,189,248,.35);
+  border-radius:9px;
+  background:#123149;
+  color:#7dd3fc;
+  font-size:9px;
+  font-weight:900;
+  letter-spacing:.45px;
+}
+#system-stats-card[open] summary:after{content:"ZAVRIEŤ  −"}
+#system-stats-card .system-stats-icon{
+  display:flex;align-items:center;justify-content:center;
+  flex:0 0 42px;height:42px;border-radius:12px;
+  border:1px solid #286187;background:#102f48;font-size:20px;
+}
+#system-stats-card .system-stats-heading{
+  display:flex;flex-direction:column;gap:4px;min-width:0;
+}
+#system-stats-card .system-stats-title{
+  font-size:13px;font-weight:950;letter-spacing:.55px;
+}
+#system-stats-card .system-stats-subtitle{
+  color:#9eb4ca;font-size:10px;font-weight:500;line-height:1.35;
+}
+#system-stats-card[open]{border-color:#34769b}
+#system-stats-card #system-stats{
+  margin:0!important;padding:0 14px 15px;
+}
+#system-stats-card #system-stats > :first-child{margin-top:5px!important}
+#system-stats-card .system-stats-intro{
+  margin:0 14px 12px;padding:10px 11px;
+  border:1px solid #29445f;border-radius:10px;
+  background:#0d1a2b;color:#a9bfd4;
+  font-size:10px;line-height:1.5;
+}
+@media(max-width:420px){
+  #system-stats-card summary{min-height:70px;padding:12px 10px;gap:9px}
+  #system-stats-card .system-stats-icon{flex-basis:36px;height:36px;font-size:17px}
+  #system-stats-card .system-stats-title{font-size:11px}
+  #system-stats-card .system-stats-subtitle{font-size:9px}
+  #system-stats-card summary:after{padding:7px 6px;font-size:8px}
+  #system-stats-card #system-stats{padding:0 10px 12px}
+}
+
+
+/* AI Edge Selector: live prediction center and permanent history */
+.ai-edge-card{border:1px solid #28536a!important;border-left:4px solid #38bdf8!important;background:linear-gradient(145deg,#12283d,#0d1929)!important}
+.ai-edge-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.ai-edge-head h3{margin:5px 0!important;color:#e8f6ff;font-size:17px}
+.ai-edge-head p{margin:0;color:#91a9bf;font-size:10px;line-height:1.45}
+.ai-edge-kicker{font-size:9px;font-weight:900;letter-spacing:1.1px;color:#64c9ed}
+.ai-edge-mode{flex:0 0 auto;padding:6px 8px;border:1px solid #37617a;border-radius:20px;background:#102d42;color:#7dd3fc;font-size:9px;font-weight:900}
+.ai-edge-state{margin:13px 0 10px;padding:9px 11px;border-radius:9px;font-size:10px;font-weight:900;line-height:1.45}
+.ai-edge-state.muted{background:#17283a;border:1px solid #354b61;color:#b7c7d8}
+.ai-edge-state.warn{background:#382c16;border:1px solid #80602a;color:#fcd78a}
+.ai-edge-state.good{background:#12352c;border:1px solid #287457;color:#8ef0c4}
+.ai-edge-state.bad{background:#3a2025;border:1px solid #8c3e4b;color:#ffb5bf}
+.ai-edge-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.ai-edge-metric{min-width:0;padding:10px 8px;border:1px solid #2b435b;border-radius:10px;background:#101f31}
+.ai-edge-metric strong{display:block;color:#e9f5ff;font-size:19px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.ai-edge-metric span{display:block;margin-top:4px;color:#91a8bd;font-size:9px;line-height:1.3}
+.ai-edge-section-title{margin:14px 0 7px;color:#91a9bf;font-size:9px;font-weight:900;letter-spacing:.8px}
+.ai-edge-horizons{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.ai-edge-horizons>div{padding:10px;border:1px solid #2b435b;border-radius:9px;background:#122238}
+.ai-edge-horizons b,.ai-edge-horizons span{display:block}
+.ai-edge-horizons b{font-size:10px;color:#dceeff}
+.ai-edge-horizons span{margin-top:5px;font-size:9px;color:#91a8bd}
+.ai-edge-data-meta{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:10px}
+.ai-edge-data-meta>div{display:flex;justify-content:space-between;gap:8px;padding:7px 8px;border-radius:8px;background:#0e1b2b;font-size:9px}
+.ai-edge-data-meta span{color:#8fa6bd}
+.ai-edge-data-meta b{color:#d8e8f5;text-align:right}
+.ai-edge-warning{margin:10px 0 7px;padding:9px 10px;border-left:2px solid #d5a54a;background:#2b261b;color:#e9d8b4;font-size:9px;line-height:1.5}
+.ai-edge-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px;color:#8097ae;font-size:9px}
+.ai-edge-link{display:inline-block;margin-top:10px;color:#7dd3fc;font-size:9px;font-weight:900;text-decoration:none;letter-spacing:.5px}
+.ai-edge-link:hover{text-decoration:underline}
+@media(max-width:560px){.ai-edge-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.ai-edge-metric{padding:9px}.ai-edge-metric strong{font-size:18px}.ai-edge-data-meta>div{display:block}.ai-edge-data-meta b{display:block;text-align:left;margin-top:4px}}
+
+
+.ai-edge-live-list{display:grid;gap:9px;margin-top:9px}
+.ai-edge-match{padding:10px;border:1px solid #2b4058;border-radius:10px;background:#0b1726}
+.ai-edge-match-head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12px;font-weight:800;color:#e2e8f0}
+.ai-edge-match-sub{font-size:10px;color:#91a7bf;margin-top:4px}
+.ai-edge-teamrow{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;margin-top:8px;font-size:11px;color:#dbeafe}
+.ai-edge-bar{height:6px;background:#26384d;border-radius:8px;overflow:hidden;margin-top:4px}
+.ai-edge-bar>i{display:block;height:100%;background:#38bdf8;border-radius:8px}
+.ai-edge-forecast{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:9px}
+.ai-edge-forecast>div{padding:7px;background:#142338;border-radius:8px;font-size:10px;color:#b8cbe0}
+.ai-edge-forecast b{display:block;font-size:12px;color:#f8fafc;margin-bottom:3px}
+.ai-edge-note{font-size:10px;color:#94a3b8;margin-top:7px;line-height:1.45}
+
+\n.ai-edge-prediction-group{grid-column:1/-1;padding:8px 10px;border:1px solid #334155;border-radius:9px;background:#0d1b2c;display:grid;gap:4px;font-size:10px;color:#b8cbe0}.ai-edge-prediction-group strong{font-size:11px;color:#f8fafc}.ai-edge-prediction-group b{font-size:10px;color:#7dd3fc}
+.ai-edge-prediction-item{padding:9px 10px;border:1px solid #334155;border-radius:9px;background:#101e30;font-size:10px;color:#cbd5e1}\n.ai-edge-prediction-item strong{color:#f8fafc;font-size:11px}\n.ai-edge-prediction-status{float:right;font-weight:900;letter-spacing:.3px}\n.ai-edge-prediction-status.hit{color:#4ade80}.ai-edge-prediction-status.miss{color:#fb7185}.ai-edge-prediction-status.open{color:#fbbf24}.ai-edge-prediction-status.unresolved{color:#a78bfa}.ai-edge-prediction-status.unresolved{color:#94a3b8}\n
+.ai-edge-sim-panel{margin-top:14px;padding:11px;border:1px solid #36536b;border-radius:11px;background:#0b1929}.ai-edge-sim-summary{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;list-style:none;color:#c5d8e9;font-size:10px;font-weight:900;letter-spacing:.45px}.ai-edge-sim-summary::-webkit-details-marker{display:none}.ai-edge-sim-summary:after{content:"＋";color:#72cdbb;font-size:17px}.ai-edge-sim-panel[open] .ai-edge-sim-summary:after{content:"−"}.ai-edge-sim-panel[open] .ai-edge-sim-summary{padding-bottom:10px;border-bottom:1px solid #263d53;margin-bottom:10px}.ai-edge-sim-inputs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.ai-edge-sim-inputs label{display:grid;gap:5px;color:#9fb5ca;font-size:9px}.ai-edge-sim-inputs input{width:100%;min-width:0;box-sizing:border-box;padding:9px 7px;border:1px solid #3a536b;border-radius:7px;background:#101f31;color:#f1f5f9;font-size:12px}.ai-edge-sim-button{margin-top:9px;padding:9px 12px;border:1px solid #34789b;border-radius:8px;background:#123149;color:#8bdcff;font-size:10px;font-weight:900}.ai-edge-sim-results{display:grid;gap:7px;margin-top:10px}.ai-edge-sim-meta{color:#9bb1c7;font-size:9px;line-height:1.5}.ai-edge-sim-result{display:grid;gap:4px;padding:10px;border:1px solid #30465d;border-radius:8px;background:#122238;color:#b8cbe0;font-size:9px}.ai-edge-sim-result strong{color:#e2effb;font-size:10px}.ai-edge-sim-result b{color:#7dd3fc;font-size:15px}.ai-edge-sim-table-wrap{overflow-x:auto;margin-top:8px;border:1px solid #30465d;border-radius:8px}.ai-edge-sim-table{width:100%;min-width:420px;border-collapse:collapse;color:#b8cbe0;font-size:9px}.ai-edge-sim-table th,.ai-edge-sim-table td{padding:7px 6px;text-align:right;border-bottom:1px solid #30465d;white-space:nowrap}.ai-edge-sim-table th{color:#9bb1c7;background:#122238;font-weight:800}.ai-edge-sim-table th:first-child,.ai-edge-sim-table td:first-child{text-align:left}.ai-edge-sim-table tbody tr:last-child td{border-bottom:0}.ai-edge-selector-details{margin-top:9px;border:1px solid #30465d;border-radius:9px;background:#0d1928;overflow:hidden}.ai-edge-selector-details>summary{display:grid;gap:4px;padding:9px 10px;cursor:pointer;list-style:none;color:#c9dced;font-size:10px;font-weight:900}.ai-edge-selector-details>summary::-webkit-details-marker{display:none}.ai-edge-selector-details>summary:after{content:'＋';position:absolute;right:24px;color:#72cdbb;font-size:15px}.ai-edge-selector-details[open]>summary:after{content:'−'}.ai-edge-selector-details>summary small{padding-right:18px;color:#9bb1c7;font-size:9px;font-weight:700;line-height:1.45}.ai-edge-selector-details[open]>summary{border-bottom:1px solid #263d53;background:#122238}.ai-edge-selector-details .ai-edge-forecast{padding:0 8px 8px}.ai-edge-model-prediction{display:grid;gap:6px;margin-top:6px;padding:8px;border:1px solid #41556b;border-radius:8px;background:#101d2d}.ai-edge-badge{display:inline-flex;align-self:start;width:max-content;padding:3px 7px;border-radius:999px;font-size:9px;font-weight:900;letter-spacing:.3px}.ai-edge-badge.shadow{background:#493b16;color:#ffdf78;border:1px solid #8c7028}.ai-edge-badge.neutral{background:#29394b;color:#b9c8d8;border:1px solid #53677d}.ai-edge-model-numbers{display:grid;grid-template-columns:auto 1fr;align-items:baseline;column-gap:8px;row-gap:2px}.ai-edge-model-numbers b{font-size:14px;color:#e7f2ff;font-variant-numeric:tabular-nums}.ai-edge-model-numbers span,.ai-edge-model-time,.ai-edge-model-foot{font-size:9px;line-height:1.45;color:#a9bdd1}.ai-edge-model-time b{color:#e2efff}.ai-edge-odds-check{display:flex;flex-wrap:wrap;align-items:end;gap:8px;padding-top:5px;border-top:1px solid #30465d}.ai-edge-odds-check label{display:grid;gap:4px;color:#b8cbe0;font-size:9px;font-weight:800}.ai-edge-odds-check input{width:118px;max-width:100%;padding:7px 8px;border:1px solid #526a82;border-radius:6px;background:#0b1725;color:#f0f7ff;font-size:13px;font-weight:700}.ai-edge-odds-result{font-size:9px;font-weight:900;padding:5px 7px;border-radius:6px}.ai-edge-odds-result.good{color:#a7f3c0;background:#123c2a;border:1px solid #28734c}.ai-edge-odds-result.bad{color:#ffb4b4;background:#4a2025;border:1px solid #9a414a}.ai-edge-odds-result.neutral{color:#c2d0df;background:#263648;border:1px solid #53677d}@media(max-width:480px){.ai-edge-sim-inputs{grid-template-columns:1fr 1fr}.ai-edge-sim-inputs label:first-child{grid-column:1/-1}}
+
+.ai-edge-training-details{margin:8px 0 12px;border:1px solid #2b4055;border-radius:10px;background:#0d1928;overflow:hidden}.ai-edge-training-details>summary{display:grid;gap:4px;padding:9px 11px;cursor:pointer;list-style:none;color:#c9dced;font-size:10px;font-weight:900;letter-spacing:.35px}.ai-edge-training-details>summary::-webkit-details-marker{display:none}.ai-edge-training-details>summary:after{content:"＋";position:absolute;right:24px;color:#72cdbb;font-size:15px}.ai-edge-training-details[open]>summary:after{content:"−"}.ai-edge-training-details>summary small{padding-right:18px;color:#9bb1c7;font-size:9px;font-weight:700;line-height:1.45}.ai-edge-training-details[open]>summary{border-bottom:1px solid #263d53;background:#122238}.ai-edge-training-content{padding:8px 10px 10px;color:#94a3b8;font-size:10px;line-height:1.5}.ai-edge-training-content table{min-width:410px;color:#b8cbe0}.ai-edge-training-content th{color:#9bb1c7}.ai-edge-training-content td,.ai-edge-training-content th{padding:5px 4px;border-bottom:1px solid #263d53;white-space:nowrap}
+
+/* Predikčná história je dostupná na požiadanie, aby nezahltila LIVE prehľad. */
+.ai-edge-history-details{margin:12px 0;border:1px solid #2b4055;border-radius:12px;background:#101b2a;overflow:hidden}
+.ai-edge-history-details>summary{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:12px 13px;cursor:pointer;list-style:none;color:#dceaf5;font-size:11px;font-weight:900;letter-spacing:.35px}
+.ai-edge-history-details>summary::-webkit-details-marker{display:none}
+.ai-edge-history-details>summary:after{content:"＋";margin-left:auto;color:#72cdbb;font-size:18px}
+.ai-edge-history-details[open]>summary:after{content:"−"}
+.ai-edge-history-details>summary small{color:#8fa6bf;font-size:10px;font-weight:500;letter-spacing:0}
+.ai-edge-history-content{padding:0 12px 12px;border-top:1px solid #26394e}
+
+/* Prémiový horný panel simulácie individuálnych minimálnych kurzov. */
+#ai-edge-top-simulation{position:relative;isolation:isolate;overflow:hidden;margin:10px 0 14px;padding:14px 15px;border:1px solid rgba(74,222,178,.34);border-radius:16px;background:radial-gradient(ellipse at 92% 0%,rgba(22,163,139,.20),transparent 42%),linear-gradient(135deg,#102b2b 0%,#101f30 52%,#111b2b 100%);box-shadow:0 10px 28px rgba(0,0,0,.22),inset 0 1px 0 rgba(210,255,240,.07)}
+#ai-edge-top-simulation:before{content:"";position:absolute;z-index:-1;top:-42px;right:-28px;width:130px;height:130px;border:1px solid rgba(94,234,180,.12);border-radius:50%;box-shadow:0 0 0 16px rgba(94,234,180,.025),0 0 0 34px rgba(94,234,180,.018)}
+.ai-edge-top-simulation-heading{display:flex;align-items:center;justify-content:space-between;gap:9px;margin-bottom:12px;color:#b6ffe1;font-size:11px;font-weight:950;letter-spacing:.65px}
+.ai-edge-top-simulation-heading span{display:flex;align-items:center;gap:7px}
+.ai-edge-top-simulation-heading span:before{content:"";display:inline-block;width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#4adea8;box-shadow:0 0 10px rgba(74,222,168,.8)}
+.ai-edge-top-simulation-heading small{padding:5px 8px;border:1px solid rgba(125,211,190,.2);border-radius:999px;background:rgba(7,19,29,.42);color:#b9d6d0;font-size:9px;font-weight:800;white-space:nowrap;letter-spacing:.15px}
+.ai-edge-top-simulation-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.ai-edge-top-simulation-summary .ai-edge-prediction-group{position:relative;margin:0;padding:11px 11px 10px;border:1px solid rgba(95,150,144,.27);border-radius:12px;background:linear-gradient(145deg,rgba(17,43,46,.96),rgba(13,27,40,.96));box-shadow:inset 0 1px 0 rgba(255,255,255,.035);min-width:0}
+.ai-edge-top-simulation-summary .ai-edge-prediction-group strong{display:block;color:#e8fff5;font-size:11px;margin-bottom:6px;letter-spacing:.15px}
+.ai-edge-top-simulation-summary .ai-edge-prediction-group span{display:block;color:#b2c9c5;font-size:10px;line-height:1.55}
+.ai-edge-top-simulation-summary .ai-edge-prediction-group b{display:block;color:#70f0b8;font-size:15px;font-weight:950;margin:6px 0;font-variant-numeric:tabular-nums}
+.ai-edge-top-simulation-note{position:relative;margin:10px 1px 0;padding-top:8px;border-top:1px solid rgba(127,174,164,.15);color:#9ab5b2;font-size:9px;line-height:1.5}
+@media(max-width:420px){#ai-edge-top-simulation{padding:12px}.ai-edge-top-simulation-summary{grid-template-columns:1fr}.ai-edge-top-simulation-heading{font-size:10px}.ai-edge-top-simulation-summary .ai-edge-prediction-group{padding:10px}}\n/* Kliknutím sa rozbaľujú detailné prehľady simulácie a TOP výkonnosti. */
+.ai-edge-top-simulation-card{padding:0;overflow:hidden}
+.ai-edge-top-simulation-card>.ai-edge-top-simulation-heading{position:relative;margin:0;padding:15px;cursor:pointer;list-style:none}
+.ai-edge-top-simulation-card>.ai-edge-top-simulation-heading::-webkit-details-marker{display:none}
+.ai-edge-top-simulation-card>.ai-edge-top-simulation-heading:after{content:"＋";color:#72e0bd;font-size:18px;margin-left:auto}
+.ai-edge-top-simulation-card[open]>.ai-edge-top-simulation-heading:after{content:"−"}
+.ai-edge-top-simulation-content{padding:0 14px 13px;border-top:1px solid rgba(127,174,164,.15)}
+.ai-edge-top-performance{display:block;margin-top:14px;border:1px solid rgba(115,151,183,.2);border-radius:16px;background:linear-gradient(155deg,rgba(20,35,51,.86),rgba(10,19,30,.92));box-shadow:0 10px 28px rgba(0,0,0,.14);overflow:hidden}
+.ai-edge-top-performance-summary{display:flex;align-items:center;gap:10px;padding:13px;cursor:pointer;list-style:none;color:#eff7ff}
+.ai-edge-top-performance-summary::-webkit-details-marker{display:none}
+.ai-edge-top-performance-summary:after{content:"＋";color:#72cdbb;font-size:18px;margin-left:auto;flex:0 0 auto}
+.ai-edge-top-performance[open]>.ai-edge-top-performance-summary:after{content:"−"}
+.ai-edge-top-performance-content{padding:0 13px 13px;border-top:1px solid rgba(137,165,194,.13)}
+@media(max-width:420px){.ai-edge-top-simulation-card>.ai-edge-top-simulation-heading{padding:13px}.ai-edge-top-performance-summary{padding:11px;gap:7px}}
+
+/* HOCKEY LAB · visual refresh */
+#hockey-view.hockey-shell{--hk-cyan:#55d8f2;--hk-blue:#6b9cff;--hk-ink:#eaf4ff;--hk-muted:#91a8c2}
+#hockey-view .hockey-hero{position:relative;overflow:hidden;padding:20px;border:1px solid rgba(85,216,242,.25);border-radius:20px;background:radial-gradient(ellipse at 88% 8%,rgba(57,142,219,.25),transparent 42%),linear-gradient(135deg,#0c1b31 0%,#102a45 56%,#0b1729 100%);box-shadow:0 14px 38px rgba(0,0,0,.22);margin:12px 0 16px}
+#hockey-view .hockey-hero:after{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(85,216,242,.12);border-radius:50%;right:-90px;bottom:-145px;box-shadow:0 0 0 18px rgba(85,216,242,.025),0 0 0 38px rgba(85,216,242,.025);pointer-events:none}
+#hockey-view .hockey-hero-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+#hockey-view .hockey-eyebrow,#hockey-view .hockey-section-heading span{font-size:9px;letter-spacing:1.8px;font-weight:900;color:var(--hk-cyan)}
+#hockey-view .hockey-live-indicator{font-size:9px;font-weight:800;letter-spacing:1px;color:#a9c3dc;border:1px solid rgba(169,195,220,.2);padding:6px 9px;border-radius:30px}
+#hockey-view .hockey-live-indicator i{display:inline-block;width:6px;height:6px;border-radius:50%;background:#53e2a4;box-shadow:0 0 9px #53e2a4;margin-right:6px}
+#hockey-view .hockey-hero-main{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:17px 0 20px}
+#hockey-view .hockey-hero-main h2{font-size:clamp(29px,6vw,42px);letter-spacing:1.4px;line-height:1;margin:0;font-weight:950;color:#f2f8ff}
+#hockey-view .hockey-hero-main h2 em{font-style:normal;color:var(--hk-cyan)}
+#hockey-view .hockey-hero-main p{max-width:470px;color:#b5c8dc;font-size:12px;line-height:1.6;margin:9px 0 0}
+#hockey-view .hockey-puck{display:grid;place-items:center;flex:0 0 64px;width:64px;height:64px;border-radius:18px;background:linear-gradient(145deg,rgba(85,216,242,.17),rgba(107,156,255,.12));border:1px solid rgba(85,216,242,.24);font-size:34px;transform:rotate(-7deg)}
+#hockey-view .hockey-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#hockey-view .hockey-feature-grid>div{min-width:0;padding:10px;border-radius:12px;background:rgba(5,15,29,.38);border:1px solid rgba(151,190,224,.12)}
+#hockey-view .hockey-feature-grid span{display:block;color:#6e9fca;font-size:8px;letter-spacing:1px;font-weight:900;margin-bottom:5px}
+#hockey-view .hockey-feature-grid b{display:block;color:#e5f1ff;font-size:11px}
+#hockey-view .hockey-feature-grid small{display:block;color:#91a8c2;font-size:9px;margin-top:3px}
+#hockey-view .hockey-hero-note{display:block;color:#829bb5;font-size:9px;margin-top:10px}
+#hockey-view .hockey-switch{margin:0 0 13px}
+#hockey-view .hockey-panel{padding:15px;border:1px solid rgba(116,159,204,.18);border-radius:17px;background:linear-gradient(155deg,rgba(19,37,60,.96),rgba(11,24,41,.98))}
+#hockey-view .hockey-section-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:9px}
+#hockey-view .hockey-section-heading h3{font-size:17px;margin:4px 0 0;color:#edf6ff}
+#hockey-view .hockey-section-icon{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:rgba(85,216,242,.1);color:var(--hk-cyan);font-size:12px}
+#hockey-view .hockey-meta{font-size:10px;color:#91a8c2;line-height:1.5;padding:8px 10px;border-radius:9px;background:rgba(4,13,25,.35);border:1px solid rgba(135,171,207,.1)}
+#hockey-view .hockey-match{background:linear-gradient(145deg,#142944,#0d1b2e);border:1px solid #2d4c6c;border-radius:15px;padding:13px;margin:10px 0;box-shadow:0 5px 16px rgba(0,0,0,.12)}
+#hockey-view .hockey-match-head{color:#70dff2;font-size:10px;letter-spacing:.2px}
+#hockey-view .hockey-match-head small{display:inline-block;padding:3px 6px;margin-left:5px;border-radius:5px;background:rgba(104,156,255,.12);color:#9fc0ff;font-size:8px}
+#hockey-view .hockey-score-row{font-size:13px;color:#e7f1ff}
+#hockey-view .hockey-score-row strong{font-size:24px;line-height:1.35;color:#fff;font-variant-numeric:tabular-nums}
+#hockey-view .hockey-periods{padding:8px 9px;border-radius:8px;background:rgba(4,13,25,.32);font-size:9px}
+#hockey-view details{border-color:rgba(132,171,210,.16)}
+#hockey-view summary{padding:3px 0;color:#a9c9e8}
+#hockey-view .hockey-stat{padding:1px 0;color:#a9bed4}
+#hockey-view .hockey-filters{padding:10px;border-radius:12px;background:rgba(5,15,28,.28)}
+#hockey-view .hockey-footnote{margin:14px 0;padding:12px 14px;border-left:2px solid #55d8f2;background:rgba(15,35,56,.55);border-radius:0 10px 10px 0}
+#hockey-view .hockey-footnote b{font-size:9px;letter-spacing:1.4px;color:#70dff2}
+#hockey-view .hockey-footnote p{font-size:10px;line-height:1.6;color:#91a8c2;margin:5px 0 0}
+@media(max-width:480px){#hockey-view .hockey-hero{padding:15px;border-radius:16px}#hockey-view .hockey-puck{width:52px;height:52px;flex-basis:52px;font-size:28px}#hockey-view .hockey-feature-grid{gap:5px}#hockey-view .hockey-feature-grid>div{padding:8px 6px}#hockey-view .hockey-feature-grid b{font-size:10px}#hockey-view .hockey-feature-grid small{font-size:8px}#hockey-view .hockey-panel{padding:11px}}
+
+
+#hockey-view .hockey-readiness{margin-top:12px}
+#hockey-view .hockey-quality-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#hockey-view .hockey-quality-cell{padding:10px;border:1px solid rgba(116,159,204,.14);border-radius:11px;background:rgba(4,14,27,.32);min-width:0}
+#hockey-view .hockey-quality-cell b{display:block;font-size:20px;color:#eaf6ff;font-variant-numeric:tabular-nums}
+#hockey-view .hockey-quality-cell span{display:block;margin-top:3px;color:#91a8c2;font-size:9px;line-height:1.4}
+#hockey-view .hockey-quality-note{margin:10px 0 0;color:#8ea6c0;font-size:9px;line-height:1.6}
+@media(max-width:420px){#hockey-view .hockey-quality-grid{gap:5px}#hockey-view .hockey-quality-cell{padding:8px 6px}#hockey-view .hockey-quality-cell b{font-size:17px}#hockey-view .hockey-quality-cell span{font-size:8px}}
+
+
+/* BASKETBALL LAB – samostatná vizuálna identita */
+#basketball-view.basketball-shell{--bb-cyan:#55d9f4;--bb-blue:#5688ff;--bb-violet:#9b8cff;--bb-ink:#091321;color:#edf6ff}
+#basketball-view .basketball-hero{
+  position:relative;overflow:hidden;padding:17px;margin:12px 0 14px;border:1px solid #294967;border-radius:20px;
+  background:radial-gradient(ellipse at 90% 8%,#28527b88 0,transparent 42%),linear-gradient(135deg,#132d48 0%,#101b31 55%,#171b37 100%);
+  box-shadow:0 14px 34px #0005,inset 0 1px 0 #ffffff12
+}
+#basketball-view .basketball-hero:after{content:"";position:absolute;width:190px;height:190px;right:-85px;bottom:-115px;border:1px solid #63d7f322;border-radius:50%;box-shadow:0 0 0 18px #63d7f30a,0 0 0 38px #63d7f307;pointer-events:none}
+#basketball-view .basketball-hero-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#basketball-view .basketball-eyebrow{font-size:9px;font-weight:900;letter-spacing:1.5px;color:#8edff2}
+#basketball-view .basketball-live-indicator{display:inline-flex;align-items:center;gap:6px;padding:6px 9px;border:1px solid #287d7a;border-radius:30px;background:#0c3438;color:#85f0db;font-size:9px;font-weight:900;white-space:nowrap}
+#basketball-view .basketball-live-indicator i{width:6px;height:6px;border-radius:50%;background:#56e5c0;box-shadow:0 0 10px #56e5c0}
+#basketball-view .basketball-hero-main{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:22px 0 18px}
+#basketball-view .basketball-hero-main h2{margin:0;color:#f4f8ff;font-size:clamp(25px,6vw,36px);font-weight:950;letter-spacing:-1px}
+#basketball-view .basketball-hero-main h2 em{font-style:normal;color:var(--bb-cyan)}
+#basketball-view .basketball-hero-main p{max-width:470px;margin:8px 0 0;color:#a9bfd4;font-size:12px;line-height:1.55}
+#basketball-view .basketball-orb{display:flex;flex:0 0 66px;width:66px;height:66px;align-items:center;justify-content:center;border:1px solid #6acfea55;border-radius:22px;background:linear-gradient(145deg,#275b78,#292d58);font-size:36px;box-shadow:0 8px 25px #0004;transform:rotate(-8deg)}
+#basketball-view .basketball-feature-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+#basketball-view .basketball-feature-grid>div{display:flex;min-width:0;flex-direction:column;gap:4px;padding:10px 9px;border:1px solid #52718c55;border-radius:11px;background:#07172988}
+#basketball-view .basketball-feature-grid span{color:#75cce2;font-size:8px;font-weight:900;letter-spacing:.8px}
+#basketball-view .basketball-feature-grid b{color:#eff8ff;font-size:11px}
+#basketball-view .basketball-feature-grid small{color:#91a9bf;font-size:9px;line-height:1.35}
+#basketball-view .basketball-hero-note{display:block;margin-top:12px;color:#91a9bf;font-size:9px;line-height:1.5}
+#basketball-view .basketball-view-switch{margin:14px 0;gap:9px}
+#basketball-view .basketball-view-tab{min-height:44px;border:1px solid #35516d;border-radius:12px;background:linear-gradient(135deg,#172a43,#121d31);color:#bcd0e3;font-size:11px;letter-spacing:.3px;transition:all .18s ease}
+#basketball-view .basketball-view-tab.active{border-color:#55d9f4;background:linear-gradient(110deg,#16445b,#25365e);color:#e8fbff;box-shadow:0 5px 18px #35c8ec22}
+#basketball-view .basketball-panel{margin:12px 0;padding:15px;border:1px solid #2b4661;border-radius:16px;background:linear-gradient(145deg,#14243a,#0f1a2b);box-shadow:0 8px 22px #0003}
+#basketball-view .basketball-section-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+#basketball-view .basketball-section-heading>div>span{display:block;margin-bottom:4px;color:#70cde4;font-size:8px;font-weight:900;letter-spacing:1.2px}
+#basketball-view .basketball-section-heading h3{margin:0;color:#f0f7ff;font-size:15px;letter-spacing:.1px}
+#basketball-view .basketball-section-icon{display:flex;flex:0 0 34px;width:34px;height:34px;align-items:center;justify-content:center;border:1px solid #3b6480;border-radius:11px;background:#16324a;color:#7ee4ef;font-size:17px}
+#basketball-view .basketball-predictor-panel{border-color:#3d597c;background:radial-gradient(ellipse at 100% 0,#263b6a66,transparent 48%),linear-gradient(145deg,#172b47,#111a30)}
+#basketball-view #basketball-predictor-meta,#basketball-view #basketball-meta,#basketball-view #basketball-archive-meta{color:#a9bfd4;font-size:11px;line-height:1.5}
+#basketball-view #basketball-predictor-list>p,#basketball-view #basketball-matches>p,#basketball-view #basketball-archive>p{color:#a9bfd4;font-size:11px;line-height:1.5}
+#basketball-view .basketball-panel-note{margin:12px 0 0;padding-top:10px;border-top:1px solid #36506a;color:#91a9bf;font-size:10px;line-height:1.5}
+#basketball-view .basketball-performance-panel{border-left:3px solid #7d8ff2}
+#basketball-view .basketball-performance-panel summary{color:#e6efff;font-size:11px}
+#basketball-view .basketball-performance-panel summary:after{color:#83d8ef}
+#basketball-view .basketball-data-note{display:flex;gap:10px;align-items:flex-start;margin:14px 0 8px;padding:12px;border:1px solid #2b4962;border-radius:12px;background:#0d1b2b;color:#9db4c9;font-size:10px;line-height:1.5}
+#basketball-view .basketball-data-note b{flex:0 0 auto;color:#6fd7e8;font-size:9px;letter-spacing:.8px}
+#basketball-view #basketball-matches>div{border-color:#2c4a66!important;border-radius:13px!important;background:linear-gradient(135deg,#14273d,#101b2b)!important}
+#basketball-view #basketball-archive>div{border-color:#2c4a66!important;border-radius:13px!important}
+@media(max-width:420px){
+ #basketball-view .basketball-hero{padding:14px;border-radius:16px}
+ #basketball-view .basketball-hero-main{padding:19px 0 15px}
+ #basketball-view .basketball-orb{flex-basis:54px;width:54px;height:54px;border-radius:18px;font-size:30px}
+ #basketball-view .basketball-feature-grid{gap:5px}
+ #basketball-view .basketball-feature-grid>div{padding:8px 6px}
+ #basketball-view .basketball-feature-grid b{font-size:10px}
+ #basketball-view .basketball-feature-grid small{font-size:8px}
+ #basketball-view .basketball-panel{padding:12px}
+}
+ .app-data-attribution{margin:18px 2px 8px;text-align:center;color:#8294aa;font-size:10px;line-height:1.5;letter-spacing:.25px} .app-data-attribution a{text-decoration:none;font-weight:800} .app-data-attribution a:hover{text-decoration:underline} 
+/* CORNERS UNDER LAB – prehľadový panel, oddelený od produkčných signálov. */
+.corners-lab{margin:14px 0;padding:15px;border:1px solid #34445f;border-radius:16px;background:linear-gradient(145deg,#172338 0%,#101a29 72%);box-shadow:0 8px 24px #0003}
+.corners-lab-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:7px}
+.corners-lab-eyebrow{font-size:9px;font-weight:900;letter-spacing:1.1px;color:#8ea7c5}
+.corners-lab-title{margin:4px 0 0;font-size:16px;font-weight:900;color:#f2f7ff}
+.corners-lab-subtitle{margin:5px 0 12px;color:#9cafc5;font-size:11px;line-height:1.45}
+.corners-lab-badge{flex:0 0 auto;padding:6px 9px;border:1px solid #8b6b35;border-radius:20px;background:#382d1b;color:#ffd48a;font-size:9px;font-weight:900;letter-spacing:.6px}
+.corners-lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.corners-line-card{min-width:0;padding:12px;border:1px solid #30415a;border-radius:12px;background:linear-gradient(150deg,#1a2a40,#111d2d)}
+.corners-line-top{display:flex;align-items:center;justify-content:space-between;gap:7px;margin-bottom:9px}
+.corners-line-name{font-size:15px;font-weight:900;color:#f5f8ff}
+.corners-line-state{font-size:8px;font-weight:900;letter-spacing:.35px;padding:4px 6px;border-radius:20px;background:#28364a;color:#b9c8d9}
+.corners-line-state.ready{background:#153a32;color:#8af0c6}
+.corners-line-state.fail{background:#422b2b;color:#ffb0a8}
+.corners-line-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.corners-line-stat{padding:7px 8px;border-radius:8px;background:#0d1827}
+.corners-line-stat b{display:block;font-size:16px;line-height:1.15;color:#f2f7ff}
+.corners-line-stat span{display:block;margin-top:4px;font-size:9px;color:#8fa3bb}
+.corners-progress{height:5px;margin:9px 0 5px;overflow:hidden;border-radius:9px;background:#26364b}
+.corners-progress i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#4d9de8,#5ce0b1)}
+.corners-progress-label{display:flex;justify-content:space-between;gap:8px;font-size:9px;color:#9aacc2}
+.corners-lab-foot{margin-top:11px;padding-top:9px;border-top:1px solid #293b52;color:#9aacc2;font-size:10px;line-height:1.5}
+.corners-lab-foot strong{color:#dce8f6}
+@media(max-width:430px){.corners-lab{padding:12px}.corners-lab-grid{gap:7px}.corners-line-card{padding:9px}.corners-line-name{font-size:14px}.corners-line-stat{padding:6px}.corners-line-stat b{font-size:14px}.corners-line-stat span{font-size:8px}.corners-lab-badge{font-size:8px;padding:5px 7px}}
+
+
+/* FUTBAL – jednotná navigácia a čitateľná hierarchia celej obrazovky */
+.football-quick-nav{
+  position:sticky;top:0;z-index:20;display:flex;gap:7px;overflow-x:auto;
+  padding:9px 2px;margin:0 0 12px;background:rgba(8,14,25,.94);
+  border-bottom:1px solid #26394f;scrollbar-width:thin;backdrop-filter:blur(12px);
+}
+.football-quick-nav a{
+  flex:0 0 auto;display:inline-flex;align-items:center;min-height:35px;padding:7px 11px;
+  border:1px solid #30465f;border-radius:999px;background:#122238;color:#dceafa;
+  text-decoration:none;font-size:10px;font-weight:800;letter-spacing:.15px;
+}
+.football-quick-nav a:focus-visible{outline:2px solid #39e6a5;outline-offset:2px}
+.football-quick-nav a:hover{border-color:#39e6a5;background:#173329;color:#bfffe4}
+#football-view{min-width:0}
+#football-view > .dashboard-grid{margin-top:4px}
+#football-view > #dashboard-updated{padding:0 3px}
+#football-view > #live-data-health{border-radius:11px;line-height:1.45}
+#football-view > #ai-edge-top-opportunities,
+#football-view > #live-pressure-overview,
+#football-view > #corners-under-lab,
+#football-view > #ai-edge-selector-panel{
+  scroll-margin-top:62px;border-radius:16px!important;margin:13px 0!important;
+}
+#football-view > #ai-edge-top-opportunities{border-left-width:4px!important}
+#football-view > #live-pressure-overview{padding:13px 14px;border:1px solid #29445e;background:linear-gradient(135deg,#13243a,#101b2a)}
+#football-view > #corners-under-lab{border-color:#31506b}
+#football-view > #ai-edge-selector-panel{border-color:#31506b}
+#matches{scroll-margin-top:62px}
+#football-view .section-kicker{display:flex;align-items:center;gap:8px}
+#football-view .live-filter-bar{position:sticky;top:52px;z-index:15;padding:7px 0;background:rgba(8,14,25,.94);backdrop-filter:blur(10px)}
+#football-view .live-filter-btn{min-height:38px;border-radius:10px}
+#football-view .card{border-radius:15px}
+#football-view details.card > summary{line-height:1.4}
+#football-view #flashscore-match-archive-card,
+#football-view #flashscore-btts-archive-card{scroll-margin-top:62px}
+@media(max-width:560px){
+  .football-quick-nav{margin-inline:-2px;padding:8px 2px}
+  .football-quick-nav a{min-height:34px;padding:7px 9px;font-size:9px}
+  #football-view > #ai-edge-top-opportunities,
+  #football-view > #live-pressure-overview,
+  #football-view > #corners-under-lab,
+  #football-view > #ai-edge-selector-panel{margin:10px 0!important}
+}
+
+
+/* FUTBAL LIVE – jednotná čitateľnosť zápasových kariet a kategórií */
+#matches{line-height:1.45}
+#matches .match-category-confirmed,
+#matches .match-category-other,
+#matches .match-category-no-signal{
+  position:relative;display:flex;align-items:center;gap:9px;
+  min-height:38px;padding:9px 12px!important;margin:18px 1px 9px!important;
+  border-radius:10px!important;font-size:11px!important;letter-spacing:.65px;
+}
+#matches .match-category-confirmed:before,
+#matches .match-category-other:before,
+#matches .match-category-no-signal:before{
+  content:"";width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:currentColor;
+  box-shadow:0 0 9px currentColor;
+}
+#matches .match-league-confirmed,
+#matches .match-league-other{
+  padding:10px!important;margin:8px 0 12px!important;border-radius:12px!important;
+}
+#matches .match-league-confirmed > div:first-child,
+#matches .match-league-other > div:first-child{
+  display:flex;align-items:center;gap:7px;min-height:28px;
+  font-size:11px!important;font-weight:900!important;letter-spacing:.25px;
+}
+#matches .priority-match-card,
+#matches .compact-match-card,
+#matches .no-signal-match-card{
+  border-radius:12px!important;margin:7px 0!important;
+}
+#matches .priority-match-card{padding:13px!important}
+#matches .compact-match-card{
+  padding:10px!important;border-left-width:3px!important;
+  background:linear-gradient(110deg,#122b29,#101d2c)!important;
+}
+#matches .match-card-header{align-items:center!important}
+#matches .match-team-name{font-size:13px!important;font-weight:800!important}
+#matches .match-score{font-variant-numeric:tabular-nums}
+#matches .match-quick-stats{display:flex!important;flex-wrap:wrap!important}
+#matches .match-quick-stat{white-space:nowrap}
+#matches .match-data-stamp{display:block!important;line-height:1.35}
+#matches .no-signal-match-card{
+  padding:9px 10px!important;margin:5px 0!important;border-radius:10px!important;
+  background:#101d2d!important;border-left:3px solid #526a83!important;
+}
+#matches .no-signal-match-card > div:nth-child(1) > div:first-child > div{font-size:11px!important}
+#matches .no-signal-match-card > div:nth-child(1) > div:first-child > div:nth-child(2){font-size:17px!important}
+#matches .no-signal-match-card > div:nth-child(2){font-size:9px!important;line-height:1.35!important}
+#matches .no-signal-match-card:not(.no-signal-expanded) > :nth-child(n+4){display:none!important}
+#matches .no-signal-match-card:not(.no-signal-expanded) > .no-signal-quick-stats{display:flex!important}
+#matches .no-signal-match-card .no-signal-quick-stats{gap:5px!important}
+#matches .no-signal-match-card .match-quick-stat{font-size:9px!important}
+#matches .no-signal-match-card > details{margin-top:4px!important}
+#matches .no-signal-match-card > details > summary{font-size:10px!important;padding:5px 1px!important}
+.live-filter-bar{gap:7px!important}
+.live-filter-btn{min-height:40px!important;padding:9px 13px!important}
+.live-filter-btn.active{box-shadow:inset 0 0 0 1px #7dd3fc,0 4px 14px #38bdf822!important}
+@media(max-width:560px){
+  #matches .match-category-confirmed,#matches .match-category-other,#matches .match-category-no-signal{
+    min-height:35px;padding:8px 10px!important;margin:14px 0 7px!important;font-size:10px!important;
+  }
+  #matches .match-league-confirmed,#matches .match-league-other{padding:7px!important}
+  #matches .priority-match-card{padding:10px!important}
+  #matches .compact-match-card{padding:8px!important}
+  #matches .match-team-name{font-size:12px!important}
+  #matches .no-signal-match-card{padding:8px!important}
+}
+
+
+/* MATCH DETAIL V2 — čitateľná analýza zápasu, bez zmeny výpočtov */
+#matches .match-deep-view-button{
+  min-height:42px!important;
+  display:flex!important;align-items:center!important;justify-content:space-between!important;
+  gap:10px!important;padding:10px 12px!important;border-radius:10px!important;
+  font-size:10px!important;line-height:1.35!important;letter-spacing:.45px!important;
+  box-shadow:inset 0 1px 0 #ffffff0b,0 4px 12px #0002!important;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease;
+}
+#matches .match-deep-view-button:hover,
+#matches .match-deep-view-button:focus-visible{
+  background:linear-gradient(100deg,#17415a,#19334e)!important;
+  border-color:#55b9d9!important;outline:none;
+}
+#matches .match-deep-view-button:active{transform:translateY(1px)}
+#matches .priority-match-card > details,
+#matches .compact-match-card > details,
+#matches .no-signal-match-card > details{
+  margin-top:8px!important;padding-top:9px!important;
+  border-top:1px solid #30445d!important;
+}
+#matches .priority-match-card > details > details,
+#matches .compact-match-card > details > details,
+#matches .no-signal-match-card > details > details{
+  margin:9px 0!important;padding:11px 12px!important;
+  border:1px solid #2c425d!important;border-radius:11px!important;
+  background:linear-gradient(145deg,#14243a,#101b2b)!important;
+  box-shadow:inset 0 1px 0 #ffffff08;
+}
+#matches .priority-match-card > details > details[open],
+#matches .compact-match-card > details > details[open],
+#matches .no-signal-match-card > details > details[open]{
+  border-color:#3c6682!important;background:linear-gradient(145deg,#172d45,#111e30)!important;
+}
+#matches .priority-match-card > details > details > summary,
+#matches .compact-match-card > details > details > summary,
+#matches .no-signal-match-card > details > details > summary{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  min-height:28px;padding:2px 1px!important;color:#e5f1fc!important;
+  font-size:11px!important;font-weight:900!important;letter-spacing:.3px;
+}
+#matches .priority-match-card > details > details > summary::after,
+#matches .compact-match-card > details > details > summary::after,
+#matches .no-signal-match-card > details > details > summary::after{
+  content:"＋";flex:0 0 auto;color:#69c9e8;font-size:16px;font-weight:500;
+}
+#matches .priority-match-card > details > details[open] > summary::after,
+#matches .compact-match-card > details > details[open] > summary::after,
+#matches .no-signal-match-card > details > details[open] > summary::after{content:"−"}
+#matches .match-timeline-rail{
+  display:flex!important;gap:7px!important;overflow-x:auto!important;
+  padding:3px 1px 9px!important;scroll-snap-type:x proximity;
+  scrollbar-width:thin;scrollbar-color:#42617e #14243a;
+}
+#matches .match-timeline-point{
+  flex:0 0 78px;min-height:76px;scroll-snap-align:start;
+  display:flex;flex-direction:column;justify-content:center;
+  border-radius:10px!important;background:#14263b!important;
+  border-color:#304c69!important;
+}
+#matches .match-timeline-point:last-child{
+  box-shadow:0 0 0 1px #2c8b6b inset,0 4px 12px #0002;
+}
+#matches .momentum-chart-legend{gap:7px!important;margin:8px 0!important}
+#matches .momentum-legend-item{flex:1 1 115px;justify-content:center;min-height:30px}
+#matches .momentum-chart-range{padding:6px 8px;border-left:2px solid #3d7894;background:#102238;border-radius:0 7px 7px 0;line-height:1.45}
+#matches .match-data-stamp{
+  display:block;padding:6px 8px!important;border:1px solid #293f57;
+  border-radius:7px;background:#0d1928;font-size:9px!important;
+}
+#matches .match-quick-stat{box-shadow:inset 0 1px 0 #ffffff08}
+@media(max-width:560px){
+  #matches .match-deep-view-button{font-size:9px!important;padding:9px 10px!important}
+  #matches .priority-match-card > details > details,
+  #matches .compact-match-card > details > details,
+  #matches .no-signal-match-card > details > details{padding:9px!important;margin:7px 0!important}
+  #matches .match-timeline-point{flex-basis:72px;min-height:70px}
+  #matches .momentum-legend-item{flex-basis:calc(50% - 7px);font-size:9px!important}
+}
+
+
+/* Jasné vizuálne rozlíšenie troch stavov futbalových zápasov */
+#matches .match-category-confirmed{
+  display:flex;align-items:center;gap:8px;
+  margin:17px 0 8px!important;padding:9px 11px!important;
+  border:1px solid #286a55;border-left:3px solid #35d69b;border-radius:9px;
+  background:linear-gradient(100deg,#12372f,#102a2a)!important;
+  color:#a8f2d0!important;font-size:11px!important;font-weight:950!important;
+  letter-spacing:.75px!important;
+}
+#matches .match-category-pressure{
+  display:flex;align-items:center;gap:8px;
+  margin:19px 0 8px!important;padding:9px 11px!important;
+  border:1px solid #735a2a;border-left:3px solid #f4bd55;border-radius:9px;
+  background:linear-gradient(100deg,#382d19,#202638)!important;
+  color:#ffdc91!important;font-size:11px!important;font-weight:950!important;
+  letter-spacing:.65px!important;
+}
+#matches .match-category-no-signal{
+  display:flex;align-items:center;gap:8px;
+  margin:20px 0 7px!important;padding:8px 10px!important;
+  border:1px solid #34465b;border-left:3px solid #71849a;border-radius:9px;
+  background:linear-gradient(100deg,#182638,#111d2c)!important;
+  color:#aebed0!important;font-size:10px!important;font-weight:850!important;
+  letter-spacing:.55px!important;
+}
+#matches .match-league-confirmed{border-color:#286a55!important;background:linear-gradient(145deg,#10251f,#0c1824)!important}
+#matches .match-league-pressure{border-color:#69542f!important;background:linear-gradient(145deg,#211d18,#101b2a)!important}
+#matches .match-league-no-signal{border-color:#2d4055!important;background:#0b1624!important}
+#matches .match-league-pressure > div:first-child{color:#f5d69a!important;border-bottom-color:#59482d!important}
+#matches .match-league-no-signal > div:first-child{color:#aebed0!important;border-bottom-color:#293b50!important}
+#matches .match-league-pressure .compact-match-card{border-left:2px solid #b58a43!important}
+#matches .match-league-no-signal .no-signal-match-card{border-left:2px solid #52657a!important}
+@media(max-width:560px){
+  #matches .match-category-confirmed,#matches .match-category-pressure,#matches .match-category-no-signal{
+    margin-top:13px!important;padding:8px 9px!important;font-size:9px!important;
+  }
+}
+
+
+
+/* TOP LIVE: čitateľná hierarchia kvality, modelu a rozhodovacieho okna */
+#ai-edge-top-opportunities .ai-edge-match{
+  position:relative;padding:12px!important;border-radius:12px!important;
+  background:linear-gradient(145deg,#14263a,#0c1725)!important;
+  box-shadow:0 7px 18px rgba(0,0,0,.15);
+}
+#ai-edge-top-opportunities .ai-edge-match:before{
+  content:"";position:absolute;inset:0 auto 0 0;width:3px;border-radius:12px 0 0 12px;
+  background:linear-gradient(180deg,#55c8ef,#8b9cf5);
+}
+#ai-edge-top-opportunities .ai-edge-match-head{align-items:center;font-size:13px!important;line-height:1.4}
+#ai-edge-top-opportunities .ai-edge-match-head>span:last-child{
+  padding:4px 7px;border:1px solid #405a73;border-radius:7px;
+  background:#0a1726;color:#d9eafa;font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+#ai-edge-top-opportunities .ai-edge-match-sub{line-height:1.55;margin-top:6px}
+#ai-edge-top-opportunities .ai-edge-quality-line{
+  display:flex;flex-wrap:wrap;align-items:center;gap:5px;
+  margin-top:9px!important;padding:7px 8px;border:1px solid #65562d;
+  border-radius:8px;background:linear-gradient(100deg,#302817,#1b2430);
+  color:#f3d995!important;font-size:9px!important;font-weight:850;line-height:1.5!important;
+}
+#ai-edge-top-opportunities .ai-edge-match>.ai-edge-model-time:not(.ai-edge-quality-line){
+  margin-top:6px;padding:2px 1px;color:#a9bfd3;
+}
+#ai-edge-top-opportunities .ai-edge-model-numbers{
+  display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:7px!important;margin-top:10px!important;
+}
+#ai-edge-top-opportunities .ai-edge-model-numbers b{
+  padding:8px 9px 2px;border:1px solid #2d455d;border-bottom:0;
+  border-radius:8px 8px 0 0;background:#102238;font-size:17px!important;
+}
+#ai-edge-top-opportunities .ai-edge-model-numbers span{
+  margin-top:-7px;padding:0 9px 8px;border:1px solid #2d455d;border-top:0;
+  border-radius:0 0 8px 8px;background:#102238;font-size:9px!important;color:#9eb5cb;
+}
+#ai-edge-top-opportunities .ai-edge-odds-check{
+  margin-top:9px;padding:9px;border:1px solid #2b435a;border-radius:9px;
+  background:#0b1928;
+}
+#ai-edge-top-opportunities .ai-edge-model-foot{
+  margin-top:9px;padding-top:8px;border-top:1px solid #2b4055;
+}
+@media(max-width:420px){
+  #ai-edge-top-opportunities .ai-edge-match{padding:10px!important}
+  #ai-edge-top-opportunities .ai-edge-match-head{font-size:12px!important}
+  #ai-edge-top-opportunities .ai-edge-model-numbers{gap:5px!important}
+  #ai-edge-top-opportunities .ai-edge-model-numbers b{font-size:15px!important;padding:7px 7px 2px}
+  #ai-edge-top-opportunities .ai-edge-model-numbers span{padding:0 7px 7px;font-size:8px!important}
+}
+
+/* Futbalový prehľad: štyri rýchle ukazovatele */
+#football-view .football-overview-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px;margin:8px 0 7px}
+#football-view .football-overview-grid .metric{position:relative;min-width:0;padding:11px 9px;border:1px solid #2b4058;border-radius:11px;background:linear-gradient(145deg,#17283b,#101b2a);overflow:hidden}
+#football-view .football-overview-grid .metric:before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:#5b7896}
+#football-view .football-overview-grid .football-overview-live:before{background:#38bdf8}
+#football-view .football-overview-grid .football-overview-signals:before{background:#39d6a0}
+#football-view .football-overview-grid .football-overview-pressure:before{background:#f4bd55}
+#football-view .football-overview-grid .football-overview-status:before{background:#8295aa}
+#football-view .football-overview-grid .metric-value{font-size:23px;font-weight:950;line-height:1.15;font-variant-numeric:tabular-nums}
+#football-view .football-overview-grid .metric-label{font-size:9px;line-height:1.25;letter-spacing:.35px;text-transform:uppercase;color:#9fb1c6;margin-top:5px}
+#dashboard-updated{padding:0 3px}
+@media(max-width:560px){
+ #football-view .football-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px}
+ #football-view .football-overview-grid .metric{padding:10px 9px}
+ #football-view .football-overview-grid .metric-value{font-size:21px}
+}
+
+
+/* MATCH DETAIL V3 — výraznejšie sekcie, štatistiky a história; bez zmeny dát/modelov. */
+#matches .priority-match-card > details > details,
+#matches .compact-match-card > details > details,
+#matches .no-signal-match-card > details > details{
+  position:relative!important;
+  overflow:hidden!important;
+  margin:10px 0!important;
+  padding:11px 12px!important;
+  border:1px solid #304862!important;
+  border-radius:12px!important;
+  background:linear-gradient(145deg,#14253a 0%,#0e1b2b 100%)!important;
+  box-shadow:inset 0 1px 0 #ffffff08,0 5px 14px #0002!important;
+}
+#matches .priority-match-card > details > details > summary,
+#matches .compact-match-card > details > details > summary,
+#matches .no-signal-match-card > details > details > summary{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:10px!important;
+  min-height:34px!important;
+  padding:3px 2px 7px!important;
+  color:#e6f1fc!important;
+  font-size:12px!important;
+  font-weight:900!important;
+  letter-spacing:.25px!important;
+  border-bottom:1px solid #344a62!important;
+}
+#matches .priority-match-card > details > details[open] > summary,
+#matches .compact-match-card > details > details[open] > summary,
+#matches .no-signal-match-card > details > details[open] > summary{
+  color:#9fe7f4!important;
+  margin-bottom:9px!important;
+}
+#matches .priority-match-card > details > details > summary::-webkit-details-marker,
+#matches .compact-match-card > details > details > summary::-webkit-details-marker,
+#matches .no-signal-match-card > details > details > summary::-webkit-details-marker{display:none}
+#matches .match-timeline-rail{padding:7px 2px 11px!important;gap:8px!important}
+#matches .match-timeline-point{
+  min-height:82px!important;
+  padding:9px 6px!important;
+  border:1px solid #35516d!important;
+  background:linear-gradient(160deg,#1a3048,#101e30)!important;
+  box-shadow:inset 0 1px 0 #ffffff0a,0 3px 9px #0002!important;
+}
+#matches .match-timeline-point:last-child{
+  border-color:#2c9c79!important;
+  background:linear-gradient(160deg,#153d38,#102b2b)!important;
+}
+#matches .momentum-chart-legend{margin:10px 0!important;gap:8px!important}
+#matches .momentum-legend-item{
+  min-height:34px!important;
+  padding:7px 9px!important;
+  border-color:#38536f!important;
+  background:linear-gradient(120deg,#192d44,#122238)!important;
+  border-radius:9px!important;
+}
+#matches .momentum-chart-range{
+  margin-top:8px!important;
+  padding:8px 10px!important;
+  border:1px solid #2c4962!important;
+  border-left:3px solid #48a9c7!important;
+  border-radius:8px!important;
+  background:#0d1d2e!important;
+  color:#a9c2d9!important;
+}
+#matches .match-data-stamp{
+  padding:7px 9px!important;
+  border:1px solid #2b4057!important;
+  border-left:3px solid currentColor!important;
+  border-radius:8px!important;
+  background:#0c1928!important;
+  font-weight:800!important;
+}
+#matches .match-deep-view-button{letter-spacing:.5px!important}
+@media(max-width:560px){
+  #matches .priority-match-card > details > details,
+  #matches .compact-match-card > details > details,
+  #matches .no-signal-match-card > details > details{padding:9px!important;margin:8px 0!important}
+  #matches .priority-match-card > details > details > summary,
+  #matches .compact-match-card > details > details > summary,
+  #matches .no-signal-match-card > details > details > summary{font-size:11px!important}
+  #matches .match-timeline-point{flex-basis:72px!important;min-height:76px!important}
+}
+
+
+/* LIVE MATCH STATS V3 — jasné porovnanie strán a čitateľné zmeny meraní. */
+#matches .live-stat-heading{
+  align-items:center!important;
+  margin:0 0 4px!important;
+  padding:7px 9px 9px!important;
+  border-bottom:1px solid #344b64!important;
+  border-radius:8px 8px 0 0!important;
+  background:linear-gradient(90deg,#123329,#14263a 50%,#122b42)!important;
+}
+#matches .live-stat-row{
+  position:relative!important;
+  overflow:hidden!important;
+  padding:10px!important;
+  margin:7px 0!important;
+  border:1px solid #2c435c!important;
+  border-left:3px solid #42617d!important;
+  border-radius:10px!important;
+  background:linear-gradient(110deg,#122438,#101d2e 52%,#122438)!important;
+  box-shadow:inset 0 1px 0 #ffffff08!important;
+}
+#matches .live-stat-row:has(.live-stat-values strong:first-child){
+  border-left-color:#2e8e70!important;
+}
+#matches .live-stat-row .live-stat-values strong:first-child{
+  background:linear-gradient(135deg,#123d31,#102c27)!important;
+  border-color:#28654f!important;
+  color:#c8fbe7!important;
+  text-align:center!important;
+}
+#matches .live-stat-row .live-stat-values strong:last-child{
+  background:linear-gradient(135deg,#15344e,#10283d)!important;
+  border-color:#2d5e83!important;
+  color:#d2edff!important;
+  text-align:center!important;
+}
+#matches .live-stat-row .live-stat-values span{
+  font-weight:800!important;
+  letter-spacing:.12px!important;
+}
+#matches .live-stat-row > div[style*="border-top"]{
+  margin-top:8px!important;
+  padding:7px 8px 0!important;
+  border-top:1px solid #344b62!important;
+  color:#a9c9e3!important;
+  line-height:1.45!important;
+  background:#0b1928!important;
+  border-radius:0 0 7px 7px!important;
+}
+#matches .live-stat-row > div[style*="height:5px"]{
+  height:7px!important;
+  margin-top:9px!important;
+  background:#253b52!important;
+  box-shadow:0 0 0 1px #ffffff08!important;
+}
+#matches .live-stat-row > div[style*="height:5px"] > div{
+  min-width:2px!important;
+}
+@media(max-width:560px){
+  #matches .live-stat-heading{padding:7px 5px 8px!important}
+  #matches .live-stat-row{padding:8px 7px!important;margin:6px 0!important}
+  #matches .live-stat-row .live-stat-values strong:first-child,
+  #matches .live-stat-row .live-stat-values strong:last-child{padding:7px 3px!important}
+}
+
+
+/* Polčasy: jasné panely, čitateľné hodnoty a mobilné skladanie. */
+#matches .half-period-heading{display:flex;align-items:center;gap:8px;font-size:12px!important;letter-spacing:.55px;border-bottom:1px solid #2c435d;padding-bottom:8px;margin-top:18px!important}
+#matches .half-period-heading:before{content:"";width:3px;height:16px;border-radius:3px;background:#39e6a5}
+#matches .half-period-grid{align-items:stretch}
+#matches .half-period-panel{background:linear-gradient(155deg,#14243a,#0e1928)!important;border-color:#344b66!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.025)}
+#matches .half-period-panel-title{display:flex;align-items:center;min-height:25px;padding:4px 7px;border-radius:6px;background:rgba(57,230,165,.08);letter-spacing:.45px}
+#matches .half-period-stat-row{grid-template-columns:minmax(38px,.7fr) minmax(72px,1.2fr) minmax(38px,.7fr)!important;gap:7px!important;min-height:31px}
+#matches .half-period-stat-row strong{font-size:12px!important;font-weight:850}
+#matches .half-period-stat-row span{line-height:1.25}
+#matches .half-period-change-heading{font-size:10px!important;letter-spacing:.45px;border-top:1px solid #2c435d;padding-top:11px;margin-top:15px!important}
+#matches .half-period-change-row{min-height:34px;border:1px solid #293f58;background:#122137!important}
+@media(max-width:560px){
+ #matches .half-period-grid{grid-template-columns:minmax(0,1fr)!important;gap:7px!important}
+ #matches .half-period-panel{padding:10px!important}
+ #matches .half-period-stat-row{grid-template-columns:minmax(42px,.7fr) minmax(90px,1.3fr) minmax(42px,.7fr)!important}
+}
+
+
+
+/* Časová os LIVE snímok: jasná postupnosť, skóre a čas záznamu. */
+#matches .match-timeline-rail{
+  display:flex!important;
+  align-items:stretch!important;
+  gap:9px!important;
+  overflow-x:auto!important;
+  overscroll-behavior-x:contain;
+  padding:7px 3px 12px!important;
+  scroll-padding-inline:8px;
+  scrollbar-width:thin;
+}
+#matches .match-timeline-point{
+  flex:0 0 88px!important;
+  min-height:88px!important;
+  padding:9px 7px!important;
+  display:flex!important;
+  flex-direction:column!important;
+  justify-content:center!important;
+  border-radius:11px!important;
+  background:linear-gradient(160deg,#172b42,#101d2e)!important;
+  border:1px solid #344d69!important;
+  box-shadow:inset 0 1px 0 #ffffff0a!important;
+  transition:border-color .15s ease,background .15s ease;
+}
+#matches .match-timeline-point:first-child{
+  border-left:2px solid #5b91b8!important;
+}
+#matches .match-timeline-point > div:first-child{
+  display:inline-flex;
+  align-self:center;
+  align-items:center;
+  justify-content:center;
+  min-height:19px;
+  padding:2px 6px;
+  border-radius:5px;
+  background:#203b56;
+  color:#c4e6fb!important;
+  font-size:10px!important;
+}
+#matches .match-timeline-point > div:nth-child(2){
+  font-size:17px!important;
+  letter-spacing:.2px;
+  line-height:1.15;
+  margin:7px 0!important;
+}
+#matches .match-timeline-point > div:last-child{
+  padding-top:5px;
+  border-top:1px solid #ffffff12;
+  font-size:9px!important;
+}
+#matches .match-timeline-point:last-child{
+  border:1px solid #39a982!important;
+  background:linear-gradient(160deg,#153b35,#102b29)!important;
+  box-shadow:0 0 0 1px #39a98222,inset 0 1px 0 #ffffff0c!important;
+}
+@media(max-width:560px){
+  #matches .match-timeline-point{flex-basis:82px!important;min-height:82px!important}
+}
+
+
+
+/* Aktivita v úsekoch: odlíšenie intervalov, trendov a diagnostiky. */
+#matches .activity-interval-panel,
+#matches .activity-trend-panel{
+  position:relative;
+  overflow:hidden;
+  border:1px solid #304963!important;
+  border-radius:11px!important;
+  background:linear-gradient(145deg,#152941,#101d2e)!important;
+  box-shadow:inset 0 1px 0 #ffffff09,0 3px 10px #0002;
+}
+#matches .activity-interval-panel{border-left:3px solid #39a982!important}
+#matches .activity-trend-panel{border-left:3px solid #5b9ac4!important}
+#matches .activity-interval-panel > div:first-child,
+#matches .activity-trend-panel > div:first-child{
+  color:#dcecff!important;
+  letter-spacing:.35px;
+}
+#matches .activity-interval-panel strong,
+#matches .activity-trend-panel span:last-child{
+  font-variant-numeric:tabular-nums;
+}
+#matches .activity-diagnostic-panel{
+  border:1px solid #34475d!important;
+  border-radius:10px!important;
+  background:#0d1928!important;
+}
+#matches .activity-diagnostic-panel > div:first-child{
+  color:#c7d8e9!important;
+  letter-spacing:.45px;
+}
+#matches .activity-coverage-panel{
+  border:1px solid #36516b!important;
+  border-radius:10px!important;
+  background:linear-gradient(145deg,#12283c,#0f1e30)!important;
+}
+#matches .activity-coverage-panel > div:first-child{
+  color:#dcecff!important;
+  letter-spacing:.4px;
+}
+@media(max-width:560px){
+  #matches .activity-interval-panel,
+  #matches .activity-trend-panel,
+  #matches .activity-diagnostic-panel,
+  #matches .activity-coverage-panel{padding:8px!important}
+  #matches .activity-interval-panel > div[style*="grid-template-columns"],
+  #matches .activity-trend-panel > div[style*="grid-template-columns"]{gap:4px!important}
+}
+
+
+
+/* Dashboard futbalu: rýchle čítanie stavu a jasná priorita TOP. */
+#football-view .football-overview-grid .metric{
+  min-height:76px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  box-shadow:inset 0 1px 0 #ffffff0a,0 4px 12px #0002;
+}
+#football-view .football-overview-grid .metric-value{
+  letter-spacing:-.45px;
+  text-shadow:0 1px 10px #0003;
+}
+#football-view .football-overview-grid .football-overview-signals{
+  background:linear-gradient(145deg,#15352f,#10251f)!important;
+  border-color:#28634f!important;
+}
+#football-view .football-overview-grid .football-overview-pressure{
+  background:linear-gradient(145deg,#392f1b,#241e16)!important;
+  border-color:#65512b!important;
+}
+#football-view #dashboard-updated{
+  display:flex;
+  align-items:center;
+  min-height:27px;
+  margin:2px 1px 9px!important;
+  padding:5px 9px!important;
+  border:1px solid #293d53;
+  border-radius:8px;
+  background:#0d1928;
+  color:#9fb5cb!important;
+  font-size:10px!important;
+  line-height:1.4;
+}
+#football-view > #ai-edge-top-opportunities{
+  box-shadow:0 8px 22px #0003,inset 0 1px 0 #ffffff0a;
+}
+#football-view > #ai-edge-top-opportunities > h2,
+#football-view > #ai-edge-top-opportunities > h3{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  line-height:1.35;
+}
+#football-view .football-quick-nav a{
+  box-shadow:inset 0 1px 0 #ffffff08;
+  transition:background .15s ease,border-color .15s ease,transform .15s ease;
+}
+#football-view .football-quick-nav a:active{transform:translateY(1px)}
+@media(max-width:560px){
+  #football-view .football-overview-grid .metric{min-height:70px}
+  #football-view .football-overview-grid .metric-label{font-size:8px;letter-spacing:.25px}
+  #football-view #dashboard-updated{font-size:9px!important;overflow-wrap:anywhere}
+}
+
+
+
+/* ROHY UNDER LAB – rýchle porovnanie hraníc, stále iba SHADOW analýza. */
+#football-view #corners-under-lab{
+  position:relative;
+  overflow:hidden;
+  border-left:4px solid #d5a84d!important;
+  background:radial-gradient(ellipse at 100% 0%,#3a3020 0%,transparent 42%),linear-gradient(145deg,#172338 0%,#101a29 72%)!important;
+  box-shadow:0 9px 24px #0003,inset 0 1px 0 #ffffff0a;
+}
+#corners-under-lab .corners-lab-head{align-items:center;gap:10px}
+#corners-under-lab .corners-lab-title{font-size:17px;letter-spacing:.2px}
+#corners-under-lab .corners-lab-badge{
+  white-space:nowrap;border-radius:8px;background:#3a2d18;
+  box-shadow:inset 0 1px 0 #ffffff12;
+}
+#corners-under-lab .corners-lab-subtitle{
+  max-width:760px;padding:8px 10px;border-left:2px solid #8c713e;
+  border-radius:0 8px 8px 0;background:#0c1725;color:#b4c3d5;
+}
+#corners-under-lab .corners-line-card{
+  position:relative;overflow:hidden;
+  border-color:#354a63;
+  background:linear-gradient(150deg,#1b2d43,#101c2b);
+  box-shadow:inset 0 1px 0 #ffffff08,0 4px 12px #0002;
+}
+#corners-under-lab .corners-line-card:before{
+  content:"";position:absolute;inset:0 auto 0 0;width:2px;background:#718aa4;
+}
+#corners-under-lab .corners-line-name{font-size:16px;letter-spacing:.1px}
+#corners-under-lab .corners-line-state{border:1px solid #43546a}
+#corners-under-lab .corners-line-state.ready{border-color:#34785f}
+#corners-under-lab .corners-line-state.fail{border-color:#80504b}
+#corners-under-lab .corners-line-stat{
+  min-height:54px;border:1px solid #263a50;background:#0b1725;
+}
+#corners-under-lab .corners-line-stat b{font-variant-numeric:tabular-nums}
+#corners-under-lab .corners-progress{height:7px;background:#26364b}
+#corners-under-lab .corners-progress-label{font-variant-numeric:tabular-nums}
+#corners-under-lab .corners-lab-foot{
+  padding:10px;border:1px solid #2d4056;border-radius:9px;background:#0d1928;
+}
+@media(max-width:430px){
+  #corners-under-lab .corners-lab-head{align-items:flex-start}
+  #corners-under-lab .corners-lab-title{font-size:15px}
+  #corners-under-lab .corners-line-card{padding:10px}
+  #corners-under-lab .corners-line-stat{min-height:49px}
+}
+
+
+
+/* Súhrn pripravenosti – konzervatívne minimum naprieč všetkými hranicami. */
+.cards-readiness{grid-column:1/-1;margin-bottom:3px;padding:12px;border:1px solid #78613a;border-radius:12px;background:linear-gradient(135deg,#2b281f,#172334)}
+.cards-readiness-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.cards-readiness-top small,.cards-readiness-grid small{display:block;color:#aebdd0;font-size:9px;line-height:1.4}
+.cards-readiness-top strong{display:block;margin-top:4px;color:#f5e4b8;font-size:17px}
+.cards-readiness-top>span{padding:5px 7px;border:1px solid #79643c;border-radius:7px;color:#f0d69b;font-size:8px;font-weight:900}
+.cards-readiness-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:10px}
+.cards-readiness-grid>div{padding:7px;border:1px solid #3c4653;border-radius:8px;background:#111d2b}
+.cards-readiness-grid b{display:block;color:#f4f7fb;font-size:14px;font-variant-numeric:tabular-nums}
+.cards-readiness p{margin:8px 0 0;color:#91a4bb;font-size:9px;line-height:1.4}
+@media(max-width:430px){.cards-readiness{padding:10px}.cards-readiness-top strong{font-size:15px}}
+
+/* ŽLTÉ KARTY O/U LAB – samostatný Flashscore shadow panel. */
+.cards-lab{margin:14px 0;padding:15px;border:1px solid #574b36;border-left:4px solid #d5b45b;border-radius:16px;background:radial-gradient(ellipse at 100% 0%,#3a3020 0%,transparent 42%),linear-gradient(145deg,#172338,#101a29);box-shadow:0 9px 24px #0003}
+.cards-lab-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:7px}
+.cards-lab-eyebrow{font-size:9px;font-weight:900;letter-spacing:1px;color:#b9a477}
+.cards-lab-title{margin:4px 0 0;font-size:16px;font-weight:900;color:#f5f7fb}
+.cards-lab-badge{flex:0 0 auto;padding:6px 9px;border:1px solid #8b6b35;border-radius:8px;background:#382d1b;color:#ffd48a;font-size:9px;font-weight:900;letter-spacing:.5px}
+.cards-lab-subtitle{margin:7px 0 12px;padding:8px 10px;border-left:2px solid #8c713e;border-radius:0 8px 8px 0;background:#0c1725;color:#b4c3d5;font-size:11px;line-height:1.5}
+.cards-lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.cards-group-heading{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:8px;margin:5px 1px 0;padding:8px 10px;border-left:3px solid #b58a43;border-radius:0 8px 8px 0;background:#0c1827;color:#e9d5a7}
+.cards-group-heading b{font-size:10px;letter-spacing:.35px}
+.cards-group-heading span{color:#8fa3bb;font-size:8px;font-weight:800;white-space:nowrap}
+.cards-line-card{min-width:0;padding:11px;border:1px solid #354a63;border-radius:12px;background:linear-gradient(150deg,#1b2d43,#101c2b);box-shadow:inset 0 1px 0 #ffffff08,0 4px 12px #0002}
+.cards-line-top{display:flex;align-items:center;justify-content:space-between;gap:7px;margin-bottom:9px}
+.cards-line-top>b{font-size:15px;color:#f5f8ff}
+.cards-line-state{padding:4px 6px;border:1px solid #43546a;border-radius:20px;background:#28364a;color:#b9c8d9;font-size:8px;font-weight:900;white-space:nowrap}
+.cards-line-state.ready{border-color:#34785f;background:#153a32;color:#8af0c6}
+.cards-line-state.fail{border-color:#80504b;background:#422b2b;color:#ffb0a8}
+.cards-line-state.warmup{border-color:#80683a;background:#392e1d;color:#f4d79b}
+.cards-line-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.cards-line-stats>div{min-width:0;padding:7px 8px;border:1px solid #263a50;border-radius:8px;background:#0b1725}
+.cards-line-stats strong{display:block;font-size:16px;color:#f2f7ff;font-variant-numeric:tabular-nums}
+.cards-line-stats small{display:block;margin-top:4px;color:#8fa3bb;font-size:9px;line-height:1.3}
+.cards-progress{height:6px;margin:9px 0 5px;overflow:hidden;border-radius:9px;background:#26364b}
+.cards-progress i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#b58a43,#e9ca7b)}
+.cards-progress-label{display:flex;justify-content:space-between;gap:7px;color:#9aacc2;font-size:8px;line-height:1.4;font-variant-numeric:tabular-nums}
+.cards-line-performance{margin-top:8px;padding:7px;border:1px solid #315746;border-radius:8px;background:#10271f;color:#bcebd7;font-size:9px;line-height:1.5}
+.cards-lab-foot{margin-top:11px;padding:10px;border:1px solid #2d4056;border-radius:9px;background:#0d1928;color:#9aacc2;font-size:10px;line-height:1.5}
+.cards-lab-foot p{margin:6px 0 0}
+@media(max-width:430px){.cards-lab{padding:12px}.cards-lab-grid{gap:7px}.cards-line-card{padding:9px}.cards-line-top>b{font-size:13px}.cards-line-stats>div{padding:6px}.cards-line-stats strong{font-size:14px}.cards-line-stats small{font-size:8px}.cards-line-state{font-size:7px;padding:4px}.cards-progress-label{font-size:7px}}
+
+
+/* LIVE EDGE visual refinement v2 – jednotný povrch, kontrast a mobilná čitateľnosť. */
+:root{color-scheme:dark;--le-bg:#080f1b;--le-panel:#111e2e;--le-panel-2:#15263a;--le-line:#2b4059;--le-muted:#91a5bd;--le-text:#eef5fc;--le-green:#39e6a5;--le-blue:#65c8f3}
+body{background:radial-gradient(ellipse at 50% -18%,#19314a 0%,#0b1422 42%,#080e19 78%);color:var(--le-text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;letter-spacing:.05px}
+.app-header{position:relative;padding:14px 14px 17px;margin:0 0 10px;border:1px solid #263d56;border-radius:17px;background:linear-gradient(115deg,rgba(20,39,59,.96),rgba(11,22,36,.96));box-shadow:0 12px 30px #0003;overflow:hidden}
+.app-header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,#39e6a5,#58bde9 55%,transparent)}
+.brand h1{font-size:clamp(19px,3vw,24px);letter-spacing:1px;text-shadow:0 0 22px #39e6a522}
+.brand small{font-size:9px;letter-spacing:1.45px;color:#a4b8ce}
+.live-indicator{padding:7px 10px;border-radius:9px;background:#102a27;border-color:#286b5b;font-size:9px;letter-spacing:.45px}
+.sport-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 14px;padding:6px;border:1px solid #263b53;border-radius:14px;background:#0d1928;box-shadow:inset 0 1px 0 #ffffff08}
+.sport-switch .sport-tab{min-width:0;min-height:42px;margin:0;padding:10px 7px;border:1px solid transparent;border-radius:10px;background:transparent;color:#a9bbcf;font-size:11px;font-weight:900;letter-spacing:.35px;transition:background .18s,border-color .18s,transform .18s}
+.sport-switch .sport-tab.active{border-color:#36765f;background:linear-gradient(145deg,#174235,#102b2b);color:#a5f5d7;box-shadow:inset 0 1px 0 #ffffff10,0 4px 12px #0002}
+.sport-switch .sport-tab:hover{border-color:#45617d;color:#f0f6fc}
+.football-quick-nav{top:0;margin:0 -2px 14px;padding:9px 2px;background:rgba(8,15,27,.94);border-bottom:1px solid #30445a}
+.football-quick-nav a{min-height:36px;padding:8px 12px;border-radius:10px;background:linear-gradient(145deg,#172b41,#101e30);border-color:#344b65;font-size:10px;transition:all .18s}
+.football-quick-nav a:hover{transform:translateY(-1px);box-shadow:0 5px 14px #0003}
+.dashboard-grid{gap:10px}
+.metric{position:relative;overflow:hidden;border-color:#30445d;border-radius:14px;background:linear-gradient(145deg,#172a40,#101c2c);box-shadow:inset 0 1px 0 #ffffff0a,0 7px 18px #0002}
+.metric:after{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:#54718e;opacity:.75}
+.metric.green:after,.football-overview-signals:after{background:#39e6a5}
+.metric.blue:after,.football-overview-live:after{background:#65c8f3}
+.metric-value{font-variant-numeric:tabular-nums;letter-spacing:-.6px}
+.metric-label{letter-spacing:.7px;line-height:1.35}
+.card{border-color:#2a4059;background:linear-gradient(150deg,#142337,#0f1a29);box-shadow:0 9px 24px #0003}
+.card h3{letter-spacing:.1px}
+#matches .priority-match-card,#matches .compact-match-card,#matches .no-signal-match-card{box-shadow:0 8px 20px #0003}
+#corners-under-lab,#yellow-cards-under-lab{scroll-margin-top:68px}
+#ai-edge-top-opportunities,#live-pressure-overview,#matches,#system-stats-card,#flashscore-match-archive-card{scroll-margin-top:68px}
+#corners-under-lab,#yellow-cards-under-lab{box-shadow:0 10px 26px #0003}
+button{transition:filter .16s,transform .16s,box-shadow .16s}
+button:hover{filter:brightness(1.08)}
+button:active{transform:translateY(1px)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid #65c8f3;outline-offset:3px}
+input,select,textarea{border-color:#344b65!important;background:#0d1928!important;color:#eef5fc!important;border-radius:9px!important}
+::selection{background:#287a62;color:#fff}
+@media(max-width:560px){
+ body{padding:9px;background:radial-gradient(ellipse at 50% -12%,#183149 0%,#0b1422 40%,#080e19 78%)}
+ .app-header{padding:12px 11px 14px;border-radius:14px}
+ .brand small{font-size:8px;letter-spacing:1px}
+ .live-indicator{padding:6px 8px;font-size:8px}
+ .sport-switch{gap:5px;padding:5px;border-radius:12px}
+ .sport-switch .sport-tab{min-height:40px;padding:9px 4px;font-size:10px}
+ .football-quick-nav{margin-inline:-1px;padding-block:8px;gap:6px}
+ .football-quick-nav a{min-height:34px;padding:7px 10px;font-size:9px}
+ .metric{padding:11px 9px;border-radius:12px}
+ .metric-value{font-size:21px}
+ .card{padding:12px;border-radius:13px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* FOOTBALL V3 – jasnejšie TOP LIVE karty a ligové skupiny. */
+#ai-edge-top-opportunities{position:relative;overflow:hidden;padding:15px!important;border-color:#31536d!important;background:radial-gradient(ellipse at 100% 0%,#1a3b51 0%,transparent 48%),linear-gradient(145deg,#14283d,#0d1928)!important;box-shadow:0 11px 28px #0004!important}
+#ai-edge-top-opportunities:after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,#5ac8f2,#7899f5,transparent)}
+#ai-edge-top-opportunities>div:first-child{display:flex;align-items:center;gap:8px;font-size:13px!important;letter-spacing:.55px}
+#ai-edge-top-opportunities>div:first-child:before{content:"";width:7px;height:7px;border-radius:50%;background:#6bd5ff;box-shadow:0 0 12px #6bd5ff}
+#ai-edge-top-opportunities .ai-edge-match{border:1px solid #35536f!important;margin:10px 0!important;overflow:hidden;transition:border-color .18s,transform .18s,box-shadow .18s}
+#ai-edge-top-opportunities .ai-edge-match:hover{border-color:#5b8bad!important;transform:translateY(-1px);box-shadow:0 10px 22px #0004}
+#ai-edge-top-opportunities .ai-edge-match-head{gap:8px}
+#ai-edge-top-opportunities .ai-edge-match-head>span:first-child{font-weight:900;letter-spacing:.1px}
+#ai-edge-top-opportunities .ai-edge-match-sub{color:#b7c9dc!important;font-size:10px!important}
+#ai-edge-top-opportunities .ai-edge-model-numbers b{color:#8de6ff!important;font-variant-numeric:tabular-nums}
+#ai-edge-top-opportunities .ai-edge-model-foot{color:#93a9c0!important;font-size:9px!important;line-height:1.5}
+#live-pressure-overview{position:relative;overflow:hidden;border-color:#3b5067!important;background:radial-gradient(ellipse at 100% 0%,#2a3540 0%,transparent 45%),linear-gradient(145deg,#172638,#101b29)!important;box-shadow:0 9px 22px #0003}
+#live-pressure-overview>div:first-child{display:flex;align-items:center;gap:8px;font-size:12px!important;letter-spacing:.5px}
+#live-pressure-overview>div:first-child:before{content:"";width:6px;height:6px;border-radius:50%;background:#f1c56c;box-shadow:0 0 10px #f1c56c}
+#matches .match-league-confirmed,#matches .match-league-other,#matches .match-league-pressure,#matches .match-league-no-signal{position:relative;overflow:hidden;border-radius:13px!important}
+#matches .match-league-confirmed{background:linear-gradient(145deg,#102a29,#0c1c26)!important;border-color:#2d695b!important}
+#matches .match-league-pressure{background:linear-gradient(145deg,#19283a,#101b2a)!important;border-color:#344a63!important}
+#matches .match-league-no-signal{background:linear-gradient(145deg,#121f30,#0c1725)!important;border-color:#293c52!important}
+#matches .match-league-confirmed>div:first-child,#matches .match-league-pressure>div:first-child,#matches .match-league-no-signal>div:first-child{padding:3px 3px 9px!important;border-bottom:1px solid #ffffff12!important}
+#matches .match-league-line{display:flex;align-items:center;gap:6px;font-weight:850!important;letter-spacing:.1px}
+#matches .priority-match-card{border-color:#38745f!important;background:linear-gradient(145deg,#142f2c,#101d2a 75%)!important;box-shadow:0 7px 18px #0003,inset 0 1px 0 #ffffff0a!important}
+#matches .compact-match-card{border-color:#3a5069!important;background:linear-gradient(145deg,#17283b,#101c2a)!important}
+#matches .no-signal-match-card{border-color:#2c4058!important;background:linear-gradient(145deg,#142236,#0e1927)!important}
+#matches .match-score{font-variant-numeric:tabular-nums;text-shadow:0 2px 10px #0005}
+#matches .match-team-name{letter-spacing:.05px}
+#matches .match-quick-stat{border-color:#354e68!important;background:linear-gradient(145deg,#1a3047,#112236)!important}
+#matches .match-data-stamp{display:inline-flex;align-items:center;gap:5px;padding:4px 7px!important;border:1px solid #293f56;border-radius:7px;background:#0b1928;font-variant-numeric:tabular-nums}
+#matches .match-data-stamp:before{content:"";width:5px;height:5px;flex:0 0 5px;border-radius:50%;background:currentColor}
+#matches .match-category-confirmed{background:linear-gradient(90deg,#123b31,#102b2b)!important;border-color:#2b765c!important}
+#matches .match-category-pressure{background:linear-gradient(90deg,#263044,#172338)!important;border:1px solid #40536b!important;color:#c4d2e2!important}
+#matches .match-category-no-signal{background:#111e2d!important;border:1px solid #304258!important;color:#9eafc2!important}
+@media(max-width:560px){
+ #ai-edge-top-opportunities{padding:12px!important}
+ #ai-edge-top-opportunities .ai-edge-match{margin:8px 0!important}
+ #matches .match-league-confirmed,#matches .match-league-other,#matches .match-league-pressure,#matches .match-league-no-signal{padding:8px!important}
+ #matches .match-league-line{font-size:10px!important}
+ #matches .match-data-stamp{font-size:8px!important}
+}
+
+
+/* MATCH DETAIL V4 – čitateľný analytický pracovný priestor. */
+#matches .priority-match-card > details,
+#matches .compact-match-card > details,
+#matches .no-signal-match-card > details{
+  margin-top:10px!important;padding-top:10px!important;
+  border-top:1px solid #344b63!important;
+}
+#matches .match-deep-view-button{
+  position:relative!important;min-height:44px!important;padding:10px 13px 10px 37px!important;
+  border:1px solid #3c607c!important;border-radius:11px!important;
+  background:linear-gradient(105deg,#173b50,#142a40 58%,#122237)!important;
+  color:#dff5ff!important;font-weight:900!important;letter-spacing:.35px!important;
+}
+#matches .match-deep-view-button:before{
+  content:"⌁";position:absolute;left:13px;top:50%;transform:translateY(-52%);
+  color:#7de0d0;font-size:19px;font-weight:700;
+}
+#matches .match-deep-view-button:after{content:"OTVORIŤ ANALÝZU";font-size:8px;color:#91afc6;letter-spacing:.7px}
+#matches .priority-match-card > details > details[open],
+#matches .compact-match-card > details > details[open],
+#matches .no-signal-match-card > details > details[open]{
+  border-color:#47718d!important;
+  background:linear-gradient(145deg,#172e45,#101e30)!important;
+  box-shadow:0 8px 20px #0003,inset 0 1px 0 #ffffff0b!important;
+}
+#matches .priority-match-card > details > details > summary,
+#matches .compact-match-card > details > details > summary,
+#matches .no-signal-match-card > details > details > summary{
+  min-height:39px!important;padding:4px 2px 9px!important;
+  font-size:11px!important;letter-spacing:.45px!important;
+}
+#matches .priority-match-card > details > details > summary:before,
+#matches .compact-match-card > details > details > summary:before,
+#matches .no-signal-match-card > details > details > summary:before{
+  content:"";width:5px;height:17px;flex:0 0 5px;border-radius:4px;
+  background:linear-gradient(#55c9ee,#39d6a0);margin-right:3px;
+}
+#matches .priority-match-card > details > details[open] > summary,
+#matches .compact-match-card > details > details[open] > summary,
+#matches .no-signal-match-card > details > details[open] > summary{color:#b8edfa!important}
+#matches .momentum-chart-legend{display:flex!important;flex-wrap:wrap!important}
+#matches .momentum-legend-item{flex:1 1 120px!important;justify-content:flex-start!important}
+#matches .momentum-chart-range{font-size:10px!important;line-height:1.55!important}
+#matches .match-timeline-rail{
+  position:relative;scrollbar-color:#4b7897 #14263a!important;
+  scroll-snap-type:x mandatory!important;
+}
+#matches .match-timeline-point{scroll-snap-align:start!important}
+#matches .match-timeline-point:first-child > div:first-child{background:#203b56!important}
+#matches .match-timeline-point:last-child > div:first-child{background:#185341!important;color:#b8f5dc!important}
+#matches .live-stat-heading{
+  display:grid!important;grid-template-columns:1fr auto 1fr!important;
+  gap:8px!important;align-items:center!important;
+  border:1px solid #2e4a62!important;border-radius:9px!important;
+}
+#matches .live-stat-heading > :first-child{text-align:left!important}
+#matches .live-stat-heading > :last-child{text-align:right!important}
+#matches .live-stat-row{border-radius:11px!important}
+#matches .live-stat-row .live-stat-values{align-items:center!important}
+#matches .live-stat-row .live-stat-values strong{min-width:42px!important;font-variant-numeric:tabular-nums}
+#matches .half-period-panel{position:relative;overflow:hidden;border-radius:11px!important}
+#matches .half-period-panel:first-child{border-top:2px solid #39d6a0!important}
+#matches .half-period-panel:last-child{border-top:2px solid #65c8f3!important}
+#matches .half-period-panel-title{font-weight:900!important;color:#dcecf9!important}
+#matches .half-period-stat-row{padding:5px 2px!important;border-bottom:1px solid #ffffff0c}
+#matches .half-period-change-row{border-radius:8px!important;padding:7px 9px!important}
+#matches .match-data-stamp{display:flex!important;align-items:center;flex-wrap:wrap;gap:5px!important}
+@media(max-width:560px){
+ #matches .match-deep-view-button{min-height:42px!important;padding:9px 10px 9px 32px!important}
+ #matches .match-deep-view-button:before{left:10px}
+ #matches .match-deep-view-button:after{font-size:7px}
+ #matches .momentum-legend-item{flex-basis:calc(50% - 6px)!important;min-width:0!important}
+ #matches .live-stat-heading{font-size:9px!important}
+ #matches .live-stat-row .live-stat-values strong{min-width:34px!important;font-size:12px!important}
+ #matches .half-period-panel{width:100%!important}
+}
+
+
+.flashscore-archive-quick-filters{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 4px}
+.flashscore-archive-filter{border:1px solid #344b65;border-radius:999px;padding:7px 11px;background:#13243a;color:#aebfd2;font-size:11px;font-weight:800;cursor:pointer;transition:background .18s,border-color .18s,color .18s}
+.flashscore-archive-filter:hover{border-color:#4c829a;color:#e5f7ff}
+.flashscore-archive-filter.active{background:linear-gradient(120deg,#174b60,#1b3b59);border-color:#36a6b5;color:#e7fbff;box-shadow:0 0 0 1px #36a6b522}
+
+/* Flashscore archive: mobile-first chart and match-comparison layout */
+#flashscore-archive-results{min-width:0;overflow:hidden}
+#flashscore-archive-results svg{display:block;max-width:100%;height:auto}
+#flashscore-archive-results *{min-width:0}
+@media(max-width:600px){
+  #flashscore-archive-results{font-size:12px}
+  #flashscore-archive-results section{max-width:100%;overflow:hidden}
+  #flashscore-archive-results button,#flashscore-archive-results select{max-width:100%;white-space:normal}
+  #flashscore-archive-results svg{width:100%!important;max-width:100%!important}
+  #flashscore-archive-results details{max-width:100%;overflow:hidden}
+  #flashscore-archive-results details>summary{overflow-wrap:anywhere;line-height:1.45}
+  #flashscore-archive-results [role="group"]{display:flex;flex-wrap:wrap;gap:6px}
+}
+@media(max-width:380px){
+  #flashscore-archive-results{font-size:11px}
+  #flashscore-archive-results svg{max-height:170px}
+  #flashscore-archive-results button{font-size:10px;padding:7px 8px}
+}
+
+/* Úvodná obrazovka – prémiový viacšportový dashboard */
+.app-header{padding:13px 3px 17px;align-items:center}
+.brand{flex-direction:row;align-items:center;gap:11px}
+.brand-mark{width:43px;height:43px;display:flex;align-items:center;justify-content:center;flex:0 0 43px;border-radius:13px;background:linear-gradient(145deg,#1a4a4a,#14283c);border:1px solid #32756a;color:#eafff8;font-size:13px;font-weight:1000;letter-spacing:-.8px;box-shadow:0 5px 18px #39e6a51c}
+.brand-mark span{color:#39e6a5;margin:0 1px}
+.brand-copy{display:flex;flex-direction:column;gap:5px;min-width:0}
+.brand h1{font-size:20px;letter-spacing:.7px}
+.brand small{font-size:9px;letter-spacing:1.15px}
+.live-indicator{font-size:9px;letter-spacing:.55px;padding:7px 9px;border-color:#31516a;background:#122235;color:#b8d4e5}
+.live-dot{background:#60a5fa;box-shadow:0 0 9px #60a5fa}
+.home-hero{position:relative;overflow:hidden;margin:2px 0 14px;padding:20px 20px 16px;border:1px solid #29465a;border-radius:18px;background:radial-gradient(ellipse at 88% 0%,#1c555044 0%,transparent 43%),linear-gradient(120deg,#142b3c 0%,#101c2c 58%,#101827 100%);box-shadow:0 12px 30px #0003}
+.home-hero:after{content:"";position:absolute;width:190px;height:190px;right:-76px;top:-100px;border:1px solid #55cdb42a;border-radius:50%;box-shadow:0 0 0 22px #55cdb40a,0 0 0 44px #55cdb407;pointer-events:none}
+.home-hero-copy{position:relative;z-index:1;max-width:650px}
+.home-eyebrow{display:flex;align-items:center;gap:7px;color:#7ddac5;font-size:9px;font-weight:900;letter-spacing:1.2px}
+.home-eyebrow span{width:6px;height:6px;border-radius:50%;background:#39e6a5;box-shadow:0 0 9px #39e6a5}
+.home-hero h2{margin:11px 0 7px;color:#f4f8fc;font-size:clamp(22px,4vw,30px);line-height:1.12;letter-spacing:-.65px}
+.home-hero h2 em{font-style:normal;color:#54d8b5}
+.home-hero p{max-width:560px;margin:0;color:#9eb2c7;font-size:12px;line-height:1.65}
+.home-feature-strip{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}
+.home-feature-strip span{padding:6px 8px;border:1px solid #355168;border-radius:7px;background:#14283a;color:#b8ccdc;font-size:8px;font-weight:900;letter-spacing:.55px}
+.sport-switch{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:0 0 15px}
+.sport-tab{display:grid;grid-template-columns:28px 1fr;grid-template-rows:auto auto;align-items:center;justify-items:start;column-gap:8px;min-height:61px;padding:10px 12px;text-align:left;background:linear-gradient(145deg,#17283b,#111d2d);border:1px solid #2d435a;border-radius:12px;color:#d7e4ef;transition:transform .18s ease,border-color .18s ease,background .18s ease}
+.sport-tab>span{grid-row:1/3;font-size:22px;align-self:center}
+.sport-tab b{font-size:11px;letter-spacing:.55px}
+.sport-tab small{font-size:8px;color:#829ab0;letter-spacing:.45px;font-weight:700}
+.sport-tab.active{background:linear-gradient(135deg,#17483f,#163044);border-color:#39bfa2;color:#eafff8;box-shadow:0 5px 16px #39e6a51a}
+.sport-tab.active small{color:#91ddca}
+.sport-tab:active{transform:translateY(1px)}
+@media(max-width:560px){.sport-switch{grid-template-columns:repeat(2,minmax(0,1fr))}.app-header{gap:7px}.brand{gap:8px}.brand-mark{width:37px;height:37px;flex-basis:37px;font-size:11px}.brand h1{font-size:17px}.brand small{font-size:8px;letter-spacing:.75px}.live-indicator{font-size:8px;padding:6px 7px}.home-hero{padding:17px 15px 14px;border-radius:15px}.home-hero p{font-size:11px}.sport-switch{gap:6px}.sport-tab{min-height:58px;padding:8px 7px;grid-template-columns:22px 1fr;column-gap:5px}.sport-tab>span{font-size:19px}.sport-tab b{font-size:10px}.sport-tab small{font-size:7px;letter-spacing:.2px}}
+
+
+
+/* SPORT MODULES · spoločný dizajnový systém pre futbal, basketbal a hokej */
+#basketball-view .basketball-hero,
+#hockey-view .hockey-hero{
+  border-radius:18px;
+  border-color:#2b4864;
+  box-shadow:0 12px 28px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.035);
+}
+#basketball-view .basketball-panel,
+#hockey-view .hockey-panel{
+  margin:12px 0;
+  padding:15px;
+  border:1px solid #2b435e;
+  border-radius:16px;
+  background:linear-gradient(150deg,#142438 0%,#101b2b 100%);
+  box-shadow:0 8px 22px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.025);
+}
+#basketball-view .basketball-section-heading,
+#hockey-view .hockey-section-heading{
+  min-height:36px;
+  padding-bottom:9px;
+  margin-bottom:10px;
+  border-bottom:1px solid rgba(125,161,197,.14);
+}
+#basketball-view .basketball-section-heading h3,
+#hockey-view .hockey-section-heading h3{
+  font-size:15px;
+  line-height:1.3;
+  letter-spacing:.1px;
+}
+#basketball-view .basketball-section-heading>div>span,
+#hockey-view .hockey-section-heading span{
+  font-size:8px;
+  letter-spacing:1.25px;
+}
+#basketball-view .basketball-view-tab,
+#hockey-view .basketball-view-tab{
+  min-height:43px;
+  border:1px solid #304b67;
+  border-radius:11px;
+  background:linear-gradient(145deg,#172a40,#111e30);
+  color:#b9cce0;
+  font-weight:900;
+  letter-spacing:.35px;
+}
+#basketball-view .basketball-view-tab.active,
+#hockey-view .basketball-view-tab.active{
+  border-color:#4baed4;
+  background:linear-gradient(120deg,#16435a,#1b3454);
+  color:#e7f8ff;
+  box-shadow:0 4px 14px rgba(55,173,218,.14);
+}
+#basketball-view #basketball-matches>div,
+#basketball-view #basketball-archive>div,
+#hockey-view .hockey-match{
+  border:1px solid #2d4965!important;
+  border-radius:13px!important;
+  background:linear-gradient(145deg,#152941,#101c2d)!important;
+  box-shadow:0 6px 16px rgba(0,0,0,.14);
+}
+#basketball-view .basketball-data-note,
+#hockey-view .hockey-footnote{
+  border:1px solid rgba(85,168,205,.2);
+  border-left:3px solid #55b9dc;
+  border-radius:0 11px 11px 0;
+  background:linear-gradient(120deg,rgba(17,43,63,.75),rgba(13,27,43,.72));
+}
+#basketball-view .basketball-hero-note,
+#hockey-view .hockey-hero-note{
+  line-height:1.55;
+}
+@media(max-width:560px){
+  #basketball-view .basketball-panel,
+  #hockey-view .hockey-panel{padding:12px;border-radius:14px}
+  #basketball-view .basketball-section-heading h3,
+  #hockey-view .hockey-section-heading h3{font-size:14px}
+}
+
+
+/* FOOTBALL HERO · rovnaká úvodná hierarchia ako v ostatných športoch */
+#football-view .football-hero{
+  position:relative;overflow:hidden;margin:0 0 12px;padding:18px;
+  border:1px solid rgba(66,151,126,.28);border-radius:18px;
+  background:radial-gradient(ellipse at 90% 8%,rgba(57,230,165,.13),transparent 42%),linear-gradient(145deg,#142b35,#101c2b 72%);
+  box-shadow:0 12px 28px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.035);
+}
+#football-view .football-hero-top{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+#football-view .football-hero-eyebrow{font-size:8px;font-weight:950;letter-spacing:1.5px;color:#75dcb6}
+#football-view .football-hero-source{display:inline-flex;align-items:center;gap:6px;padding:5px 8px;border:1px solid rgba(57,230,165,.2);border-radius:30px;background:rgba(7,35,29,.45);color:#a6dcca;font-size:8px;font-weight:900;letter-spacing:.65px}
+#football-view .football-hero-source i{width:6px;height:6px;border-radius:50%;background:#39d6a0;box-shadow:0 0 8px #39d6a0}
+#football-view .football-hero-main{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 0 16px}
+#football-view .football-hero-main h2{margin:0;color:#f1fbf7;font-size:clamp(25px,6vw,35px);font-weight:950;letter-spacing:-.7px;line-height:1}
+#football-view .football-hero-main h2 em{font-style:normal;color:#65ddb1}
+#football-view .football-hero-main p{max-width:560px;margin:8px 0 0;color:#b0c8c4;font-size:11px;line-height:1.55}
+#football-view .football-hero-ball{display:grid;place-items:center;flex:0 0 58px;width:58px;height:58px;border:1px solid rgba(93,218,174,.22);border-radius:18px;background:linear-gradient(145deg,rgba(57,230,165,.16),rgba(34,94,86,.2));font-size:31px}
+#football-view .football-hero-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+#football-view .football-hero-feature-grid>div{display:flex;min-width:0;flex-direction:column;gap:4px;padding:9px;border:1px solid rgba(125,183,163,.14);border-radius:11px;background:rgba(5,19,25,.36)}
+#football-view .football-hero-feature-grid span{color:#78cbaa;font-size:7px;font-weight:950;letter-spacing:.9px}
+#football-view .football-hero-feature-grid b{color:#e9f6f1;font-size:10px}
+#football-view .football-hero-feature-grid small{color:#9bb6b0;font-size:8px;line-height:1.35}
+@media(max-width:480px){
+ #football-view .football-hero{padding:14px;border-radius:16px}
+ #football-view .football-hero-main{padding:15px 0 13px}
+ #football-view .football-hero-ball{flex-basis:49px;width:49px;height:49px;border-radius:15px;font-size:26px}
+ #football-view .football-hero-feature-grid{gap:5px}
+ #football-view .football-hero-feature-grid>div{padding:8px 6px}
+ #football-view .football-hero-feature-grid b{font-size:9px}
+ #football-view .football-hero-feature-grid small{font-size:7px}
+}
+
+
+/* Moduly mimo TOP príležitostí sú predvolene zbalené. */
+.module-disclosure{margin:9px 0!important;padding:0!important;overflow:hidden}
+.module-disclosure>summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;padding:13px 14px;cursor:pointer;list-style:none;color:#e5effa;font-size:12px;font-weight:900;letter-spacing:.25px}
+.module-disclosure>summary::-webkit-details-marker{display:none}
+.module-disclosure>summary:after{content:'＋';margin-left:auto;color:#7dd3fc;font-size:16px}
+.module-disclosure[open]>summary:after{content:'−'}
+.module-disclosure>summary small{display:block;margin-left:auto;color:#8fa6bf;font-size:9px;font-weight:600;letter-spacing:0;text-align:right}
+.module-disclosure[open]>section{margin:0!important}
+#football-overview-details .dashboard-grid{padding:0 12px;margin:0 0 8px!important}
+#football-overview-details #dashboard-updated{padding:0 12px 10px!important}
+#ai-edge-top-simulation{margin:9px 0!important}
+</style>
+</head>
+
+<body>
+
+<header class="app-header">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true">LE<span>·</span>AI</div>
+    <div class="brand-copy">
+      <h1>LIVE EDGE AI PRO</h1>
+      <small>SPORTS INTELLIGENCE · LIVE ANALYTICS</small>
+    </div>
+  </div>
+  <div class="live-indicator"><span class="live-dot"></span> ANALYTICS HUB</div>
+</header>
+
+<div class="sport-switch" role="group" aria-label="Výber športu">
+  <button id="football-tab" class="sport-tab active" type="button"><span>⚽</span><b>FUTBAL</b><small>HLAVNÝ MODUL</small></button>
+  <button id="basketball-tab" class="sport-tab" type="button"><span>🏀</span><b>BASKETBAL</b><small>LIVE ANALYTICS</small></button>
+  <button id="hockey-tab" class="sport-tab" type="button"><span>🏒</span><b>HOKEJ</b><small>LIVE ANALYTICS</small></button>
+</div>
+
+<div id="football-view">
+  <section class="football-hero" aria-label="Futbalový analytický modul">
+    <div class="football-hero-top">
+      <span class="football-hero-eyebrow">LIVE EDGE · FOOTBALL INTELLIGENCE</span>
+      <span class="football-hero-source"><i></i> FLASHSCORE DATA</span>
+    </div>
+    <div class="football-hero-main">
+      <div>
+        <h2>FOOTBALL <em>LAB</em></h2>
+        <p>Hlavný analytický modul platformy. Živé zápasy, potvrdené modelové signály, tlak a historické merania z Flashscore.</p>
+      </div>
+      <div class="football-hero-ball" aria-hidden="true">⚽</div>
+    </div>
+    <div class="football-hero-feature-grid">
+      <div><span>01 / LIVE</span><b>Živé zápasy</b><small>Aktuálny stav a štatistiky</small></div>
+      <div><span>02 / AI MODELS</span><b>Analytické moduly</b><small>Signály a samostatné testy</small></div>
+      <div><span>03 / ARCHIVE</span><b>Historické dáta</b><small>Uložené snímky a vývoj</small></div>
+    </div>
+  </section>
+<nav class="football-quick-nav" aria-label="Rýchla navigácia futbal">
+  <a href="#ai-edge-top-opportunities">🎯 TOP príležitosti</a>
+  <a href="#live-pressure-overview">🔥 Tlak</a>
+  <a href="#corners-under-lab">🚩 Rohy UNDER</a>
+  <a href="#yellow-cards-under-lab">🟨 Karty O/U</a>
+  <a href="#ai-edge-selector-panel">🧠 AI analýza</a>
+  <a href="#matches">⚽ LIVE zápasy</a>
+  <a href="#system-stats-card">📊 Štatistiky</a>
+  <a href="#flashscore-match-archive-card">🗂 Archív</a>
+</nav>
+
+<details class="card module-disclosure" id="football-overview-details"><summary>📊 ZÁKLADNÝ LIVE PREHĽAD <small>Počty zápasov, signálov a stav dát</small></summary>
+<div class="dashboard-grid football-overview-grid" aria-label="Futbalový LIVE prehľad">
+  <div class="metric football-overview-live"><div class="metric-value" id="dashboard-live-count">—</div><div class="metric-label">LIVE zápasy</div></div>
+  <div class="metric football-overview-signals"><div class="metric-value" id="dashboard-signal-count">—</div><div class="metric-label">Potvrdené signály</div></div>
+  <div class="metric football-overview-pressure"><div class="metric-value" id="dashboard-pressure-count">—</div><div class="metric-label">Zvýšený tlak</div></div>
+  <div class="metric football-overview-status metric-status"><div class="metric-value" id="dashboard-data-status">ČAKÁM</div><div class="metric-label">Stav dát</div></div>
+</div>
+<p id="dashboard-updated">Posledná aktualizácia: čakám na prvý zber</p>
+</details>
+<details id="ai-edge-top-simulation" class="card ai-edge-top-simulation-card" aria-live="polite" aria-label="Simulácia AI EDGE pri individuálnom minimálnom kurze"><summary class="ai-edge-top-simulation-heading"><span>AI EDGE · SIMULÁCIA MINIMÁLNYCH KURZOV</span><small>1 jednotka / zápas</small></summary><div class="ai-edge-top-simulation-content"><div id="ai-edge-top-simulation-summary" class="ai-edge-top-simulation-summary"><span>Načítavam vyhodnotené predikcie…</span></div><p class="ai-edge-top-simulation-note">Samostatné výsledky AI EDGE 25 a GÓL DO KONCA ZÁPASU. Hypotetická simulácia podľa minimálneho kurzu modelu, nie potvrdený reálny zisk.</p></div></details>
+<div id="live-data-health" aria-live="polite"><span>Kontrola aktualizácie sa pripravuje…</span></div>
+
+<section id="ai-edge-top-opportunities" aria-live="polite" aria-label="Najlepšie LIVE príležitosti podľa validovaného modelu" style="padding:13px 14px;margin:10px 0;border:1px solid #31566c;border-left:3px solid #38bdf8;border-radius:13px;background:linear-gradient(135deg,#14263a 0%,#101b2a 100%);"><div style="font-size:12px;font-weight:900;color:#d7f2ff">🎯 TOP LIVE PRÍLEŽITOSTI</div><div style="font-size:10px;color:#8fa6bf;margin-top:5px">Načítavam validované modelové kandidáty…</div></section>\n\n<details class="card module-disclosure" id="live-pressure-details"><summary>🔥 LIVE TLAK <small>Otvoriť prehľad zápasov s najvyššou aktivitou</small></summary>
+<section id="live-pressure-overview" aria-live="polite" aria-label="Doplnková analýza tlaku v LIVE zápasoch">
+  <div style="font-size:12px;font-weight:900;color:#c8e7ff">🔥 TOP LIVE TLAK</div>
+  <div style="font-size:10px;color:#8fa6bf;margin-top:5px">Čakám na aktuálne štatistiky zápasov…</div>
+</section>
+</details>
+
+<details class="card module-disclosure" id="corners-under-details"><summary>🚩 ROHY UNDER LAB <small>Samostatná analytika rohov</small></summary>
+<section id="corners-under-lab" class="corners-lab" aria-live="polite" aria-label="AI rohy UNDER shadow prehľad">
+  <div class="corners-lab-head">
+    <div><div class="corners-lab-eyebrow">FLASHScore DATA · TOTAL MATCH CORNERS</div><h3 class="corners-lab-title">🚩 ROHY UNDER LAB</h3></div>
+    <span class="corners-lab-badge">SHADOW MODE</span>
+  </div>
+  <p class="corners-lab-subtitle">Samostatná analýza celkového počtu rohov v zápase. Štyri hranice, nezávislé vyhodnotenie a žiadne automatické tipy.</p>
+  <div id="corners-under-overview" class="corners-lab-grid"><div class="corners-line-card">Načítavam tréningové dáta…</div></div>
+  <div id="corners-under-meta" class="corners-lab-foot">Čakám na prvý report modelu.</div>
+</section>
+</details>
+
+
+<details class="card module-disclosure" id="yellow-cards-under-details"><summary>🟨 ŽLTÉ KARTY LAB <small>Samostatná analytika kariet</small></summary>
+<section id="yellow-cards-under-lab" class="cards-lab" aria-live="polite" aria-label="AI žlté karty OVER UNDER shadow prehľad">
+  <div class="cards-lab-head">
+    <div><div class="cards-lab-eyebrow">FLASHSCORE DATA · TOTAL MATCH YELLOW CARDS</div><h3 class="cards-lab-title">🟨 ŽLTÉ KARTY OVER / UNDER LAB</h3></div>
+    <span class="cards-lab-badge">SHADOW MODE</span>
+  </div>
+  <p class="cards-lab-subtitle">Samostatná analýza celkového počtu žltých kariet v zápase. Hranice OVER aj UNDER, nezávislé vyhodnotenie a žiadne automatické tipy.</p>
+  <div id="yellow-cards-under-overview" class="cards-lab-grid"><div class="cards-line-card">Načítavam tréningové dáta…</div></div>
+  <div id="yellow-cards-under-meta" class="cards-lab-foot">Čakám na prvý report modelu.</div>
+</section>
+</details>
+
+
+<details class="card module-disclosure" id="ai-edge-prediction-details"><summary>🧠 LIVE PREDIKČNÝ PREHĽAD <small>Otvoriť validované predikcie a stav modelu</small></summary>
+<section id="ai-edge-selector-panel" class="card ai-edge-card" aria-live="polite">
+  <div class="ai-edge-head">
+    <div><div class="ai-edge-kicker">LIVE INTELLIGENCE · FLASHSCORE</div><h3>🎯 AI EDGE SELECTOR</h3>
+      <p>Analýza diania na ihrisku · tlak, tempo a predbežný výhľad</p></div>
+    <span class="ai-edge-mode">LIVE PREDIKCIE</span>
+  </div>
+  <div id="ai-edge-state" class="ai-edge-state muted">NAČÍTAVAM AKTUÁLNE LIVE DÁTA…</div>
+  <div id="ai-edge-metrics" class="ai-edge-metrics">
+    <div class="ai-edge-metric"><strong>—</strong><span>LIVE zápasy</span></div>
+    <div class="ai-edge-metric"><strong>—</strong><span>So štatistikami</span></div>
+    <div class="ai-edge-metric"><strong>—</strong><span>Vyhodnotiteľné merania</span></div>
+    <div class="ai-edge-metric"><strong>—</strong><span>Čerstvosť dát</span></div>
+  </div>
+  <div class="ai-edge-section-title">ONLINE TRÉNING · IBA NOVÉ LIVE MERANIA</div>
+  <div id="ai-edge-model-status" class="ai-edge-note">Inicializácia dopredného LIVE tréningu…</div>
+  <div class="ai-edge-section-title">LIVE PREDIKČNÝ PREHĽAD</div>
+  <div id="ai-edge-live-list" class="ai-edge-live-list"><p>Čakám na aktuálne zápasy…</p></div>
+  <div id="ai-edge-data-meta" class="ai-edge-data-meta"></div>
+  <details id="ai-edge-prediction-history" class="ai-edge-history-details">
+    <summary><span>PREDIKČNÁ HISTÓRIA · AUTOMATICKÉ VYHODNOTENIE</span><small>Podrobnosti a všetky zachytené predikcie</small></summary>
+    <div class="ai-edge-history-content">
+      <div id="ai-edge-accuracy-engine" class="ai-edge-data-meta"><div>AI ACCURACY ENGINE · čaká na vyhodnotené predikcie…</div></div>
+      <style id="ai-edge-accuracy-engine-style">\n    #ai-edge-accuracy-engine{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px;margin:10px 0;padding:12px;border:1px solid #2b4658;border-left:3px solid #39bfa2;border-radius:12px;background:linear-gradient(135deg,#142638,#101b2a)}\n    #ai-edge-accuracy-engine .ai-edge-accuracy-head{grid-column:1/-1;display:flex;flex-direction:column;gap:3px;color:#e6f4f7;font-size:12px}\n    #ai-edge-accuracy-engine .ai-edge-accuracy-head span,#ai-edge-accuracy-engine .ai-edge-accuracy-item span,#ai-edge-accuracy-engine .ai-edge-accuracy-item small{color:#91a8bd;font-size:10px}\n    #ai-edge-accuracy-engine .ai-edge-accuracy-item{display:flex;flex-direction:column;gap:5px;padding:10px;border:1px solid #2a4055;border-radius:9px;background:#0e1a29}\n    #ai-edge-accuracy-engine .ai-edge-accuracy-item strong{font-size:11px;color:#dceaf5}\n    #ai-edge-accuracy-engine .ai-edge-accuracy-item b{font-size:21px;color:#39e6a5}\n    #ai-edge-accuracy-engine .ai-edge-accuracy-item small{font-weight:800;letter-spacing:.3px}\n    #ai-edge-accuracy-engine .ai-edge-note{grid-column:1/-1;margin:2px 0 0}\n  
+/* TOP LIVE – kompaktné karty a stabilná farba podľa modulu */
+#ai-edge-top-opportunities .ai-edge-match{padding:11px 12px 11px 15px!important;border:1px solid color-mix(in srgb,var(--module-color) 42%,#26394f)!important;border-left:4px solid var(--module-color)!important;background:linear-gradient(125deg,color-mix(in srgb,var(--module-color) 12%,#122033),#0c1725 72%)!important;box-shadow:0 6px 16px rgba(0,0,0,.16)}
+#ai-edge-top-opportunities .ai-edge-match:before{display:none}
+#ai-edge-top-opportunities .ai-edge-match-head>span:first-child{font-size:13px;font-weight:900;color:#f1f6fc}
+#ai-edge-top-opportunities .ai-edge-match-head>span:last-child{border-color:color-mix(in srgb,var(--module-color) 48%,#405a73);color:var(--module-color)}
+#ai-edge-top-opportunities .ai-edge-match-sub{margin-top:5px!important;font-size:10px;color:#a9bfd3;line-height:1.4}
+#ai-edge-top-opportunities .ai-edge-match-sub b{color:var(--module-color);font-size:10px}
+#ai-edge-top-opportunities .ai-edge-model-numbers{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:5px!important;margin-top:9px!important}
+#ai-edge-top-opportunities .ai-edge-model-numbers b{padding:8px 4px 2px!important;text-align:center;border-color:color-mix(in srgb,var(--module-color) 32%,#2d455d)!important;background:color-mix(in srgb,var(--module-color) 10%,#102238)!important;color:var(--module-color)!important;font-size:17px!important}
+#ai-edge-top-opportunities .ai-edge-model-numbers span{padding:0 3px 7px!important;text-align:center;border-color:color-mix(in srgb,var(--module-color) 32%,#2d455d)!important;background:color-mix(in srgb,var(--module-color) 10%,#102238)!important;font-size:8px!important;letter-spacing:.15px}
+#ai-edge-top-opportunities .ai-edge-opportunity-details{margin-top:8px}
+#ai-edge-top-opportunities .ai-edge-opportunity-details>summary{cursor:pointer;color:#8fa6bf;font-size:9px;font-weight:800;letter-spacing:.35px}
+#ai-edge-top-opportunities .ai-edge-opportunity-details[open]{margin-top:9px;padding-top:8px;border-top:1px solid rgba(137,165,194,.16)}
+#ai-edge-top-opportunities .ai-edge-opportunity-details .ai-edge-quality-line{margin:0 0 7px!important}
+@media(max-width:420px){#ai-edge-top-opportunities .ai-edge-model-numbers{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+
+
+
+/* LIVE EDGE PRO · TOP UI refresh 2026-12 */
+#ai-edge-top-opportunities{
+  position:relative!important;overflow:hidden!important;
+  padding:15px!important;margin:12px 0 14px!important;
+  border:1px solid rgba(89,157,196,.34)!important;
+  border-left:3px solid #38bdf8!important;border-radius:16px!important;
+  background:radial-gradient(ellipse at 92% 0%,rgba(56,189,248,.12),transparent 36%),linear-gradient(145deg,#12243a 0%,#0b1726 72%)!important;
+  box-shadow:0 12px 28px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.035)!important;
+}
+#ai-edge-top-opportunities>div:first-child{
+  padding:2px 0 11px!important;border-bottom:1px solid rgba(137,165,194,.17);
+}
+#ai-edge-top-opportunities>div:first-child>div:first-child{
+  font-size:14px!important;letter-spacing:.8px!important;color:#e8f6ff!important;
+}
+#ai-edge-top-opportunities [data-top-refresh]{
+  min-height:36px!important;padding:8px 12px!important;border-radius:10px!important;
+  border-color:rgba(56,189,248,.48)!important;background:linear-gradient(135deg,rgba(14,116,164,.3),rgba(15,48,70,.7))!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06)!important;
+}
+#ai-edge-top-opportunities [aria-label='Filtrovanie TOP príležitostí']{
+  gap:7px!important;padding:8px 1px 11px!important;margin-bottom:8px!important;
+}
+#ai-edge-top-opportunities [data-top-filter]{
+  min-height:38px!important;padding:7px 12px!important;border-radius:10px!important;
+  font-size:10px!important;letter-spacing:.25px!important;
+  background:linear-gradient(145deg,color-mix(in srgb,currentColor 13%,#102238),#0d1a2a)!important;
+}
+#ai-edge-top-opportunities .ai-edge-live-list{gap:10px!important;margin-top:8px!important}
+#ai-edge-top-opportunities .ai-edge-match{
+  padding:13px!important;border:1px solid color-mix(in srgb,var(--module-color) 38%,#263d55)!important;
+  border-radius:13px!important;
+  background:linear-gradient(145deg,color-mix(in srgb,var(--module-color) 8%,#14263a),#0b1725 78%)!important;
+  box-shadow:0 8px 20px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.035)!important;
+}
+#ai-edge-top-opportunities .ai-edge-match:before{
+  width:4px!important;background:var(--module-color)!important;opacity:.95;
+}
+#ai-edge-top-opportunities .ai-edge-match-head{
+  gap:8px!important;font-size:13px!important;line-height:1.45!important;
+}
+#ai-edge-top-opportunities .ai-edge-match-head>span:first-child{
+  min-width:0;flex:1 1 190px;color:#f1f7ff!important;font-weight:900!important;
+}
+#ai-edge-top-opportunities .ai-edge-match-head>span:last-child{
+  flex:0 0 auto;padding:5px 8px!important;border-color:color-mix(in srgb,var(--module-color) 48%,#344b62)!important;
+  background:#081522!important;color:#e9f5ff!important;font-size:11px!important;
+}
+#ai-edge-top-opportunities .ai-edge-match-sub{
+  margin-top:5px!important;color:#9eb4ca!important;font-size:10px!important;
+}
+#ai-edge-top-opportunities .ai-edge-model-numbers{
+  gap:7px!important;margin-top:11px!important;
+}
+#ai-edge-top-opportunities .ai-edge-model-numbers b{
+  padding:9px 10px 3px!important;border-color:color-mix(in srgb,var(--module-color) 34%,#2d455d)!important;
+  background:linear-gradient(145deg,color-mix(in srgb,var(--module-color) 12%,#102238),#0e1c2d)!important;
+  font-size:18px!important;line-height:1.15!important;
+}
+#ai-edge-top-opportunities .ai-edge-model-numbers span{
+  padding:1px 10px 9px!important;border-color:color-mix(in srgb,var(--module-color) 34%,#2d455d)!important;
+  background:#0d1a29!important;color:#9fb4c9!important;font-size:8px!important;
+  letter-spacing:.45px!important;font-weight:850!important;
+}
+#ai-edge-top-opportunities .ai-edge-model-numbers b:nth-of-type(2){
+  color:#b8c8ff!important;
+}
+#ai-edge-top-opportunities .ai-edge-model-numbers b:nth-of-type(3){
+  color:#86efac!important;text-shadow:0 0 12px rgba(74,222,128,.18);
+}
+#ai-edge-top-opportunities .ai-edge-opportunity-details>summary{
+  display:inline-flex;align-items:center;gap:6px;min-height:32px;
+  padding:6px 9px;border:1px solid rgba(137,165,194,.2);border-radius:8px;
+  background:rgba(18,36,55,.75);color:#c3d8eb!important;
+}
+#ai-edge-top-opportunities .ai-edge-opportunity-details[open]>summary{
+  color:#e7f5ff!important;border-color:rgba(56,189,248,.3);
+}
+#ai-edge-top-opportunities .ai-edge-odds-check{
+  gap:9px!important;padding:10px!important;border-color:rgba(137,165,194,.2)!important;
+  background:rgba(7,19,31,.72)!important;
+}
+#ai-edge-top-opportunities .ai-edge-odds-check input{
+  min-height:38px!important;border-radius:8px!important;border-color:#49647e!important;
+}
+#ai-edge-top-opportunities .ai-edge-model-foot{
+  color:#93a9bf!important;line-height:1.55!important;
+}
+@media(max-width:480px){
+  #ai-edge-top-opportunities{padding:11px!important;border-radius:13px!important}
+  #ai-edge-top-opportunities>div:first-child>div:first-child{font-size:12px!important}
+  #ai-edge-top-opportunities [data-top-refresh]{font-size:9px!important;padding:7px 9px!important}
+  #ai-edge-top-opportunities [data-top-filter]{min-height:36px!important;padding:6px 10px!important}
+  #ai-edge-top-opportunities .ai-edge-match{padding:11px!important}
+  #ai-edge-top-opportunities .ai-edge-model-numbers{gap:5px!important}
+  #ai-edge-top-opportunities .ai-edge-model-numbers b{font-size:16px!important;padding:8px 8px 3px!important}
+  #ai-edge-top-opportunities .ai-edge-model-numbers span{font-size:8px!important;padding:1px 8px 8px!important}
+}
+
+</style>\n  <div id="ai-edge-prediction-summary" class="ai-edge-data-meta"><div>Predikčné záznamy sa pripravujú…</div></div>
+      <div id="ai-edge-prediction-log" class="ai-edge-live-list"><p>Zatiaľ bez predikčných záznamov.</p></div>
+    </div>
+  </details>
+  <details id="ai-edge-strategy-simulator" class="ai-edge-sim-panel">
+    <summary class="ai-edge-sim-summary">ROZŠÍRENÉ ŠTATISTIKY · BACKTEST S HYPOTETICKÝM KURZOM</summary>
+    <p class="ai-edge-note">Porovnanie rovného vkladu s AI PROGRESSION: po 3 po sebe idúcich prehrách sa ďalší vklad zvýši o 50 %, po ďalších 3 prehrách znovu, maximálne na 3× základ. Po jednej výhre sa vklad vráti na základ.</p>
+    <p class="ai-edge-note">Samostatné vyhodnotenie MODEL_15 a MODEL_25. V rámci každého horizontu sa započíta najviac jedna stávka na jeden zápas; opakované päťminútové merania sa nepočítajú ako nové nezávislé stávky.</p>
+    <div class="ai-edge-sim-inputs">
+      <label>Hypotetický kurz<input id="ai-edge-sim-odds" type="number" min="1.01" step="0.01" value="2.50"></label>
+      <label>Počiatočný bankroll<input id="ai-edge-sim-bankroll" type="number" min="1" step="1" value="100"></label>
+      <label>Základný vklad (€)<input id="ai-edge-sim-stake" type="number" min="0.01" step="0.01" value="10"></label>
+    </div>
+    <button id="ai-edge-sim-run" type="button" class="ai-edge-sim-button">PREPOČÍTAŤ SIMULÁCIU</button>
+    <div id="ai-edge-strategy-results" class="ai-edge-sim-results">Načítavam vyhodnotené modelové predikcie…</div>
+  </details>
+  <p class="ai-edge-note">Predikcie sa ukladajú trvalo do Flashscore dátovej vetvy a automaticky sa vyhodnocujú. Predikčné okná počítajú s pracovným 5-minútovým bufferom na oneskorenie dát. Staršie shadow záznamy uložené iba v jednotlivých prehliadačoch sa do serverovej histórie nedajú automaticky preniesť.</p>
+  <p id="ai-edge-warning" class="ai-edge-warning">Index tlaku je experimentálny signál z dostupných štatistík, nie overená pravdepodobnosť gólu. Model sa nesmie zamieňať s potvrdenou úspešnosťou.</p>
+  <div class="ai-edge-footer"><span id="ai-edge-updated">Čakám na LIVE feed…</span><span id="ai-edge-audit-status">Režim: LIVE predikcie</span></div>
+</section>
+</details>
+
+<div id="signal" hidden></div>
+
+<details class="card module-disclosure" id="all-live-matches-details"><summary>⚽ VŠETKY LIVE ZÁPASY <small>Otvoriť kompletný zoznam a filtre</small></summary>
+<div class="live-filter-bar" role="group" aria-label="Filtrovanie LIVE zápasov">
+  <button type="button" class="live-filter-btn" data-live-filter="confirmed" aria-pressed="false">⚡ Signály</button>
+  <button type="button" class="live-filter-btn" data-live-filter="pressure" aria-pressed="false">⚠ Tlak</button>
+  <button type="button" class="live-filter-btn" data-live-filter="none" aria-pressed="false">Bez signálu</button>
+</div>
+<div class="card">
+  <p id="matches">Načítavam LIVE zápasy...</p>
+</div>
+</details>
+
+<details class="card engine-details">
+  <summary>
+    <span class="engine-heading">
+      <span class="engine-heading-icon">🧠</span>
+      <span class="engine-heading-copy">
+        <span class="engine-heading-title">AI PRESSURE ENGINE</span>
+        <span class="engine-heading-subtitle">Technický prehľad a stav signalizácie</span>
+      </span>
+    </span>
+    <span class="engine-tag">DIAGNOSTIKA</span>
+  </summary>
+  <div id="pressure-engine"><p>Načítavam diagnostiku...</p></div>
+</details>
+
+<details class="card stats-card" id="api-data-quality">
+  <summary>🧪 KVALITA API DÁT · POKRYTIE ŠTATISTÍK</summary>
+  <div id="api-data-quality-content"><p>Vyhodnocujem dostupnosť API štatistík...</p></div>
+</details>
+<details class="card stats-card" id="system-stats-card" aria-label="Štatistiky systému a analytické centrum">
+<summary>
+  <span class="system-stats-icon" aria-hidden="true">📊</span>
+  <span class="system-stats-heading">
+    <span class="system-stats-title">ŠTATISTIKY SYSTÉMU</span>
+    <span class="system-stats-subtitle">Výsledky signálov · kvalita zberu · analytika modelu</span>
+  </span>
+</summary>
+<div class="system-stats-intro">CENTRUM ANALYTIKY · Údaje sa zobrazujú z uložených záznamov. OPEN a UNRESOLVED sa nezamieňajú za prehry; úspešnosť nie je automaticky ROI.</div>
+<div id="system-stats"><p>Načítavam štatistiky...</p></div>
+</details>
+
+<details class="card stats-card" id="football-model-performance-center">
+  <summary>🧠 FUTBAL MODEL PERFORMANCE CENTER · VÝSLEDKY VŠETKÝCH MODULOV</summary>
+  <div id="football-model-performance-center-content"><p>Načítavam samostatné výsledky BTTS a AI modelov...</p></div>
+</details>
+
+
+
+<details class="card archive-card" id="flashscore-match-archive-card">
+  <summary>
+    <span>⚽ NOVÝ ARCHÍV ZÁPASOV · FLASHSCORE</span>
+    <span class="archive-count" id="flashscore-archive-count">0</span>
+  </summary>
+  <div class="archive-filters">
+    <label for="flashscore-archive-date">Dátum snímok</label>
+    <input id="flashscore-archive-date" type="date">
+    <label for="flashscore-archive-search">Vyhľadať tím, súťaž alebo minútu</label>
+    <input id="flashscore-archive-search" type="search" placeholder="Napr. Slovan, Premier League, 67">
+    <div class="flashscore-archive-quick-filters" role="group" aria-label="Rýchle filtre archívu">
+      <button type="button" class="flashscore-archive-filter active" data-flashscore-filter="all" aria-pressed="true">Všetky</button>
+      <button type="button" class="flashscore-archive-filter" data-flashscore-filter="score" aria-pressed="false">⚽ Zmena skóre</button>
+      <button type="button" class="flashscore-archive-filter" data-flashscore-filter="multiple" aria-pressed="false">▤ Viac snímok</button>
+      <button type="button" class="flashscore-archive-filter" data-flashscore-filter="stats" aria-pressed="false">▥ So štatistikami</button>
+    </div>
+    <button id="flashscore-archive-load" type="button">NAČÍTAŤ ZÁZNAMY</button>
+  </div>
+  <p id="flashscore-archive-status">Čakám na nový Flashscore archív...</p>
+  <div id="flashscore-archive-results"></div>
+</details>
+
+<details class="card archive-card" id="flashscore-btts-archive-card">
+  <summary>
+    <span>🔵 NOVÝ BTTS SIGNÁLNY ARCHÍV · FLASHSCORE</span>
+    <span class="archive-count" id="btts-signal-archive-count">0</span>
+  </summary>
+  <div id="btts-signal-archive"><p>Čakám na prvé Flashscore BTTS signály...</p></div>
+</details>
+
+<button onclick="location.reload()">
+OBNOVIŤ SKENER
+</button>
+
+</div>
+
+<div id="basketball-view" class="basketball-shell" style="display:none">
+  <section class="basketball-hero">
+    <div class="basketball-hero-top">
+      <span class="basketball-eyebrow">LIVE EDGE · COURT INTELLIGENCE</span>
+      <span class="basketball-live-indicator"><i></i> LIVE MONITORING</span>
+    </div>
+    <div class="basketball-hero-main">
+      <div>
+        <h2>BASKETBALL <em>LAB</em></h2>
+        <p>Živé skóre, tempo zápasu, analýza štvrtín a samostatné testovanie basketbalových modelov.</p>
+      </div>
+      <div class="basketball-orb" aria-hidden="true">🏀</div>
+    </div>
+    <div class="basketball-feature-grid">
+      <div><span>01 / LIVE</span><b>Live scoreboard</b><small>Skóre a vývoj zápasov</small></div>
+      <div><span>02 / MODEL</span><b>Next period</b><small>Odhad bodov ďalšieho obdobia</small></div>
+      <div><span>03 / DATA</span><b>Performance</b><small>Chyba, vzorka a archív</small></div>
+    </div>
+    <small class="basketball-hero-note">Modely sú experimentálne. Predikcia sa zobrazí len pri dostupných dátach; nejde o garantovaný výsledok ani automatický stávkový tip.</small>
+  </section>
+  <div class="basketball-view-switch" role="group" aria-label="Zobrazenie basketbalu">
+    <button id="basketball-live-tab" class="basketball-view-tab active" type="button" aria-pressed="true">🏀 LIVE CENTER</button>
+    <button id="basketball-archive-tab" class="basketball-view-tab" type="button" aria-pressed="false">▤ ARCHÍV</button>
+  </div>
+  <section id="basketball-live-panel">
+    <div class="card basketball-panel basketball-predictor-panel" id="basketball-predictor-panel">
+      <div class="basketball-section-heading">
+        <div><span>AI MODEL · EXPERIMENTAL</span><h3>🎯 NEXT PERIOD + FULL GAME PREDICTOR</h3></div>
+        <b class="basketball-section-icon">◈</b>
+      </div>
+      <p id="basketball-predictor-meta">Pripravujem formátovo oddelený model z historických období...</p>
+      <div id="basketball-predictor-list"><p>Predikcie sa zobrazia po nazbieraní dostatočného počtu kompletných zápasov.</p></div>
+      <p class="basketball-panel-note">V3/V5 odhad bodov ďalšej štvrtiny, V4 druhého polčasu NCAA mužov a nový V6 shadow test celkového počtu bodov do konca zápasu. V6 používa iba dokončené štvrtiny a historické zápasy rovnakej ligy. Bez kurzov a bez automatických stávkových odporúčaní.</p>
+    </div>
+    <details class="card stats-card basketball-panel basketball-performance-panel" id="basketball-model-performance">
+      <summary>🧠 MODEL PERFORMANCE CENTER · PRESNOSŤ A KVALITA DÁT</summary>
+      <div id="basketball-model-performance-content">
+        <p>Načítavam vyhodnotenie modelu...</p>
+      </div>
+    </details>
+    <div class="card basketball-panel basketball-live-panel">
+      <div class="basketball-section-heading">
+        <div><span>LIVE SCOREBOARD</span><h3>🏀 Prebiehajúce zápasy</h3></div>
+        <b class="basketball-section-icon">●</b>
+      </div>
+      <p id="basketball-meta">Čakám na prvý zber basketbalových dát...</p>
+      <div id="basketball-matches"><p>Ak momentálne neprebieha žiadny zápas, zobrazí sa tu informácia o poslednom zbere.</p></div>
+    </div>
+  </section>
+  <section id="basketball-archive-panel" style="display:none">
+    <div class="card basketball-panel">
+      <div class="basketball-section-heading">
+        <div><span>HISTORICAL DATA</span><h3>🏁 Archív basketbalu</h3></div>
+        <b class="basketball-section-icon">▤</b>
+      </div>
+      <p id="basketball-archive-meta">Archív sa pripravuje...</p>
+      <div id="basketball-archive"><p>Po prvom zbere ukončených zápasov sa tu zobrazia výsledky.</p></div>
+    </div>
+  </section>
+  <div class="basketball-data-note"><b>DATA POLICY</b><span>Basketbal má vlastný zber, archív a modelovú validáciu. Je oddelený od futbalových a hokejových signálov.</span></div>
+</div>
+
+
+<div id="hockey-view" class="hockey-shell" style="display:none">
+  <section class="hockey-hero">
+    <div class="hockey-hero-top"><span class="hockey-eyebrow">LIVE EDGE · ICE INTELLIGENCE</span><span class="hockey-live-indicator"><i></i> LIVE MONITORING</span></div>
+    <div class="hockey-hero-main"><div><h2>HOCKEY <em>LAB</em></h2><p>Živé výsledky, vývoj tretín a dátový základ pre samostatné hokejové AI modely.</p></div><div class="hockey-puck">🏒</div></div>
+    <div class="hockey-feature-grid">
+      <div><span>01 / LIVE</span><b>LIVE zápasy</b><small>Aktuálne skóre a čas</small></div>
+      <div><span>02 / DATA</span><b>Štatistiky</b><small>Strely a výkon tímov*</small></div>
+      <div><span>03 / ARCHIVE</span><b>História</b><small>Ukončené stretnutia</small></div>
+    </div>
+    <small class="hockey-hero-note">* LIVE štatistiky sú oddelené od PREMATCH modelu, ktorý používa výhradne historické výsledky a predzápasový rozpis Flashscore.</small>
+  </section>
+  <div class="basketball-view-switch hockey-switch" role="group" aria-label="Zobrazenie hokeja">
+    <button id="hockey-live-tab" class="basketball-view-tab active" type="button" aria-pressed="true">🏒 LIVE ZÁPASY</button>
+    <button id="hockey-archive-tab" class="basketball-view-tab" type="button" aria-pressed="false">▤ ARCHÍV</button>
+  </div>
+  <section id="hockey-live-panel">
+    <div class="card hockey-panel"><div class="hockey-section-heading"><div><span>LIVE CENTER</span><h3>Prebiehajúce zápasy</h3></div><b class="hockey-section-icon">●</b></div><p id="hockey-meta" class="hockey-meta">Čakám na prvý hokejový zber...</p><div id="hockey-matches"><p>Načítavam hokejové dáta...</p></div></div>
+    <div class="card hockey-panel hockey-readiness"><div class="hockey-section-heading"><div><span>AI DATA MONITOR</span><h3>Pripravenosť dát pre model</h3></div><b class="hockey-section-icon">◈</b></div><div id="hockey-data-quality"><p class="hockey-meta">Vyhodnocujem dostupnosť hokejových dát...</p></div></div>
+  </section>
+  <section id="hockey-archive-panel" style="display:none">
+    <div class="card hockey-panel"><div class="hockey-section-heading"><div><span>HISTORICKÉ DÁTA</span><h3>Archív zápasov</h3></div><b class="hockey-section-icon">▤</b></div>
+      <div class="archive-filters hockey-filters">
+        <label for="hockey-archive-league">Liga</label><select id="hockey-archive-league"><option value="">Všetky ligy</option></select>
+        <label for="hockey-archive-date">Dátum</label><input id="hockey-archive-date" type="date">
+        <button id="hockey-archive-apply" type="button">POUŽIŤ FILTER</button>
+      </div>
+      <p id="hockey-archive-meta" class="hockey-meta">Archív sa pripravuje...</p><div id="hockey-archive"><p>Po prvom zbere ukončených zápasov sa tu zobrazia výsledky.</p></div>
+    </div>
+  </section>
+  <div class="hockey-footnote"><b>O DÁTACH</b><p>Samostatný hokejový zber výhradne z Flashscore. Výsledky a štatistiky sa zobrazujú podľa dostupnosti dát Flashscore. Hokejové modely budú trénované a vyhodnocované nezávisle od futbalu a basketbalu.</p></div>
+</div>
+
+
+<script>
+(() => {
+  const views = { football: document.getElementById("football-view"), basketball: document.getElementById("basketball-view"), hockey: document.getElementById("hockey-view") };
+  const tabs = { football: document.getElementById("football-tab"), basketball: document.getElementById("basketball-tab"), hockey: document.getElementById("hockey-tab") };
+  const sportModules = {
+    basketball: "./basketball.js?v=13",
+    hockey: "./hockey.js?v=15"
+  };
+  const sportModuleLoads = new Map();
+  function loadSportModule(sport) {
+    const src = sportModules[sport];
+    if (!src) return Promise.resolve();
+    if (sportModuleLoads.has(sport)) return sportModuleLoads.get(sport);
+    const promise = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = src;
+      script.async = true;
+      script.onload = resolve;
+      script.onerror = () => {
+        sportModuleLoads.delete(sport);
+        reject(new Error("Nepodarilo sa načítať modul: " + sport));
+      };
+      document.head.appendChild(script);
+    });
+    sportModuleLoads.set(sport, promise);
+    return promise;
+  }
+  function selectSport(sport) {
+    for (const key of Object.keys(views)) {
+      views[key].style.display = key === sport ? "block" : "none";
+      tabs[key].classList.toggle("active", key === sport);
+    }
+    if (sport !== "football") loadSportModule(sport).catch(error => console.error(error));
+  }
+  for (const key of Object.keys(tabs)) tabs[key].addEventListener("click", () => selectSport(key));
+})();
+</script>
+<script defer src="./momentum-engine.js?v=5"></script>
+<script defer src="./scanner.js?v=203"></script>
+<script defer src="./ai-edge-selector-ui.js?v=60"></script>
+<script defer src="./corners-under-dashboard.js?v=1"></script>
+<script defer src="./yellow-cards-under-dashboard.js?v=1"></script>
+<script defer src="./football-model-performance-center.js?v=7"></script>
+
+</body>
+</html>
+
