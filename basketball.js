@@ -776,7 +776,7 @@
           quickTitle.style.cssText="font-size:11px;font-weight:900;color:#f2c66d;margin:12px 0 7px";
           performanceContent.appendChild(quickTitle);
           const quickNote=document.createElement("p");
-          quickNote.textContent="Zobrazuje iba kladné simulované ROI z tipov s platnou modelovou pravdepodobnosťou (min. 10). Vzorka 10–19 = malá, 20–49 = stredná, 50+ = silnejšia; vyššia vzorka je dôveryhodnejšia, nie však záruka budúceho výsledku.";
+          quickNote.textContent="Zobrazuje kladné simulované ROI z tipov s platnou modelovou pravdepodobnosťou (min. 10). Poradie uprednostňuje väčšiu vzorku a až potom ROI: 50+ silnejšia, 20–49 stredná, 10–19 malá. Nejde o záruku budúceho výsledku.";
           quickNote.style.cssText="font-size:9px;color:#a9bdd4;line-height:1.5;margin:3px 0 8px";
           performanceContent.appendChild(quickNote);
           const controls=document.createElement("div");
@@ -801,7 +801,7 @@
           }));
           const renderQuick=()=>{
             quickList.replaceChildren();
-            const chosen=candidates.filter(c=>(marketSelect.value==="ALL"||c.market===marketSelect.value)&&(sideSelect.value==="ALL"||c.side===sideSelect.value)).sort((a,b)=>b.roi-a.roi||b.n-a.n).slice(0,8);
+            const chosen=candidates.filter(c=>(marketSelect.value==="ALL"||c.market===marketSelect.value)&&(sideSelect.value==="ALL"||c.side===sideSelect.value)).sort((a,b)=>(b.n>=50?2:b.n>=20?1:0)-(a.n>=50?2:a.n>=20?1:0)||b.roi-a.roi||b.n-a.n).slice(0,8);
             if(!chosen.length){const empty=document.createElement("div");empty.textContent="Zatiaľ nie sú kladné hranice s minimálne 10 vyhodnotenými tipmi pre tento filter.";empty.style.cssText="grid-column:1/-1;background:#132238;border:1px solid #354d69;border-radius:8px;padding:10px;color:#f2c66d;font-size:10px";quickList.appendChild(empty);return;}
             chosen.forEach((c,index)=>{
               const card=document.createElement("div");
