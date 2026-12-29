@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-29T08:55:47.566Z",
-  "feed_collected_at": "2026-12-29T08:51:22.883Z",
-  "total_predictions": 462874,
+  "updated_at": "2026-12-29T09:00:17.331Z",
+  "feed_collected_at": "2026-12-29T08:55:06.265Z",
+  "total_predictions": 462881,
   "counts": {
     "HIT": 220047,
-    "MISS": 203283,
+    "MISS": 203284,
     "UNRESOLVED": 39533,
-    "OPEN": 11
+    "OPEN": 17
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 63460,
+      "total": 63461,
       "HIT": 24586,
       "MISS": 32946,
       "UNRESOLVED": 5927,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 57532,
       "accuracy": 0.4273447820343461,
       "match_level": {
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 62031,
+      "total": 62032,
       "HIT": 33767,
       "MISS": 23695,
       "UNRESOLVED": 4568,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 57462,
       "accuracy": 0.5876405276530576,
       "match_level": {
@@ -59,47 +59,47 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 40706,
+      "total": 40708,
       "HIT": 13427,
-      "MISS": 19299,
+      "MISS": 19300,
       "UNRESOLVED": 7976,
-      "OPEN": 4,
-      "decided": 32726,
-      "accuracy": 0.4102853999877773,
+      "OPEN": 5,
+      "decided": 32727,
+      "accuracy": 0.41027286338497265,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 2816,
         "HIT": 919,
-        "MISS": 1648,
+        "MISS": 1649,
         "UNRESOLVED": 247,
-        "OPEN": 2,
-        "decided": 2567,
-        "accuracy": 0.358005453837164
+        "OPEN": 1,
+        "decided": 2568,
+        "accuracy": 0.35786604361370716
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
         "total": 2745,
         "HIT": 894,
-        "MISS": 1579,
+        "MISS": 1580,
         "UNRESOLVED": 270,
-        "OPEN": 2,
-        "decided": 2473,
-        "accuracy": 0.36150424585523655,
+        "OPEN": 1,
+        "decided": 2474,
+        "accuracy": 0.36135812449474536,
         "stake_per_pick": 1,
-        "total_staked": 2473,
-        "net_profit": 332.71,
-        "roi": 13.45,
+        "total_staked": 2474,
+        "net_profit": 331.71,
+        "roi": 13.41,
         "average_minimum_odds": 3.15
       },
       "probability_thresholds": null
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 111992,
+      "total": 111994,
       "HIT": 57030,
       "MISS": 41606,
       "UNRESOLVED": 13352,
-      "OPEN": 4,
+      "OPEN": 6,
       "decided": 98636,
       "accuracy": 0.5781864633602336,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 79010,
+      "total": 79011,
       "HIT": 29776,
       "MISS": 45950,
       "UNRESOLVED": 3283,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 75726,
       "accuracy": 0.3932070887145762,
       "match_level": {
@@ -585,6 +585,474 @@
     }
   },
   "predictions": [
+    {
+      "id": "8U2ZiCUO|MODEL_15|1:0:1",
+      "matchId": "8U2ZiCUO",
+      "source": "Flashscore",
+      "home": "Melbourne Victory",
+      "away": "Wellington Phoenix",
+      "competition": "A-League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 9,
+      "deadlineMinute": 29,
+      "actionableAfterMinute": 14,
+      "createdAt": 1798534506265,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 0,
+          "away": 1
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 0,
+          "away": 0.04
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.06
+        },
+        "box": {
+          "home": 0,
+          "away": 1
+        },
+        "touches": {
+          "home": 0,
+          "away": 2
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.85285,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 10,
+      "pressure": 10,
+      "pressureSide": "Wellington Phoenix",
+      "status": "OPEN",
+      "modelProbability": 0.342207,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1088.1881,
+      "modelCalibrationError": 0.0053,
+      "modelMinimumOdds": 3.12,
+      "simulationMinimumOdds": 3.12,
+      "simulationOddsLockedAt": 1798534506265,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T08:59:00.067Z",
+      "modelValidationMatches": 1615,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "8U2ZiCUO|MODEL_25|1:0:1",
+      "matchId": "8U2ZiCUO",
+      "source": "Flashscore",
+      "home": "Melbourne Victory",
+      "away": "Wellington Phoenix",
+      "competition": "A-League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 9,
+      "deadlineMinute": 39,
+      "actionableAfterMinute": 14,
+      "createdAt": 1798534506265,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 0,
+          "away": 1
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 0,
+          "away": 0.04
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.06
+        },
+        "box": {
+          "home": 0,
+          "away": 1
+        },
+        "touches": {
+          "home": 0,
+          "away": 2
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.85285,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 10,
+      "pressure": 10,
+      "pressureSide": "Wellington Phoenix",
+      "status": "OPEN",
+      "modelProbability": 0.532177,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 940.9506,
+      "modelCalibrationError": 0.0077,
+      "modelMinimumOdds": 2.01,
+      "simulationMinimumOdds": 2.01,
+      "simulationOddsLockedAt": 1798534506265,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T08:59:00.067Z",
+      "modelValidationMatches": 1604,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0286
+    },
+    {
+      "id": "Kvocyg86|MODEL_15|4:3:0",
+      "matchId": "Kvocyg86",
+      "source": "Flashscore",
+      "home": "Bashundara Kings",
+      "away": "PWD Sports Club",
+      "competition": "Federation Cup",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 22,
+      "deadlineMinute": 42,
+      "actionableAfterMinute": 27,
+      "createdAt": 1798534506265,
+      "startHome": 3,
+      "startAway": 0,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 1
+        },
+        "shots": {
+          "home": 9,
+          "away": 3
+        },
+        "off": {
+          "home": 4,
+          "away": 2
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.85285,
+        "ready": true
+      },
+      "pressureHome": 59,
+      "pressureAway": 15,
+      "pressure": 59,
+      "pressureSide": "Bashundara Kings",
+      "status": "OPEN",
+      "modelProbability": 0.397771,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1088.1881,
+      "modelCalibrationError": 0.0053,
+      "modelMinimumOdds": 2.68,
+      "simulationMinimumOdds": 2.68,
+      "simulationOddsLockedAt": 1798534506265,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T08:59:00.067Z",
+      "modelValidationMatches": 1615,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "Kvocyg86|MODEL_25|4:3:0",
+      "matchId": "Kvocyg86",
+      "source": "Flashscore",
+      "home": "Bashundara Kings",
+      "away": "PWD Sports Club",
+      "competition": "Federation Cup",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 22,
+      "deadlineMinute": 52,
+      "actionableAfterMinute": 27,
+      "createdAt": 1798534506265,
+      "startHome": 3,
+      "startAway": 0,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 1
+        },
+        "shots": {
+          "home": 9,
+          "away": 3
+        },
+        "off": {
+          "home": 4,
+          "away": 2
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.85285,
+        "ready": true
+      },
+      "pressureHome": 59,
+      "pressureAway": 15,
+      "pressure": 59,
+      "pressureSide": "Bashundara Kings",
+      "status": "OPEN",
+      "modelProbability": 0.614058,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 582.9928,
+      "modelCalibrationError": 0.0018,
+      "modelMinimumOdds": 1.72,
+      "simulationMinimumOdds": 1.72,
+      "simulationOddsLockedAt": 1798534506265,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T08:59:00.067Z",
+      "modelValidationMatches": 1604,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0286
+    },
+    {
+      "id": "Kvocyg86|15|4:3:0",
+      "matchId": "Kvocyg86",
+      "source": "Flashscore",
+      "home": "Bashundara Kings",
+      "away": "PWD Sports Club",
+      "competition": "Federation Cup",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 22,
+      "deadlineMinute": 42,
+      "actionableAfterMinute": 27,
+      "createdAt": 1798534506265,
+      "startHome": 3,
+      "startAway": 0,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 1
+        },
+        "shots": {
+          "home": 9,
+          "away": 3
+        },
+        "off": {
+          "home": 4,
+          "away": 2
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.85285,
+        "ready": true
+      },
+      "pressureHome": 59,
+      "pressureAway": 15,
+      "pressure": 59,
+      "pressureSide": "Bashundara Kings",
+      "status": "OPEN"
+    },
+    {
+      "id": "Kvocyg86|25|4:3:0",
+      "matchId": "Kvocyg86",
+      "source": "Flashscore",
+      "home": "Bashundara Kings",
+      "away": "PWD Sports Club",
+      "competition": "Federation Cup",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 22,
+      "deadlineMinute": 52,
+      "actionableAfterMinute": 27,
+      "createdAt": 1798534506265,
+      "startHome": 3,
+      "startAway": 0,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 1
+        },
+        "shots": {
+          "home": 9,
+          "away": 3
+        },
+        "off": {
+          "home": 4,
+          "away": 2
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.85285,
+        "ready": true
+      },
+      "pressureHome": 59,
+      "pressureAway": 15,
+      "pressure": 59,
+      "pressureSide": "Bashundara Kings",
+      "status": "OPEN"
+    },
+    {
+      "id": "Kvocyg86|NEXT_TEAM|4:3:0",
+      "matchId": "Kvocyg86",
+      "source": "Flashscore",
+      "home": "Bashundara Kings",
+      "away": "PWD Sports Club",
+      "competition": "Federation Cup",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 22,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 27,
+      "createdAt": 1798534506265,
+      "startHome": 3,
+      "startAway": 0,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 1
+        },
+        "shots": {
+          "home": 9,
+          "away": 3
+        },
+        "off": {
+          "home": 4,
+          "away": 2
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.85285,
+        "ready": true
+      },
+      "pressureHome": 59,
+      "pressureAway": 15,
+      "pressure": 59,
+      "pressureSide": "Bashundara Kings",
+      "status": "OPEN",
+      "predictedTeam": "Bashundara Kings"
+    },
     {
       "id": "8U2ZiCUO|MODEL_15|1:0:0",
       "matchId": "8U2ZiCUO",
@@ -1850,74 +2318,6 @@
       "resultScore": "0:1"
     },
     {
-      "id": "hp5Gtlpn|MODEL_15|0:0:0",
-      "matchId": "hp5Gtlpn",
-      "source": "Flashscore",
-      "home": "City Club",
-      "away": "Dhaka Wanderers",
-      "competition": "Federation Cup",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 3,
-      "deadlineMinute": 23,
-      "actionableAfterMinute": 8,
-      "createdAt": 1798533311349,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 0
-        },
-        "shots": {
-          "home": 0,
-          "away": 0
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 0,
-      "pressureAway": 0,
-      "pressure": 0,
-      "pressureSide": "Vyrovnaný",
-      "status": "OPEN",
-      "modelProbability": 0.326402,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1088.1881,
-      "modelCalibrationError": 0.0053,
-      "modelMinimumOdds": 3.28,
-      "simulationMinimumOdds": 3.28,
-      "simulationOddsLockedAt": 1798533311349,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T08:37:09.796Z",
-      "modelValidationMatches": 1615,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152
-    },
-    {
       "id": "hp5Gtlpn|MODEL_25|0:0:0",
       "matchId": "hp5Gtlpn",
       "source": "Flashscore",
@@ -2126,6 +2526,76 @@
       "checkedAt": 1798534282883,
       "resultMinute": 21,
       "resultScore": "0:1"
+    },
+    {
+      "id": "hp5Gtlpn|MODEL_15|0:0:0",
+      "matchId": "hp5Gtlpn",
+      "source": "Flashscore",
+      "home": "City Club",
+      "away": "Dhaka Wanderers",
+      "competition": "Federation Cup",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 3,
+      "deadlineMinute": 23,
+      "actionableAfterMinute": 8,
+      "createdAt": 1798533311349,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 0,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 50,
+          "away": 50
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 0,
+      "pressureAway": 0,
+      "pressure": 0,
+      "pressureSide": "Vyrovnaný",
+      "status": "MISS",
+      "modelProbability": 0.326402,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1088.1881,
+      "modelCalibrationError": 0.0053,
+      "modelMinimumOdds": 3.28,
+      "simulationMinimumOdds": 3.28,
+      "simulationOddsLockedAt": 1798533311349,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T08:37:09.796Z",
+      "modelValidationMatches": 1615,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152,
+      "checkedAt": 1798534506265,
+      "resultScore": "0:0"
     },
     {
       "id": "G6CFqhQr|MODEL_15|18:1:1",
@@ -8092,462 +8562,6 @@
       "modelRelativeLogLossGain": 0.0114,
       "modelRelativeBrierGain": 0.0152,
       "checkedAt": 1798501648325,
-      "resultScore": "3:0"
-    },
-    {
-      "id": "pOLqkE2L|MODEL_25|12:3:0",
-      "matchId": "pOLqkE2L",
-      "source": "Flashscore",
-      "home": "Tru-Juice",
-      "away": "Molynes",
-      "competition": "Premier League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 62,
-      "deadlineMinute": 92,
-      "actionableAfterMinute": 67,
-      "createdAt": 1798500382793,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 3
-        },
-        "shots": {
-          "home": 12,
-          "away": 10
-        },
-        "off": {
-          "home": 7,
-          "away": 7
-        },
-        "corners": {
-          "home": 3,
-          "away": 4
-        },
-        "possession": {
-          "home": 55,
-          "away": 45
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 2,
-        "away": 15,
-        "minutes": 4.986433333333333,
-        "ready": true
-      },
-      "pressureHome": 75,
-      "pressureAway": 71,
-      "pressure": 75,
-      "pressureSide": "Tru-Juice",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.684828,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 582.3731,
-      "modelCalibrationError": 0.0017,
-      "modelMinimumOdds": 1.54,
-      "simulationMinimumOdds": 1.54,
-      "simulationOddsLockedAt": 1798500382793,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T23:29:12.665Z",
-      "modelValidationMatches": 1604,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0286,
-      "resultScore": "3:0",
-      "checkedAt": 1798502733725
-    },
-    {
-      "id": "pOLqkE2L|MODEL_FT|12:3:0",
-      "matchId": "pOLqkE2L",
-      "source": "Flashscore",
-      "home": "Tru-Juice",
-      "away": "Molynes",
-      "competition": "Premier League",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 62,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 67,
-      "createdAt": 1798500382793,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 3
-        },
-        "shots": {
-          "home": 12,
-          "away": 10
-        },
-        "off": {
-          "home": 7,
-          "away": 7
-        },
-        "corners": {
-          "home": 3,
-          "away": 4
-        },
-        "possession": {
-          "home": 55,
-          "away": 45
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 2,
-        "away": 15,
-        "minutes": 4.986433333333333,
-        "ready": true
-      },
-      "pressureHome": 75,
-      "pressureAway": 71,
-      "pressure": 75,
-      "pressureSide": "Tru-Juice",
-      "status": "MISS",
-      "modelProbability": 0.646781,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 286.0833,
-      "modelCalibrationError": 0.027,
-      "modelMinimumOdds": 1.7,
-      "simulationMinimumOdds": 1.7,
-      "simulationOddsLockedAt": 1798500382793,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T23:29:48.783Z",
-      "modelValidationMatches": 1398,
-      "modelRelativeLogLossGain": 0.1029,
-      "modelRelativeBrierGain": 0.1346,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "3:0",
-      "checkedAt": 1798502733725
-    },
-    {
-      "id": "pOLqkE2L|15|12:3:0",
-      "matchId": "pOLqkE2L",
-      "source": "Flashscore",
-      "home": "Tru-Juice",
-      "away": "Molynes",
-      "competition": "Premier League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 62,
-      "deadlineMinute": 82,
-      "actionableAfterMinute": 67,
-      "createdAt": 1798500382793,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 3
-        },
-        "shots": {
-          "home": 12,
-          "away": 10
-        },
-        "off": {
-          "home": 7,
-          "away": 7
-        },
-        "corners": {
-          "home": 3,
-          "away": 4
-        },
-        "possession": {
-          "home": 55,
-          "away": 45
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 2,
-        "away": 15,
-        "minutes": 4.986433333333333,
-        "ready": true
-      },
-      "pressureHome": 75,
-      "pressureAway": 71,
-      "pressure": 75,
-      "pressureSide": "Tru-Juice",
-      "status": "MISS",
-      "checkedAt": 1798501648325,
-      "resultScore": "3:0"
-    },
-    {
-      "id": "pOLqkE2L|25|12:3:0",
-      "matchId": "pOLqkE2L",
-      "source": "Flashscore",
-      "home": "Tru-Juice",
-      "away": "Molynes",
-      "competition": "Premier League",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 62,
-      "deadlineMinute": 92,
-      "actionableAfterMinute": 67,
-      "createdAt": 1798500382793,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 3
-        },
-        "shots": {
-          "home": 12,
-          "away": 10
-        },
-        "off": {
-          "home": 7,
-          "away": 7
-        },
-        "corners": {
-          "home": 3,
-          "away": 4
-        },
-        "possession": {
-          "home": 55,
-          "away": 45
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 2,
-        "away": 15,
-        "minutes": 4.986433333333333,
-        "ready": true
-      },
-      "pressureHome": 75,
-      "pressureAway": 71,
-      "pressure": 75,
-      "pressureSide": "Tru-Juice",
-      "status": "UNRESOLVED",
-      "resultScore": "3:0",
-      "checkedAt": 1798502733725
-    },
-    {
-      "id": "pOLqkE2L|RESULT_1X2|6:3:0",
-      "matchId": "pOLqkE2L",
-      "source": "Flashscore",
-      "home": "Tru-Juice",
-      "away": "Molynes",
-      "competition": "Premier League",
-      "target": "RESULT_1X2",
-      "targetLabel": "1X2 · konečný výsledok",
-      "startMinute": 62,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 67,
-      "createdAt": 1798500382793,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 3
-        },
-        "shots": {
-          "home": 12,
-          "away": 10
-        },
-        "off": {
-          "home": 7,
-          "away": 7
-        },
-        "corners": {
-          "home": 3,
-          "away": 4
-        },
-        "possession": {
-          "home": 55,
-          "away": 45
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 2,
-        "away": 15,
-        "minutes": 4.986433333333333,
-        "ready": true
-      },
-      "pressureHome": 75,
-      "pressureAway": 71,
-      "pressure": 75,
-      "pressureSide": "Tru-Juice",
-      "status": "HIT",
-      "predictedOutcome": "HOME",
-      "rule": "aktuálne vedenie",
-      "pressureGap": 4,
-      "resultScore": "3:0",
-      "checkedAt": 1798502733725,
-      "actualOutcome": "HOME"
-    },
-    {
-      "id": "pOLqkE2L|MODEL_15|11:3:0",
-      "matchId": "pOLqkE2L",
-      "source": "Flashscore",
-      "home": "Tru-Juice",
-      "away": "Molynes",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 57,
-      "deadlineMinute": 77,
-      "actionableAfterMinute": 62,
-      "createdAt": 1798500083607,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 2
-        },
-        "shots": {
-          "home": 12,
-          "away": 9
-        },
-        "off": {
-          "home": 7,
-          "away": 7
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 55,
-          "away": 45
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 5,
-        "away": 3,
-        "minutes": 2.26555,
-        "ready": true
-      },
-      "pressureHome": 76,
-      "pressureAway": 50,
-      "pressure": 76,
-      "pressureSide": "Tru-Juice",
-      "status": "MISS",
-      "modelProbability": 0.437105,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 510.0692,
-      "modelCalibrationError": 0.0019,
-      "modelMinimumOdds": 2.42,
-      "simulationMinimumOdds": 2.42,
-      "simulationOddsLockedAt": 1798500083607,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T23:25:31.948Z",
-      "modelValidationMatches": 1615,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152,
-      "checkedAt": 1798501424889,
-      "resultScore": "3:0"
-    },
-    {
-      "id": "pOLqkE2L|MODEL_25|11:3:0",
-      "matchId": "pOLqkE2L",
-      "source": "Flashscore",
-      "home": "Tru-Juice",
-      "away": "Molynes",
-      "competition": "Premier League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 57,
-      "deadlineMinute": 87,
-      "actionableAfterMinute": 62,
-      "createdAt": 1798500083607,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 2
-        },
-        "shots": {
-          "home": 12,
-          "away": 9
-        },
-        "off": {
-          "home": 7,
-          "away": 7
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 55,
-          "away": 45
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 5,
-        "away": 3,
-        "minutes": 2.26555,
-        "ready": true
-      },
-      "pressureHome": 76,
-      "pressureAway": 50,
-      "pressure": 76,
-      "pressureSide": "Tru-Juice",
-      "status": "MISS",
-      "modelProbability": 0.672395,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 582.3731,
-      "modelCalibrationError": 0.0017,
-      "modelMinimumOdds": 1.57,
-      "simulationMinimumOdds": 1.57,
-      "simulationOddsLockedAt": 1798500083607,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T23:25:31.948Z",
-      "modelValidationMatches": 1604,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0286,
-      "checkedAt": 1798501987502,
       "resultScore": "3:0"
     }
   ]
