@@ -3,7 +3,7 @@
   "source": "Flashscore",
   "mode": "FORWARD_ONLY_LIVE_CORNERS_UNDER_SHADOW",
   "started_at": "2026-11-17T19:17:08.445Z",
-  "updated_at": "2026-12-29T17:24:39.822Z",
+  "updated_at": "2026-12-29T17:29:57.175Z",
   "target": "Final total match corners (home + away) UNDER during regular time including stoppage; extra time and penalties excluded.",
   "lag_minutes": 5,
   "observation_minute_range": [
@@ -47,55 +47,55 @@
     "metrics_weighted_per_match": true
   },
   "prediction_policy": "Shadow evaluation only. No TOP opportunities or betting recommendations are emitted.",
-  "total_labeled_samples": 51332,
+  "total_labeled_samples": 51348,
   "dataset_summary": {
     "UNDER_8_5": {
-      "samples": 12833,
-      "train_samples": 10137,
+      "samples": 12837,
+      "train_samples": 10141,
       "validation_samples": 2696,
-      "matches": 5300,
-      "train_matches": 4195,
+      "matches": 5302,
+      "train_matches": 4197,
       "validation_matches": 1105,
-      "positive_matches": 2315,
-      "negative_matches": 2985
+      "positive_matches": 2316,
+      "negative_matches": 2986
     },
     "UNDER_9_5": {
-      "samples": 12833,
-      "train_samples": 10137,
+      "samples": 12837,
+      "train_samples": 10141,
       "validation_samples": 2696,
-      "matches": 5300,
-      "train_matches": 4195,
+      "matches": 5302,
+      "train_matches": 4197,
       "validation_matches": 1105,
-      "positive_matches": 2973,
-      "negative_matches": 2327
+      "positive_matches": 2974,
+      "negative_matches": 2328
     },
     "UNDER_10_5": {
-      "samples": 12833,
-      "train_samples": 10137,
+      "samples": 12837,
+      "train_samples": 10141,
       "validation_samples": 2696,
-      "matches": 5300,
-      "train_matches": 4195,
+      "matches": 5302,
+      "train_matches": 4197,
       "validation_matches": 1105,
-      "positive_matches": 3528,
-      "negative_matches": 1772
+      "positive_matches": 3529,
+      "negative_matches": 1773
     },
     "UNDER_11_5": {
-      "samples": 12833,
-      "train_samples": 10137,
+      "samples": 12837,
+      "train_samples": 10141,
       "validation_samples": 2696,
-      "matches": 5300,
-      "train_matches": 4195,
+      "matches": 5302,
+      "train_matches": 4197,
       "validation_matches": 1105,
-      "positive_matches": 4012,
+      "positive_matches": 4014,
       "negative_matches": 1288
     }
   },
-  "total_labeled_matches": 5300,
+  "total_labeled_matches": 5302,
   "excluded": {
-    "missing_final_corners": 3802,
+    "missing_final_corners": 3800,
     "incomplete_timeline": 737,
     "invalid_corner_sequence": 1220,
-    "lag_ambiguous": 10996
+    "lag_ambiguous": 11000
   },
   "validated_lines": 0,
   "status": "COLLECTING_OR_NOT_VALIDATED",
@@ -103,12 +103,12 @@
     "UNDER_8_5": {
       "status": "NOT_VALIDATED",
       "counts": {
-        "train": 8148,
+        "train": 8152,
         "validation": 2696,
-        "train_matches": 3381,
+        "train_matches": 3383,
         "validation_matches": 1105,
-        "train_positive": 4030,
-        "train_negative": 4118,
+        "train_positive": 4031,
+        "train_negative": 4121,
         "validation_positive": 1414,
         "validation_negative": 1282
       },
@@ -119,93 +119,93 @@
       "metrics": {
         "count": 2696,
         "matches": 1105,
-        "accuracy": 0.7806,
+        "accuracy": 0.779,
         "brier": 0.1712,
         "baseline_brier": 0.2482,
-        "log_loss": 0.5227,
+        "log_loss": 0.5228,
         "baseline_log_loss": 0.6896,
         "calibration": {
           "method": "equal_width_probability_bins_match_weighted",
           "bin_count": 10,
           "populated_bins": 9,
-          "expected_calibration_error": 0.1544,
-          "maximum_calibration_error": 0.2717,
+          "expected_calibration_error": 0.1538,
+          "maximum_calibration_error": 0.2714,
           "bins": [
             {
               "range": "0-10",
               "count": 13,
               "matches_weight": 8.8333,
-              "mean_predicted": 0.0807,
+              "mean_predicted": 0.0808,
               "observed_rate": 0,
-              "absolute_error": 0.0807
+              "absolute_error": 0.0808
             },
             {
               "range": "10-20",
-              "count": 153,
-              "matches_weight": 85.75,
-              "mean_predicted": 0.1595,
+              "count": 151,
+              "matches_weight": 84.4167,
+              "mean_predicted": 0.1589,
               "observed_rate": 0,
-              "absolute_error": 0.1595
+              "absolute_error": 0.1589
             },
             {
               "range": "20-30",
               "count": 304,
-              "matches_weight": 147.3667,
-              "mean_predicted": 0.2565,
+              "matches_weight": 147.45,
+              "mean_predicted": 0.2557,
               "observed_rate": 0.0607,
-              "absolute_error": 0.1957
+              "absolute_error": 0.195
             },
             {
               "range": "30-40",
               "count": 515,
-              "matches_weight": 225.2,
-              "mean_predicted": 0.3515,
-              "observed_rate": 0.2188,
+              "matches_weight": 225.6167,
+              "mean_predicted": 0.3512,
+              "observed_rate": 0.2184,
               "absolute_error": 0.1327
             },
             {
               "range": "40-50",
-              "count": 578,
-              "matches_weight": 234.4,
-              "mean_predicted": 0.4522,
-              "observed_rate": 0.4874,
-              "absolute_error": 0.0352
+              "count": 579,
+              "matches_weight": 234.4833,
+              "mean_predicted": 0.452,
+              "observed_rate": 0.4894,
+              "absolute_error": 0.0374
             },
             {
               "range": "50-60",
-              "count": 555,
-              "matches_weight": 211.8667,
+              "count": 557,
+              "matches_weight": 212.95,
               "mean_predicted": 0.548,
-              "observed_rate": 0.7336,
-              "absolute_error": 0.1856
+              "observed_rate": 0.7291,
+              "absolute_error": 0.1811
             },
             {
               "range": "60-70",
-              "count": 429,
-              "matches_weight": 142.05,
+              "count": 427,
+              "matches_weight": 141.4667,
               "mean_predicted": 0.6438,
-              "observed_rate": 0.9155,
-              "absolute_error": 0.2717
+              "observed_rate": 0.9152,
+              "absolute_error": 0.2714
             },
             {
               "range": "70-80",
-              "count": 130,
-              "matches_weight": 44.5333,
-              "mean_predicted": 0.731,
-              "observed_rate": 0.9663,
-              "absolute_error": 0.2353
+              "count": 131,
+              "matches_weight": 44.7833,
+              "mean_predicted": 0.7308,
+              "observed_rate": 0.9665,
+              "absolute_error": 0.2357
             },
             {
               "range": "80-90",
               "count": 19,
               "matches_weight": 5,
-              "mean_predicted": 0.8235,
+              "mean_predicted": 0.8237,
               "observed_rate": 1,
-              "absolute_error": 0.1765
+              "absolute_error": 0.1763
             }
           ]
         },
-        "relative_log_loss_gain": 0.242,
+        "relative_log_loss_gain": 0.2419,
         "relative_brier_gain": 0.3102
       },
       "calibration_gate": {
@@ -214,8 +214,8 @@
         "passing_bins": 1,
         "failed_bins": 7,
         "min_passing_bins": 2,
-        "max_reliable_error": 0.2717,
-        "max_passing_error": 0.0352,
+        "max_reliable_error": 0.2714,
+        "max_passing_error": 0.0374,
         "reason": "INSUFFICIENT_WELL_CALIBRATED_BINS"
       },
       "validation_note": "Calibration gate failed after independent Platt calibration: at least two reliable validation bins must have absolute error <=8%; unreliable bins remain blocked.",
@@ -233,29 +233,29 @@
       "weights": null,
       "probability_calibration": null,
       "experimental_weights": [
-        -0.00349525,
-        0.19960887,
-        -1.43393332,
-        -0.12076771,
-        0.04706537,
+        -0.00319965,
+        0.20015973,
+        -1.43342064,
+        -0.11970616,
+        0.04644591,
         0,
         0,
-        -0.25606879,
-        -0.0807068,
-        -0.07928567,
-        -0.00701918,
-        -0.09994011,
-        0.02768357,
-        -0.49708351,
-        -0.06260865,
-        -0.03656058,
-        0.07082857,
-        0.25870606
+        -0.2565287,
+        -0.08274034,
+        -0.07948741,
+        -0.00761862,
+        -0.1016952,
+        0.02758627,
+        -0.49700122,
+        -0.06269975,
+        -0.03664721,
+        0.07039822,
+        0.25883455
       ],
       "experimental_probability_calibration": {
         "method": "platt_train_match_holdout",
-        "intercept": 0.49974834,
-        "slope": 2.56239982,
+        "intercept": 0.49924372,
+        "slope": 2.56129526,
         "matches": 814,
         "samples": 1989
       }
@@ -263,12 +263,12 @@
     "UNDER_9_5": {
       "status": "NOT_VALIDATED",
       "counts": {
-        "train": 8148,
+        "train": 8152,
         "validation": 2696,
-        "train_matches": 3381,
+        "train_matches": 3383,
         "validation_matches": 1105,
-        "train_positive": 5022,
-        "train_negative": 3126,
+        "train_positive": 5023,
+        "train_negative": 3129,
         "validation_positive": 1721,
         "validation_negative": 975
       },
@@ -279,101 +279,101 @@
       "metrics": {
         "count": 2696,
         "matches": 1105,
-        "accuracy": 0.7927,
+        "accuracy": 0.7924,
         "brier": 0.1641,
         "baseline_brier": 0.2444,
-        "log_loss": 0.5077,
+        "log_loss": 0.5078,
         "baseline_log_loss": 0.682,
         "calibration": {
           "method": "equal_width_probability_bins_match_weighted",
           "bin_count": 10,
           "populated_bins": 10,
-          "expected_calibration_error": 0.1479,
-          "maximum_calibration_error": 0.2706,
+          "expected_calibration_error": 0.1475,
+          "maximum_calibration_error": 0.2714,
           "bins": [
             {
               "range": "0-10",
               "count": 1,
               "matches_weight": 1,
-              "mean_predicted": 0.0785,
+              "mean_predicted": 0.0783,
               "observed_rate": 0,
-              "absolute_error": 0.0785
+              "absolute_error": 0.0783
             },
             {
               "range": "10-20",
               "count": 28,
               "matches_weight": 17.75,
-              "mean_predicted": 0.165,
+              "mean_predicted": 0.1651,
               "observed_rate": 0,
-              "absolute_error": 0.165
+              "absolute_error": 0.1651
             },
             {
               "range": "20-30",
-              "count": 108,
-              "matches_weight": 58.75,
-              "mean_predicted": 0.2536,
+              "count": 109,
+              "matches_weight": 59.0833,
+              "mean_predicted": 0.2539,
               "observed_rate": 0,
-              "absolute_error": 0.2536
+              "absolute_error": 0.2539
             },
             {
               "range": "30-40",
-              "count": 191,
-              "matches_weight": 97.3667,
-              "mean_predicted": 0.3514,
-              "observed_rate": 0.0808,
-              "absolute_error": 0.2706
+              "count": 192,
+              "matches_weight": 97.6167,
+              "mean_predicted": 0.352,
+              "observed_rate": 0.0806,
+              "absolute_error": 0.2714
             },
             {
               "range": "40-50",
-              "count": 383,
-              "matches_weight": 175.5333,
-              "mean_predicted": 0.4529,
-              "observed_rate": 0.267,
-              "absolute_error": 0.1859
+              "count": 380,
+              "matches_weight": 174.6167,
+              "mean_predicted": 0.4531,
+              "observed_rate": 0.2684,
+              "absolute_error": 0.1847
             },
             {
               "range": "50-60",
-              "count": 496,
-              "matches_weight": 208.1167,
-              "mean_predicted": 0.5509,
-              "observed_rate": 0.5225,
-              "absolute_error": 0.0284
+              "count": 499,
+              "matches_weight": 209.0333,
+              "mean_predicted": 0.5511,
+              "observed_rate": 0.523,
+              "absolute_error": 0.028
             },
             {
               "range": "60-70",
-              "count": 642,
-              "matches_weight": 250.3,
-              "mean_predicted": 0.6491,
-              "observed_rate": 0.7749,
-              "absolute_error": 0.1259
+              "count": 644,
+              "matches_weight": 251.55,
+              "mean_predicted": 0.6497,
+              "observed_rate": 0.7761,
+              "absolute_error": 0.1264
             },
             {
               "range": "70-80",
-              "count": 596,
-              "matches_weight": 213.5,
-              "mean_predicted": 0.7461,
-              "observed_rate": 0.9198,
-              "absolute_error": 0.1736
+              "count": 592,
+              "matches_weight": 212.3333,
+              "mean_predicted": 0.7467,
+              "observed_rate": 0.9193,
+              "absolute_error": 0.1726
             },
             {
               "range": "80-90",
               "count": 232,
-              "matches_weight": 77.6833,
-              "mean_predicted": 0.8311,
-              "observed_rate": 0.9807,
-              "absolute_error": 0.1496
+              "matches_weight": 77.0167,
+              "mean_predicted": 0.8313,
+              "observed_rate": 0.9805,
+              "absolute_error": 0.1492
             },
             {
               "range": "90-100",
               "count": 19,
               "matches_weight": 5,
-              "mean_predicted": 0.9092,
+              "mean_predicted": 0.9094,
               "observed_rate": 1,
-              "absolute_error": 0.0908
+              "absolute_error": 0.0906
             }
           ]
         },
-        "relative_log_loss_gain": 0.2556,
+        "relative_log_loss_gain": 0.2554,
         "relative_brier_gain": 0.3286
       },
       "calibration_gate": {
@@ -382,8 +382,8 @@
         "passing_bins": 1,
         "failed_bins": 7,
         "min_passing_bins": 2,
-        "max_reliable_error": 0.2706,
-        "max_passing_error": 0.0284,
+        "max_reliable_error": 0.2714,
+        "max_passing_error": 0.028,
         "reason": "INSUFFICIENT_WELL_CALIBRATED_BINS"
       },
       "validation_note": "Calibration gate failed after independent Platt calibration: at least two reliable validation bins must have absolute error <=8%; unreliable bins remain blocked.",
@@ -401,29 +401,29 @@
       "weights": null,
       "probability_calibration": null,
       "experimental_weights": [
-        0.51762204,
-        0.21630073,
-        -1.45080206,
-        -0.08589356,
-        0.04112717,
+        0.51768268,
+        0.21676597,
+        -1.45024404,
+        -0.08515232,
+        0.04051434,
         0,
         0,
-        -0.25370309,
-        -0.09075534,
-        -0.15307739,
-        0.00627284,
-        -0.08061779,
-        0.05623384,
-        -0.47021491,
-        -0.0580743,
-        -0.02996898,
-        0.06910281,
-        0.26687749
+        -0.25423898,
+        -0.09325126,
+        -0.15347948,
+        0.00500454,
+        -0.08251366,
+        0.05623362,
+        -0.46984377,
+        -0.05791517,
+        -0.02985343,
+        0.06882271,
+        0.26706448
       ],
       "experimental_probability_calibration": {
         "method": "platt_train_match_holdout",
-        "intercept": -0.19253465,
-        "slope": 2.63193284,
+        "intercept": -0.19165909,
+        "slope": 2.63082082,
         "matches": 814,
         "samples": 1989
       }
@@ -431,12 +431,12 @@
     "UNDER_10_5": {
       "status": "NOT_VALIDATED",
       "counts": {
-        "train": 8148,
+        "train": 8152,
         "validation": 2696,
-        "train_matches": 3381,
+        "train_matches": 3383,
         "validation_matches": 1105,
-        "train_positive": 5872,
-        "train_negative": 2276,
+        "train_positive": 5873,
+        "train_negative": 2279,
         "validation_positive": 1968,
         "validation_negative": 728
       },
@@ -447,7 +447,7 @@
       "metrics": {
         "count": 2696,
         "matches": 1105,
-        "accuracy": 0.7677,
+        "accuracy": 0.768,
         "brier": 0.1575,
         "baseline_brier": 0.2212,
         "log_loss": 0.4887,
@@ -456,24 +456,24 @@
           "method": "equal_width_probability_bins_match_weighted",
           "bin_count": 10,
           "populated_bins": 9,
-          "expected_calibration_error": 0.155,
-          "maximum_calibration_error": 0.4064,
+          "expected_calibration_error": 0.1558,
+          "maximum_calibration_error": 0.4068,
           "bins": [
             {
               "range": "10-20",
               "count": 1,
               "matches_weight": 1,
-              "mean_predicted": 0.1906,
+              "mean_predicted": 0.1898,
               "observed_rate": 0,
-              "absolute_error": 0.1906
+              "absolute_error": 0.1898
             },
             {
               "range": "20-30",
               "count": 8,
               "matches_weight": 5.6667,
-              "mean_predicted": 0.2703,
+              "mean_predicted": 0.2702,
               "observed_rate": 0,
-              "absolute_error": 0.2703
+              "absolute_error": 0.2702
             },
             {
               "range": "30-40",
@@ -485,51 +485,51 @@
             },
             {
               "range": "40-50",
-              "count": 137,
-              "matches_weight": 76.5,
-              "mean_predicted": 0.4544,
-              "observed_rate": 0.0479,
-              "absolute_error": 0.4064
+              "count": 138,
+              "matches_weight": 76.8333,
+              "mean_predicted": 0.4545,
+              "observed_rate": 0.0477,
+              "absolute_error": 0.4068
             },
             {
               "range": "50-60",
-              "count": 322,
-              "matches_weight": 154.9,
-              "mean_predicted": 0.557,
-              "observed_rate": 0.2644,
-              "absolute_error": 0.2927
+              "count": 321,
+              "matches_weight": 154.5667,
+              "mean_predicted": 0.5572,
+              "observed_rate": 0.2649,
+              "absolute_error": 0.2923
             },
             {
               "range": "60-70",
-              "count": 646,
-              "matches_weight": 272.9167,
+              "count": 645,
+              "matches_weight": 272.5,
               "mean_predicted": 0.6522,
-              "observed_rate": 0.6481,
-              "absolute_error": 0.0041
+              "observed_rate": 0.6463,
+              "absolute_error": 0.0059
             },
             {
               "range": "70-80",
-              "count": 919,
-              "matches_weight": 360.0167,
-              "mean_predicted": 0.7492,
-              "observed_rate": 0.8889,
-              "absolute_error": 0.1397
+              "count": 916,
+              "matches_weight": 359.2667,
+              "mean_predicted": 0.7491,
+              "observed_rate": 0.8905,
+              "absolute_error": 0.1414
             },
             {
               "range": "80-90",
-              "count": 586,
-              "matches_weight": 197.25,
-              "mean_predicted": 0.8349,
-              "observed_rate": 0.9848,
-              "absolute_error": 0.1499
+              "count": 590,
+              "matches_weight": 198.4167,
+              "mean_predicted": 0.8348,
+              "observed_rate": 0.9832,
+              "absolute_error": 0.1484
             },
             {
               "range": "90-100",
               "count": 16,
               "matches_weight": 4.25,
-              "mean_predicted": 0.9106,
+              "mean_predicted": 0.9108,
               "observed_rate": 1,
-              "absolute_error": 0.0894
+              "absolute_error": 0.0892
             }
           ]
         },
@@ -542,8 +542,8 @@
         "passing_bins": 1,
         "failed_bins": 5,
         "min_passing_bins": 2,
-        "max_reliable_error": 0.4064,
-        "max_passing_error": 0.0041,
+        "max_reliable_error": 0.4068,
+        "max_passing_error": 0.0059,
         "reason": "INSUFFICIENT_WELL_CALIBRATED_BINS"
       },
       "validation_note": "Calibration gate failed after independent Platt calibration: at least two reliable validation bins must have absolute error <=8%; unreliable bins remain blocked.",
@@ -561,29 +561,29 @@
       "weights": null,
       "probability_calibration": null,
       "experimental_weights": [
-        0.95853734,
-        0.19596712,
-        -1.3724476,
-        -0.13537253,
-        0.07167092,
+        0.95837858,
+        0.19638907,
+        -1.37187523,
+        -0.13489307,
+        0.07095497,
         0,
         0,
-        -0.19866686,
-        -0.06289556,
-        -0.08112056,
-        -0.01723976,
-        -0.08367709,
-        0.06611685,
-        -0.44633352,
-        -0.06002046,
-        -0.01719698,
-        0.06381809,
-        0.23064494
+        -0.19929886,
+        -0.06596808,
+        -0.0817749,
+        -0.01921672,
+        -0.08572295,
+        0.06621287,
+        -0.44568055,
+        -0.05962865,
+        -0.01689857,
+        0.06366673,
+        0.23091455
       ],
       "experimental_probability_calibration": {
         "method": "platt_train_match_holdout",
-        "intercept": -0.73808394,
-        "slope": 2.28738895,
+        "intercept": -0.73653254,
+        "slope": 2.2870731,
         "matches": 814,
         "samples": 1989
       }
@@ -591,11 +591,11 @@
     "UNDER_11_5": {
       "status": "NOT_VALIDATED",
       "counts": {
-        "train": 8148,
+        "train": 8152,
         "validation": 2696,
-        "train_matches": 3381,
+        "train_matches": 3383,
         "validation_matches": 1105,
-        "train_positive": 6593,
+        "train_positive": 6597,
         "train_negative": 1555,
         "validation_positive": 2159,
         "validation_negative": 537
@@ -610,66 +610,66 @@
         "accuracy": 0.7501,
         "brier": 0.1521,
         "baseline_brier": 0.1892,
-        "log_loss": 0.4683,
+        "log_loss": 0.4684,
         "baseline_log_loss": 0.566,
         "calibration": {
           "method": "equal_width_probability_bins_match_weighted",
           "bin_count": 10,
           "populated_bins": 6,
-          "expected_calibration_error": 0.1349,
-          "maximum_calibration_error": 0.5473,
+          "expected_calibration_error": 0.1342,
+          "maximum_calibration_error": 0.5477,
           "bins": [
             {
               "range": "40-50",
               "count": 5,
               "matches_weight": 3.8333,
-              "mean_predicted": 0.4596,
+              "mean_predicted": 0.4605,
               "observed_rate": 0,
-              "absolute_error": 0.4596
+              "absolute_error": 0.4605
             },
             {
               "range": "50-60",
               "count": 67,
               "matches_weight": 35.1667,
-              "mean_predicted": 0.5615,
+              "mean_predicted": 0.5619,
               "observed_rate": 0.0142,
-              "absolute_error": 0.5473
+              "absolute_error": 0.5477
             },
             {
               "range": "60-70",
               "count": 302,
               "matches_weight": 157.2833,
-              "mean_predicted": 0.6592,
+              "mean_predicted": 0.6593,
               "observed_rate": 0.2561,
-              "absolute_error": 0.4031
+              "absolute_error": 0.4032
             },
             {
               "range": "70-80",
-              "count": 1101,
-              "matches_weight": 466,
-              "mean_predicted": 0.7561,
-              "observed_rate": 0.7521,
-              "absolute_error": 0.0039
+              "count": 1106,
+              "matches_weight": 468.3667,
+              "mean_predicted": 0.7563,
+              "observed_rate": 0.7534,
+              "absolute_error": 0.0029
             },
             {
               "range": "80-90",
-              "count": 1202,
-              "matches_weight": 437.7167,
-              "mean_predicted": 0.8368,
-              "observed_rate": 0.9794,
-              "absolute_error": 0.1426
+              "count": 1198,
+              "matches_weight": 435.6,
+              "mean_predicted": 0.8369,
+              "observed_rate": 0.9793,
+              "absolute_error": 0.1424
             },
             {
               "range": "90-100",
-              "count": 19,
-              "matches_weight": 5,
-              "mean_predicted": 0.9091,
+              "count": 18,
+              "matches_weight": 4.75,
+              "mean_predicted": 0.9094,
               "observed_rate": 1,
-              "absolute_error": 0.0909
+              "absolute_error": 0.0906
             }
           ]
         },
-        "relative_log_loss_gain": 0.1726,
+        "relative_log_loss_gain": 0.1724,
         "relative_brier_gain": 0.1961
       },
       "calibration_gate": {
@@ -678,8 +678,8 @@
         "passing_bins": 1,
         "failed_bins": 3,
         "min_passing_bins": 2,
-        "max_reliable_error": 0.5473,
-        "max_passing_error": 0.0039,
+        "max_reliable_error": 0.5477,
+        "max_passing_error": 0.0029,
         "reason": "INSUFFICIENT_WELL_CALIBRATED_BINS"
       },
       "validation_note": "Calibration gate failed after independent Platt calibration: at least two reliable validation bins must have absolute error <=8%; unreliable bins remain blocked.",
@@ -697,29 +697,29 @@
       "weights": null,
       "probability_calibration": null,
       "experimental_weights": [
-        1.4125767,
-        0.1776501,
-        -1.2102811,
-        -0.13384658,
-        0.07485663,
+        1.41306425,
+        0.17768186,
+        -1.20973603,
+        -0.13311504,
+        0.07495803,
         0,
         0,
-        -0.19021707,
-        -0.05363621,
-        -0.10341369,
-        -0.04111727,
-        -0.07099892,
-        0.03658638,
-        -0.38586338,
-        -0.05096642,
-        -0.02986766,
-        0.05674284,
-        0.21452172
+        -0.1899734,
+        -0.05242225,
+        -0.10288891,
+        -0.03954683,
+        -0.0706386,
+        0.0363399,
+        -0.38633636,
+        -0.0514643,
+        -0.03028207,
+        0.05643446,
+        0.21427731
       ],
       "experimental_probability_calibration": {
         "method": "platt_train_match_holdout",
-        "intercept": -0.8219278,
-        "slope": 1.78569853,
+        "intercept": -0.82272305,
+        "slope": 1.78494875,
         "matches": 814,
         "samples": 1989
       }
