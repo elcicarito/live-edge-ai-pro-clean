@@ -630,27 +630,10 @@
         marketNote.textContent="Nižšia MAE znamená menšiu priemernú chybu odhadu v bodoch. Porovnávaj vždy rovnaký trh; štvrtiny a celý zápas majú odlišné bodové rozpätia.";
         marketNote.style.cssText="font-size:9px;color:#a9bdd4;line-height:1.5;margin:3px 0 8px";
         performanceContent.appendChild(marketNote);
-        const marketGrid=document.createElement("div");
-        marketGrid.style.cssText="display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:7px";
-        marketStats.forEach(item=>{
-          const card=document.createElement("div");
-          card.style.cssText="background:#10263a;border:1px solid #28718a;border-radius:9px;padding:9px";
-          const name=document.createElement("div");
-          name.textContent=marketLabels[item.market]||item.market;
-          name.style.cssText="font-size:9px;font-weight:900;color:#c9e9f4";
-          const value=document.createElement("div");
-          value.textContent=item.mae===null?"—":item.mae.toFixed(2)+" b.";
-          value.style.cssText="font-size:19px;font-weight:900;color:#75dff2;margin:5px 0 2px";
-          const sample=document.createElement("div");
-          sample.textContent="MAE · n="+item.n+" zápasov";
-          sample.style.cssText="font-size:8px;color:#a9bdd4";
-          const detail=document.createElement("div");
-          detail.textContent="Priemer bodov "+(item.avgActual===null?"—":item.avgActual.toFixed(1))+" · bias "+(item.bias===null?"—":(item.bias>0?"+":"")+item.bias.toFixed(1))+" b.\nOVER "+(item.overRate===null?"—":item.overRate.toFixed(1)+"%")+" (n="+(item.over.win+item.over.loss)+") · UNDER "+(item.underRate===null?"—":item.underRate.toFixed(1)+"%")+" (n="+(item.under.win+item.under.loss)+")";
-          detail.style.cssText="font-size:8px;color:#c5d5e7;line-height:1.55;white-space:pre-line;margin-top:5px";
-          card.append(name,value,sample,detail);
-          marketGrid.appendChild(card);
-        });
-        performanceContent.appendChild(marketGrid);
+        const marketHint=document.createElement("div");
+        marketHint.textContent="Presnosť už nie je zmiešaná naprieč ligami. Rozklikni konkrétnu ligu v PREHĽADE LÍG nižšie: nájdeš tam FULL GAME a každú štvrtinu samostatne, s MAE, priemerom bodov, biasom a OVER/UNDER úspešnosťou. Poradie ani priemer iných líg tieto hodnoty neovplyvňujú.";
+        marketHint.style.cssText="font-size:9px;color:#c5d5e7;line-height:1.55;background:#10263a;border:1px solid #28718a;border-radius:8px;padding:9px;margin:4px 0 8px";
+        performanceContent.appendChild(marketHint);
 
         // League-level overview: full-game scoring averages plus separate O/U line performance.
         const leagueOverview = new Map();
@@ -691,7 +674,7 @@
         leagueTitle.style.cssText = "font-size:12px;font-weight:900;color:#39e6a5;margin:18px 0 7px";
         performanceContent.appendChild(leagueTitle);
         const leagueInfo = document.createElement("p");
-        leagueInfo.textContent = "Priemer bodov a chyba modelu sú počítané iba z ukončených zápasov FULL GAME. Úspešnosť OVER/UNDER a ROI sumarizujú všetky vyhodnotené hranice a obdobia v danej lige; nejde o jediný tip na zápas.";
+        leagueInfo.textContent = "Rozklikni ligu a uvidíš jej vlastnú presnosť FULL GAME + Q1–Q4: priemer skutočných bodov, priemer modelu, MAE, bias a úspešnosť OVER/UNDER. Hranice a ROI sú vyhodnotené samostatne v každom období; O/U filter FAIR 1,40–2,10.";
         leagueInfo.style.cssText = "font-size:9px;color:#a9bdd4;line-height:1.5;margin:4px 0 9px";
         performanceContent.appendChild(leagueInfo);
         const leagueGrid = document.createElement("div");
