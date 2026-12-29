@@ -3,14 +3,14 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-29T17:40:47.474Z",
-  "feed_collected_at": "2026-12-29T17:35:44.434Z",
-  "total_predictions": 464560,
+  "updated_at": "2026-12-29T17:45:56.501Z",
+  "feed_collected_at": "2026-12-29T17:39:36.131Z",
+  "total_predictions": 464565,
   "counts": {
     "HIT": 220785,
     "MISS": 204079,
     "UNRESOLVED": 39654,
-    "OPEN": 42
+    "OPEN": 47
   },
   "by_target": {
     "15": {
@@ -59,11 +59,11 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 41132,
+      "total": 41133,
       "HIT": 13573,
       "MISS": 19512,
       "UNRESOLVED": 8036,
-      "OPEN": 11,
+      "OPEN": 12,
       "decided": 33085,
       "accuracy": 0.41024633519721926,
       "match_level": {
@@ -131,11 +131,11 @@
     },
     "MODEL_FT": {
       "label": "AI Edge · gól do konca zápasu (60–85)",
-      "total": 34643,
+      "total": 34644,
       "HIT": 14315,
       "MISS": 18587,
       "UNRESOLVED": 1737,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 32902,
       "accuracy": 0.4350799343504954,
       "match_level": {
@@ -296,11 +296,11 @@
     },
     "MODEL_FT_69": {
       "label": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "total": 15193,
+      "total": 15194,
       "HIT": 5236,
       "MISS": 9079,
       "UNRESOLVED": 875,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 14315,
       "accuracy": 0.36577017114914423,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 79212,
+      "total": 79213,
       "HIT": 29839,
       "MISS": 46086,
       "UNRESOLVED": 3283,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 75925,
       "accuracy": 0.39300625617385576,
       "match_level": {
@@ -563,11 +563,11 @@
     },
     "RESULT_1X2": {
       "label": "1X2 · konečný výsledok",
-      "total": 26620,
+      "total": 26621,
       "HIT": 23207,
       "MISS": 3188,
       "UNRESOLVED": 222,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 26395,
       "accuracy": 0.8792195491570374,
       "match_level": {
@@ -585,6 +585,328 @@
     }
   },
   "predictions": [
+    {
+      "id": "W0qoAqLq|MODEL_15|16:3:2",
+      "matchId": "W0qoAqLq",
+      "source": "Flashscore",
+      "home": "Al Wehdat",
+      "away": "Al Jazeera Amman",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 82,
+      "deadlineMinute": 102,
+      "actionableAfterMinute": 87,
+      "createdAt": 1798565976131,
+      "startHome": 3,
+      "startAway": 2,
+      "startGoals": 5,
+      "startStats": {
+        "sot": {
+          "home": 8,
+          "away": 4
+        },
+        "shots": {
+          "home": 15,
+          "away": 6
+        },
+        "off": {
+          "home": 7,
+          "away": 2
+        },
+        "corners": {
+          "home": 3,
+          "away": 4
+        },
+        "possession": {
+          "home": 63,
+          "away": 37
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 1.9951,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 50,
+      "pressure": 100,
+      "pressureSide": "Al Wehdat",
+      "status": "OPEN",
+      "modelProbability": 0.486501,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 512.0778,
+      "modelCalibrationError": 0.0022,
+      "modelMinimumOdds": 2.17,
+      "simulationMinimumOdds": 2.17,
+      "simulationOddsLockedAt": 1798565976131,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T17:44:13.860Z",
+      "modelValidationMatches": 1618,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "W0qoAqLq|MODEL_FT|16:3:2",
+      "matchId": "W0qoAqLq",
+      "source": "Flashscore",
+      "home": "Al Wehdat",
+      "away": "Al Jazeera Amman",
+      "competition": "Premier League",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 82,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 87,
+      "createdAt": 1798565976131,
+      "startHome": 3,
+      "startAway": 2,
+      "startGoals": 5,
+      "startStats": {
+        "sot": {
+          "home": 8,
+          "away": 4
+        },
+        "shots": {
+          "home": 15,
+          "away": 6
+        },
+        "off": {
+          "home": 7,
+          "away": 2
+        },
+        "corners": {
+          "home": 3,
+          "away": 4
+        },
+        "possession": {
+          "home": 63,
+          "away": 37
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 1.9951,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 50,
+      "pressure": 100,
+      "pressureSide": "Al Wehdat",
+      "status": "OPEN",
+      "modelProbability": 0.231136,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 571.5,
+      "modelCalibrationError": 0.0055,
+      "modelMinimumOdds": 4.67,
+      "simulationMinimumOdds": 4.67,
+      "simulationOddsLockedAt": 1798565976131,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T17:45:08.185Z",
+      "modelValidationMatches": 1401,
+      "modelRelativeLogLossGain": 0.1026,
+      "modelRelativeBrierGain": 0.1342,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "W0qoAqLq|MODEL_FT_69|16:3:2",
+      "matchId": "W0qoAqLq",
+      "source": "Flashscore",
+      "home": "Al Wehdat",
+      "away": "Al Jazeera Amman",
+      "competition": "Premier League",
+      "target": "MODEL_FT_69",
+      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
+      "startMinute": 82,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 87,
+      "createdAt": 1798565976131,
+      "startHome": 3,
+      "startAway": 2,
+      "startGoals": 5,
+      "startStats": {
+        "sot": {
+          "home": 8,
+          "away": 4
+        },
+        "shots": {
+          "home": 15,
+          "away": 6
+        },
+        "off": {
+          "home": 7,
+          "away": 2
+        },
+        "corners": {
+          "home": 3,
+          "away": 4
+        },
+        "possession": {
+          "home": 63,
+          "away": 37
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 1.9951,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 50,
+      "pressure": 100,
+      "pressureSide": "Al Wehdat",
+      "status": "OPEN",
+      "modelProbability": 0.231136,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 571.5,
+      "modelCalibrationError": 0.0055,
+      "modelMinimumOdds": 4.67,
+      "simulationMinimumOdds": 4.67,
+      "simulationOddsLockedAt": 1798565976131,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T17:45:08.185Z",
+      "modelValidationMatches": 1401,
+      "modelRelativeLogLossGain": 0.1026,
+      "modelRelativeBrierGain": 0.1342,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "69-85",
+      "separateTracking": true
+    },
+    {
+      "id": "W0qoAqLq|NEXT_TEAM|16:3:2",
+      "matchId": "W0qoAqLq",
+      "source": "Flashscore",
+      "home": "Al Wehdat",
+      "away": "Al Jazeera Amman",
+      "competition": "Premier League",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 82,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 87,
+      "createdAt": 1798565976131,
+      "startHome": 3,
+      "startAway": 2,
+      "startGoals": 5,
+      "startStats": {
+        "sot": {
+          "home": 8,
+          "away": 4
+        },
+        "shots": {
+          "home": 15,
+          "away": 6
+        },
+        "off": {
+          "home": 7,
+          "away": 2
+        },
+        "corners": {
+          "home": 3,
+          "away": 4
+        },
+        "possession": {
+          "home": 63,
+          "away": 37
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 1.9951,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 50,
+      "pressure": 100,
+      "pressureSide": "Al Wehdat",
+      "status": "OPEN",
+      "predictedTeam": "Al Wehdat"
+    },
+    {
+      "id": "W0qoAqLq|RESULT_1X2|8:3:2",
+      "matchId": "W0qoAqLq",
+      "source": "Flashscore",
+      "home": "Al Wehdat",
+      "away": "Al Jazeera Amman",
+      "competition": "Premier League",
+      "target": "RESULT_1X2",
+      "targetLabel": "1X2 · konečný výsledok",
+      "startMinute": 82,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 87,
+      "createdAt": 1798565976131,
+      "startHome": 3,
+      "startAway": 2,
+      "startGoals": 5,
+      "startStats": {
+        "sot": {
+          "home": 8,
+          "away": 4
+        },
+        "shots": {
+          "home": 15,
+          "away": 6
+        },
+        "off": {
+          "home": 7,
+          "away": 2
+        },
+        "corners": {
+          "home": 3,
+          "away": 4
+        },
+        "possession": {
+          "home": 63,
+          "away": 37
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 1.9951,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 50,
+      "pressure": 100,
+      "pressureSide": "Al Wehdat",
+      "status": "OPEN",
+      "predictedOutcome": "HOME",
+      "rule": "aktuálne vedenie",
+      "pressureGap": 50
+    },
     {
       "id": "6aa4aQBc|MODEL_15|1:0:0",
       "matchId": "6aa4aQBc",
@@ -8930,401 +9252,6 @@
       "modelRelativeBrierGain": 0.0152,
       "resultScore": "2:0",
       "checkedAt": 1798564993202
-    },
-    {
-      "id": "nqnzp913|MODEL_FT|14:2:0",
-      "matchId": "nqnzp913",
-      "source": "Flashscore",
-      "home": "Al Wehda",
-      "away": "Jeddah",
-      "competition": "Division 1",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 73,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 78,
-      "createdAt": 1798563557646,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 9,
-          "away": 1
-        },
-        "shots": {
-          "home": 20,
-          "away": 2
-        },
-        "off": {
-          "home": 6,
-          "away": 1
-        },
-        "corners": {
-          "home": 6,
-          "away": 2
-        },
-        "possession": {
-          "home": 72,
-          "away": 28
-        },
-        "xg": {
-          "home": 3.01,
-          "away": 0.05
-        },
-        "xgot": {
-          "home": 3.04,
-          "away": 0.05
-        },
-        "box": {
-          "home": 15,
-          "away": 2
-        },
-        "touches": {
-          "home": 37,
-          "away": 6
-        },
-        "big": {
-          "home": 2,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 17,
-      "pressure": 100,
-      "pressureSide": "Al Wehda",
-      "status": "MISS",
-      "modelProbability": 0.475655,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 248.2667,
-      "modelCalibrationError": 0.009,
-      "modelMinimumOdds": 2.26,
-      "simulationMinimumOdds": 2.26,
-      "simulationOddsLockedAt": 1798563557646,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T17:02:56.097Z",
-      "modelValidationMatches": 1401,
-      "modelRelativeLogLossGain": 0.1026,
-      "modelRelativeBrierGain": 0.1342,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "2:0",
-      "checkedAt": 1798564993202
-    },
-    {
-      "id": "nqnzp913|MODEL_FT_69|14:2:0",
-      "matchId": "nqnzp913",
-      "source": "Flashscore",
-      "home": "Al Wehda",
-      "away": "Jeddah",
-      "competition": "Division 1",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 73,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 78,
-      "createdAt": 1798563557646,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 9,
-          "away": 1
-        },
-        "shots": {
-          "home": 20,
-          "away": 2
-        },
-        "off": {
-          "home": 6,
-          "away": 1
-        },
-        "corners": {
-          "home": 6,
-          "away": 2
-        },
-        "possession": {
-          "home": 72,
-          "away": 28
-        },
-        "xg": {
-          "home": 3.01,
-          "away": 0.05
-        },
-        "xgot": {
-          "home": 3.04,
-          "away": 0.05
-        },
-        "box": {
-          "home": 15,
-          "away": 2
-        },
-        "touches": {
-          "home": 37,
-          "away": 6
-        },
-        "big": {
-          "home": 2,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 17,
-      "pressure": 100,
-      "pressureSide": "Al Wehda",
-      "status": "MISS",
-      "modelProbability": 0.475655,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 248.2667,
-      "modelCalibrationError": 0.009,
-      "modelMinimumOdds": 2.26,
-      "simulationMinimumOdds": 2.26,
-      "simulationOddsLockedAt": 1798563557646,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T17:02:56.097Z",
-      "modelValidationMatches": 1401,
-      "modelRelativeLogLossGain": 0.1026,
-      "modelRelativeBrierGain": 0.1342,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "resultScore": "2:0",
-      "checkedAt": 1798564993202
-    },
-    {
-      "id": "nqnzp913|15|14:2:0",
-      "matchId": "nqnzp913",
-      "source": "Flashscore",
-      "home": "Al Wehda",
-      "away": "Jeddah",
-      "competition": "Division 1",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 73,
-      "deadlineMinute": 93,
-      "actionableAfterMinute": 78,
-      "createdAt": 1798563557646,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 9,
-          "away": 1
-        },
-        "shots": {
-          "home": 20,
-          "away": 2
-        },
-        "off": {
-          "home": 6,
-          "away": 1
-        },
-        "corners": {
-          "home": 6,
-          "away": 2
-        },
-        "possession": {
-          "home": 72,
-          "away": 28
-        },
-        "xg": {
-          "home": 3.01,
-          "away": 0.05
-        },
-        "xgot": {
-          "home": 3.04,
-          "away": 0.05
-        },
-        "box": {
-          "home": 15,
-          "away": 2
-        },
-        "touches": {
-          "home": 37,
-          "away": 6
-        },
-        "big": {
-          "home": 2,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 17,
-      "pressure": 100,
-      "pressureSide": "Al Wehda",
-      "status": "UNRESOLVED",
-      "resultScore": "2:0",
-      "checkedAt": 1798564993202
-    },
-    {
-      "id": "nqnzp913|NEXT_TEAM|14:2:0",
-      "matchId": "nqnzp913",
-      "source": "Flashscore",
-      "home": "Al Wehda",
-      "away": "Jeddah",
-      "competition": "Division 1",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 73,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 78,
-      "createdAt": 1798563557646,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 9,
-          "away": 1
-        },
-        "shots": {
-          "home": 20,
-          "away": 2
-        },
-        "off": {
-          "home": 6,
-          "away": 1
-        },
-        "corners": {
-          "home": 6,
-          "away": 2
-        },
-        "possession": {
-          "home": 72,
-          "away": 28
-        },
-        "xg": {
-          "home": 3.01,
-          "away": 0.05
-        },
-        "xgot": {
-          "home": 3.04,
-          "away": 0.05
-        },
-        "box": {
-          "home": 15,
-          "away": 2
-        },
-        "touches": {
-          "home": 37,
-          "away": 6
-        },
-        "big": {
-          "home": 2,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 17,
-      "pressure": 100,
-      "pressureSide": "Al Wehda",
-      "status": "MISS",
-      "predictedTeam": "Al Wehda",
-      "resultScore": "2:0",
-      "checkedAt": 1798564993202
-    },
-    {
-      "id": "nqnzp913|RESULT_1X2|7:2:0",
-      "matchId": "nqnzp913",
-      "source": "Flashscore",
-      "home": "Al Wehda",
-      "away": "Jeddah",
-      "competition": "Division 1",
-      "target": "RESULT_1X2",
-      "targetLabel": "1X2 · konečný výsledok",
-      "startMinute": 73,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 78,
-      "createdAt": 1798563557646,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 9,
-          "away": 1
-        },
-        "shots": {
-          "home": 20,
-          "away": 2
-        },
-        "off": {
-          "home": 6,
-          "away": 1
-        },
-        "corners": {
-          "home": 6,
-          "away": 2
-        },
-        "possession": {
-          "home": 72,
-          "away": 28
-        },
-        "xg": {
-          "home": 3.01,
-          "away": 0.05
-        },
-        "xgot": {
-          "home": 3.04,
-          "away": 0.05
-        },
-        "box": {
-          "home": 15,
-          "away": 2
-        },
-        "touches": {
-          "home": 37,
-          "away": 6
-        },
-        "big": {
-          "home": 2,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 17,
-      "pressure": 100,
-      "pressureSide": "Al Wehda",
-      "status": "HIT",
-      "predictedOutcome": "HOME",
-      "rule": "aktuálne vedenie",
-      "pressureGap": 83,
-      "resultScore": "2:0",
-      "checkedAt": 1798564993202,
-      "actualOutcome": "HOME"
     },
     {
       "id": "YeG5JOFG|BTTS|1:0",
