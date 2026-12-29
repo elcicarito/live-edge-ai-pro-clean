@@ -100,6 +100,8 @@
     return textOf(typeof teamScore === "object" ? teamScore.current ?? teamScore.total ?? teamScore.points : teamScore, match?.[side + "_score"], match?.[side + "Score"], match?.[side + "_points"]) || "–";
   };
   const leagueOf = m => textOf(m?.competition?.name, m?.league?.name, m?.tournament?.name, m?.competition, m?.league);
+  const isExcludedLeague = value => /\\bncaa\\b|national collegiate athletic association/i.test(String(value || ""));
+  const isExcludedMatch = match => isExcludedLeague(leagueOf(match));
   const formatOf = m => {
     const league = leagueOf(m).toLowerCase();
     const teams = [teamName(m, "home"), teamName(m, "away")].join(" ").toLowerCase();
@@ -364,8 +366,8 @@
     latestLiveData = data;
     const collected=Date.parse(data.collected_at||"");
     const age=Number.isFinite(collected)?Math.max(0,Math.round((Date.now()-collected)/1000)):null;
-    const all=Array.isArray(data.matches)?data.matches:[];
-    const live=Array.isArray(data.live_matches)?data.live_matches:all.filter(isLive);
+    const all=(Array.isArray(data.matches)?data.matches:[]).filter(match=>!isExcludedMatch(match));
+    const live=(Array.isArray(data.live_matches)?data.live_matches:all.filter(isLive)).filter(match=>!isExcludedMatch(match));
     liveMatches = live;
     const ageText=age===null?"neznámy":age<60?age+" s":Math.floor(age/60)+" min";
     meta.textContent="Zdroj: Flashscore · Posledný zber: "+(data.collected_at?new Date(data.collected_at).toLocaleString("sk-SK"):"neznámy")+" · Vek dát: "+ageText+" · LIVE: "+live.length+" · Záznamy API: "+Number(data.fixture_count??all.length);
@@ -379,7 +381,7 @@
     try {
       const r=await fetch(ARCHIVE_URL+"?t="+Date.now(),{cache:"no-store"});
       if (!r.ok) throw new Error("HTTP "+r.status);
-      const data=await r.json(); const matches=Array.isArray(data.matches)?data.matches:[];
+      const data=await r.json(); const matches=(Array.isArray(data.matches)?data.matches:[]).filter(match=>!isExcludedMatch(match));
       archiveMeta.textContent="Uložené ukončené zápasy: "+matches.length+" · Aktualizácia: "+(data.updated_at?new Date(data.updated_at).toLocaleString("sk-SK"):"čaká sa");
       archiveList.replaceChildren();
       if (!matches.length) { archiveList.textContent="Archív sa naplní po načítaní prvých ukončených zápasov."; return; }
@@ -421,7 +423,7 @@
   function renderModelPerformance(archiveData, rows, settled) {
     if (!performanceContent) return;
     performanceContent.replaceChildren();
-    const matches = Array.isArray(archiveData?.matches) ? archiveData.matches : [];
+    const matches = (Array.isArray(archiveData?.matches) ? archiveData.matches : []).filter(match=>!isExcludedMatch(match));
     const completeMatches = matches.filter(m => Array.from({length:periodCount(m)},(_,i)=>i).every(q => {
       const h=m?.period_scores?.home?.[q],a=m?.period_scores?.away?.[q];
       return h!==null&&h!==undefined&&a!==null&&a!==undefined&&Number.isFinite(Number(h))&&Number.isFinite(Number(a))&&Number(h)+Number(a)>0;
@@ -524,7 +526,7 @@
       const response = await fetch("https://raw.githubusercontent.com/elcicarito/live-edge-ai-pro-clean/live-data-v2/data/basketball-flashscore-prematch-predictions.json?t=" + Date.now(), { cache: "no-store" });
       if (!response.ok) throw new Error("HTTP " + response.status);
       const data = await response.json();
-      const rows = Array.isArray(data.predictions) ? data.predictions : [];
+      const rows = (Array.isArray(data.predictions) ? data.predictions : []).filter(p=>!isExcludedLeague(p.league));
       predictionRows = rows;
       // Refresh LIVE cards immediately after the locked predictions arrive.
       // The first scoreboard request can finish before this separate file loads.
