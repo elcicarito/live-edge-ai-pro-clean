@@ -773,6 +773,7 @@
               const modelOdds=document.createElement("div");modelOdds.textContent="MODEL "+(x.priced?(x.probability/x.priced*100).toFixed(1)+"%":"—")+" · FAIR "+(x.priced?(x.fairSum/x.priced).toFixed(2):"—")+" · MIN "+(x.priced?(x.minSum/x.priced).toFixed(2):"—");modelOdds.style.cssText="font-size:7px;font-weight:900;color:#8ee9d0;margin-top:4px;line-height:1.5";
               tile.append(name,hit,roiText,count,modelOdds);sides.appendChild(tile);
             });
+            row.append(header,metrics,sides);
             const boundaryTitle=document.createElement("div");
             boundaryTitle.textContent="PRESNOSŤ HRANÍC · FAIR 1,40–2,10";
             boundaryTitle.style.cssText="font-size:8px;font-weight:950;color:#75dff2;margin:9px 0 5px";
@@ -807,7 +808,6 @@
               });
               row.appendChild(lineRow);
             });
-            row.append(header,metrics,sides);
             card.appendChild(row);
           });
           const verdict=document.createElement("div");
