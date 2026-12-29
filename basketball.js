@@ -776,7 +776,7 @@
           quickTitle.style.cssText="font-size:11px;font-weight:900;color:#f2c66d;margin:12px 0 7px";
           performanceContent.appendChild(quickTitle);
           const quickNote=document.createElement("p");
-          quickNote.textContent="Zobrazuje iba kladné simulované ROI s aspoň 10 vyhodnotenými tipmi. Je to historický filter, nie záruka budúceho výsledku.";
+          quickNote.textContent="Zobrazuje iba kladné simulované ROI z tipov s platnou modelovou pravdepodobnosťou (min. 10). Vzorka 10–19 = malá, 20–49 = stredná, 50+ = silnejšia; vyššia vzorka je dôveryhodnejšia, nie však záruka budúceho výsledku.";
           quickNote.style.cssText="font-size:9px;color:#a9bdd4;line-height:1.5;margin:3px 0 8px";
           performanceContent.appendChild(quickNote);
           const controls=document.createElement("div");
@@ -795,8 +795,9 @@
           const marketNames={FULL_GAME:"CELÝ ZÁPAS",Q1:"1. ŠTVRTINA",Q2:"2. ŠTVRTINA",Q3:"3. ŠTVRTINA",Q4:"4. ŠTVRTINA"};
           const candidates=[];
           [...lineGroups.values()].forEach(g=>["over","under"].forEach(side=>{
-            const x=g[side],n=x.win+x.loss+x.push,roi=n?x.pnl/n*100:null;
-            if(n>=10&&roi!==null&&roi>0)candidates.push({league:g.league,market:g.market,line:g.line,side,x,n,roi,hit:x.win+x.loss?x.win/(x.win+x.loss)*100:0});
+            const x=g[side],n=x.priced,roi=n?x.pnl/n*100:null;
+            const sampleTier=n>=50?"SILNEJŠIA VZORKA":n>=20?"STREDNÁ VZORKA":"MALÁ VZORKA";
+            if(n>=10&&roi!==null&&roi>0)candidates.push({league:g.league,market:g.market,line:g.line,side,x,n,roi,sampleTier,hit:x.win+x.loss?x.win/(x.win+x.loss)*100:0});
           }));
           const renderQuick=()=>{
             quickList.replaceChildren();
@@ -814,10 +815,13 @@
               const roi=document.createElement("div");
               roi.textContent="ROI @ MIN "+(c.roi>=0?"+":"")+c.roi.toFixed(1)+"%";
               roi.style.cssText="font-size:17px;font-weight:950;color:#55f0b2";
+              const confidence=document.createElement("div");
+              confidence.textContent=c.sampleTier;
+              confidence.style.cssText="display:inline-block;margin-top:5px;padding:3px 6px;border-radius:5px;background:"+(c.n>=50?"#145b45":c.n>=20?"#66501c":"#59431d")+";color:"+(c.n>=50?"#a8f5d6":"#ffe1a0")+";font-size:8px;font-weight:900;letter-spacing:.25px";
               const detail=document.createElement("div");
               detail.textContent="Úspešnosť "+c.hit.toFixed(1)+"% · n="+c.n+" · P/L "+(c.x.pnl>=0?"+":"")+c.x.pnl.toFixed(2)+" u";
-              detail.style.cssText="font-size:8px;color:#bcebd7;margin-top:4px;line-height:1.5";
-              card.append(name,market,roi,detail);quickList.appendChild(card);
+              detail.style.cssText="font-size:8px;color:#bcebd7;margin-top:5px;line-height:1.5";
+              card.append(name,market,roi,confidence,detail);quickList.appendChild(card);
             });
           };
           marketSelect.addEventListener("change",renderQuick);
