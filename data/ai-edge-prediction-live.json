@@ -3,25 +3,25 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-29T02:47:00.084Z",
-  "feed_collected_at": "2026-12-29T02:43:32.035Z",
-  "total_predictions": 462849,
+  "updated_at": "2026-12-29T02:51:49.192Z",
+  "feed_collected_at": "2026-12-29T02:47:09.508Z",
+  "total_predictions": 462850,
   "counts": {
     "HIT": 220035,
-    "MISS": 203252,
+    "MISS": 203256,
     "UNRESOLVED": 39526,
-    "OPEN": 36
+    "OPEN": 33
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
       "total": 63458,
       "HIT": 24585,
-      "MISS": 32944,
+      "MISS": 32945,
       "UNRESOLVED": 5927,
-      "OPEN": 2,
-      "decided": 57529,
-      "accuracy": 0.4273496845069443,
+      "OPEN": 1,
+      "decided": 57530,
+      "accuracy": 0.4273422562141491,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8166,
@@ -39,11 +39,11 @@
       "label": "Gól do 25 min",
       "total": 62029,
       "HIT": 33766,
-      "MISS": 23692,
+      "MISS": 23693,
       "UNRESOLVED": 4567,
-      "OPEN": 4,
-      "decided": 57458,
-      "accuracy": 0.5876640328587838,
+      "OPEN": 3,
+      "decided": 57459,
+      "accuracy": 0.5876538053220557,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8301,
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 40696,
+      "total": 40697,
       "HIT": 13423,
-      "MISS": 19297,
+      "MISS": 19298,
       "UNRESOLVED": 7972,
       "OPEN": 4,
-      "decided": 32720,
-      "accuracy": 0.41023838630806847,
+      "decided": 32721,
+      "accuracy": 0.41022584884325053,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 2812,
@@ -97,11 +97,11 @@
       "label": "AI Edge · gól do 25 min (tieňový model)",
       "total": 111984,
       "HIT": 57026,
-      "MISS": 41603,
+      "MISS": 41604,
       "UNRESOLVED": 13350,
-      "OPEN": 5,
-      "decided": 98629,
-      "accuracy": 0.5781869429883706,
+      "OPEN": 4,
+      "decided": 98630,
+      "accuracy": 0.5781810808070567,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8245,
@@ -585,6 +585,74 @@
     }
   },
   "predictions": [
+    {
+      "id": "G6CFqhQr|MODEL_15|17:1:1",
+      "matchId": "G6CFqhQr",
+      "source": "Flashscore",
+      "home": "Arnett Gardens",
+      "away": "Cavalier",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 86,
+      "deadlineMinute": 106,
+      "actionableAfterMinute": 91,
+      "createdAt": 1798512429508,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 6,
+          "away": 2
+        },
+        "shots": {
+          "home": 13,
+          "away": 3
+        },
+        "off": {
+          "home": 7,
+          "away": 1
+        },
+        "corners": {
+          "home": 9,
+          "away": 3
+        },
+        "possession": {
+          "home": 57,
+          "away": 43
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 94,
+      "pressureAway": 27,
+      "pressure": 94,
+      "pressureSide": "Arnett Gardens",
+      "status": "OPEN",
+      "modelProbability": 0.446702,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 510.049,
+      "modelCalibrationError": 0.0021,
+      "modelMinimumOdds": 2.37,
+      "simulationMinimumOdds": 2.37,
+      "simulationOddsLockedAt": 1798512429508,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T02:50:06.902Z",
+      "modelValidationMatches": 1615,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152
+    },
     {
       "id": "G6CFqhQr|MODEL_15|16:1:1",
       "matchId": "G6CFqhQr",
@@ -1617,74 +1685,6 @@
       "pressureGap": 40
     },
     {
-      "id": "G6CFqhQr|MODEL_15|13:1:1",
-      "matchId": "G6CFqhQr",
-      "source": "Flashscore",
-      "home": "Arnett Gardens",
-      "away": "Cavalier",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 65,
-      "deadlineMinute": 85,
-      "actionableAfterMinute": 70,
-      "createdAt": 1798511156767,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 6,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 1
-        },
-        "corners": {
-          "home": 7,
-          "away": 3
-        },
-        "possession": {
-          "home": 57,
-          "away": 43
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.9245833333333333,
-        "ready": true
-      },
-      "pressureHome": 51,
-      "pressureAway": 27,
-      "pressure": 51,
-      "pressureSide": "Arnett Gardens",
-      "status": "OPEN",
-      "modelProbability": 0.414519,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 510.049,
-      "modelCalibrationError": 0.0021,
-      "modelMinimumOdds": 2.55,
-      "simulationMinimumOdds": 2.55,
-      "simulationOddsLockedAt": 1798511156767,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T02:30:05.887Z",
-      "modelValidationMatches": 1615,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152
-    },
-    {
       "id": "G6CFqhQr|MODEL_25|13:1:1",
       "matchId": "G6CFqhQr",
       "source": "Flashscore",
@@ -1820,61 +1820,6 @@
       "modelRelativeLogLossGain": 0.1029,
       "modelRelativeBrierGain": 0.1346,
       "modelTarget": "GOAL_UNTIL_REGULATION_FT"
-    },
-    {
-      "id": "G6CFqhQr|15|13:1:1",
-      "matchId": "G6CFqhQr",
-      "source": "Flashscore",
-      "home": "Arnett Gardens",
-      "away": "Cavalier",
-      "competition": "Premier League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 65,
-      "deadlineMinute": 85,
-      "actionableAfterMinute": 70,
-      "createdAt": 1798511156767,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 6,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 1
-        },
-        "corners": {
-          "home": 7,
-          "away": 3
-        },
-        "possession": {
-          "home": 57,
-          "away": 43
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.9245833333333333,
-        "ready": true
-      },
-      "pressureHome": 51,
-      "pressureAway": 27,
-      "pressure": 51,
-      "pressureSide": "Arnett Gardens",
-      "status": "OPEN"
     },
     {
       "id": "G6CFqhQr|25|13:1:1",
@@ -2044,6 +1989,133 @@
       "predictedOutcome": "HOME",
       "rule": "vyrovnané skóre · výrazný tlak domácich",
       "pressureGap": 24
+    },
+    {
+      "id": "G6CFqhQr|MODEL_15|13:1:1",
+      "matchId": "G6CFqhQr",
+      "source": "Flashscore",
+      "home": "Arnett Gardens",
+      "away": "Cavalier",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 65,
+      "deadlineMinute": 85,
+      "actionableAfterMinute": 70,
+      "createdAt": 1798511156767,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 2
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 3,
+          "away": 1
+        },
+        "corners": {
+          "home": 7,
+          "away": 3
+        },
+        "possession": {
+          "home": 57,
+          "away": 43
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.9245833333333333,
+        "ready": true
+      },
+      "pressureHome": 51,
+      "pressureAway": 27,
+      "pressure": 51,
+      "pressureSide": "Arnett Gardens",
+      "status": "MISS",
+      "modelProbability": 0.414519,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 510.049,
+      "modelCalibrationError": 0.0021,
+      "modelMinimumOdds": 2.55,
+      "simulationMinimumOdds": 2.55,
+      "simulationOddsLockedAt": 1798511156767,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T02:30:05.887Z",
+      "modelValidationMatches": 1615,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152,
+      "checkedAt": 1798512429508,
+      "resultScore": "1:1"
+    },
+    {
+      "id": "G6CFqhQr|15|13:1:1",
+      "matchId": "G6CFqhQr",
+      "source": "Flashscore",
+      "home": "Arnett Gardens",
+      "away": "Cavalier",
+      "competition": "Premier League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 65,
+      "deadlineMinute": 85,
+      "actionableAfterMinute": 70,
+      "createdAt": 1798511156767,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 2
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 3,
+          "away": 1
+        },
+        "corners": {
+          "home": 7,
+          "away": 3
+        },
+        "possession": {
+          "home": 57,
+          "away": 43
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.9245833333333333,
+        "ready": true
+      },
+      "pressureHome": 51,
+      "pressureAway": 27,
+      "pressure": 51,
+      "pressureSide": "Arnett Gardens",
+      "status": "MISS",
+      "checkedAt": 1798512429508,
+      "resultScore": "1:1"
     },
     {
       "id": "G6CFqhQr|MODEL_25|12:1:1",
@@ -2727,74 +2799,6 @@
       "resultScore": "1:1"
     },
     {
-      "id": "G6CFqhQr|MODEL_25|10:1:1",
-      "matchId": "G6CFqhQr",
-      "source": "Flashscore",
-      "home": "Arnett Gardens",
-      "away": "Cavalier",
-      "competition": "Premier League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 53,
-      "deadlineMinute": 83,
-      "actionableAfterMinute": 58,
-      "createdAt": 1798510483768,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 6,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 1
-        },
-        "corners": {
-          "home": 6,
-          "away": 3
-        },
-        "possession": {
-          "home": 57,
-          "away": 43
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.7619666666666667,
-        "ready": true
-      },
-      "pressureHome": 49,
-      "pressureAway": 27,
-      "pressure": 49,
-      "pressureSide": "Arnett Gardens",
-      "status": "OPEN",
-      "modelProbability": 0.635263,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 582.9928,
-      "modelCalibrationError": 0.0018,
-      "modelMinimumOdds": 1.66,
-      "simulationMinimumOdds": 1.66,
-      "simulationOddsLockedAt": 1798510483768,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T02:17:08.961Z",
-      "modelValidationMatches": 1604,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0286
-    },
-    {
       "id": "G6CFqhQr|FT_EARLY_45_55|10:1:1",
       "matchId": "G6CFqhQr",
       "source": "Flashscore",
@@ -2867,61 +2871,6 @@
       "captureWindow": "45-55",
       "separateTracking": true,
       "historicalAuditSamples": 3437
-    },
-    {
-      "id": "G6CFqhQr|25|10:1:1",
-      "matchId": "G6CFqhQr",
-      "source": "Flashscore",
-      "home": "Arnett Gardens",
-      "away": "Cavalier",
-      "competition": "Premier League",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 53,
-      "deadlineMinute": 83,
-      "actionableAfterMinute": 58,
-      "createdAt": 1798510483768,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 6,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 1
-        },
-        "corners": {
-          "home": 6,
-          "away": 3
-        },
-        "possession": {
-          "home": 57,
-          "away": 43
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.7619666666666667,
-        "ready": true
-      },
-      "pressureHome": 49,
-      "pressureAway": 27,
-      "pressure": 49,
-      "pressureSide": "Arnett Gardens",
-      "status": "OPEN"
     },
     {
       "id": "G6CFqhQr|NEXT_TEAM|10:1:1",
@@ -3050,6 +2999,76 @@
       "resultScore": "1:1"
     },
     {
+      "id": "G6CFqhQr|MODEL_25|10:1:1",
+      "matchId": "G6CFqhQr",
+      "source": "Flashscore",
+      "home": "Arnett Gardens",
+      "away": "Cavalier",
+      "competition": "Premier League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 53,
+      "deadlineMinute": 83,
+      "actionableAfterMinute": 58,
+      "createdAt": 1798510483768,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 2
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 3,
+          "away": 1
+        },
+        "corners": {
+          "home": 6,
+          "away": 3
+        },
+        "possession": {
+          "home": 57,
+          "away": 43
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.7619666666666667,
+        "ready": true
+      },
+      "pressureHome": 49,
+      "pressureAway": 27,
+      "pressure": 49,
+      "pressureSide": "Arnett Gardens",
+      "status": "MISS",
+      "modelProbability": 0.635263,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 582.9928,
+      "modelCalibrationError": 0.0018,
+      "modelMinimumOdds": 1.66,
+      "simulationMinimumOdds": 1.66,
+      "simulationOddsLockedAt": 1798510483768,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T02:17:08.961Z",
+      "modelValidationMatches": 1604,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0286,
+      "checkedAt": 1798512429508,
+      "resultScore": "1:1"
+    },
+    {
       "id": "G6CFqhQr|15|10:1:1",
       "matchId": "G6CFqhQr",
       "source": "Flashscore",
@@ -3104,6 +3123,63 @@
       "pressureSide": "Arnett Gardens",
       "status": "MISS",
       "checkedAt": 1798511724422,
+      "resultScore": "1:1"
+    },
+    {
+      "id": "G6CFqhQr|25|10:1:1",
+      "matchId": "G6CFqhQr",
+      "source": "Flashscore",
+      "home": "Arnett Gardens",
+      "away": "Cavalier",
+      "competition": "Premier League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 53,
+      "deadlineMinute": 83,
+      "actionableAfterMinute": 58,
+      "createdAt": 1798510483768,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 2
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 3,
+          "away": 1
+        },
+        "corners": {
+          "home": 6,
+          "away": 3
+        },
+        "possession": {
+          "home": 57,
+          "away": 43
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.7619666666666667,
+        "ready": true
+      },
+      "pressureHome": 49,
+      "pressureAway": 27,
+      "pressure": 49,
+      "pressureSide": "Arnett Gardens",
+      "status": "MISS",
+      "checkedAt": 1798512429508,
       "resultScore": "1:1"
     },
     {
@@ -8318,77 +8394,6 @@
       "pressure": 38,
       "pressureSide": "Tru-Juice",
       "status": "HIT",
-      "checkedAt": 1798498396664,
-      "resultMinute": 48,
-      "resultScore": "2:0"
-    },
-    {
-      "id": "pOLqkE2L|MODEL_15|6:1:0",
-      "matchId": "pOLqkE2L",
-      "source": "Flashscore",
-      "home": "Tru-Juice",
-      "away": "Molynes",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 34,
-      "deadlineMinute": 54,
-      "actionableAfterMinute": 39,
-      "createdAt": 1798497580513,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 0
-        },
-        "shots": {
-          "home": 8,
-          "away": 3
-        },
-        "off": {
-          "home": 6,
-          "away": 3
-        },
-        "corners": {
-          "home": 0,
-          "away": 1
-        },
-        "possession": {
-          "home": 63,
-          "away": 37
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 38,
-      "pressureAway": 11,
-      "pressure": 38,
-      "pressureSide": "Tru-Juice",
-      "status": "HIT",
-      "modelProbability": 0.368931,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1088.2809,
-      "modelCalibrationError": 0.0052,
-      "modelMinimumOdds": 2.89,
-      "simulationMinimumOdds": 2.89,
-      "simulationOddsLockedAt": 1798497580513,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T22:42:33.312Z",
-      "modelValidationMatches": 1615,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152,
       "checkedAt": 1798498396664,
       "resultMinute": 48,
       "resultScore": "2:0"
