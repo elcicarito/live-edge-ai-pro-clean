@@ -662,6 +662,50 @@
         });
         performanceContent.appendChild(leagueGrid);
 
+        // Rýchly rebríček presnosti líg podľa MAE na ukončených FULL GAME zápasoch.
+        const accuracyTitle=document.createElement("div");
+        accuracyTitle.textContent="🏅 TOP PRESNOSŤ LÍG · NAJNIŽŠIA ODCHÝLKA MODELU";
+        accuracyTitle.style.cssText="font-size:12px;font-weight:900;color:#75dff2;margin:18px 0 5px";
+        performanceContent.appendChild(accuracyTitle);
+        const accuracyNote=document.createElement("p");
+        accuracyNote.textContent="Poradie podľa priemernej absolútnej chyby (MAE) medzi modelovým odhadom a skutočným súčtom bodov v CELÝCH ZÁPASOCH. Nižšie MAE = presnejší odhad. TOP rebríček zahŕňa iba ligy s aspoň 10 vyhodnotenými zápasmi; menšie vzorky sú označené osobitne.";
+        accuracyNote.style.cssText="font-size:9px;color:#a9bdd4;line-height:1.5;margin:4px 0 9px";
+        performanceContent.appendChild(accuracyNote);
+        const accuracyGrid=document.createElement("div");
+        accuracyGrid.style.cssText="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:7px";
+        const accuracyEligible=[...leagueOverview.values()].filter(g=>g.matches>=10).sort((a,b)=>(a.absError/a.matches)-(b.absError/b.matches)).slice(0,5);
+        if(!accuracyEligible.length){
+          const empty=document.createElement("div");
+          empty.textContent="Zatiaľ nie je liga s aspoň 10 vyhodnotenými celými zápasmi. Rebríček sa zobrazí po nazbieraní väčšej vzorky.";
+          empty.style.cssText="font-size:10px;color:#f2c66d;background:#132238;border:1px solid #354d69;border-radius:8px;padding:10px";
+          accuracyGrid.appendChild(empty);
+        } else {
+          accuracyEligible.forEach((g,index)=>{
+            const mae=g.absError/g.matches;
+            const item=document.createElement("div");
+            item.style.cssText="background:#10263a;border:1px solid #28718a;border-left:4px solid #75dff2;border-radius:8px;padding:9px";
+            const name=document.createElement("div");
+            name.textContent=(index+1)+". "+flagOf(g.league)+" "+g.league;
+            name.style.cssText="font-size:10px;font-weight:900;color:#e7f0fb;line-height:1.4";
+            const value=document.createElement("div");
+            value.textContent="MAE "+mae.toFixed(2)+" bodu";
+            value.style.cssText="font-size:16px;font-weight:900;color:#75dff2;margin:5px 0 2px";
+            const sample=document.createElement("div");
+            sample.textContent="Vyhodnotené celé zápasy: n="+g.matches+" · priemer skóre "+(g.actual/g.matches).toFixed(1)+" b.";
+            sample.style.cssText="font-size:8px;color:#a9bdd4;line-height:1.5";
+            item.append(name,value,sample);
+            accuracyGrid.appendChild(item);
+          });
+        }
+        performanceContent.appendChild(accuracyGrid);
+        const preliminary=[...leagueOverview.values()].filter(g=>g.matches>0&&g.matches<10).sort((a,b)=>(a.absError/a.matches)-(b.absError/b.matches)).slice(0,5);
+        if(preliminary.length){
+          const small=document.createElement("div");
+          small.textContent="🟡 PREDbežné výsledky (vzorka pod 10 zápasov): "+preliminary.map(g=>flagOf(g.league)+" "+g.league+" · MAE "+(g.absError/g.matches).toFixed(2)+" · n="+g.matches).join("  |  ");
+          small.style.cssText="font-size:8px;color:#f2c66d;line-height:1.6;margin-top:8px";
+          performanceContent.appendChild(small);
+        }
+
         const lineGroups = new Map();
         const newSide = () => ({win:0,loss:0,push:0,probability:0,fair:0,min:0,priced:0,pnl:0});
         const addResult = (stats,line,side) => {
