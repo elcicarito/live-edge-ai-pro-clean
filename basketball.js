@@ -238,6 +238,37 @@
     const minText = (1.05 / p).toFixed(2);
     return Math.round(p * 100) + "% · FAIR " + fairText + " · MIN +5% " + minText;
   }
+  function leagueLineHistory(league, market, lineValue, side) {
+    const targetLeague = normalizeTeam(league);
+    const targetLine = Number(lineValue);
+    const stats = { win: 0, loss: 0, push: 0, pnl: 0 };
+    if (!targetLeague || !Number.isFinite(targetLine)) return stats;
+    predictionRows.forEach(p => {
+      if (!p.settled_at || normalizeTeam(p.league) !== targetLeague || p.market !== market) return;
+      (Array.isArray(p.lines) ? p.lines : []).forEach(entry => {
+        if (Math.abs(Number(entry.line) - targetLine) > 0.001) return;
+        const result = String(entry[side + "_result"] || "").toLowerCase();
+        if (!["win", "loss", "push"].includes(result)) return;
+        if (result === "win") stats.win++;
+        else if (result === "loss") stats.loss++;
+        else stats.push++;
+        const probability = Number(entry[side + "_probability"]);
+        if (Number.isFinite(probability) && probability > 0 && probability <= 1) {
+          if (result === "win") stats.pnl += 1.05 / probability - 1;
+          if (result === "loss") stats.pnl -= 1;
+        }
+      });
+    });
+    stats.n = stats.win + stats.loss;
+    stats.rate = stats.n ? stats.win / stats.n * 100 : null;
+    stats.roi = stats.n ? stats.pnl / stats.n * 100 : null;
+    return stats;
+  }
+  function leagueHistoryLabel(stats) {
+    if (!stats.n) return "Liga: bez vyhodnotenej vzorky";
+    const tier = stats.n < 10 ? "MALÁ VZORKA" : stats.roi > 0 ? "PLUS" : stats.roi < 0 ? "MÍNUS" : "NEUTRÁL";
+    return stats.rate.toFixed(1) + "% úspešnosť · n=" + stats.n + " · ROI " + (stats.roi > 0 ? "+" : "") + stats.roi.toFixed(1) + "% · " + tier;
+  }
   function addPrematchPrediction(card, match) {
     const items = predictionsForMatch(match);
     if (!items.length) return;
@@ -274,7 +305,22 @@
         const under = document.createElement("div");
         under.textContent = "UNDER · " + formatOddsTarget(line.under_probability, line.under_fair_odds);
         under.style.cssText = "font-size:9px;color:#f2c66d;margin-top:3px;font-weight:800";
-        cell.append(threshold, over, under);
+        const history = document.createElement("div");
+        const overHistory = leagueLineHistory(p.league || leagueOf(match), p.market, line.line, "over");
+        const underHistory = leagueLineHistory(p.league || leagueOf(match), p.market, line.line, "under");
+        const overPositive = overHistory.n >= 10 && overHistory.roi > 0;
+        const overNegative = overHistory.n >= 10 && overHistory.roi < 0;
+        const underPositive = underHistory.n >= 10 && underHistory.roi > 0;
+        const underNegative = underHistory.n >= 10 && underHistory.roi < 0;
+        history.style.cssText = "border-top:1px solid #315747;margin-top:6px;padding-top:5px;text-align:left;line-height:1.45";
+        const overTrend = document.createElement("div");
+        overTrend.textContent = "Liga OVER: " + leagueHistoryLabel(overHistory);
+        overTrend.style.cssText = "font-size:8px;color:" + (overPositive ? "#65e5aa" : overNegative ? "#ff9292" : "#c5ded5") + ";font-weight:800";
+        const underTrend = document.createElement("div");
+        underTrend.textContent = "Liga UNDER: " + leagueHistoryLabel(underHistory);
+        underTrend.style.cssText = "font-size:8px;color:" + (underPositive ? "#65e5aa" : underNegative ? "#ff9292" : "#c5ded5") + ";font-weight:800;margin-top:3px";
+        history.append(overTrend, underTrend);
+        cell.append(threshold, over, under, history);
         grid.appendChild(cell);
       });
       details.appendChild(grid);
