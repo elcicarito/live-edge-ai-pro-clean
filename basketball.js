@@ -773,6 +773,40 @@
               const modelOdds=document.createElement("div");modelOdds.textContent="MODEL "+(x.priced?(x.probability/x.priced*100).toFixed(1)+"%":"—")+" · FAIR "+(x.priced?(x.fairSum/x.priced).toFixed(2):"—")+" · MIN "+(x.priced?(x.minSum/x.priced).toFixed(2):"—");modelOdds.style.cssText="font-size:7px;font-weight:900;color:#8ee9d0;margin-top:4px;line-height:1.5";
               tile.append(name,hit,roiText,count,modelOdds);sides.appendChild(tile);
             });
+            const boundaryTitle=document.createElement("div");
+            boundaryTitle.textContent="PRESNOSŤ HRANÍC · FAIR 1,40–2,10";
+            boundaryTitle.style.cssText="font-size:8px;font-weight:950;color:#75dff2;margin:9px 0 5px";
+            row.appendChild(boundaryTitle);
+            const boundaryMap=new Map();
+            settled.filter(match=>(match.league||"Liga neznáma")===g.league&&(match.market||"NEZNÁME")===p.market).forEach(match=>(match.lines||[]).forEach(line=>{
+              const lineValue=Number(line.line); if(!Number.isFinite(lineValue)) return;
+              const key=String(line.line);
+              if(!boundaryMap.has(key)) boundaryMap.set(key,{line:lineValue,over:{win:0,loss:0,push:0,pnl:0,n:0,fair:0,min:0},under:{win:0,loss:0,push:0,pnl:0,n:0,fair:0,min:0}});
+              const target=boundaryMap.get(key);
+              ["over","under"].forEach(side=>{
+                const result=String(line[side+"_result"]||"").toLowerCase(), probability=Number(line[side+"_probability"]);
+                if(!["win","loss","push"].includes(result)||!isEvaluationOddsInRange(probability)) return;
+                const x=target[side], fair=1/probability, min=1.05/probability;
+                x[result]++; x.n++; x.fair+=fair; x.min+=min;
+                if(result==="win") x.pnl+=min-1; if(result==="loss") x.pnl-=1;
+              });
+            }));
+            const boundaryRows=[...boundaryMap.values()].filter(item=>item.over.n||item.under.n).sort((a,b)=>a.line-b.line);
+            if(!boundaryRows.length){
+              const emptyBoundary=document.createElement("div"); emptyBoundary.textContent="Zatiaľ bez vyhodnotených hraníc v pásme 1,40–2,10."; emptyBoundary.style.cssText="font-size:8px;color:#a9bdd4;padding:5px 0"; row.appendChild(emptyBoundary);
+            } else boundaryRows.forEach(item=>{
+              const lineRow=document.createElement("div"); lineRow.style.cssText="display:grid;grid-template-columns:42px 1fr 1fr;gap:4px;align-items:stretch;margin-top:4px";
+              const lineName=document.createElement("div"); lineName.textContent=item.line.toFixed(1); lineName.style.cssText="display:flex;align-items:center;justify-content:center;background:#1a2c43;border:1px solid #354d69;border-radius:5px;font-size:9px;font-weight:950;color:#fff"; lineRow.appendChild(lineName);
+              [["OVER",item.over,"#55f0b2"],["UNDER",item.under,"#f2c66d"]].forEach(([side,x,color])=>{
+                const tile=document.createElement("div"), roi=x.n?x.pnl/x.n*100:null, rate=x.win+x.loss?x.win/(x.win+x.loss)*100:null, positive=roi!==null&&roi>0, negative=roi!==null&&roi<0;
+                tile.style.cssText="background:"+(positive?"#10372b":negative?"#3a2028":"#17263a")+";border:1px solid "+(positive?"#16845f":negative?"#874052":"#354d69")+";border-radius:5px;padding:5px;min-width:0";
+                const name=document.createElement("div"); name.textContent=side; name.style.cssText="font-size:8px;font-weight:950;color:"+color;
+                const hit=document.createElement("div"); hit.textContent=(rate===null?"—":rate.toFixed(1)+"%")+" · ROI "+(roi===null?"—":(roi>=0?"+":"")+roi.toFixed(1)+"%"); hit.style.cssText="font-size:8px;font-weight:900;color:"+(positive?"#55f0b2":negative?"#ff9b9b":"#e7f0fb");
+                const sample=document.createElement("div"); sample.textContent="n="+x.n+" · FAIR "+(x.n?(x.fair/x.n).toFixed(2):"—")+" · MIN "+(x.n?(x.min/x.n).toFixed(2):"—"); sample.style.cssText="font-size:7px;color:#a9bdd4;margin-top:3px";
+                tile.append(name,hit,sample); lineRow.appendChild(tile);
+              });
+              row.appendChild(lineRow);
+            });
             row.append(header,metrics,sides);
             card.appendChild(row);
           });
