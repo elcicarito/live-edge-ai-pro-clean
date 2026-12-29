@@ -573,7 +573,7 @@
         lineTitle.style.cssText = "font-size:12px;font-weight:900;color:#39e6a5;margin:18px 0 7px";
         performanceContent.appendChild(lineTitle);
         const oddsNote = document.createElement("p");
-        oddsNote.textContent = "FAIR = férový kurz modelu. MIN +5% = minimálny kurz na očakávanú hodnotu +5% (1,05 ÷ pravdepodobnosť). ROI je spätná simulácia pri týchto MIN kurzoch a vklade 1 jednotka na tip; nie je to skutočný bookmakerový ROI, pretože Flashscore neposkytuje prijaté kurzy.";
+        oddsNote.textContent = "Hranice sú modelové, nie bookmakerové line. FAIR = férový kurz modelu. MIN +5% = minimálny kurz na očakávanú hodnotu +5% (1,05 ÷ pravdepodobnosť). ROI je spätná simulácia pri týchto MIN kurzoch a vklade 1 jednotka na tip; nie je to skutočný bookmakerový ROI, pretože Flashscore neposkytuje prijaté kurzy.";
         oddsNote.style.cssText = "font-size:10px;color:#a9bdd4;line-height:1.55;margin:5px 0 10px";
         performanceContent.appendChild(oddsNote);
         if (!lineGroups.size) {
