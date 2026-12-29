@@ -694,27 +694,27 @@
             const n = x.win + x.loss;
             const total = n + x.push;
             const roi = total ? x.pnl / total * 100 : null;
+            const positive = roi !== null && roi > 0;
+            const negative = roi !== null && roi < 0;
             const card = document.createElement("div");
-            card.style.cssText = "min-width:0;background:#101d2d;border:1px solid #30445c;border-radius:8px;padding:8px";
+            card.style.cssText = "min-width:0;background:"+(positive?"#0b2a25":negative?"#2a1920":"#101d2d")+";border:1px solid "+(positive?"#16845f":negative?"#874052":"#30445c")+";border-left:3px solid "+(positive?"#39e6a5":negative?"#ff8b8b":color)+";border-radius:8px;padding:9px";
             const title = document.createElement("div");
             title.textContent = label;
-            title.style.cssText = "font-size:10px;font-weight:900;color:"+color+";margin-bottom:5px";
+            title.style.cssText = "font-size:10px;font-weight:900;color:"+color+";margin-bottom:6px";
             const stats = document.createElement("div");
-            stats.style.cssText = "font-size:9px;color:#d4e0ee;line-height:1.65;white-space:pre-line";
-            stats.textContent = "Úspešnosť "+hitRate(x)+" · "+x.win+"W / "+x.loss+"L / "+x.push+"P · n="+total+
+            stats.style.cssText = "font-size:9px;color:#d4e0ee;line-height:1.7;white-space:pre-line";
+            stats.textContent = "Úspešnosť "+hitRate(x)+" · "+x.win+" výh. / "+x.loss+" preh. / "+x.push+" vrat. · n="+total+
               "\nP(model) "+(x.priced?(x.probability/x.priced*100).toFixed(1)+"%":"—")+
               "\nFAIR "+average(x.fair,x.priced)+" · MIN +5% "+average(x.min,x.priced);
             const roiLine = document.createElement("div");
             roiLine.textContent = "ROI @ MIN "+(roi === null ? "—" : (roi >= 0 ? "+" : "")+roi.toFixed(1)+"%")+
               " · P/L "+(x.pnl >= 0 ? "+" : "")+x.pnl.toFixed(2)+" u";
-            roiLine.style.cssText = "font-size:10px;font-weight:900;margin-top:5px;color:"+(roi === null ? "#9fb2c9" : roi >= 0 ? "#39e6a5" : "#ff9b83");
+            roiLine.style.cssText = "font-size:11px;font-weight:900;margin-top:7px;padding:6px 7px;border-radius:6px;background:"+(positive?"#124b39":negative?"#4a2430":"#1a2a3d")+";color:"+(positive?"#55f0b2":negative?"#ff9b9b":"#b9c9dc");
             card.append(title,stats,roiLine);
-            if (total < 10) {
-              const small = document.createElement("div");
-              small.textContent = "MALÁ VZORKA · menej ako 10 tipov";
-              small.style.cssText = "font-size:8px;color:#f2c66d;margin-top:4px";
-              card.appendChild(small);
-            }
+            const status = document.createElement("div");
+            status.textContent = total < 10 ? "⚠ MALÁ VZORKA · zatiaľ nehodnotiť ako stabilnú výhodu" : positive ? "✓ KLADNÉ ROI · pozitívny výsledok simulácie" : negative ? "ROI ZÁPORNE · zatiaľ nevýhodné" : "ROI NEUTRÁLNE";
+            status.style.cssText = "font-size:8px;font-weight:800;margin-top:6px;color:"+(total<10?"#f2c66d":positive?"#55f0b2":negative?"#ff9b9b":"#a9bdd4");
+            card.appendChild(status);
             return card;
           };
           [...leagues.entries()].sort((a,b) => a[0].localeCompare(b[0],"sk")).forEach(([league,groups]) => {
