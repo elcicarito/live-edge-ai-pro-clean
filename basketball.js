@@ -709,14 +709,18 @@
         performanceContent.appendChild(quickGrid);
 
         // Calibration: compare model probability with observed win rate, separately by market.
-        const calibrationTitle=document.createElement("div");
-        calibrationTitle.textContent="🧪 KONTROLA SPOĽAHLIVOSTI · MODEL VS SKUTOČNOSŤ";
-        calibrationTitle.style.cssText="font-size:12px;font-weight:950;color:#c7a6ff;margin:18px 0 5px";
-        performanceContent.appendChild(calibrationTitle);
+        const calibrationDetails=document.createElement("details");
+        calibrationDetails.style.cssText="margin:18px 0 8px;background:#111b2d;border:1px solid #554477;border-radius:9px;padding:9px 10px";
+        const calibrationSummary=document.createElement("summary");
+        calibrationSummary.textContent="🧪 KONTROLA SPOĽAHLIVOSTI · MODEL VS SKUTOČNOSŤ";
+        calibrationSummary.style.cssText="font-size:12px;font-weight:950;color:#c7a6ff;cursor:pointer";
+        calibrationDetails.appendChild(calibrationSummary);
+        const calibrationBody=document.createElement("div");
+        calibrationBody.style.cssText="padding-top:7px";
         const calibrationNote=document.createElement("p");
         calibrationNote.textContent="Porovnanie modelovej pravdepodobnosti so skutočnou úspešnosťou. BRIER meria chybu jednotlivých pravdepodobností (nižšie je lepšie). Iba vyhodnotené OVER/UNDER tipy s FAIR kurzom 1,40–2,10; push sa nezapočítava.";
         calibrationNote.style.cssText="font-size:9px;color:#a9bdd4;line-height:1.5;margin:3px 0 8px";
-        performanceContent.appendChild(calibrationNote);
+        calibrationBody.appendChild(calibrationNote);
         const calibration=new Map();
         settled.forEach(p=>(Array.isArray(p.lines)?p.lines:[]).forEach(line=>{
           ["over","under"].forEach(side=>{
@@ -759,7 +763,9 @@
           detail.style.cssText="font-size:8px;color:#b8c8dd;line-height:1.5";
           item.append(head,values,detail);calibrationGrid.appendChild(item);
         });
-        performanceContent.appendChild(calibrationGrid);
+        calibrationBody.appendChild(calibrationGrid);
+        calibrationDetails.appendChild(calibrationBody);
+        performanceContent.appendChild(calibrationDetails);
 
         const leagueTitle = document.createElement("div");
         leagueTitle.textContent = "🏆 PREHĽAD LÍG · PRIEMERNÉ BODY / PRESNOSŤ / OVER-UNDER";
