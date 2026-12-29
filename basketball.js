@@ -541,6 +541,78 @@
         const byMarket=new Map();settled.forEach(p=>{if(!byMarket.has(p.market))byMarket.set(p.market,[]);byMarket.get(p.market).push(p);});
         [...byMarket.entries()].forEach(([market,items])=>{const row=document.createElement("div");row.style.cssText="display:flex;justify-content:space-between;padding:7px 2px;border-bottom:1px solid #263b55;font-size:11px";const name=document.createElement("span");name.textContent=market;const val=document.createElement("strong");const err=items.reduce((s,p)=>s+Math.abs(Number(p.actual_total)-Number(p.projected_total)),0)/items.length;val.textContent="MAE "+err.toFixed(1)+" b. · n="+items.length;row.append(name,val);performanceContent.appendChild(row);});
 
+        // League-level overview: full-game scoring averages plus separate O/U line performance.
+        const leagueOverview = new Map();
+        const getLeague = name => {
+          const key = name || "Liga neznáma";
+          if (!leagueOverview.has(key)) leagueOverview.set(key,{league:key,matches:0,actual:0,projected:0,absError:0,over:{win:0,loss:0,push:0,pnl:0,n:0},under:{win:0,loss:0,push:0,pnl:0,n:0}});
+          return leagueOverview.get(key);
+        };
+        settled.forEach(p => {
+          const g = getLeague(p.league);
+          if (p.market === "FULL_GAME") {
+            const actual = Number(p.actual_total), projected = Number(p.projected_total);
+            if (Number.isFinite(actual) && Number.isFinite(projected)) {
+              g.matches++; g.actual += actual; g.projected += projected; g.absError += Math.abs(actual-projected);
+            }
+          }
+          (p.lines || []).forEach(line => ["over","under"].forEach(side => {
+            const result = String(line[side+"_result"] || "").toLowerCase();
+            const probability = Number(line[side+"_probability"]);
+            const x = g[side];
+            if (result !== "win" && result !== "loss" && result !== "push") return;
+            if (result === "win") x.win++;
+            else if (result === "loss") x.loss++;
+            else x.push++;
+            x.n++;
+            if (Number.isFinite(probability) && probability > 0 && probability <= 1) {
+              if (result === "win") x.pnl += 1.05/probability-1;
+              if (result === "loss") x.pnl -= 1;
+            }
+          }));
+        });
+        const leagueTitle = document.createElement("div");
+        leagueTitle.textContent = "🏆 PREHĽAD LÍG · PRIEMERNÉ BODY / PRESNOSŤ / OVER-UNDER";
+        leagueTitle.style.cssText = "font-size:12px;font-weight:900;color:#39e6a5;margin:18px 0 7px";
+        performanceContent.appendChild(leagueTitle);
+        const leagueInfo = document.createElement("p");
+        leagueInfo.textContent = "Priemer bodov a chyba modelu sú počítané iba z ukončených zápasov FULL GAME. Úspešnosť OVER/UNDER a ROI sumarizujú všetky vyhodnotené hranice a obdobia v danej lige; nejde o jediný tip na zápas.";
+        leagueInfo.style.cssText = "font-size:9px;color:#a9bdd4;line-height:1.5;margin:4px 0 9px";
+        performanceContent.appendChild(leagueInfo);
+        const leagueGrid = document.createElement("div");
+        leagueGrid.style.cssText = "display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:8px";
+        const leaguePct = x => x.win+x.loss ? (x.win/(x.win+x.loss)*100).toFixed(1)+"%" : "—";
+        [...leagueOverview.values()].sort((a,b)=>b.matches-a.matches || a.league.localeCompare(b.league,"sk")).forEach(g => {
+          const card = document.createElement("details");
+          card.style.cssText = "background:#0d1929;border:1px solid #30445c;border-radius:9px;padding:9px 10px";
+          const summary = document.createElement("summary");
+          summary.textContent = flagOf(g.league)+" "+g.league+" · "+g.matches+" záp.";
+          summary.style.cssText = "cursor:pointer;font-size:11px;font-weight:900;color:#e7f0fb";
+          card.appendChild(summary);
+          const averages = document.createElement("div");
+          averages.style.cssText = "display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:9px 0";
+          [["PRIEMER SKUTOČ.",g.matches?(g.actual/g.matches).toFixed(1):"—"],["PRIEMER MODEL",g.matches?(g.projected/g.matches).toFixed(1):"—"],["CHYBA MAE",g.matches?(g.absError/g.matches).toFixed(1):"—"]].forEach(([label,value])=>{
+            const cell=document.createElement("div");cell.style.cssText="background:#132238;border-radius:6px;padding:6px 4px;text-align:center";
+            const val=document.createElement("div");val.textContent=value;val.style.cssText="font-size:13px;font-weight:900;color:#75dff2";
+            const cap=document.createElement("div");cap.textContent=label;cap.style.cssText="font-size:7px;color:#a9bdd4;margin-top:3px";
+            cell.append(val,cap);averages.appendChild(cell);
+          });
+          card.appendChild(averages);
+          const signals=document.createElement("div");
+          signals.style.cssText="font-size:9px;line-height:1.7;color:#d4e0ee;border-top:1px solid #263b55;padding-top:7px";
+          const sideLine=(label,x,color)=>{
+            const roi=x.n?x.pnl/x.n*100:null;
+            return label+" "+leaguePct(x)+" · "+x.win+"W/"+x.loss+"L/"+x.push+"P · n="+x.n+" · ROI@MIN "+(roi===null?"—":(roi>=0?"+":"")+roi.toFixed(1)+"%");
+          };
+          signals.textContent=sideLine("▲ OVER",g.over,"#39e6a5")+"\n"+sideLine("▼ UNDER",g.under,"#f2c66d");
+          card.appendChild(signals);
+          if(g.matches<10){
+            const small=document.createElement("div");small.textContent="MALÁ VZORKA ZÁPASOV · interpretovať opatrne";small.style.cssText="font-size:8px;color:#f2c66d;margin-top:6px";card.appendChild(small);
+          }
+          leagueGrid.appendChild(card);
+        });
+        performanceContent.appendChild(leagueGrid);
+
         const lineGroups = new Map();
         const newSide = () => ({win:0,loss:0,push:0,probability:0,fair:0,min:0,priced:0,pnl:0});
         const addResult = (stats,line,side) => {
