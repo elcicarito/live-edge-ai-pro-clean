@@ -3,14 +3,14 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-29T16:17:29.557Z",
-  "feed_collected_at": "2026-12-29T16:13:18.451Z",
-  "total_predictions": 464241,
+  "updated_at": "2026-12-29T16:21:45.036Z",
+  "feed_collected_at": "2026-12-29T16:17:14.612Z",
+  "total_predictions": 464248,
   "counts": {
     "HIT": 220633,
-    "MISS": 203908,
+    "MISS": 203910,
     "UNRESOLVED": 39621,
-    "OPEN": 79
+    "OPEN": 84
   },
   "by_target": {
     "15": {
@@ -37,20 +37,20 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 62151,
+      "total": 62152,
       "HIT": 33833,
       "MISS": 23739,
       "UNRESOLVED": 4574,
-      "OPEN": 5,
+      "OPEN": 6,
       "decided": 57572,
       "accuracy": 0.5876641422913916,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8323,
+        "total": 8324,
         "HIT": 4273,
         "MISS": 3564,
         "UNRESOLVED": 484,
-        "OPEN": 2,
+        "OPEN": 3,
         "decided": 7837,
         "accuracy": 0.5452341457190252
       },
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 41059,
+      "total": 41062,
       "HIT": 13545,
-      "MISS": 19471,
+      "MISS": 19473,
       "UNRESOLVED": 8018,
-      "OPEN": 25,
-      "decided": 33016,
-      "accuracy": 0.4102556336321783,
+      "OPEN": 26,
+      "decided": 33018,
+      "accuracy": 0.4102307832091586,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 2841,
@@ -95,11 +95,11 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 112292,
+      "total": 112295,
       "HIT": 57184,
       "MISS": 41694,
       "UNRESOLVED": 13384,
-      "OPEN": 30,
+      "OPEN": 33,
       "decided": 98878,
       "accuracy": 0.5783288496935618,
       "match_level": {
@@ -585,6 +585,544 @@
     }
   },
   "predictions": [
+    {
+      "id": "W0qoAqLq|MODEL_15|3:0:0",
+      "matchId": "W0qoAqLq",
+      "source": "Flashscore",
+      "home": "Al Wehdat",
+      "away": "Al Jazeera Amman",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 17,
+      "deadlineMinute": 37,
+      "actionableAfterMinute": 22,
+      "createdAt": 1798561034612,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 0
+        },
+        "shots": {
+          "home": 2,
+          "away": 0
+        },
+        "off": {
+          "home": 1,
+          "away": 0
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 66,
+          "away": 34
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.9744833333333334,
+        "ready": true
+      },
+      "pressureHome": 17,
+      "pressureAway": 0,
+      "pressure": 17,
+      "pressureSide": "Al Wehdat",
+      "status": "OPEN",
+      "modelProbability": 0.339198,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1089.4925,
+      "modelCalibrationError": 0.0059,
+      "modelMinimumOdds": 3.16,
+      "simulationMinimumOdds": 3.16,
+      "simulationOddsLockedAt": 1798561034612,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T16:20:24.836Z",
+      "modelValidationMatches": 1618,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "W0qoAqLq|MODEL_25|3:0:0",
+      "matchId": "W0qoAqLq",
+      "source": "Flashscore",
+      "home": "Al Wehdat",
+      "away": "Al Jazeera Amman",
+      "competition": "Premier League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 17,
+      "deadlineMinute": 47,
+      "actionableAfterMinute": 22,
+      "createdAt": 1798561034612,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 0
+        },
+        "shots": {
+          "home": 2,
+          "away": 0
+        },
+        "off": {
+          "home": 1,
+          "away": 0
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 66,
+          "away": 34
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.9744833333333334,
+        "ready": true
+      },
+      "pressureHome": 17,
+      "pressureAway": 0,
+      "pressure": 17,
+      "pressureSide": "Al Wehdat",
+      "status": "OPEN",
+      "modelProbability": 0.529433,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 942.1998,
+      "modelCalibrationError": 0.0084,
+      "modelMinimumOdds": 2.02,
+      "simulationMinimumOdds": 2.02,
+      "simulationOddsLockedAt": 1798561034612,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T16:20:24.836Z",
+      "modelValidationMatches": 1607,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0286
+    },
+    {
+      "id": "6a5PG6PM|MODEL_15|11:1:1",
+      "matchId": "6a5PG6PM",
+      "source": "Flashscore",
+      "home": "Wadi Degla",
+      "away": "Asyut Petroleum",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 55,
+      "deadlineMinute": 75,
+      "actionableAfterMinute": 60,
+      "createdAt": 1798561034612,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 2
+        },
+        "shots": {
+          "home": 3,
+          "away": 5
+        },
+        "off": {
+          "home": 1,
+          "away": 2
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 67,
+          "away": 33
+        },
+        "xg": {
+          "home": 0.11,
+          "away": 0.26
+        },
+        "xgot": {
+          "home": 0.47,
+          "away": 0.83
+        },
+        "box": {
+          "home": 0,
+          "away": 2
+        },
+        "touches": {
+          "home": 4,
+          "away": 8
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.9744833333333334,
+        "ready": true
+      },
+      "pressureHome": 27,
+      "pressureAway": 27,
+      "pressure": 27,
+      "pressureSide": "Vyrovnaný",
+      "status": "OPEN",
+      "modelProbability": 0.393399,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1089.4925,
+      "modelCalibrationError": 0.0059,
+      "modelMinimumOdds": 2.72,
+      "simulationMinimumOdds": 2.72,
+      "simulationOddsLockedAt": 1798561034612,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T16:20:24.836Z",
+      "modelValidationMatches": 1618,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "6a5PG6PM|MODEL_25|11:1:1",
+      "matchId": "6a5PG6PM",
+      "source": "Flashscore",
+      "home": "Wadi Degla",
+      "away": "Asyut Petroleum",
+      "competition": "Premier League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 55,
+      "deadlineMinute": 85,
+      "actionableAfterMinute": 60,
+      "createdAt": 1798561034612,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 2
+        },
+        "shots": {
+          "home": 3,
+          "away": 5
+        },
+        "off": {
+          "home": 1,
+          "away": 2
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 67,
+          "away": 33
+        },
+        "xg": {
+          "home": 0.11,
+          "away": 0.26
+        },
+        "xgot": {
+          "home": 0.47,
+          "away": 0.83
+        },
+        "box": {
+          "home": 0,
+          "away": 2
+        },
+        "touches": {
+          "home": 4,
+          "away": 8
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.9744833333333334,
+        "ready": true
+      },
+      "pressureHome": 27,
+      "pressureAway": 27,
+      "pressure": 27,
+      "pressureSide": "Vyrovnaný",
+      "status": "OPEN",
+      "modelProbability": 0.613172,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 584.7922,
+      "modelCalibrationError": 0.0018,
+      "modelMinimumOdds": 1.72,
+      "simulationMinimumOdds": 1.72,
+      "simulationOddsLockedAt": 1798561034612,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T16:20:24.836Z",
+      "modelValidationMatches": 1607,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0286
+    },
+    {
+      "id": "YeG5JOFG|MODEL_15|6:1:0",
+      "matchId": "YeG5JOFG",
+      "source": "Flashscore",
+      "home": "Al Ain",
+      "away": "Ajman",
+      "competition": "UAE League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 32,
+      "deadlineMinute": 52,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798561034612,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 1,
+          "away": 9
+        },
+        "off": {
+          "home": 1,
+          "away": 6
+        },
+        "corners": {
+          "home": 2,
+          "away": 4
+        },
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "xg": {
+          "home": 0.13,
+          "away": 0.26
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0
+        },
+        "box": {
+          "home": 1,
+          "away": 2
+        },
+        "touches": {
+          "home": 1,
+          "away": 10
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 6,
+        "minutes": 1.9744833333333334,
+        "ready": true
+      },
+      "pressureHome": 10,
+      "pressureAway": 35,
+      "pressure": 35,
+      "pressureSide": "Ajman",
+      "status": "OPEN",
+      "modelProbability": 0.370825,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1089.4925,
+      "modelCalibrationError": 0.0059,
+      "modelMinimumOdds": 2.88,
+      "simulationMinimumOdds": 2.88,
+      "simulationOddsLockedAt": 1798561034612,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T16:20:24.836Z",
+      "modelValidationMatches": 1618,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "YeG5JOFG|MODEL_25|6:1:0",
+      "matchId": "YeG5JOFG",
+      "source": "Flashscore",
+      "home": "Al Ain",
+      "away": "Ajman",
+      "competition": "UAE League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 32,
+      "deadlineMinute": 62,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798561034612,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 1,
+          "away": 9
+        },
+        "off": {
+          "home": 1,
+          "away": 6
+        },
+        "corners": {
+          "home": 2,
+          "away": 4
+        },
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "xg": {
+          "home": 0.13,
+          "away": 0.26
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0
+        },
+        "box": {
+          "home": 1,
+          "away": 2
+        },
+        "touches": {
+          "home": 1,
+          "away": 10
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 6,
+        "minutes": 1.9744833333333334,
+        "ready": true
+      },
+      "pressureHome": 10,
+      "pressureAway": 35,
+      "pressure": 35,
+      "pressureSide": "Ajman",
+      "status": "OPEN",
+      "modelProbability": 0.579329,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 942.1998,
+      "modelCalibrationError": 0.0084,
+      "modelMinimumOdds": 1.84,
+      "simulationMinimumOdds": 1.84,
+      "simulationOddsLockedAt": 1798561034612,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T16:20:24.836Z",
+      "modelValidationMatches": 1607,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0286
+    },
+    {
+      "id": "YeG5JOFG|25|6:1:0",
+      "matchId": "YeG5JOFG",
+      "source": "Flashscore",
+      "home": "Al Ain",
+      "away": "Ajman",
+      "competition": "UAE League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 32,
+      "deadlineMinute": 62,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798561034612,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 1,
+          "away": 9
+        },
+        "off": {
+          "home": 1,
+          "away": 6
+        },
+        "corners": {
+          "home": 2,
+          "away": 4
+        },
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "xg": {
+          "home": 0.13,
+          "away": 0.26
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0
+        },
+        "box": {
+          "home": 1,
+          "away": 2
+        },
+        "touches": {
+          "home": 1,
+          "away": 10
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 6,
+        "minutes": 1.9744833333333334,
+        "ready": true
+      },
+      "pressureHome": 10,
+      "pressureAway": 35,
+      "pressure": 35,
+      "pressureSide": "Ajman",
+      "status": "OPEN"
+    },
     {
       "id": "nqnzp913|MODEL_15|9:1:0",
       "matchId": "nqnzp913",
@@ -4466,89 +5004,6 @@
       "modelRelativeBrierGain": 0.0286
     },
     {
-      "id": "YeG5JOFG|MODEL_15|2:0:0",
-      "matchId": "YeG5JOFG",
-      "source": "Flashscore",
-      "home": "Al Ain",
-      "away": "Ajman",
-      "competition": "UAE League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 11,
-      "deadlineMinute": 31,
-      "actionableAfterMinute": 16,
-      "createdAt": 1798559826333,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 0
-        },
-        "shots": {
-          "home": 1,
-          "away": 1
-        },
-        "off": {
-          "home": 1,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 79,
-          "away": 21
-        },
-        "xg": {
-          "home": 0.13,
-          "away": 0.04
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0
-        },
-        "box": {
-          "home": 1,
-          "away": 0
-        },
-        "touches": {
-          "home": 1,
-          "away": 2
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 14,
-      "pressureAway": 6,
-      "pressure": 14,
-      "pressureSide": "Al Ain",
-      "status": "OPEN",
-      "modelProbability": 0.338267,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1089.4925,
-      "modelCalibrationError": 0.0059,
-      "modelMinimumOdds": 3.17,
-      "simulationMinimumOdds": 3.17,
-      "simulationOddsLockedAt": 1798559826333,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T15:59:59.994Z",
-      "modelValidationMatches": 1618,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152
-    },
-    {
       "id": "YeG5JOFG|MODEL_25|2:0:0",
       "matchId": "YeG5JOFG",
       "source": "Flashscore",
@@ -5023,6 +5478,91 @@
       "resultMinute": 46,
       "resultScore": "1:0",
       "actualTeam": "Al Wehda"
+    },
+    {
+      "id": "YeG5JOFG|MODEL_15|2:0:0",
+      "matchId": "YeG5JOFG",
+      "source": "Flashscore",
+      "home": "Al Ain",
+      "away": "Ajman",
+      "competition": "UAE League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 11,
+      "deadlineMinute": 31,
+      "actionableAfterMinute": 16,
+      "createdAt": 1798559826333,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 1,
+          "away": 1
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 79,
+          "away": 21
+        },
+        "xg": {
+          "home": 0.13,
+          "away": 0.04
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0
+        },
+        "box": {
+          "home": 1,
+          "away": 0
+        },
+        "touches": {
+          "home": 1,
+          "away": 2
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 14,
+      "pressureAway": 6,
+      "pressure": 14,
+      "pressureSide": "Al Ain",
+      "status": "MISS",
+      "modelProbability": 0.338267,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1089.4925,
+      "modelCalibrationError": 0.0059,
+      "modelMinimumOdds": 3.17,
+      "simulationMinimumOdds": 3.17,
+      "simulationOddsLockedAt": 1798559826333,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T15:59:59.994Z",
+      "modelValidationMatches": 1618,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152,
+      "checkedAt": 1798561034612,
+      "resultScore": "1:0"
     },
     {
       "id": "OpZDsfLN|MODEL_25|5:1:1",
@@ -8656,89 +9196,6 @@
       "resultScore": "1:1"
     },
     {
-      "id": "Aef39OHd|MODEL_15|6:0:0",
-      "matchId": "Aef39OHd",
-      "source": "Flashscore",
-      "home": "El Gaish",
-      "away": "Ceramica Cleopatra",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 32,
-      "deadlineMinute": 52,
-      "actionableAfterMinute": 37,
-      "createdAt": 1798558340540,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 1
-        },
-        "shots": {
-          "home": 5,
-          "away": 5
-        },
-        "off": {
-          "home": 2,
-          "away": 3
-        },
-        "corners": {
-          "home": 1,
-          "away": 2
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": {
-          "home": 0.09,
-          "away": 0.25
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.01
-        },
-        "box": {
-          "home": 3,
-          "away": 2
-        },
-        "touches": {
-          "home": 6,
-          "away": 8
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 18,
-        "away": 0,
-        "minutes": 1.9983666666666666,
-        "ready": true
-      },
-      "pressureHome": 36,
-      "pressureAway": 26,
-      "pressure": 36,
-      "pressureSide": "El Gaish",
-      "status": "OPEN",
-      "modelProbability": 0.364286,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1089.4925,
-      "modelCalibrationError": 0.0059,
-      "modelMinimumOdds": 2.94,
-      "simulationMinimumOdds": 2.94,
-      "simulationOddsLockedAt": 1798558340540,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T15:36:02.226Z",
-      "modelValidationMatches": 1618,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152
-    },
-    {
       "id": "Aef39OHd|MODEL_25|6:0:0",
       "matchId": "Aef39OHd",
       "source": "Flashscore",
@@ -9356,6 +9813,91 @@
       "resultScore": "0:0"
     },
     {
+      "id": "Aef39OHd|MODEL_15|6:0:0",
+      "matchId": "Aef39OHd",
+      "source": "Flashscore",
+      "home": "El Gaish",
+      "away": "Ceramica Cleopatra",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 32,
+      "deadlineMinute": 52,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798558340540,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 1
+        },
+        "shots": {
+          "home": 5,
+          "away": 5
+        },
+        "off": {
+          "home": 2,
+          "away": 3
+        },
+        "corners": {
+          "home": 1,
+          "away": 2
+        },
+        "possession": {
+          "home": 44,
+          "away": 56
+        },
+        "xg": {
+          "home": 0.09,
+          "away": 0.25
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.01
+        },
+        "box": {
+          "home": 3,
+          "away": 2
+        },
+        "touches": {
+          "home": 6,
+          "away": 8
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 18,
+        "away": 0,
+        "minutes": 1.9983666666666666,
+        "ready": true
+      },
+      "pressureHome": 36,
+      "pressureAway": 26,
+      "pressure": 36,
+      "pressureSide": "El Gaish",
+      "status": "MISS",
+      "modelProbability": 0.364286,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1089.4925,
+      "modelCalibrationError": 0.0059,
+      "modelMinimumOdds": 2.94,
+      "simulationMinimumOdds": 2.94,
+      "simulationOddsLockedAt": 1798558340540,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T15:36:02.226Z",
+      "modelValidationMatches": 1618,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152,
+      "checkedAt": 1798561034612,
+      "resultScore": "0:0"
+    },
+    {
       "id": "6a5PG6PM|MODEL_15|6:1:0",
       "matchId": "6a5PG6PM",
       "source": "Flashscore",
@@ -9438,290 +9980,6 @@
       "modelRelativeLogLossGain": 0.0114,
       "modelRelativeBrierGain": 0.0152,
       "checkedAt": 1798560798451,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "OpZDsfLN|MODEL_15|1:0:0",
-      "matchId": "OpZDsfLN",
-      "source": "Flashscore",
-      "home": "Bahla",
-      "away": "Al Msnaa",
-      "competition": "Professional League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 6,
-      "deadlineMinute": 26,
-      "actionableAfterMinute": 11,
-      "createdAt": 1798558340540,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 0
-        },
-        "shots": {
-          "home": 0,
-          "away": 0
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 35,
-          "away": 65
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 0,
-      "pressureAway": 3,
-      "pressure": 3,
-      "pressureSide": "Al Msnaa",
-      "status": "HIT",
-      "modelProbability": 0.327954,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1089.4925,
-      "modelCalibrationError": 0.0059,
-      "modelMinimumOdds": 3.27,
-      "simulationMinimumOdds": 3.27,
-      "simulationOddsLockedAt": 1798558340540,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T15:36:02.226Z",
-      "modelValidationMatches": 1618,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152,
-      "checkedAt": 1798558781552,
-      "resultMinute": 13,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "OpZDsfLN|MODEL_25|1:0:0",
-      "matchId": "OpZDsfLN",
-      "source": "Flashscore",
-      "home": "Bahla",
-      "away": "Al Msnaa",
-      "competition": "Professional League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 6,
-      "deadlineMinute": 36,
-      "actionableAfterMinute": 11,
-      "createdAt": 1798558340540,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 0
-        },
-        "shots": {
-          "home": 0,
-          "away": 0
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 35,
-          "away": 65
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 0,
-      "pressureAway": 3,
-      "pressure": 3,
-      "pressureSide": "Al Msnaa",
-      "status": "HIT",
-      "modelProbability": 0.509787,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 942.1998,
-      "modelCalibrationError": 0.0084,
-      "modelMinimumOdds": 2.1,
-      "simulationMinimumOdds": 2.1,
-      "simulationOddsLockedAt": 1798558340540,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T15:36:02.226Z",
-      "modelValidationMatches": 1607,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0286,
-      "checkedAt": 1798558781552,
-      "resultMinute": 13,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "MeLOlVIG|MODEL_15|6:0:1",
-      "matchId": "MeLOlVIG",
-      "source": "Flashscore",
-      "home": "Al Talaba",
-      "away": "Al Mosul",
-      "competition": "Stars League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 32,
-      "deadlineMinute": 52,
-      "actionableAfterMinute": 37,
-      "createdAt": 1798558340540,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 1
-        },
-        "shots": {
-          "home": 1,
-          "away": 2
-        },
-        "off": {
-          "home": 0,
-          "away": 1
-        },
-        "corners": {
-          "home": 1,
-          "away": 2
-        },
-        "possession": {
-          "home": 40,
-          "away": 60
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.9983666666666666,
-        "ready": true
-      },
-      "pressureHome": 11,
-      "pressureAway": 18,
-      "pressure": 18,
-      "pressureSide": "Al Mosul",
-      "status": "HIT",
-      "modelProbability": 0.362446,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1089.4925,
-      "modelCalibrationError": 0.0059,
-      "modelMinimumOdds": 2.95,
-      "simulationMinimumOdds": 2.95,
-      "simulationOddsLockedAt": 1798558340540,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T15:36:02.226Z",
-      "modelValidationMatches": 1618,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152,
-      "checkedAt": 1798559493853,
-      "resultMinute": 51,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "MeLOlVIG|MODEL_25|6:0:1",
-      "matchId": "MeLOlVIG",
-      "source": "Flashscore",
-      "home": "Al Talaba",
-      "away": "Al Mosul",
-      "competition": "Stars League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 32,
-      "deadlineMinute": 62,
-      "actionableAfterMinute": 37,
-      "createdAt": 1798558340540,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 1
-        },
-        "shots": {
-          "home": 1,
-          "away": 2
-        },
-        "off": {
-          "home": 0,
-          "away": 1
-        },
-        "corners": {
-          "home": 1,
-          "away": 2
-        },
-        "possession": {
-          "home": 40,
-          "away": 60
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.9983666666666666,
-        "ready": true
-      },
-      "pressureHome": 11,
-      "pressureAway": 18,
-      "pressure": 18,
-      "pressureSide": "Al Mosul",
-      "status": "HIT",
-      "modelProbability": 0.568194,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 942.1998,
-      "modelCalibrationError": 0.0084,
-      "modelMinimumOdds": 1.88,
-      "simulationMinimumOdds": 1.88,
-      "simulationOddsLockedAt": 1798558340540,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T15:36:02.226Z",
-      "modelValidationMatches": 1607,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0286,
-      "checkedAt": 1798559493853,
-      "resultMinute": 51,
       "resultScore": "1:1"
     },
     {
@@ -9889,91 +10147,6 @@
       "modelValidationMatches": 1607,
       "modelRelativeLogLossGain": 0.0221,
       "modelRelativeBrierGain": 0.0286
-    },
-    {
-      "id": "Aef39OHd|MODEL_15|5:0:0",
-      "matchId": "Aef39OHd",
-      "source": "Flashscore",
-      "home": "El Gaish",
-      "away": "Ceramica Cleopatra",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 28,
-      "deadlineMinute": 48,
-      "actionableAfterMinute": 33,
-      "createdAt": 1798558112422,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 1
-        },
-        "shots": {
-          "home": 3,
-          "away": 5
-        },
-        "off": {
-          "home": 2,
-          "away": 3
-        },
-        "corners": {
-          "home": 1,
-          "away": 2
-        },
-        "possession": {
-          "home": 46,
-          "away": 54
-        },
-        "xg": {
-          "home": 0.09,
-          "away": 0.23
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.01
-        },
-        "box": {
-          "home": 1,
-          "away": 2
-        },
-        "touches": {
-          "home": 3,
-          "away": 8
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 5,
-        "minutes": 1.8463166666666666,
-        "ready": true
-      },
-      "pressureHome": 9,
-      "pressureAway": 31,
-      "pressure": 31,
-      "pressureSide": "Ceramica Cleopatra",
-      "status": "MISS",
-      "modelProbability": 0.355392,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1089.4925,
-      "modelCalibrationError": 0.0059,
-      "modelMinimumOdds": 3.01,
-      "simulationMinimumOdds": 3.01,
-      "simulationOddsLockedAt": 1798558112422,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T15:31:28.370Z",
-      "modelValidationMatches": 1618,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152,
-      "checkedAt": 1798560798451,
-      "resultScore": "0:0"
     }
   ]
 }
