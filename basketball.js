@@ -246,7 +246,8 @@
     predictionRows.forEach(p => {
       if (!p.settled_at || normalizeTeam(p.league) !== targetLeague || p.market !== market) return;
       (Array.isArray(p.lines) ? p.lines : []).forEach(entry => {
-        if (Math.abs(Number(entry.line) - targetLine) > 0.001) return;
+        const historicalLine = Number(entry.line);
+        if (!Number.isFinite(historicalLine) || Math.abs(historicalLine - targetLine) > 0.001) return;
         const result = String(entry[side + "_result"] || "").toLowerCase();
         if (!["win", "loss", "push"].includes(result)) return;
         if (result === "win") stats.win++;
