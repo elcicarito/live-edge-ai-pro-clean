@@ -622,14 +622,6 @@
           const rate=x=>x.win+x.loss?x.win/(x.win+x.loss)*100:null;
           return {market,items,n:valid.length,mae:valid.length?absError/valid.length:null,bias:valid.length?bias/valid.length:null,avgActual:valid.length?actual/valid.length:null,over: sides.over,under:sides.under,overRate:rate(sides.over),underRate:rate(sides.under)};
         }).sort((a,b)=>{const ai=marketOrder.indexOf(a.market),bi=marketOrder.indexOf(b.market);return (ai<0?99:ai)-(bi<0?99:bi);});
-        const marketTitle=document.createElement("div");
-        marketTitle.textContent="🎯 RÝCHLA PRESNOSŤ · CELÝ ZÁPAS A ŠTVRTINY";
-        marketTitle.style.cssText="font-size:12px;font-weight:900;color:#75dff2;margin:16px 0 5px";
-        performanceContent.appendChild(marketTitle);
-        const marketNote=document.createElement("p");
-        marketNote.textContent="Nižšia MAE znamená menšiu priemernú chybu odhadu v bodoch. Porovnávaj vždy rovnaký trh; štvrtiny a celý zápas majú odlišné bodové rozpätia.";
-        marketNote.style.cssText="font-size:9px;color:#a9bdd4;line-height:1.5;margin:3px 0 8px";
-        performanceContent.appendChild(marketNote);
         // League-level overview: full-game scoring averages plus separate O/U line performance.
         const leagueOverview = new Map();
         const getLeague = name => {
@@ -664,17 +656,17 @@
             }
           }));
         });
-        // Compact per-league accuracy overview: all leagues, sorted by FULL GAME MAE.
+        // Compact per-league accuracy overview: full game and every quarter.
         const quickTitle=document.createElement("div");
-        quickTitle.textContent="🎯 RÝCHLA PRESNOSŤ · PREHĽAD VŠETKÝCH LÍG";
+        quickTitle.textContent="🎯 RÝCHLA PRESNOSŤ · CELÝ ZÁPAS A ŠTVRTINY";
         quickTitle.style.cssText="font-size:12px;font-weight:950;color:#75dff2;margin:16px 0 5px";
         performanceContent.appendChild(quickTitle);
         const quickNote=document.createElement("p");
-        quickNote.textContent="Priemer skutočného skóre, priemer modelu a MAE pre každú ligu. Nižšia MAE znamená menšiu chybu. Základné poradie je podľa FULL GAME MAE; pri každej lige sú zvlášť uvedené aj štvrtiny.";
+        quickNote.textContent="Pri každej lige vidíš skutočný priemer bodov, priemer modelu a MAE samostatne pre celý zápas aj Q1–Q4. Nižšia MAE znamená menšiu chybu; porovnávaj vždy rovnaký trh.";
         quickNote.style.cssText="font-size:9px;color:#a9bdd4;line-height:1.5;margin:3px 0 8px";
         performanceContent.appendChild(quickNote);
         const quickGrid=document.createElement("div");
-        quickGrid.style.cssText="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:7px";
+        quickGrid.style.cssText="display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:7px";
         const quickRows=[...leagueOverview.values()].filter(g=>g.matches>0).sort((a,b)=>(a.absError/a.matches)-(b.absError/b.matches));
         if(!quickRows.length){
           const empty=document.createElement("div");
@@ -682,32 +674,36 @@
           empty.style.cssText="padding:10px;border:1px solid #80652b;border-radius:8px;color:#f2c66d;font-size:10px";
           quickGrid.appendChild(empty);
         }
+        const quickMarketName=m=>m==="FULL_GAME"?"CELÝ ZÁPAS":m==="Q1"?"1. ŠTVRTINA":m==="Q2"?"2. ŠTVRTINA":m==="Q3"?"3. ŠTVRTINA":m==="Q4"?"4. ŠTVRTINA":m;
         quickRows.forEach((g,index)=>{
-          const mae=g.absError/g.matches, avg=g.actual/g.matches, model=g.projected/g.matches;
-          const item=document.createElement("div");
+          const item=document.createElement("details");
           item.style.cssText="background:#10263a;border:1px solid #28718a;border-left:4px solid "+(g.matches>=10?"#39e6a5":"#d6a84b")+";border-radius:8px;padding:8px";
-          const heading=document.createElement("div");
-          heading.textContent=(index+1)+". "+flagOf(g.league)+" "+g.league;
-          heading.style.cssText="font-size:10px;font-weight:950;color:#e7f0fb;line-height:1.4";
-          const stats=document.createElement("div");
-          stats.style.cssText="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:7px";
-          [["SKUTOČNÉ",avg.toFixed(1),"#55f0b2"],["MODEL",model.toFixed(1),"#75dff2"],["MAE",mae.toFixed(1),"#f2c66d"]].forEach(([label,value,color])=>{
-            const cell=document.createElement("div");cell.style.cssText="background:#172b43;border-radius:5px;padding:6px 3px;text-align:center;min-width:0";
-            const val=document.createElement("div");val.textContent=value;val.style.cssText="font-size:13px;font-weight:950;color:"+color;
-            const cap=document.createElement("div");cap.textContent=label;cap.style.cssText="font-size:7px;font-weight:900;color:#a9bdd4;margin-top:3px";
-            cell.append(val,cap);stats.appendChild(cell);
+          const heading=document.createElement("summary");
+          heading.textContent=(index+1)+". "+flagOf(g.league)+" "+g.league+" · FULL GAME MAE "+(g.absError/g.matches).toFixed(1)+" · n="+g.matches;
+          heading.style.cssText="cursor:pointer;font-size:10px;font-weight:950;color:#e7f0fb;line-height:1.5";
+          item.appendChild(heading);
+          const marketRows=document.createElement("div");
+          marketRows.style.cssText="display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:5px;margin-top:8px";
+          ["FULL_GAME","Q1","Q2","Q3","Q4"].forEach(m=>{
+            const p=m==="FULL_GAME"?{n:g.matches,actual:g.actual,projected:g.projected,absError:g.absError}:g.periods.get(m);
+            if(!p||!p.n)return;
+            const avg=p.actual/p.n, model=p.projected/p.n, mae=p.absError/p.n;
+            const panel=document.createElement("div");
+            panel.style.cssText="background:#172b43;border:1px solid #30445c;border-radius:6px;padding:7px";
+            const label=document.createElement("div");
+            label.textContent=quickMarketName(m)+" · n="+p.n;
+            label.style.cssText="font-size:8px;font-weight:950;color:#75dff2;margin-bottom:5px";
+            const values=document.createElement("div");
+            values.style.cssText="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px";
+            [["SKUTOČNÉ",avg.toFixed(1),"#55f0b2"],["MODEL",model.toFixed(1),"#75dff2"],["MAE",mae.toFixed(1),"#f2c66d"]].forEach(([name,value,color])=>{
+              const cell=document.createElement("div");cell.style.cssText="background:#0f2034;border-radius:4px;padding:5px 2px;text-align:center;min-width:0";
+              const v=document.createElement("div");v.textContent=value;v.style.cssText="font-size:12px;font-weight:950;color:"+color;
+              const n=document.createElement("div");n.textContent=name;n.style.cssText="font-size:6px;font-weight:900;color:#a9bdd4;margin-top:3px";
+              cell.append(v,n);values.appendChild(cell);
+            });
+            panel.append(label,values);marketRows.appendChild(panel);
           });
-          const sample=document.createElement("div");
-          sample.textContent="FULL GAME · n="+g.matches+" zápasov"+(g.matches<10?" · 🟡 malá vzorka":" · vzorka 10+");
-          sample.style.cssText="font-size:8px;color:#c5d5e7;margin-top:6px";
-          const quarter=document.createElement("div");
-          const qParts=["Q1","Q2","Q3","Q4"].map(m=>{
-            const p=g.periods.get(m);
-            return m+" MAE "+(p&&p.n?(p.absError/p.n).toFixed(1):"—")+" · n="+(p?p.n:0);
-          });
-          quarter.textContent=qParts.join("   |   ");
-          quarter.style.cssText="font-size:7px;color:#9fc5df;line-height:1.6;margin-top:5px;padding-top:5px;border-top:1px solid #2b4059";
-          item.append(heading,stats,sample,quarter);
+          item.appendChild(marketRows);
           quickGrid.appendChild(item);
         });
         performanceContent.appendChild(quickGrid);
