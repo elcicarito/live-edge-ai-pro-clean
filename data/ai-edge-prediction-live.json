@@ -3,14 +3,14 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-29T12:35:33.234Z",
-  "feed_collected_at": "2026-12-29T12:29:08.974Z",
-  "total_predictions": 463017,
+  "updated_at": "2026-12-29T12:50:09.947Z",
+  "feed_collected_at": "2026-12-29T12:45:13.497Z",
+  "total_predictions": 463022,
   "counts": {
     "HIT": 220101,
     "MISS": 203377,
     "UNRESOLVED": 39537,
-    "OPEN": 2
+    "OPEN": 7
   },
   "by_target": {
     "15": {
@@ -37,20 +37,20 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 62052,
+      "total": 62053,
       "HIT": 33775,
       "MISS": 23709,
       "UNRESOLVED": 4568,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 57484,
       "accuracy": 0.587554797856795,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8303,
+        "total": 8304,
         "HIT": 4262,
         "MISS": 3557,
         "UNRESOLVED": 484,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 7819,
         "accuracy": 0.5450824913671825
       },
@@ -59,30 +59,30 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 40733,
+      "total": 40735,
       "HIT": 13436,
       "MISS": 19317,
       "UNRESOLVED": 7979,
-      "OPEN": 1,
+      "OPEN": 3,
       "decided": 32753,
       "accuracy": 0.41022196440020764,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 2817,
+        "total": 2818,
         "HIT": 920,
         "MISS": 1649,
         "UNRESOLVED": 247,
-        "OPEN": 1,
+        "OPEN": 2,
         "decided": 2569,
         "accuracy": 0.3581159984429739
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
-        "total": 2746,
+        "total": 2747,
         "HIT": 895,
         "MISS": 1580,
         "UNRESOLVED": 270,
-        "OPEN": 1,
+        "OPEN": 2,
         "decided": 2475,
         "accuracy": 0.3616161616161616,
         "stake_per_pick": 1,
@@ -95,30 +95,30 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 112012,
+      "total": 112014,
       "HIT": 57040,
       "MISS": 41619,
       "UNRESOLVED": 13352,
-      "OPEN": 1,
+      "OPEN": 3,
       "decided": 98659,
       "accuracy": 0.5781530321612828,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8250,
+        "total": 8251,
         "HIT": 4047,
         "MISS": 3681,
         "UNRESOLVED": 521,
-        "OPEN": 1,
+        "OPEN": 2,
         "decided": 7728,
         "accuracy": 0.5236801242236024
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
-        "total": 8059,
+        "total": 8060,
         "HIT": 3941,
         "MISS": 3585,
         "UNRESOLVED": 532,
-        "OPEN": 1,
+        "OPEN": 2,
         "decided": 7526,
         "accuracy": 0.5236513420143503,
         "stake_per_pick": 1,
@@ -585,6 +585,378 @@
     }
   },
   "predictions": [
+    {
+      "id": "nPetORvp|MODEL_15|3:0:0",
+      "matchId": "nPetORvp",
+      "source": "Flashscore",
+      "home": "Al Bukiryah",
+      "away": "Al Najma",
+      "competition": "Division 1",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 19,
+      "deadlineMinute": 39,
+      "actionableAfterMinute": 24,
+      "createdAt": 1798548313497,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 1
+        },
+        "shots": {
+          "home": 2,
+          "away": 3
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 0,
+          "away": 3
+        },
+        "possession": {
+          "home": 27,
+          "away": 73
+        },
+        "xg": {
+          "home": 0.07,
+          "away": 0.18
+        },
+        "xgot": {
+          "home": 0.02,
+          "away": 0.33
+        },
+        "box": {
+          "home": 2,
+          "away": 2
+        },
+        "touches": {
+          "home": 2,
+          "away": 8
+        },
+        "big": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 1.8325833333333332,
+        "ready": true
+      },
+      "pressureHome": 13,
+      "pressureAway": 38,
+      "pressure": 38,
+      "pressureSide": "Al Najma",
+      "status": "OPEN",
+      "modelProbability": 0.354121,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1088.6783,
+      "modelCalibrationError": 0.0054,
+      "modelMinimumOdds": 3.02,
+      "simulationMinimumOdds": 3.02,
+      "simulationOddsLockedAt": 1798548313497,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T12:48:49.714Z",
+      "modelValidationMatches": 1615,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "nPetORvp|MODEL_25|3:0:0",
+      "matchId": "nPetORvp",
+      "source": "Flashscore",
+      "home": "Al Bukiryah",
+      "away": "Al Najma",
+      "competition": "Division 1",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 19,
+      "deadlineMinute": 49,
+      "actionableAfterMinute": 24,
+      "createdAt": 1798548313497,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 1
+        },
+        "shots": {
+          "home": 2,
+          "away": 3
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 0,
+          "away": 3
+        },
+        "possession": {
+          "home": 27,
+          "away": 73
+        },
+        "xg": {
+          "home": 0.07,
+          "away": 0.18
+        },
+        "xgot": {
+          "home": 0.02,
+          "away": 0.33
+        },
+        "box": {
+          "home": 2,
+          "away": 2
+        },
+        "touches": {
+          "home": 2,
+          "away": 8
+        },
+        "big": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 1.8325833333333332,
+        "ready": true
+      },
+      "pressureHome": 13,
+      "pressureAway": 38,
+      "pressure": 38,
+      "pressureSide": "Al Najma",
+      "status": "OPEN",
+      "modelProbability": 0.552776,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 941.6546,
+      "modelCalibrationError": 0.0076,
+      "modelMinimumOdds": 1.93,
+      "simulationMinimumOdds": 1.93,
+      "simulationOddsLockedAt": 1798548313497,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T12:48:49.714Z",
+      "modelValidationMatches": 1604,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0286
+    },
+    {
+      "id": "nPetORvp|25|3:0:0",
+      "matchId": "nPetORvp",
+      "source": "Flashscore",
+      "home": "Al Bukiryah",
+      "away": "Al Najma",
+      "competition": "Division 1",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 19,
+      "deadlineMinute": 49,
+      "actionableAfterMinute": 24,
+      "createdAt": 1798548313497,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 1
+        },
+        "shots": {
+          "home": 2,
+          "away": 3
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 0,
+          "away": 3
+        },
+        "possession": {
+          "home": 27,
+          "away": 73
+        },
+        "xg": {
+          "home": 0.07,
+          "away": 0.18
+        },
+        "xgot": {
+          "home": 0.02,
+          "away": 0.33
+        },
+        "box": {
+          "home": 2,
+          "away": 2
+        },
+        "touches": {
+          "home": 2,
+          "away": 8
+        },
+        "big": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 1.8325833333333332,
+        "ready": true
+      },
+      "pressureHome": 13,
+      "pressureAway": 38,
+      "pressure": 38,
+      "pressureSide": "Al Najma",
+      "status": "OPEN"
+    },
+    {
+      "id": "Qg1lIRDl|MODEL_15|2:0:0",
+      "matchId": "Qg1lIRDl",
+      "source": "Flashscore",
+      "home": "WE SC",
+      "away": "El Entag El Harby",
+      "competition": "Division 2 A",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 10,
+      "deadlineMinute": 30,
+      "actionableAfterMinute": 15,
+      "createdAt": 1798548313497,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 2,
+          "away": 0
+        },
+        "off": {
+          "home": 2,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 29,
+          "away": 71
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 1.8325833333333332,
+        "ready": true
+      },
+      "pressureHome": 9,
+      "pressureAway": 4,
+      "pressure": 9,
+      "pressureSide": "WE SC",
+      "status": "OPEN",
+      "modelProbability": 0.332034,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1088.6783,
+      "modelCalibrationError": 0.0054,
+      "modelMinimumOdds": 3.22,
+      "simulationMinimumOdds": 3.22,
+      "simulationOddsLockedAt": 1798548313497,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T12:48:49.714Z",
+      "modelValidationMatches": 1615,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "Qg1lIRDl|MODEL_25|2:0:0",
+      "matchId": "Qg1lIRDl",
+      "source": "Flashscore",
+      "home": "WE SC",
+      "away": "El Entag El Harby",
+      "competition": "Division 2 A",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 10,
+      "deadlineMinute": 40,
+      "actionableAfterMinute": 15,
+      "createdAt": 1798548313497,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 2,
+          "away": 0
+        },
+        "off": {
+          "home": 2,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 29,
+          "away": 71
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 1.8325833333333332,
+        "ready": true
+      },
+      "pressureHome": 9,
+      "pressureAway": 4,
+      "pressure": 9,
+      "pressureSide": "WE SC",
+      "status": "OPEN",
+      "modelProbability": 0.516571,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 941.6546,
+      "modelCalibrationError": 0.0076,
+      "modelMinimumOdds": 2.07,
+      "simulationMinimumOdds": 2.07,
+      "simulationOddsLockedAt": 1798548313497,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T12:48:49.714Z",
+      "modelValidationMatches": 1604,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0286
+    },
     {
       "id": "nPetORvp|MODEL_15|0:0:0",
       "matchId": "nPetORvp",
@@ -8847,381 +9219,6 @@
       "status": "MISS",
       "checkedAt": 1798538348023,
       "resultScore": "4:0"
-    },
-    {
-      "id": "Kvocyg86|NEXT_TEAM|7:3:0",
-      "matchId": "Kvocyg86",
-      "source": "Flashscore",
-      "home": "Bashundara Kings",
-      "away": "PWD Sports Club",
-      "competition": "Federation Cup",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 35,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 40,
-      "createdAt": 1798535279896,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 1
-        },
-        "shots": {
-          "home": 11,
-          "away": 3
-        },
-        "off": {
-          "home": 5,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 0
-        },
-        "possession": {
-          "home": 59,
-          "away": 41
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 0,
-        "minutes": 1.9740166666666668,
-        "ready": true
-      },
-      "pressureHome": 90,
-      "pressureAway": 15,
-      "pressure": 90,
-      "pressureSide": "Bashundara Kings",
-      "status": "MISS",
-      "predictedTeam": "Bashundara Kings",
-      "resultScore": "4:0",
-      "checkedAt": 1798540666226
-    },
-    {
-      "id": "8U2ZiCUO|MODEL_15|3:0:2",
-      "matchId": "8U2ZiCUO",
-      "source": "Flashscore",
-      "home": "Melbourne Victory",
-      "away": "Wellington Phoenix",
-      "competition": "A-League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 18,
-      "deadlineMinute": 38,
-      "actionableAfterMinute": 23,
-      "createdAt": 1798535031535,
-      "startHome": 0,
-      "startAway": 2,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 2
-        },
-        "shots": {
-          "home": 0,
-          "away": 2
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": {
-          "home": 0,
-          "away": 0.83
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.98
-        },
-        "box": {
-          "home": 0,
-          "away": 2
-        },
-        "touches": {
-          "home": 0,
-          "away": 4
-        },
-        "big": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 0,
-      "pressureAway": 40,
-      "pressure": 40,
-      "pressureSide": "Wellington Phoenix",
-      "status": "MISS",
-      "modelProbability": 0.366115,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1088.1881,
-      "modelCalibrationError": 0.0053,
-      "modelMinimumOdds": 2.92,
-      "simulationMinimumOdds": 2.92,
-      "simulationOddsLockedAt": 1798535031535,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T09:06:33.531Z",
-      "modelValidationMatches": 1615,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152,
-      "checkedAt": 1798536198550,
-      "resultScore": "0:2"
-    },
-    {
-      "id": "8U2ZiCUO|MODEL_25|3:0:2",
-      "matchId": "8U2ZiCUO",
-      "source": "Flashscore",
-      "home": "Melbourne Victory",
-      "away": "Wellington Phoenix",
-      "competition": "A-League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 18,
-      "deadlineMinute": 48,
-      "actionableAfterMinute": 23,
-      "createdAt": 1798535031535,
-      "startHome": 0,
-      "startAway": 2,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 2
-        },
-        "shots": {
-          "home": 0,
-          "away": 2
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": {
-          "home": 0,
-          "away": 0.83
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.98
-        },
-        "box": {
-          "home": 0,
-          "away": 2
-        },
-        "touches": {
-          "home": 0,
-          "away": 4
-        },
-        "big": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 0,
-      "pressureAway": 40,
-      "pressure": 40,
-      "pressureSide": "Wellington Phoenix",
-      "status": "MISS",
-      "modelProbability": 0.570708,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 940.9506,
-      "modelCalibrationError": 0.0077,
-      "modelMinimumOdds": 1.87,
-      "simulationMinimumOdds": 1.87,
-      "simulationOddsLockedAt": 1798535031535,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T09:06:33.531Z",
-      "modelValidationMatches": 1604,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0286,
-      "checkedAt": 1798538122267,
-      "resultScore": "0:2"
-    },
-    {
-      "id": "8U2ZiCUO|25|3:0:2",
-      "matchId": "8U2ZiCUO",
-      "source": "Flashscore",
-      "home": "Melbourne Victory",
-      "away": "Wellington Phoenix",
-      "competition": "A-League",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 18,
-      "deadlineMinute": 48,
-      "actionableAfterMinute": 23,
-      "createdAt": 1798535031535,
-      "startHome": 0,
-      "startAway": 2,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 2
-        },
-        "shots": {
-          "home": 0,
-          "away": 2
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": {
-          "home": 0,
-          "away": 0.83
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.98
-        },
-        "box": {
-          "home": 0,
-          "away": 2
-        },
-        "touches": {
-          "home": 0,
-          "away": 4
-        },
-        "big": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 0,
-      "pressureAway": 40,
-      "pressure": 40,
-      "pressureSide": "Wellington Phoenix",
-      "status": "MISS",
-      "checkedAt": 1798538122267,
-      "resultScore": "0:2"
-    },
-    {
-      "id": "8U2ZiCUO|NEXT_TEAM|3:0:2",
-      "matchId": "8U2ZiCUO",
-      "source": "Flashscore",
-      "home": "Melbourne Victory",
-      "away": "Wellington Phoenix",
-      "competition": "A-League",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 18,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 23,
-      "createdAt": 1798535031535,
-      "startHome": 0,
-      "startAway": 2,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 2
-        },
-        "shots": {
-          "home": 0,
-          "away": 2
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": {
-          "home": 0,
-          "away": 0.83
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.98
-        },
-        "box": {
-          "home": 0,
-          "away": 2
-        },
-        "touches": {
-          "home": 0,
-          "away": 4
-        },
-        "big": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 0,
-      "pressureAway": 40,
-      "pressure": 40,
-      "pressureSide": "Wellington Phoenix",
-      "status": "MISS",
-      "predictedTeam": "Wellington Phoenix",
-      "checkedAt": 1798538728948,
-      "resultMinute": 59,
-      "resultScore": "1:2",
-      "actualTeam": "Melbourne Victory"
     }
   ]
 }
