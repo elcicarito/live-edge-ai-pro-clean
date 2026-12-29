@@ -714,7 +714,7 @@
         calibrationTitle.style.cssText="font-size:12px;font-weight:950;color:#c7a6ff;margin:18px 0 5px";
         performanceContent.appendChild(calibrationTitle);
         const calibrationNote=document.createElement("p");
-        calibrationNote.textContent="Porovnanie predikovanej pravdepodobnosti so skutočnou úspešnosťou. Iba vyhodnotené OVER/UNDER tipy s FAIR kurzom 1,40–2,10; push sa nezapočítava.";
+        calibrationNote.textContent="Porovnanie modelovej pravdepodobnosti so skutočnou úspešnosťou. BRIER meria chybu jednotlivých pravdepodobností (nižšie je lepšie). Iba vyhodnotené OVER/UNDER tipy s FAIR kurzom 1,40–2,10; push sa nezapočítava.";
         calibrationNote.style.cssText="font-size:9px;color:#a9bdd4;line-height:1.5;margin:3px 0 8px";
         performanceContent.appendChild(calibrationNote);
         const calibration=new Map();
@@ -725,8 +725,9 @@
             if(!["win","loss"].includes(result)||!isEvaluationOddsInRange(probability))return;
             const pct=probability*100, low=Math.floor(pct/5)*5, high=low+5;
             const key=[p.market||"NEZNÁME",side,low].join("|");
-            if(!calibration.has(key))calibration.set(key,{market:p.market||"NEZNÁME",side,low,high,n:0,wins:0,probability:0,pnl:0});
+            if(!calibration.has(key))calibration.set(key,{market:p.market||"NEZNÁME",side,low,high,n:0,wins:0,probability:0,brier:0,pnl:0});
             const x=calibration.get(key);x.n++;x.probability+=probability;
+            const outcome=result==="win"?1:0;x.brier+=(probability-outcome)**2;
             if(result==="win"){x.wins++;x.pnl+=1.05/probability-1;}else{x.pnl-=1;}
           });
         }));
@@ -754,7 +755,7 @@
           values.textContent="MODEL "+predicted.toFixed(1)+"% → SKUTOČNOSŤ "+actual.toFixed(1)+"%";
           values.style.cssText="font-size:11px;font-weight:950;color:#c7a6ff;margin:6px 0 4px";
           const detail=document.createElement("div");
-          detail.textContent="Rozdiel "+(gap>0?"+":"")+gap.toFixed(1)+" p. b. · ROI @ MIN "+(roi>0?"+":"")+roi.toFixed(1)+"% · n="+x.n;
+          detail.textContent="Rozdiel "+(gap>0?"+":"")+gap.toFixed(1)+" p. b. · BRIER "+(x.brier/x.n).toFixed(3)+" · ROI @ MIN "+(roi>0?"+":"")+roi.toFixed(1)+"% · n="+x.n;
           detail.style.cssText="font-size:8px;color:#b8c8dd;line-height:1.5";
           item.append(head,values,detail);calibrationGrid.appendChild(item);
         });
