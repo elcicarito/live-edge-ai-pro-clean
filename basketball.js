@@ -554,7 +554,19 @@
         settled.forEach(p=>{const key=p.market||"NEZNÁMY";if(!byMarket.has(key))byMarket.set(key,[]);byMarket.get(key).push(p);});
         const marketLabels={FULL_GAME:"CELÝ ZÁPAS",Q1:"1. ŠTVRTINA",Q2:"2. ŠTVRTINA",Q3:"3. ŠTVRTINA",Q4:"4. ŠTVRTINA"};
         const marketOrder=["FULL_GAME","Q1","Q2","Q3","Q4"];
-        const marketStats=[...byMarket.entries()].map(([market,items])=>({market,items,mae:items.reduce((sum,p)=>sum+Math.abs(Number(p.actual_total)-Number(p.projected_total)),0)/items.length})).sort((a,b)=>{const ai=marketOrder.indexOf(a.market),bi=marketOrder.indexOf(b.market);return (ai<0?99:ai)-(bi<0?99:bi);});
+        const marketStats=[...byMarket.entries()].map(([market,items])=>{
+          const valid=items.filter(p=>Number.isFinite(Number(p.actual_total))&&Number.isFinite(Number(p.projected_total)));
+          const absError=valid.reduce((sum,p)=>sum+Math.abs(Number(p.actual_total)-Number(p.projected_total)),0);
+          const bias=valid.reduce((sum,p)=>sum+(Number(p.projected_total)-Number(p.actual_total)),0);
+          const actual=valid.reduce((sum,p)=>sum+Number(p.actual_total),0);
+          const sides={over:{win:0,loss:0,push:0},under:{win:0,loss:0,push:0}};
+          items.forEach(p=>(p.lines||[]).forEach(line=>["over","under"].forEach(side=>{
+            const result=String(line[side+"_result"]||"").toLowerCase();
+            if(sides[side][result]!==undefined)sides[side][result]++;
+          })));
+          const rate=x=>x.win+x.loss?x.win/(x.win+x.loss)*100:null;
+          return {market,items,n:valid.length,mae:valid.length?absError/valid.length:null,bias:valid.length?bias/valid.length:null,avgActual:valid.length?actual/valid.length:null,over: sides.over,under:sides.under,overRate:rate(sides.over),underRate:rate(sides.under)};
+        }).sort((a,b)=>{const ai=marketOrder.indexOf(a.market),bi=marketOrder.indexOf(b.market);return (ai<0?99:ai)-(bi<0?99:bi);});
         const marketTitle=document.createElement("div");
         marketTitle.textContent="🎯 RÝCHLA PRESNOSŤ · CELÝ ZÁPAS A ŠTVRTINY";
         marketTitle.style.cssText="font-size:12px;font-weight:900;color:#75dff2;margin:16px 0 5px";
@@ -572,12 +584,15 @@
           name.textContent=marketLabels[item.market]||item.market;
           name.style.cssText="font-size:9px;font-weight:900;color:#c9e9f4";
           const value=document.createElement("div");
-          value.textContent=item.mae.toFixed(2)+" b.";
+          value.textContent=item.mae===null?"—":item.mae.toFixed(2)+" b.";
           value.style.cssText="font-size:19px;font-weight:900;color:#75dff2;margin:5px 0 2px";
           const sample=document.createElement("div");
-          sample.textContent="MAE · n="+item.items.length;
+          sample.textContent="MAE · n="+item.n+" zápasov";
           sample.style.cssText="font-size:8px;color:#a9bdd4";
-          card.append(name,value,sample);
+          const detail=document.createElement("div");
+          detail.textContent="Priemer bodov "+(item.avgActual===null?"—":item.avgActual.toFixed(1))+" · bias "+(item.bias===null?"—":(item.bias>0?"+":"")+item.bias.toFixed(1))+" b.\nOVER "+(item.overRate===null?"—":item.overRate.toFixed(1)+"%")+" (n="+(item.over.win+item.over.loss)+") · UNDER "+(item.underRate===null?"—":item.underRate.toFixed(1)+"%")+" (n="+(item.under.win+item.under.loss)+")";
+          detail.style.cssText="font-size:8px;color:#c5d5e7;line-height:1.55;white-space:pre-line;margin-top:5px";
+          card.append(name,value,sample,detail);
           marketGrid.appendChild(card);
         });
         performanceContent.appendChild(marketGrid);
