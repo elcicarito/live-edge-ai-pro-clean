@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-29T17:32:52.321Z",
-  "feed_collected_at": "2026-12-29T17:27:20.697Z",
-  "total_predictions": 464545,
+  "updated_at": "2026-12-29T17:36:26.801Z",
+  "feed_collected_at": "2026-12-29T17:31:43.037Z",
+  "total_predictions": 464555,
   "counts": {
     "HIT": 220773,
     "MISS": 204077,
     "UNRESOLVED": 39654,
-    "OPEN": 41
+    "OPEN": 51
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 63613,
+      "total": 63614,
       "HIT": 24641,
       "MISS": 33031,
       "UNRESOLVED": 5937,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 57672,
       "accuracy": 0.427261062560688,
       "match_level": {
@@ -59,11 +59,11 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 41127,
+      "total": 41129,
       "HIT": 13571,
       "MISS": 19512,
       "UNRESOLVED": 8036,
-      "OPEN": 8,
+      "OPEN": 10,
       "decided": 33083,
       "accuracy": 0.4102106822234985,
       "match_level": {
@@ -131,11 +131,11 @@
     },
     "MODEL_FT": {
       "label": "AI Edge · gól do konca zápasu (60–85)",
-      "total": 34641,
+      "total": 34643,
       "HIT": 14313,
       "MISS": 18587,
       "UNRESOLVED": 1737,
-      "OPEN": 4,
+      "OPEN": 6,
       "decided": 32900,
       "accuracy": 0.4350455927051672,
       "match_level": {
@@ -296,11 +296,11 @@
     },
     "MODEL_FT_69": {
       "label": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "total": 15191,
+      "total": 15193,
       "HIT": 5234,
       "MISS": 9079,
       "UNRESOLVED": 875,
-      "OPEN": 3,
+      "OPEN": 5,
       "decided": 14313,
       "accuracy": 0.36568154824285615,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 79210,
+      "total": 79212,
       "HIT": 29839,
       "MISS": 46084,
       "UNRESOLVED": 3283,
-      "OPEN": 4,
+      "OPEN": 6,
       "decided": 75923,
       "accuracy": 0.3930166089327345,
       "match_level": {
@@ -563,11 +563,11 @@
     },
     "RESULT_1X2": {
       "label": "1X2 · konečný výsledok",
-      "total": 26619,
+      "total": 26620,
       "HIT": 23205,
       "MISS": 3188,
       "UNRESOLVED": 222,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 26393,
       "accuracy": 0.8792103966960937,
       "match_level": {
@@ -585,6 +585,722 @@
     }
   },
   "predictions": [
+    {
+      "id": "W0qoAqLq|MODEL_15|15:3:2",
+      "matchId": "W0qoAqLq",
+      "source": "Flashscore",
+      "home": "Al Wehdat",
+      "away": "Al Jazeera Amman",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 75,
+      "deadlineMinute": 95,
+      "actionableAfterMinute": 80,
+      "createdAt": 1798565503037,
+      "startHome": 3,
+      "startAway": 2,
+      "startGoals": 5,
+      "startStats": {
+        "sot": {
+          "home": 8,
+          "away": 3
+        },
+        "shots": {
+          "home": 14,
+          "away": 4
+        },
+        "off": {
+          "home": 6,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 3
+        },
+        "possession": {
+          "home": 65,
+          "away": 35
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3426666666666667,
+        "ready": true
+      },
+      "pressureHome": 99,
+      "pressureAway": 36,
+      "pressure": 99,
+      "pressureSide": "Al Wehdat",
+      "status": "OPEN",
+      "modelProbability": 0.4734,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 512.0778,
+      "modelCalibrationError": 0.0022,
+      "modelMinimumOdds": 2.23,
+      "simulationMinimumOdds": 2.23,
+      "simulationOddsLockedAt": 1798565503037,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T17:35:28.417Z",
+      "modelValidationMatches": 1618,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "W0qoAqLq|MODEL_FT|15:3:2",
+      "matchId": "W0qoAqLq",
+      "source": "Flashscore",
+      "home": "Al Wehdat",
+      "away": "Al Jazeera Amman",
+      "competition": "Premier League",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 75,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 80,
+      "createdAt": 1798565503037,
+      "startHome": 3,
+      "startAway": 2,
+      "startGoals": 5,
+      "startStats": {
+        "sot": {
+          "home": 8,
+          "away": 3
+        },
+        "shots": {
+          "home": 14,
+          "away": 4
+        },
+        "off": {
+          "home": 6,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 3
+        },
+        "possession": {
+          "home": 65,
+          "away": 35
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3426666666666667,
+        "ready": true
+      },
+      "pressureHome": 99,
+      "pressureAway": 36,
+      "pressure": 99,
+      "pressureSide": "Al Wehdat",
+      "status": "OPEN",
+      "modelProbability": 0.265147,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 571.5,
+      "modelCalibrationError": 0.0055,
+      "modelMinimumOdds": 4.05,
+      "simulationMinimumOdds": 4.05,
+      "simulationOddsLockedAt": 1798565503037,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T17:36:00.243Z",
+      "modelValidationMatches": 1401,
+      "modelRelativeLogLossGain": 0.1026,
+      "modelRelativeBrierGain": 0.1342,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "W0qoAqLq|MODEL_FT_69|15:3:2",
+      "matchId": "W0qoAqLq",
+      "source": "Flashscore",
+      "home": "Al Wehdat",
+      "away": "Al Jazeera Amman",
+      "competition": "Premier League",
+      "target": "MODEL_FT_69",
+      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
+      "startMinute": 75,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 80,
+      "createdAt": 1798565503037,
+      "startHome": 3,
+      "startAway": 2,
+      "startGoals": 5,
+      "startStats": {
+        "sot": {
+          "home": 8,
+          "away": 3
+        },
+        "shots": {
+          "home": 14,
+          "away": 4
+        },
+        "off": {
+          "home": 6,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 3
+        },
+        "possession": {
+          "home": 65,
+          "away": 35
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3426666666666667,
+        "ready": true
+      },
+      "pressureHome": 99,
+      "pressureAway": 36,
+      "pressure": 99,
+      "pressureSide": "Al Wehdat",
+      "status": "OPEN",
+      "modelProbability": 0.265147,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 571.5,
+      "modelCalibrationError": 0.0055,
+      "modelMinimumOdds": 4.05,
+      "simulationMinimumOdds": 4.05,
+      "simulationOddsLockedAt": 1798565503037,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T17:36:00.243Z",
+      "modelValidationMatches": 1401,
+      "modelRelativeLogLossGain": 0.1026,
+      "modelRelativeBrierGain": 0.1342,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "69-85",
+      "separateTracking": true
+    },
+    {
+      "id": "W0qoAqLq|15|15:3:2",
+      "matchId": "W0qoAqLq",
+      "source": "Flashscore",
+      "home": "Al Wehdat",
+      "away": "Al Jazeera Amman",
+      "competition": "Premier League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 75,
+      "deadlineMinute": 95,
+      "actionableAfterMinute": 80,
+      "createdAt": 1798565503037,
+      "startHome": 3,
+      "startAway": 2,
+      "startGoals": 5,
+      "startStats": {
+        "sot": {
+          "home": 8,
+          "away": 3
+        },
+        "shots": {
+          "home": 14,
+          "away": 4
+        },
+        "off": {
+          "home": 6,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 3
+        },
+        "possession": {
+          "home": 65,
+          "away": 35
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3426666666666667,
+        "ready": true
+      },
+      "pressureHome": 99,
+      "pressureAway": 36,
+      "pressure": 99,
+      "pressureSide": "Al Wehdat",
+      "status": "OPEN"
+    },
+    {
+      "id": "W0qoAqLq|NEXT_TEAM|15:3:2",
+      "matchId": "W0qoAqLq",
+      "source": "Flashscore",
+      "home": "Al Wehdat",
+      "away": "Al Jazeera Amman",
+      "competition": "Premier League",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 75,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 80,
+      "createdAt": 1798565503037,
+      "startHome": 3,
+      "startAway": 2,
+      "startGoals": 5,
+      "startStats": {
+        "sot": {
+          "home": 8,
+          "away": 3
+        },
+        "shots": {
+          "home": 14,
+          "away": 4
+        },
+        "off": {
+          "home": 6,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 3
+        },
+        "possession": {
+          "home": 65,
+          "away": 35
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3426666666666667,
+        "ready": true
+      },
+      "pressureHome": 99,
+      "pressureAway": 36,
+      "pressure": 99,
+      "pressureSide": "Al Wehdat",
+      "status": "OPEN",
+      "predictedTeam": "Al Wehdat"
+    },
+    {
+      "id": "YeG5JOFG|MODEL_15|16:2:0",
+      "matchId": "YeG5JOFG",
+      "source": "Flashscore",
+      "home": "Al Ain",
+      "away": "Ajman",
+      "competition": "UAE League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 83,
+      "deadlineMinute": 103,
+      "actionableAfterMinute": 88,
+      "createdAt": 1798565503037,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 2,
+          "away": 18
+        },
+        "off": {
+          "home": 2,
+          "away": 9
+        },
+        "corners": {
+          "home": 5,
+          "away": 10
+        },
+        "possession": {
+          "home": 51,
+          "away": 49
+        },
+        "xg": {
+          "home": 0.16,
+          "away": 0.75
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.12
+        },
+        "box": {
+          "home": 2,
+          "away": 6
+        },
+        "touches": {
+          "home": 6,
+          "away": 27
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3426666666666667,
+        "ready": true
+      },
+      "pressureHome": 18,
+      "pressureAway": 84,
+      "pressure": 84,
+      "pressureSide": "Ajman",
+      "status": "OPEN",
+      "modelProbability": 0.441597,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 512.0778,
+      "modelCalibrationError": 0.0022,
+      "modelMinimumOdds": 2.4,
+      "simulationMinimumOdds": 2.4,
+      "simulationOddsLockedAt": 1798565503037,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T17:35:28.417Z",
+      "modelValidationMatches": 1618,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "YeG5JOFG|MODEL_FT|16:2:0",
+      "matchId": "YeG5JOFG",
+      "source": "Flashscore",
+      "home": "Al Ain",
+      "away": "Ajman",
+      "competition": "UAE League",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 83,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 88,
+      "createdAt": 1798565503037,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 2,
+          "away": 18
+        },
+        "off": {
+          "home": 2,
+          "away": 9
+        },
+        "corners": {
+          "home": 5,
+          "away": 10
+        },
+        "possession": {
+          "home": 51,
+          "away": 49
+        },
+        "xg": {
+          "home": 0.16,
+          "away": 0.75
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.12
+        },
+        "box": {
+          "home": 2,
+          "away": 6
+        },
+        "touches": {
+          "home": 6,
+          "away": 27
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3426666666666667,
+        "ready": true
+      },
+      "pressureHome": 18,
+      "pressureAway": 84,
+      "pressure": 84,
+      "pressureSide": "Ajman",
+      "status": "OPEN",
+      "modelProbability": 0.20721,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 571.5,
+      "modelCalibrationError": 0.0055,
+      "modelMinimumOdds": 5.22,
+      "simulationMinimumOdds": 5.22,
+      "simulationOddsLockedAt": 1798565503037,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T17:36:00.243Z",
+      "modelValidationMatches": 1401,
+      "modelRelativeLogLossGain": 0.1026,
+      "modelRelativeBrierGain": 0.1342,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "YeG5JOFG|MODEL_FT_69|16:2:0",
+      "matchId": "YeG5JOFG",
+      "source": "Flashscore",
+      "home": "Al Ain",
+      "away": "Ajman",
+      "competition": "UAE League",
+      "target": "MODEL_FT_69",
+      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
+      "startMinute": 83,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 88,
+      "createdAt": 1798565503037,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 2,
+          "away": 18
+        },
+        "off": {
+          "home": 2,
+          "away": 9
+        },
+        "corners": {
+          "home": 5,
+          "away": 10
+        },
+        "possession": {
+          "home": 51,
+          "away": 49
+        },
+        "xg": {
+          "home": 0.16,
+          "away": 0.75
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.12
+        },
+        "box": {
+          "home": 2,
+          "away": 6
+        },
+        "touches": {
+          "home": 6,
+          "away": 27
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3426666666666667,
+        "ready": true
+      },
+      "pressureHome": 18,
+      "pressureAway": 84,
+      "pressure": 84,
+      "pressureSide": "Ajman",
+      "status": "OPEN",
+      "modelProbability": 0.20721,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 571.5,
+      "modelCalibrationError": 0.0055,
+      "modelMinimumOdds": 5.22,
+      "simulationMinimumOdds": 5.22,
+      "simulationOddsLockedAt": 1798565503037,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T17:36:00.243Z",
+      "modelValidationMatches": 1401,
+      "modelRelativeLogLossGain": 0.1026,
+      "modelRelativeBrierGain": 0.1342,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "69-85",
+      "separateTracking": true
+    },
+    {
+      "id": "YeG5JOFG|NEXT_TEAM|16:2:0",
+      "matchId": "YeG5JOFG",
+      "source": "Flashscore",
+      "home": "Al Ain",
+      "away": "Ajman",
+      "competition": "UAE League",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 83,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 88,
+      "createdAt": 1798565503037,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 2,
+          "away": 18
+        },
+        "off": {
+          "home": 2,
+          "away": 9
+        },
+        "corners": {
+          "home": 5,
+          "away": 10
+        },
+        "possession": {
+          "home": 51,
+          "away": 49
+        },
+        "xg": {
+          "home": 0.16,
+          "away": 0.75
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.12
+        },
+        "box": {
+          "home": 2,
+          "away": 6
+        },
+        "touches": {
+          "home": 6,
+          "away": 27
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3426666666666667,
+        "ready": true
+      },
+      "pressureHome": 18,
+      "pressureAway": 84,
+      "pressure": 84,
+      "pressureSide": "Ajman",
+      "status": "OPEN",
+      "predictedTeam": "Ajman"
+    },
+    {
+      "id": "YeG5JOFG|RESULT_1X2|8:2:0",
+      "matchId": "YeG5JOFG",
+      "source": "Flashscore",
+      "home": "Al Ain",
+      "away": "Ajman",
+      "competition": "UAE League",
+      "target": "RESULT_1X2",
+      "targetLabel": "1X2 · konečný výsledok",
+      "startMinute": 83,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 88,
+      "createdAt": 1798565503037,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 2,
+          "away": 18
+        },
+        "off": {
+          "home": 2,
+          "away": 9
+        },
+        "corners": {
+          "home": 5,
+          "away": 10
+        },
+        "possession": {
+          "home": 51,
+          "away": 49
+        },
+        "xg": {
+          "home": 0.16,
+          "away": 0.75
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.12
+        },
+        "box": {
+          "home": 2,
+          "away": 6
+        },
+        "touches": {
+          "home": 6,
+          "away": 27
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3426666666666667,
+        "ready": true
+      },
+      "pressureHome": 18,
+      "pressureAway": 84,
+      "pressure": 84,
+      "pressureSide": "Ajman",
+      "status": "OPEN",
+      "predictedOutcome": "HOME",
+      "rule": "aktuálne vedenie",
+      "pressureGap": -66
+    },
     {
       "id": "xfvEvzeS|MODEL_15|9:0:0",
       "matchId": "xfvEvzeS",
@@ -8434,744 +9150,6 @@
       "checkedAt": 1798564993202,
       "resultMinute": 95,
       "resultScore": "3:2"
-    },
-    {
-      "id": "OpZDsfLN|MODEL_FT_69|14:1:1",
-      "matchId": "OpZDsfLN",
-      "source": "Flashscore",
-      "home": "Bahla",
-      "away": "Al Msnaa",
-      "competition": "Professional League",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 72,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798563557646,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 2
-        },
-        "shots": {
-          "home": 8,
-          "away": 6
-        },
-        "off": {
-          "home": 3,
-          "away": 4
-        },
-        "corners": {
-          "home": 5,
-          "away": 1
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 64,
-      "pressureAway": 32,
-      "pressure": 64,
-      "pressureSide": "Bahla",
-      "status": "HIT",
-      "modelProbability": 0.442205,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 248.2667,
-      "modelCalibrationError": 0.009,
-      "modelMinimumOdds": 2.43,
-      "simulationMinimumOdds": 2.43,
-      "simulationOddsLockedAt": 1798563557646,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T17:02:56.097Z",
-      "modelValidationMatches": 1401,
-      "modelRelativeLogLossGain": 0.1026,
-      "modelRelativeBrierGain": 0.1342,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "checkedAt": 1798564993202,
-      "resultMinute": 95,
-      "resultScore": "3:2"
-    },
-    {
-      "id": "OpZDsfLN|15|14:1:1",
-      "matchId": "OpZDsfLN",
-      "source": "Flashscore",
-      "home": "Bahla",
-      "away": "Al Msnaa",
-      "competition": "Professional League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 72,
-      "deadlineMinute": 92,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798563557646,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 2
-        },
-        "shots": {
-          "home": 8,
-          "away": 6
-        },
-        "off": {
-          "home": 3,
-          "away": 4
-        },
-        "corners": {
-          "home": 5,
-          "away": 1
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 64,
-      "pressureAway": 32,
-      "pressure": 64,
-      "pressureSide": "Bahla",
-      "status": "UNRESOLVED",
-      "checkedAt": 1798564993202,
-      "resultMinute": 95,
-      "resultScore": "3:2"
-    },
-    {
-      "id": "OpZDsfLN|NEXT_TEAM|14:1:1",
-      "matchId": "OpZDsfLN",
-      "source": "Flashscore",
-      "home": "Bahla",
-      "away": "Al Msnaa",
-      "competition": "Professional League",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 72,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798563557646,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 2
-        },
-        "shots": {
-          "home": 8,
-          "away": 6
-        },
-        "off": {
-          "home": 3,
-          "away": 4
-        },
-        "corners": {
-          "home": 5,
-          "away": 1
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 64,
-      "pressureAway": 32,
-      "pressure": 64,
-      "pressureSide": "Bahla",
-      "status": "HIT",
-      "predictedTeam": "Bahla",
-      "checkedAt": 1798564993202,
-      "resultMinute": 95,
-      "resultScore": "3:2",
-      "actualTeam": "Bahla"
-    },
-    {
-      "id": "OpZDsfLN|RESULT_1X2|7:1:1",
-      "matchId": "OpZDsfLN",
-      "source": "Flashscore",
-      "home": "Bahla",
-      "away": "Al Msnaa",
-      "competition": "Professional League",
-      "target": "RESULT_1X2",
-      "targetLabel": "1X2 · konečný výsledok",
-      "startMinute": 72,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798563557646,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 2
-        },
-        "shots": {
-          "home": 8,
-          "away": 6
-        },
-        "off": {
-          "home": 3,
-          "away": 4
-        },
-        "corners": {
-          "home": 5,
-          "away": 1
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 64,
-      "pressureAway": 32,
-      "pressure": 64,
-      "pressureSide": "Bahla",
-      "status": "HIT",
-      "predictedOutcome": "HOME",
-      "rule": "vyrovnané skóre · výrazný tlak domácich",
-      "pressureGap": 32,
-      "checkedAt": 1798564993202,
-      "resultMinute": 95,
-      "resultScore": "3:2"
-    },
-    {
-      "id": "YeG5JOFG|MODEL_15|10:1:0",
-      "matchId": "YeG5JOFG",
-      "source": "Flashscore",
-      "home": "Al Ain",
-      "away": "Ajman",
-      "competition": "UAE League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 51,
-      "deadlineMinute": 71,
-      "actionableAfterMinute": 56,
-      "createdAt": 1798563557646,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 1
-        },
-        "shots": {
-          "home": 1,
-          "away": 15
-        },
-        "off": {
-          "home": 1,
-          "away": 8
-        },
-        "corners": {
-          "home": 3,
-          "away": 8
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": {
-          "home": 0.13,
-          "away": 0.59
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.02
-        },
-        "box": {
-          "home": 1,
-          "away": 4
-        },
-        "touches": {
-          "home": 1,
-          "away": 22
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 11,
-      "pressureAway": 57,
-      "pressure": 57,
-      "pressureSide": "Ajman",
-      "status": "HIT",
-      "modelProbability": 0.398658,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1089.4925,
-      "modelCalibrationError": 0.0059,
-      "modelMinimumOdds": 2.68,
-      "simulationMinimumOdds": 2.68,
-      "simulationOddsLockedAt": 1798563557646,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T17:02:08.326Z",
-      "modelValidationMatches": 1618,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152,
-      "checkedAt": 1798564519611,
-      "resultMinute": 67,
-      "resultScore": "2:0"
-    },
-    {
-      "id": "YeG5JOFG|MODEL_25|10:1:0",
-      "matchId": "YeG5JOFG",
-      "source": "Flashscore",
-      "home": "Al Ain",
-      "away": "Ajman",
-      "competition": "UAE League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 51,
-      "deadlineMinute": 81,
-      "actionableAfterMinute": 56,
-      "createdAt": 1798563557646,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 1
-        },
-        "shots": {
-          "home": 1,
-          "away": 15
-        },
-        "off": {
-          "home": 1,
-          "away": 8
-        },
-        "corners": {
-          "home": 3,
-          "away": 8
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": {
-          "home": 0.13,
-          "away": 0.59
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.02
-        },
-        "box": {
-          "home": 1,
-          "away": 4
-        },
-        "touches": {
-          "home": 1,
-          "away": 22
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 11,
-      "pressureAway": 57,
-      "pressure": 57,
-      "pressureSide": "Ajman",
-      "status": "HIT",
-      "modelProbability": 0.623538,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 584.7922,
-      "modelCalibrationError": 0.0018,
-      "modelMinimumOdds": 1.69,
-      "simulationMinimumOdds": 1.69,
-      "simulationOddsLockedAt": 1798563557646,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T17:02:08.326Z",
-      "modelValidationMatches": 1607,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0286,
-      "checkedAt": 1798564519611,
-      "resultMinute": 67,
-      "resultScore": "2:0"
-    },
-    {
-      "id": "YeG5JOFG|FT_EARLY_45_55|10:1:0",
-      "matchId": "YeG5JOFG",
-      "source": "Flashscore",
-      "home": "Al Ain",
-      "away": "Ajman",
-      "competition": "UAE League",
-      "target": "FT_EARLY_45_55",
-      "targetLabel": "FT EARLY · gól do konca zápasu (45–55)",
-      "startMinute": 51,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 56,
-      "createdAt": 1798563557646,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 1
-        },
-        "shots": {
-          "home": 1,
-          "away": 15
-        },
-        "off": {
-          "home": 1,
-          "away": 8
-        },
-        "corners": {
-          "home": 3,
-          "away": 8
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": {
-          "home": 0.13,
-          "away": 0.59
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.02
-        },
-        "box": {
-          "home": 1,
-          "away": 4
-        },
-        "touches": {
-          "home": 1,
-          "away": 22
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 11,
-      "pressureAway": 57,
-      "pressure": 57,
-      "pressureSide": "Ajman",
-      "status": "HIT",
-      "modelProbability": 0.695231,
-      "modelFairOdds": 1.44,
-      "modelStatus": "SHADOW_VALIDATED",
-      "experimentalModel": false,
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 173,
-      "modelCalibrationError": 0.0181,
-      "modelMinimumOdds": 1.55,
-      "simulationMinimumOdds": 1.55,
-      "simulationOddsLockedAt": 1798563557646,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-11-27T17:32:46.676Z",
-      "modelValidationMatches": 364,
-      "modelRelativeLogLossGain": 0.0301,
-      "modelRelativeBrierGain": 0.0347,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "45-55",
-      "separateTracking": true,
-      "historicalAuditSamples": 3437,
-      "checkedAt": 1798564519611,
-      "resultMinute": 67,
-      "resultScore": "2:0"
-    },
-    {
-      "id": "YeG5JOFG|15|10:1:0",
-      "matchId": "YeG5JOFG",
-      "source": "Flashscore",
-      "home": "Al Ain",
-      "away": "Ajman",
-      "competition": "UAE League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 51,
-      "deadlineMinute": 71,
-      "actionableAfterMinute": 56,
-      "createdAt": 1798563557646,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 1
-        },
-        "shots": {
-          "home": 1,
-          "away": 15
-        },
-        "off": {
-          "home": 1,
-          "away": 8
-        },
-        "corners": {
-          "home": 3,
-          "away": 8
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": {
-          "home": 0.13,
-          "away": 0.59
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.02
-        },
-        "box": {
-          "home": 1,
-          "away": 4
-        },
-        "touches": {
-          "home": 1,
-          "away": 22
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 11,
-      "pressureAway": 57,
-      "pressure": 57,
-      "pressureSide": "Ajman",
-      "status": "HIT",
-      "checkedAt": 1798564519611,
-      "resultMinute": 67,
-      "resultScore": "2:0"
-    },
-    {
-      "id": "YeG5JOFG|25|10:1:0",
-      "matchId": "YeG5JOFG",
-      "source": "Flashscore",
-      "home": "Al Ain",
-      "away": "Ajman",
-      "competition": "UAE League",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 51,
-      "deadlineMinute": 81,
-      "actionableAfterMinute": 56,
-      "createdAt": 1798563557646,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 1
-        },
-        "shots": {
-          "home": 1,
-          "away": 15
-        },
-        "off": {
-          "home": 1,
-          "away": 8
-        },
-        "corners": {
-          "home": 3,
-          "away": 8
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": {
-          "home": 0.13,
-          "away": 0.59
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.02
-        },
-        "box": {
-          "home": 1,
-          "away": 4
-        },
-        "touches": {
-          "home": 1,
-          "away": 22
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 11,
-      "pressureAway": 57,
-      "pressure": 57,
-      "pressureSide": "Ajman",
-      "status": "HIT",
-      "checkedAt": 1798564519611,
-      "resultMinute": 67,
-      "resultScore": "2:0"
-    },
-    {
-      "id": "YeG5JOFG|NEXT_TEAM|10:1:0",
-      "matchId": "YeG5JOFG",
-      "source": "Flashscore",
-      "home": "Al Ain",
-      "away": "Ajman",
-      "competition": "UAE League",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 51,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 56,
-      "createdAt": 1798563557646,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 1
-        },
-        "shots": {
-          "home": 1,
-          "away": 15
-        },
-        "off": {
-          "home": 1,
-          "away": 8
-        },
-        "corners": {
-          "home": 3,
-          "away": 8
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": {
-          "home": 0.13,
-          "away": 0.59
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.02
-        },
-        "box": {
-          "home": 1,
-          "away": 4
-        },
-        "touches": {
-          "home": 1,
-          "away": 22
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 11,
-      "pressureAway": 57,
-      "pressure": 57,
-      "pressureSide": "Ajman",
-      "status": "MISS",
-      "predictedTeam": "Ajman",
-      "checkedAt": 1798564519611,
-      "resultMinute": 67,
-      "resultScore": "2:0",
-      "actualTeam": "Al Ain"
     },
     {
       "id": "YeG5JOFG|BTTS|1:0",
