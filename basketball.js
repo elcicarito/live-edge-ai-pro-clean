@@ -690,127 +690,106 @@
         };
         // Pripoj prázdny kontajner ešte pred vykresľovaním kariet, aby sa ligy nestratili pri chybe v detaile jednej karty.
         performanceContent.appendChild(leagueGrid);
-        [...leagueOverview.values()].sort((a,b)=>{
-          const x=leagueSignal(a),y=leagueSignal(b);
-          return x.rank-y.rank || (x.positive ? y.roi-x.roi : x.negative ? x.roi-y.roi : y.n-x.n) || a.league.localeCompare(b.league,"sk");
-        }).forEach(g => {
-          const signal = leagueSignal(g);
-          const card = document.createElement("details");
-          card.style.cssText = "background:"+(signal.positive?"#0b2a25":signal.negative?"#2a1920":"#0d1929")+";border:1px solid "+(signal.positive?"#16845f":signal.negative?"#874052":"#30445c")+";border-left:4px solid "+(signal.positive?"#39e6a5":signal.negative?"#ff8b8b":"#f2c66d")+";border-radius:9px;padding:9px 10px";
-          const summary = document.createElement("summary");
-          const leagueBadge = signal.n < 10 ? "🟡 MALÁ VZORKA" : signal.positive ? "🟢 PLUSOVÉ ROI" : signal.negative ? "🔴 MÍNUSOVÉ ROI" : "⚪ NEUTRÁLNE";
-          summary.textContent = flagOf(g.league)+" "+g.league+" · "+g.matches+" záp. · "+leagueBadge;
-          summary.style.cssText = "cursor:pointer;font-size:11px;font-weight:900;color:"+(signal.positive?"#55f0b2":signal.negative?"#ff9b9b":signal.n<10?"#f2c66d":"#e7f0fb");
+                const periodOrder=["FULL_GAME","Q1","Q2","Q3","Q4"];
+        const periodName=m=>m==="FULL_GAME"?"CELÝ ZÁPAS":m==="Q1"?"1. ŠTVRTINA":m==="Q2"?"2. ŠTVRTINA":m==="Q3"?"3. ŠTVRTINA":m==="Q4"?"4. ŠTVRTINA":m;
+        const leagueRows=[...leagueOverview.values()].sort((a,b)=>a.league.localeCompare(b.league,"sk"));
+        if (!leagueRows.length) {
+          const empty=document.createElement("div");
+          empty.textContent="V archíve zatiaľ nie sú vyhodnotené zápasy pre prehľad líg.";
+          empty.style.cssText="padding:10px;border:1px solid #80652b;border-radius:8px;color:#f2c66d;font-size:10px";
+          leagueGrid.appendChild(empty);
+        }
+        leagueRows.forEach(g => {
+          // Základná karta sa vloží hneď; chyba v detaile jednej ligy už neskryje ostatné ligy.
+          const card=document.createElement("details");
+          card.style.cssText="background:#0d1929;border:1px solid #30445c;border-left:4px solid #39e6a5;border-radius:9px;padding:9px 10px";
+          const summary=document.createElement("summary");
+          const lineN=g.over.n+g.under.n;
+          summary.textContent=flagOf(g.league)+" "+g.league+" · "+g.matches+" FULL GAME · "+lineN+" O/U vyhodnotení";
+          summary.style.cssText="cursor:pointer;font-size:11px;font-weight:950;color:#e7f0fb";
           card.appendChild(summary);
           leagueGrid.appendChild(card);
-          const averages = document.createElement("div");
-          averages.style.cssText = "display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:10px 0";
-          [["PRIEMER SKUTOČ.",g.matches?(g.actual/g.matches).toFixed(1):"—","#173329","#55f0b2"],["PRIEMER MODEL",g.matches?(g.projected/g.matches).toFixed(1):"—","#172b43","#75dff2"],["CHYBA MAE",g.matches?(g.absError/g.matches).toFixed(1):"—","#30291b","#f2c66d"]].forEach(([label,value,bg,fg])=>{
-            const cell=document.createElement("div");cell.style.cssText="background:"+bg+";border:1px solid "+fg+"44;border-radius:8px;padding:9px 4px;text-align:center;min-width:0";
-            const val=document.createElement("div");val.textContent=value;val.style.cssText="font-size:16px;font-weight:950;color:"+fg;
-            const cap=document.createElement("div");cap.textContent=label;cap.style.cssText="font-size:7px;font-weight:900;letter-spacing:.2px;color:#c5d5e7;margin-top:4px";
-            cell.append(val,cap);averages.appendChild(cell);
-          });
-          card.appendChild(averages);
-          const signals=document.createElement("div");
-          signals.style.cssText="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;border-top:1px solid #263b55;padding-top:8px";
-          const sideLine=(label,x,color)=>{
-            const roi=x.n?x.pnl/x.n*100:null, positive=roi!==null&&roi>0, negative=roi!==null&&roi<0;
-            const box=document.createElement("div");
-            box.style.cssText="min-width:0;background:"+(positive?"#10372b":negative?"#3a2028":"#17263a")+";border:1px solid "+(positive?"#16845f":negative?"#874052":"#354d69")+";border-radius:8px;padding:8px";
-            const name=document.createElement("div");name.textContent=label;name.style.cssText="font-size:10px;font-weight:950;color:"+color;
-            const rate=document.createElement("div");rate.textContent=leaguePct(x)+" úspešnosť";rate.style.cssText="font-size:12px;font-weight:900;color:#f1f6fc;margin-top:5px";
-            const roiEl=document.createElement("div");roiEl.textContent="ROI @ MIN "+(roi===null?"—":(roi>=0?"+":"")+roi.toFixed(1)+"%");roiEl.style.cssText="font-size:12px;font-weight:950;color:"+(positive?"#55f0b2":negative?"#ff9b9b":"#c5d5e7")+";margin-top:3px";
-            const sample=document.createElement("div");sample.textContent=x.win+" výh. · "+x.loss+" preh. · "+x.push+" vrat. · n="+x.n;sample.style.cssText="font-size:8px;color:#b9c9dc;margin-top:5px;line-height:1.5";
-            const modelProb=document.createElement("div");modelProb.textContent="MODEL: "+(x.priced?(x.probability/x.priced*100).toFixed(1)+"% pravdep.":"—");modelProb.style.cssText="font-size:9px;font-weight:900;color:#dcecff;margin-top:6px";
-            const modelOdds=document.createElement("div");modelOdds.textContent="FAIR "+(x.priced?(x.fairSum/x.priced).toFixed(2):"—")+" · MIN +5% "+(x.priced?(x.minSum/x.priced).toFixed(2):"—");modelOdds.style.cssText="font-size:9px;font-weight:950;color:#8ee9d0;margin-top:3px";
-            box.append(name,rate,roiEl,sample,modelProb,modelOdds);return box;
-          };
-          signals.append(sideLine("▲ OVER",g.over,"#55f0b2"),sideLine("▼ UNDER",g.under,"#f2c66d"));
-          card.appendChild(signals);
-          const periodTitle=document.createElement("div");
-          periodTitle.textContent="📊 VÝSLEDKY PODĽA OBDOBIA";
-          periodTitle.style.cssText="font-size:10px;font-weight:950;color:#75dff2;margin:12px 0 5px;border-top:1px solid #263b55;padding-top:9px";
-          card.appendChild(periodTitle);
-          const periodOrder=["FULL_GAME","Q1","Q2","Q3","Q4"];
-          const periodName=m=>m==="FULL_GAME"?"CELÝ ZÁPAS":m==="Q1"?"1. ŠTVRTINA":m==="Q2"?"2. ŠTVRTINA":m==="Q3"?"3. ŠTVRTINA":m==="Q4"?"4. ŠTVRTINA":m;
-          [...g.periods.values()].sort((a,b)=>(periodOrder.indexOf(a.market)<0?99:periodOrder.indexOf(a.market))-(periodOrder.indexOf(b.market)<0?99:periodOrder.indexOf(b.market))).forEach(p=>{
-            const row=document.createElement("div");
-            row.style.cssText="background:#101f32;border:1px solid #2b4059;border-radius:8px;padding:8px;margin-top:6px";
-            const avg=p.n?(p.actual/p.n).toFixed(1):"—",model=p.n?(p.projected/p.n).toFixed(1):"—",err=p.n?(p.absError/p.n).toFixed(1):"—";
-            const rate=x=>x.win+x.loss?(x.win/(x.win+x.loss)*100).toFixed(1)+"%":"—";
-            const roi=x=>x.n?(x.pnl/x.n*100):null;
-            const header=document.createElement("div");
-            header.textContent=periodName(p.market)+" · "+p.n+" zápasov";
-            header.style.cssText="font-size:9px;font-weight:950;color:#e7f0fb;margin-bottom:6px";
-            const metrics=document.createElement("div");
-            metrics.textContent="BODY SKUTOČNÉ "+avg+" · MODEL "+model+" · MAE "+err;
-            metrics.style.cssText="font-size:8px;font-weight:800;color:#9fc5df;padding:5px 6px;background:#172b43;border-radius:5px";
-            const sides=document.createElement("div");
-            sides.style.cssText="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px";
-            [[ "OVER",p.over,"#55f0b2"],["UNDER",p.under,"#f2c66d"]].forEach(([label,x,color])=>{
-              const tile=document.createElement("div");
-              const value=roi(x),positive=value!==null&&value>0,negative=value!==null&&value<0;
-              tile.style.cssText="background:"+(positive?"#10372b":negative?"#3a2028":"#17263a")+";border-radius:6px;padding:6px;min-width:0";
-              const name=document.createElement("div");name.textContent=label;name.style.cssText="font-size:8px;font-weight:950;color:"+color;
-              const hit=document.createElement("div");hit.textContent=rate(x)+" úspešnosť";hit.style.cssText="font-size:10px;font-weight:900;color:#f1f6fc;margin-top:3px";
-              const roiText=document.createElement("div");roiText.textContent="ROI "+(value===null?"—":(value>=0?"+":"")+value.toFixed(1)+"%");roiText.style.cssText="font-size:9px;font-weight:950;color:"+(positive?"#55f0b2":negative?"#ff9b9b":"#c5d5e7")+";margin-top:3px";
-              const count=document.createElement("div");count.textContent=x.win+"W / "+x.loss+"L / "+x.push+"P · n="+x.n;count.style.cssText="font-size:7px;color:#a9bdd4;margin-top:3px";
-              const modelOdds=document.createElement("div");modelOdds.textContent="MODEL "+(x.priced?(x.probability/x.priced*100).toFixed(1)+"%":"—")+" · FAIR "+(x.priced?(x.fairSum/x.priced).toFixed(2):"—")+" · MIN "+(x.priced?(x.minSum/x.priced).toFixed(2):"—");modelOdds.style.cssText="font-size:7px;font-weight:900;color:#8ee9d0;margin-top:4px;line-height:1.5";
-              tile.append(name,hit,roiText,count,modelOdds);sides.appendChild(tile);
-            });
-            row.append(header,metrics,sides);
-            const boundaryTitle=document.createElement("div");
-            boundaryTitle.textContent="PRESNOSŤ HRANÍC · FAIR 1,40–2,10";
-            boundaryTitle.style.cssText="font-size:8px;font-weight:950;color:#75dff2;margin:9px 0 5px";
-            row.appendChild(boundaryTitle);
-            const boundaryMap=new Map();
-            settled.filter(match=>(match.league||"Liga neznáma")===g.league&&(match.market||"NEZNÁME")===p.market).forEach(match=>(match.lines||[]).forEach(line=>{
-              const lineValue=Number(line.line); if(!Number.isFinite(lineValue)) return;
-              const key=String(line.line);
-              if(!boundaryMap.has(key)) boundaryMap.set(key,{line:lineValue,over:{win:0,loss:0,push:0,pnl:0,n:0,fair:0,min:0},under:{win:0,loss:0,push:0,pnl:0,n:0,fair:0,min:0}});
-              const target=boundaryMap.get(key);
-              ["over","under"].forEach(side=>{
-                const result=String(line[side+"_result"]||"").toLowerCase(), probability=Number(line[side+"_probability"]);
-                if(!["win","loss","push"].includes(result)||!isEvaluationOddsInRange(probability)) return;
-                const x=target[side], fair=1/probability, min=1.05/probability;
-                x[result]++; x.n++; x.fair+=fair; x.min+=min;
-                if(result==="win") x.pnl+=min-1; if(result==="loss") x.pnl-=1;
+          try {
+            const intro=document.createElement("div");
+            intro.textContent="Samostatné výsledky tejto ligy. MAE je chyba v bodoch; O/U a ROI používajú iba FAIR kurz 1,40–2,10.";
+            intro.style.cssText="font-size:8px;color:#a9bdd4;margin:8px 0";
+            card.appendChild(intro);
+            [...g.periods.values()].sort((a,b)=>{
+              const ai=periodOrder.indexOf(a.market),bi=periodOrder.indexOf(b.market);
+              return (ai<0?99:ai)-(bi<0?99:bi);
+            }).forEach(p=>{
+              const panel=document.createElement("div");
+              panel.style.cssText="background:#101f32;border:1px solid #2b4059;border-radius:8px;padding:8px;margin-top:7px";
+              const n=p.n;
+              const avg=n?p.actual/n:null, model=n?p.projected/n:null, mae=n?p.absError/n:null, bias=n?(p.projected-p.actual)/n:null;
+              const heading=document.createElement("div");
+              heading.textContent=periodName(p.market)+" · "+n+" zápasov";
+              heading.style.cssText="font-size:10px;font-weight:950;color:#75dff2;margin-bottom:6px";
+              panel.appendChild(heading);
+              const metrics=document.createElement("div");
+              metrics.textContent="SKUTOČNÉ BODY "+(avg===null?"—":avg.toFixed(1))+" · MODEL "+(model===null?"—":model.toFixed(1))+" · MAE "+(mae===null?"—":mae.toFixed(1))+" · BIAS "+(bias===null?"—":(bias>0?"+":"")+bias.toFixed(1));
+              metrics.style.cssText="font-size:8px;font-weight:850;color:#e7f0fb;background:#172b43;border-radius:5px;padding:6px;line-height:1.6";
+              panel.appendChild(metrics);
+              const sides=document.createElement("div");
+              sides.style.cssText="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px";
+              [["▲ OVER",p.over,"#55f0b2"],["▼ UNDER",p.under,"#f2c66d"]].forEach(([label,x,color])=>{
+                const n=x.win+x.loss+x.push, roi=x.n?x.pnl/x.n*100:null;
+                const tile=document.createElement("div");
+                tile.style.cssText="background:"+(roi!==null&&roi>0?"#10372b":roi!==null&&roi<0?"#3a2028":"#17263a")+";border:1px solid #354d69;border-radius:6px;padding:6px;min-width:0";
+                const name=document.createElement("div");name.textContent=label;name.style.cssText="font-size:9px;font-weight:950;color:"+color;
+                const hit=document.createElement("div");hit.textContent=x.win+x.loss?(x.win/(x.win+x.loss)*100).toFixed(1)+"% úspešnosť":"— úspešnosť";hit.style.cssText="font-size:10px;font-weight:900;color:#f1f6fc;margin-top:3px";
+                const detail=document.createElement("div");detail.textContent="W/L/P "+x.win+"/"+x.loss+"/"+x.push+" · n="+n+" · ROI "+(roi===null?"—":(roi>=0?"+":"")+roi.toFixed(1)+"%");detail.style.cssText="font-size:7px;color:#b9c9dc;margin-top:3px;line-height:1.5";
+                const odds=document.createElement("div");odds.textContent="MODEL "+(x.priced?(x.probability/x.priced*100).toFixed(1)+"%":"—")+" · FAIR "+(x.priced?(x.fairSum/x.priced).toFixed(2):"—")+" · MIN "+(x.priced?(x.minSum/x.priced).toFixed(2):"—");odds.style.cssText="font-size:7px;font-weight:900;color:#8ee9d0;margin-top:3px";
+                tile.append(name,hit,detail,odds);sides.appendChild(tile);
               });
-            }));
-            const boundarySignal=x=>({roi:x.n?x.pnl/x.n*100:null,rank:x.n<10?1:(x.pnl/x.n*100)>0?0:2});
-            const boundaryRows=[...boundaryMap.values()].filter(item=>item.over.n||item.under.n).sort((a,b)=>{
-              const ax=[boundarySignal(a.over),boundarySignal(a.under)].sort((x,y)=>x.rank-y.rank||((y.roi??-999)-(x.roi??-999)))[0];
-              const bx=[boundarySignal(b.over),boundarySignal(b.under)].sort((x,y)=>x.rank-y.rank||((y.roi??-999)-(x.roi??-999)))[0];
-              return ax.rank-bx.rank || (bx.roi??-999)-(ax.roi??-999) || Math.max(b.over.n,b.under.n)-Math.max(a.over.n,a.under.n) || a.line-b.line;
-            });
-            if(!boundaryRows.length){
-              const emptyBoundary=document.createElement("div"); emptyBoundary.textContent="Zatiaľ bez vyhodnotených hraníc v pásme 1,40–2,10."; emptyBoundary.style.cssText="font-size:8px;color:#a9bdd4;padding:5px 0"; row.appendChild(emptyBoundary);
-            } else boundaryRows.forEach(item=>{
-              const lineRow=document.createElement("div"); lineRow.style.cssText="display:grid;grid-template-columns:42px 1fr 1fr;gap:4px;align-items:stretch;margin-top:4px";
-              const lineName=document.createElement("div"); lineName.textContent=item.line.toFixed(1); lineName.style.cssText="display:flex;align-items:center;justify-content:center;background:#1a2c43;border:1px solid #354d69;border-radius:5px;font-size:9px;font-weight:950;color:#fff"; lineRow.appendChild(lineName);
-              [["OVER",item.over,"#55f0b2"],["UNDER",item.under,"#f2c66d"]].forEach(([side,x,color])=>{
-                const tile=document.createElement("div"), roi=x.n?x.pnl/x.n*100:null, rate=x.win+x.loss?x.win/(x.win+x.loss)*100:null, positive=x.n>=10&&roi!==null&&roi>0, negative=x.n>=10&&roi!==null&&roi<0, small=x.n>0&&x.n<10;
-                tile.style.cssText="background:"+(positive?"#10372b":negative?"#3a2028":small?"#30291b":"#17263a")+";border:1px solid "+(positive?"#16845f":negative?"#874052":small?"#80652b":"#354d69")+";border-radius:5px;padding:5px;min-width:0";
-                const name=document.createElement("div"); name.textContent=side; name.style.cssText="font-size:8px;font-weight:950;color:"+color;
-                const hit=document.createElement("div"); hit.textContent=(rate===null?"—":rate.toFixed(1)+"%")+" · ROI "+(roi===null?"—":(roi>=0?"+":"")+roi.toFixed(1)+"%"); hit.style.cssText="font-size:8px;font-weight:900;color:"+(positive?"#55f0b2":negative?"#ff9b9b":small?"#f2c66d":"#e7f0fb");
-                const sample=document.createElement("div"); sample.textContent=(small?"MALÁ VZORKA · ":"")+"W/L/P "+x.win+"/"+x.loss+"/"+x.push+" · n="+x.n+" · FAIR "+(x.n?(x.fair/x.n).toFixed(2):"—")+" · MIN "+(x.n?(x.min/x.n).toFixed(2):"—"); sample.style.cssText="font-size:7px;color:#a9bdd4;margin-top:3px";
-                tile.append(name,hit,sample); lineRow.appendChild(tile);
+              panel.appendChild(sides);
+              // Presné hranice pre tento trh a túto ligu.
+              const boundaries=new Map();
+              settled.filter(match=>(match.league||"Liga neznáma")===g.league&&(match.market||"NEZNÁME")===p.market).forEach(match=>(match.lines||[]).forEach(line=>{
+                const lineValue=Number(line.line);
+                if(!Number.isFinite(lineValue)) return;
+                const key=String(line.line);
+                if(!boundaries.has(key)) boundaries.set(key,{line:lineValue,over:{w:0,l:0,p:0,n:0,pnl:0},under:{w:0,l:0,p:0,n:0,pnl:0}});
+                const target=boundaries.get(key);
+                ["over","under"].forEach(side=>{
+                  const result=String(line[side+"_result"]||"").toLowerCase(),prob=Number(line[side+"_probability"]);
+                  if(!["win","loss","push"].includes(result)||!isEvaluationOddsInRange(prob)) return;
+                  const x=target[side],min=1.05/prob;
+                  x[result==="win"?"w":result==="loss"?"l":"p"]++;x.n++;
+                  if(result==="win")x.pnl+=min-1;
+                  if(result==="loss")x.pnl-=1;
+                });
+              }));
+              const boundaryTitle=document.createElement("div");
+              boundaryTitle.textContent="HRANICE · FAIR 1,40–2,10";
+              boundaryTitle.style.cssText="font-size:8px;font-weight:950;color:#75dff2;margin-top:8px";
+              panel.appendChild(boundaryTitle);
+              const boundaryRows=[...boundaries.values()].filter(x=>x.over.n||x.under.n).sort((a,b)=>a.line-b.line);
+              if(!boundaryRows.length){
+                const none=document.createElement("div");none.textContent="Bez vyhodnotenej hranice v tomto pásme.";none.style.cssText="font-size:8px;color:#a9bdd4;margin-top:4px";panel.appendChild(none);
+              } else boundaryRows.forEach(item=>{
+                const row=document.createElement("div");row.style.cssText="display:grid;grid-template-columns:42px 1fr 1fr;gap:4px;margin-top:4px";
+                const line=document.createElement("div");line.textContent=item.line.toFixed(1);line.style.cssText="display:flex;align-items:center;justify-content:center;background:#1a2c43;border-radius:5px;font-size:9px;font-weight:950;color:#fff";
+                row.appendChild(line);
+                [["OVER",item.over,"#55f0b2"],["UNDER",item.under,"#f2c66d"]].forEach(([label,x,color])=>{
+                  const roi=x.n?x.pnl/x.n*100:null,rate=x.w+x.l?x.w/(x.w+x.l)*100:null;
+                  const tile=document.createElement("div");tile.style.cssText="background:"+(roi!==null&&roi>0?"#10372b":roi!==null&&roi<0?"#3a2028":"#17263a")+";border:1px solid #354d69;border-radius:5px;padding:5px;min-width:0";
+                  const name=document.createElement("div");name.textContent=label;name.style.cssText="font-size:8px;font-weight:950;color:"+color;
+                  const stat=document.createElement("div");stat.textContent=(rate===null?"—":rate.toFixed(1)+"%")+" · ROI "+(roi===null?"—":(roi>=0?"+":"")+roi.toFixed(1)+"%");
+                  stat.style.cssText="font-size:7px;font-weight:900;color:#e7f0fb;margin-top:2px";
+                  const sample=document.createElement("div");sample.textContent="n="+x.n+" · W/L/P "+x.w+"/"+x.l+"/"+x.p;sample.style.cssText="font-size:7px;color:#a9bdd4;margin-top:2px";
+                  tile.append(name,stat,sample);row.appendChild(tile);
+                });
+                panel.appendChild(row);
               });
-              row.appendChild(lineRow);
+              card.appendChild(panel);
             });
-            card.appendChild(row);
-          });
-          const verdict=document.createElement("div");
-          verdict.textContent=signal.n<10
-            ? "🟡 ZATIAĽ NEDOSTATOK TIPOV · "+signal.n+" vyhodnotených hraníc; liga sa ešte nedá spoľahlivo posúdiť."
-            : signal.positive
-              ? "🟢 KANDIDÁT NA ĎALŠIE SLEDOVANIE · ROI @ MIN +"+signal.roi.toFixed(1)+"% pri vzorke "+signal.n+" tipov. Nie je to garancia budúceho zisku."
-              : signal.negative
-                ? "🔴 ZATIAĽ NEVÝHODNÁ · ROI @ MIN "+signal.roi.toFixed(1)+"% pri vzorke "+signal.n+" tipov."
-                : "⚪ BEZ JASNEJ VÝHODY · ROI @ MIN "+(signal.roi===null?"—":signal.roi.toFixed(1)+"%")+".";
-          verdict.style.cssText="font-size:8px;font-weight:900;line-height:1.5;margin-top:8px;padding:6px 7px;border-radius:6px;background:"+(signal.positive?"#124b39":signal.negative?"#4a2430":"#263448")+";color:"+(signal.positive?"#55f0b2":signal.negative?"#ff9b9b":"#f2c66d");
-          card.appendChild(verdict);
+          } catch (error) {
+            const warning=document.createElement("div");
+            warning.textContent="Detail ligy sa nepodarilo vykresliť; základná karta zostala dostupná.";
+            warning.style.cssText="font-size:8px;color:#f2c66d;margin-top:6px";
+            card.appendChild(warning);
+          }
         });
 
         // Rýchly rebríček presnosti líg podľa MAE na ukončených FULL GAME zápasoch.
