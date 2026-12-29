@@ -688,6 +688,8 @@
           const negative = n >= 10 && roi !== null && roi < 0;
           return {n,roi,positive,negative,rank:positive?0:negative?2:1};
         };
+        // Pripoj prázdny kontajner ešte pred vykresľovaním kariet, aby sa ligy nestratili pri chybe v detaile jednej karty.
+        performanceContent.appendChild(leagueGrid);
         [...leagueOverview.values()].sort((a,b)=>{
           const x=leagueSignal(a),y=leagueSignal(b);
           return x.rank-y.rank || (x.positive ? y.roi-x.roi : x.negative ? x.roi-y.roi : y.n-x.n) || a.league.localeCompare(b.league,"sk");
@@ -810,7 +812,6 @@
           verdict.style.cssText="font-size:8px;font-weight:900;line-height:1.5;margin-top:8px;padding:6px 7px;border-radius:6px;background:"+(signal.positive?"#124b39":signal.negative?"#4a2430":"#263448")+";color:"+(signal.positive?"#55f0b2":signal.negative?"#ff9b9b":"#f2c66d");
           card.appendChild(verdict);
         });
-        performanceContent.appendChild(leagueGrid);
 
         // Rýchly rebríček presnosti líg podľa MAE na ukončených FULL GAME zápasoch.
         const accuracyTitle=document.createElement("div");
