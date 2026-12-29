@@ -238,6 +238,14 @@
     const minText = (1.05 / p).toFixed(2);
     return Math.round(p * 100) + "% · FAIR " + fairText + " · MIN +5% " + minText;
   }
+  const EVALUATION_FAIR_ODDS_MIN = 1.40;
+  const EVALUATION_FAIR_ODDS_MAX = 2.10;
+  function isEvaluationOddsInRange(probability) {
+    const p = Number(probability);
+    if (!Number.isFinite(p) || p <= 0 || p > 1) return false;
+    const fairOdds = 1 / p;
+    return fairOdds >= EVALUATION_FAIR_ODDS_MIN && fairOdds <= EVALUATION_FAIR_ODDS_MAX;
+  }
   function leagueLineHistory(league, market, lineValue, side) {
     const targetLeague = normalizeTeam(league);
     const targetLine = Number(lineValue);
@@ -249,7 +257,7 @@
         const historicalLine = Number(entry.line);
         if (!Number.isFinite(historicalLine) || Math.abs(historicalLine - targetLine) > 0.001) return;
         const result = String(entry[side + "_result"] || "").toLowerCase();
-        if (!["win", "loss", "push"].includes(result)) return;
+        if (!["win", "loss", "push"].includes(result) || !isEvaluationOddsInRange(entry[side + "_probability"])) return;
         if (result === "win") stats.win++;
         else if (result === "loss") stats.loss++;
         else stats.push++;
@@ -609,7 +617,7 @@
           const sides={over:{win:0,loss:0,push:0},under:{win:0,loss:0,push:0}};
           items.forEach(p=>(p.lines||[]).forEach(line=>["over","under"].forEach(side=>{
             const result=String(line[side+"_result"]||"").toLowerCase();
-            if(sides[side][result]!==undefined)sides[side][result]++;
+            if(isEvaluationOddsInRange(line[side+"_probability"]) && sides[side][result]!==undefined)sides[side][result]++;
           })));
           const rate=x=>x.win+x.loss?x.win/(x.win+x.loss)*100:null;
           return {market,items,n:valid.length,mae:valid.length?absError/valid.length:null,bias:valid.length?bias/valid.length:null,avgActual:valid.length?actual/valid.length:null,over: sides.over,under:sides.under,overRate:rate(sides.over),underRate:rate(sides.under)};
@@ -665,7 +673,7 @@
             const result = String(line[side+"_result"] || "").toLowerCase();
             const probability = Number(line[side+"_probability"]);
             const x = g[side], px = period[side];
-            if (result !== "win" && result !== "loss" && result !== "push") return;
+            if ((result !== "win" && result !== "loss" && result !== "push") || !isEvaluationOddsInRange(probability)) return;
             if (result === "win") { x.win++; px.win++; }
             else if (result === "loss") { x.loss++; px.loss++; }
             else { x.push++; px.push++; }
@@ -832,6 +840,7 @@
           const result = String(line[side+"_result"] || "").toLowerCase();
           const probability = Number(line[side+"_probability"]);
           const fair = Number(line[side+"_fair_odds"]);
+          if (!isEvaluationOddsInRange(probability)) return;
           if (result === "win") stats.win++;
           else if (result === "loss") stats.loss++;
           else if (result === "push") stats.push++;
@@ -858,7 +867,7 @@
         lineTitle.style.cssText = "font-size:12px;font-weight:900;color:#39e6a5;margin:18px 0 7px";
         performanceContent.appendChild(lineTitle);
         const oddsNote = document.createElement("p");
-        oddsNote.textContent = "Hranice sú modelové, nie bookmakerové line. FAIR = férový kurz modelu. MIN +5% = minimálny kurz na očakávanú hodnotu +5% (1,05 ÷ pravdepodobnosť). ROI je spätná simulácia pri týchto MIN kurzoch a vklade 1 jednotka na tip; nie je to skutočný bookmakerový ROI, pretože Flashscore neposkytuje prijaté kurzy.";
+        oddsNote.textContent = "FILTER VYHODNOTENIA: FAIR modelový kurz 1,40–2,10 vrátane. Do úspešnosti, ROI, ligových O/U štatistík a rebríčka hraníc vstupujú iba tipy v tomto pásme. MAE presnosti bodového odhadu ostáva počítaná zo všetkých vyhodnotených zápasov. FAIR = férový modelový kurz; MIN +5% = 1,05 ÷ pravdepodobnosť. ROI je simulácia pri MIN kurzoch, nie skutočný bookmakerový ROI.";
         oddsNote.style.cssText = "font-size:10px;color:#a9bdd4;line-height:1.55;margin:5px 0 10px";
         performanceContent.appendChild(oddsNote);
         if (lineGroups.size) {
