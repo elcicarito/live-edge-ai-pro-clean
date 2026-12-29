@@ -278,6 +278,29 @@
     const tier = stats.n < 10 ? "MALÁ VZORKA" : stats.roi > 0 ? "PLUS" : stats.roi < 0 ? "MÍNUS" : "NEUTRÁL";
     return stats.rate.toFixed(1) + "% úspešnosť · n=" + stats.n + " · ROI " + (stats.roi > 0 ? "+" : "") + stats.roi.toFixed(1) + "% · " + tier;
   }
+  function leagueMarketAccuracy(league, market) {
+    const targetLeague = normalizeTeam(league);
+    const stats = { n: 0, absError: 0, bias: 0 };
+    if (!targetLeague || !market) return stats;
+    predictionRows.forEach(p => {
+      if (!p.settled_at || p.market !== market || normalizeTeam(p.league) !== targetLeague) return;
+      if (p.actual_total === null || p.actual_total === undefined || p.actual_total === "" ||
+          p.projected_total === null || p.projected_total === undefined || p.projected_total === "") return;
+      const actual = Number(p.actual_total), projected = Number(p.projected_total);
+      if (!Number.isFinite(actual) || !Number.isFinite(projected)) return;
+      stats.n++;
+      stats.absError += Math.abs(projected - actual);
+      stats.bias += projected - actual;
+    });
+    if (stats.n) {
+      stats.mae = stats.absError / stats.n;
+      stats.bias = stats.bias / stats.n;
+    } else {
+      stats.mae = null;
+      stats.bias = null;
+    }
+    return stats;
+  }
   function addPrematchPrediction(card, match) {
     const items = predictionsForMatch(match);
     if (!items.length) return;
@@ -315,6 +338,7 @@
         under.textContent = "UNDER · " + formatOddsTarget(line.under_probability, line.under_fair_odds);
         under.style.cssText = "font-size:9px;color:#f2c66d;margin-top:3px;font-weight:800";
         const history = document.createElement("div");
+        const accuracy = leagueMarketAccuracy(p.league || leagueOf(match), p.market);
         const overHistory = leagueLineHistory(p.league || leagueOf(match), p.market, line.line, "over");
         const underHistory = leagueLineHistory(p.league || leagueOf(match), p.market, line.line, "under");
         const overPositive = overHistory.n >= 10 && overHistory.roi > 0;
@@ -328,7 +352,11 @@
         const underTrend = document.createElement("div");
         underTrend.textContent = "Liga UNDER: " + leagueHistoryLabel(underHistory);
         underTrend.style.cssText = "font-size:8px;color:" + (underPositive ? "#65e5aa" : underNegative ? "#ff9292" : "#c5ded5") + ";font-weight:800;margin-top:3px";
-        history.append(overTrend, underTrend);
+        const accuracyLine = document.createElement("div");
+        const biasText = accuracy.bias === null ? "—" : (accuracy.bias > 0 ? "+" : "") + accuracy.bias.toFixed(1) + " b.";
+        accuracyLine.textContent = "PRESNOSŤ LIGY · MAE " + (accuracy.mae === null ? "—" : accuracy.mae.toFixed(1) + " b.") + " · BIAS " + biasText + " · n=" + accuracy.n;
+        accuracyLine.style.cssText = "font-size:8px;color:#9fc4e8;font-weight:800;margin-top:5px;padding-top:4px;border-top:1px dashed #315747";
+        history.append(overTrend, underTrend, accuracyLine);
         cell.append(threshold, over, under, history);
         grid.appendChild(cell);
       });
