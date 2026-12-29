@@ -3,25 +3,25 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-29T22:11:19.613Z",
-  "feed_collected_at": "2026-12-29T22:05:57.533Z",
-  "total_predictions": 468460,
+  "updated_at": "2026-12-29T22:15:38.873Z",
+  "feed_collected_at": "2026-12-29T22:11:34.819Z",
+  "total_predictions": 468466,
   "counts": {
     "HIT": 222613,
-    "MISS": 205847,
+    "MISS": 205851,
     "UNRESOLVED": 39945,
-    "OPEN": 55
+    "OPEN": 57
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 64023,
+      "total": 64024,
       "HIT": 24812,
-      "MISS": 33246,
+      "MISS": 33248,
       "UNRESOLVED": 5960,
-      "OPEN": 5,
-      "decided": 58058,
-      "accuracy": 0.4273657377105653,
+      "OPEN": 4,
+      "decided": 58060,
+      "accuracy": 0.42735101619014815,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8242,
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 62570,
+      "total": 62571,
       "HIT": 34079,
       "MISS": 23896,
       "UNRESOLVED": 4590,
-      "OPEN": 5,
+      "OPEN": 6,
       "decided": 57975,
       "accuracy": 0.5878223372143165,
       "match_level": {
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 42068,
+      "total": 42069,
       "HIT": 13906,
-      "MISS": 19972,
+      "MISS": 19974,
       "UNRESOLVED": 8183,
-      "OPEN": 7,
-      "decided": 33878,
-      "accuracy": 0.4104728732510774,
+      "OPEN": 6,
+      "decided": 33880,
+      "accuracy": 0.4104486422668241,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 2899,
@@ -131,30 +131,30 @@
     },
     "MODEL_FT": {
       "label": "AI Edge · gól do konca zápasu (60–85)",
-      "total": 34939,
+      "total": 34940,
       "HIT": 14455,
       "MISS": 18729,
       "UNRESOLVED": 1750,
-      "OPEN": 5,
+      "OPEN": 6,
       "decided": 33184,
       "accuracy": 0.43560149469623916,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 7411,
+        "total": 7412,
         "HIT": 4224,
         "MISS": 2897,
         "UNRESOLVED": 289,
-        "OPEN": 1,
+        "OPEN": 2,
         "decided": 7121,
         "accuracy": 0.5931751158545148
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
-        "total": 7411,
+        "total": 7412,
         "HIT": 4224,
         "MISS": 2897,
         "UNRESOLVED": 289,
-        "OPEN": 1,
+        "OPEN": 2,
         "decided": 7121,
         "accuracy": 0.5931751158545148,
         "stake_per_pick": 1,
@@ -167,10 +167,10 @@
         {
           "threshold": 60,
           "method": "first_prediction_per_match_and_model",
-          "total": 3894,
+          "total": 3895,
           "HIT": 2377,
           "MISS": 1368,
-          "OPEN": 1,
+          "OPEN": 2,
           "UNRESOLVED": 148,
           "decided": 3745,
           "accuracy": 0.634713,
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 79724,
+      "total": 79725,
       "HIT": 30036,
       "MISS": 46375,
       "UNRESOLVED": 3298,
-      "OPEN": 15,
+      "OPEN": 16,
       "decided": 76411,
       "accuracy": 0.3930847652824855,
       "match_level": {
@@ -563,20 +563,20 @@
     },
     "RESULT_1X2": {
       "label": "1X2 · konečný výsledok",
-      "total": 26795,
+      "total": 26796,
       "HIT": 23354,
       "MISS": 3216,
       "UNRESOLVED": 222,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 26570,
       "accuracy": 0.8789612344749718,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8427,
+        "total": 8428,
         "HIT": 7402,
         "MISS": 959,
         "UNRESOLVED": 65,
-        "OPEN": 1,
+        "OPEN": 2,
         "decided": 8361,
         "accuracy": 0.8853008013395527
       },
@@ -585,6 +585,457 @@
     }
   },
   "predictions": [
+    {
+      "id": "Ig5PpyyA|MODEL_15|12:2:1",
+      "matchId": "Ig5PpyyA",
+      "source": "Flashscore",
+      "home": "Benfica",
+      "away": "Sporting CP",
+      "competition": "Liga Portugal",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 60,
+      "deadlineMinute": 80,
+      "actionableAfterMinute": 65,
+      "createdAt": 1798582294819,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 6,
+          "away": 3
+        },
+        "shots": {
+          "home": 13,
+          "away": 7
+        },
+        "off": {
+          "home": 5,
+          "away": 2
+        },
+        "corners": {
+          "home": 4,
+          "away": 1
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 1.82,
+          "away": 0.37
+        },
+        "xgot": {
+          "home": 3.04,
+          "away": 0.39
+        },
+        "box": {
+          "home": 7,
+          "away": 2
+        },
+        "touches": {
+          "home": 24,
+          "away": 5
+        },
+        "big": {
+          "home": 5,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 52,
+      "pressure": 100,
+      "pressureSide": "Benfica",
+      "status": "OPEN",
+      "modelProbability": 0.471338,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 515.3668,
+      "modelCalibrationError": 0.0017,
+      "modelMinimumOdds": 2.24,
+      "simulationMinimumOdds": 2.24,
+      "simulationOddsLockedAt": 1798582294819,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T22:14:19.817Z",
+      "modelValidationMatches": 1630,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "Ig5PpyyA|MODEL_FT|12:2:1",
+      "matchId": "Ig5PpyyA",
+      "source": "Flashscore",
+      "home": "Benfica",
+      "away": "Sporting CP",
+      "competition": "Liga Portugal",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 60,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 65,
+      "createdAt": 1798582294819,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 6,
+          "away": 3
+        },
+        "shots": {
+          "home": 13,
+          "away": 7
+        },
+        "off": {
+          "home": 5,
+          "away": 2
+        },
+        "corners": {
+          "home": 4,
+          "away": 1
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 1.82,
+          "away": 0.37
+        },
+        "xgot": {
+          "home": 3.04,
+          "away": 0.39
+        },
+        "box": {
+          "home": 7,
+          "away": 2
+        },
+        "touches": {
+          "home": 24,
+          "away": 5
+        },
+        "big": {
+          "home": 5,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 52,
+      "pressure": 100,
+      "pressureSide": "Benfica",
+      "status": "OPEN",
+      "modelProbability": 0.640246,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 287.35,
+      "modelCalibrationError": 0.0289,
+      "modelMinimumOdds": 1.72,
+      "simulationMinimumOdds": 1.72,
+      "simulationOddsLockedAt": 1798582294819,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T22:15:02.349Z",
+      "modelValidationMatches": 1413,
+      "modelRelativeLogLossGain": 0.103,
+      "modelRelativeBrierGain": 0.1346,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "Ig5PpyyA|15|12:2:1",
+      "matchId": "Ig5PpyyA",
+      "source": "Flashscore",
+      "home": "Benfica",
+      "away": "Sporting CP",
+      "competition": "Liga Portugal",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 60,
+      "deadlineMinute": 80,
+      "actionableAfterMinute": 65,
+      "createdAt": 1798582294819,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 6,
+          "away": 3
+        },
+        "shots": {
+          "home": 13,
+          "away": 7
+        },
+        "off": {
+          "home": 5,
+          "away": 2
+        },
+        "corners": {
+          "home": 4,
+          "away": 1
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 1.82,
+          "away": 0.37
+        },
+        "xgot": {
+          "home": 3.04,
+          "away": 0.39
+        },
+        "box": {
+          "home": 7,
+          "away": 2
+        },
+        "touches": {
+          "home": 24,
+          "away": 5
+        },
+        "big": {
+          "home": 5,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 52,
+      "pressure": 100,
+      "pressureSide": "Benfica",
+      "status": "OPEN"
+    },
+    {
+      "id": "Ig5PpyyA|25|12:2:1",
+      "matchId": "Ig5PpyyA",
+      "source": "Flashscore",
+      "home": "Benfica",
+      "away": "Sporting CP",
+      "competition": "Liga Portugal",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 60,
+      "deadlineMinute": 90,
+      "actionableAfterMinute": 65,
+      "createdAt": 1798582294819,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 6,
+          "away": 3
+        },
+        "shots": {
+          "home": 13,
+          "away": 7
+        },
+        "off": {
+          "home": 5,
+          "away": 2
+        },
+        "corners": {
+          "home": 4,
+          "away": 1
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 1.82,
+          "away": 0.37
+        },
+        "xgot": {
+          "home": 3.04,
+          "away": 0.39
+        },
+        "box": {
+          "home": 7,
+          "away": 2
+        },
+        "touches": {
+          "home": 24,
+          "away": 5
+        },
+        "big": {
+          "home": 5,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 52,
+      "pressure": 100,
+      "pressureSide": "Benfica",
+      "status": "OPEN"
+    },
+    {
+      "id": "Ig5PpyyA|NEXT_TEAM|12:2:1",
+      "matchId": "Ig5PpyyA",
+      "source": "Flashscore",
+      "home": "Benfica",
+      "away": "Sporting CP",
+      "competition": "Liga Portugal",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 60,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 65,
+      "createdAt": 1798582294819,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 6,
+          "away": 3
+        },
+        "shots": {
+          "home": 13,
+          "away": 7
+        },
+        "off": {
+          "home": 5,
+          "away": 2
+        },
+        "corners": {
+          "home": 4,
+          "away": 1
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 1.82,
+          "away": 0.37
+        },
+        "xgot": {
+          "home": 3.04,
+          "away": 0.39
+        },
+        "box": {
+          "home": 7,
+          "away": 2
+        },
+        "touches": {
+          "home": 24,
+          "away": 5
+        },
+        "big": {
+          "home": 5,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 52,
+      "pressure": 100,
+      "pressureSide": "Benfica",
+      "status": "OPEN",
+      "predictedTeam": "Benfica"
+    },
+    {
+      "id": "Ig5PpyyA|RESULT_1X2|6:2:1",
+      "matchId": "Ig5PpyyA",
+      "source": "Flashscore",
+      "home": "Benfica",
+      "away": "Sporting CP",
+      "competition": "Liga Portugal",
+      "target": "RESULT_1X2",
+      "targetLabel": "1X2 · konečný výsledok",
+      "startMinute": 60,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 65,
+      "createdAt": 1798582294819,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 6,
+          "away": 3
+        },
+        "shots": {
+          "home": 13,
+          "away": 7
+        },
+        "off": {
+          "home": 5,
+          "away": 2
+        },
+        "corners": {
+          "home": 4,
+          "away": 1
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 1.82,
+          "away": 0.37
+        },
+        "xgot": {
+          "home": 3.04,
+          "away": 0.39
+        },
+        "box": {
+          "home": 7,
+          "away": 2
+        },
+        "touches": {
+          "home": 24,
+          "away": 5
+        },
+        "big": {
+          "home": 5,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 52,
+      "pressure": 100,
+      "pressureSide": "Benfica",
+      "status": "OPEN",
+      "predictedOutcome": "HOME",
+      "rule": "aktuálne vedenie",
+      "pressureGap": 48
+    },
     {
       "id": "Ig5PpyyA|MODEL_15|11:2:1",
       "matchId": "Ig5PpyyA",
@@ -9095,89 +9546,6 @@
       "checkedAt": 1798581445298
     },
     {
-      "id": "Ig5PpyyA|MODEL_15|8:2:1",
-      "matchId": "Ig5PpyyA",
-      "source": "Flashscore",
-      "home": "Benfica",
-      "away": "Sporting CP",
-      "competition": "Liga Portugal",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 40,
-      "deadlineMinute": 60,
-      "actionableAfterMinute": 45,
-      "createdAt": 1798579837585,
-      "startHome": 2,
-      "startAway": 1,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 2
-        },
-        "shots": {
-          "home": 9,
-          "away": 6
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 48,
-          "away": 52
-        },
-        "xg": {
-          "home": 0.99,
-          "away": 0.26
-        },
-        "xgot": {
-          "home": 1.84,
-          "away": 0.3
-        },
-        "box": {
-          "home": 5,
-          "away": 2
-        },
-        "touches": {
-          "home": 15,
-          "away": 3
-        },
-        "big": {
-          "home": 2,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 6,
-        "minutes": 2.047633333333333,
-        "ready": true
-      },
-      "pressureHome": 86,
-      "pressureAway": 45,
-      "pressure": 86,
-      "pressureSide": "Benfica",
-      "status": "OPEN",
-      "modelProbability": 0.429455,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 515.1773,
-      "modelCalibrationError": 0.0017,
-      "modelMinimumOdds": 2.46,
-      "simulationMinimumOdds": 2.46,
-      "simulationOddsLockedAt": 1798579837585,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T21:34:02.906Z",
-      "modelValidationMatches": 1623,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152
-    },
-    {
       "id": "Ig5PpyyA|MODEL_25|8:2:1",
       "matchId": "Ig5PpyyA",
       "source": "Flashscore",
@@ -9259,76 +9627,6 @@
       "modelValidationMatches": 1612,
       "modelRelativeLogLossGain": 0.0221,
       "modelRelativeBrierGain": 0.0286
-    },
-    {
-      "id": "Ig5PpyyA|15|8:2:1",
-      "matchId": "Ig5PpyyA",
-      "source": "Flashscore",
-      "home": "Benfica",
-      "away": "Sporting CP",
-      "competition": "Liga Portugal",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 40,
-      "deadlineMinute": 60,
-      "actionableAfterMinute": 45,
-      "createdAt": 1798579837585,
-      "startHome": 2,
-      "startAway": 1,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 2
-        },
-        "shots": {
-          "home": 9,
-          "away": 6
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 48,
-          "away": 52
-        },
-        "xg": {
-          "home": 0.99,
-          "away": 0.26
-        },
-        "xgot": {
-          "home": 1.84,
-          "away": 0.3
-        },
-        "box": {
-          "home": 5,
-          "away": 2
-        },
-        "touches": {
-          "home": 15,
-          "away": 3
-        },
-        "big": {
-          "home": 2,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 6,
-        "minutes": 2.047633333333333,
-        "ready": true
-      },
-      "pressureHome": 86,
-      "pressureAway": 45,
-      "pressure": 86,
-      "pressureSide": "Benfica",
-      "status": "OPEN"
     },
     {
       "id": "Ig5PpyyA|25|8:2:1",
@@ -10198,582 +10496,6 @@
       "checkedAt": 1798581445298
     },
     {
-      "id": "WbAnugDt|MODEL_FT_69|16:0:3",
-      "matchId": "WbAnugDt",
-      "source": "Flashscore",
-      "home": "Bristol City",
-      "away": "Stoke",
-      "competition": "Championship",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 83,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 88,
-      "createdAt": 1798579837585,
-      "startHome": 0,
-      "startAway": 3,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 6
-        },
-        "shots": {
-          "home": 11,
-          "away": 9
-        },
-        "off": {
-          "home": 7,
-          "away": 2
-        },
-        "corners": {
-          "home": 3,
-          "away": 4
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": {
-          "home": 0.35,
-          "away": 1.45
-        },
-        "xgot": {
-          "home": 0,
-          "away": 2.49
-        },
-        "box": {
-          "home": 5,
-          "away": 7
-        },
-        "touches": {
-          "home": 11,
-          "away": 23
-        },
-        "big": {
-          "home": 0,
-          "away": 3
-        }
-      },
-      "startDelta": {
-        "home": 2,
-        "away": 0,
-        "minutes": 2.047633333333333,
-        "ready": true
-      },
-      "pressureHome": 34,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "Stoke",
-      "status": "MISS",
-      "modelProbability": 0.237658,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 575.0667,
-      "modelCalibrationError": 0.0057,
-      "modelMinimumOdds": 4.54,
-      "simulationMinimumOdds": 4.54,
-      "simulationOddsLockedAt": 1798579837585,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T21:34:42.804Z",
-      "modelValidationMatches": 1406,
-      "modelRelativeLogLossGain": 0.1023,
-      "modelRelativeBrierGain": 0.1337,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "resultScore": "0:3",
-      "checkedAt": 1798581445298
-    },
-    {
-      "id": "WbAnugDt|NEXT_TEAM|16:0:3",
-      "matchId": "WbAnugDt",
-      "source": "Flashscore",
-      "home": "Bristol City",
-      "away": "Stoke",
-      "competition": "Championship",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 83,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 88,
-      "createdAt": 1798579837585,
-      "startHome": 0,
-      "startAway": 3,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 6
-        },
-        "shots": {
-          "home": 11,
-          "away": 9
-        },
-        "off": {
-          "home": 7,
-          "away": 2
-        },
-        "corners": {
-          "home": 3,
-          "away": 4
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": {
-          "home": 0.35,
-          "away": 1.45
-        },
-        "xgot": {
-          "home": 0,
-          "away": 2.49
-        },
-        "box": {
-          "home": 5,
-          "away": 7
-        },
-        "touches": {
-          "home": 11,
-          "away": 23
-        },
-        "big": {
-          "home": 0,
-          "away": 3
-        }
-      },
-      "startDelta": {
-        "home": 2,
-        "away": 0,
-        "minutes": 2.047633333333333,
-        "ready": true
-      },
-      "pressureHome": 34,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "Stoke",
-      "status": "MISS",
-      "predictedTeam": "Stoke",
-      "resultScore": "0:3",
-      "checkedAt": 1798581445298
-    },
-    {
-      "id": "WbAnugDt|RESULT_1X2|8:0:3",
-      "matchId": "WbAnugDt",
-      "source": "Flashscore",
-      "home": "Bristol City",
-      "away": "Stoke",
-      "competition": "Championship",
-      "target": "RESULT_1X2",
-      "targetLabel": "1X2 · konečný výsledok",
-      "startMinute": 83,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 88,
-      "createdAt": 1798579837585,
-      "startHome": 0,
-      "startAway": 3,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 6
-        },
-        "shots": {
-          "home": 11,
-          "away": 9
-        },
-        "off": {
-          "home": 7,
-          "away": 2
-        },
-        "corners": {
-          "home": 3,
-          "away": 4
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": {
-          "home": 0.35,
-          "away": 1.45
-        },
-        "xgot": {
-          "home": 0,
-          "away": 2.49
-        },
-        "box": {
-          "home": 5,
-          "away": 7
-        },
-        "touches": {
-          "home": 11,
-          "away": 23
-        },
-        "big": {
-          "home": 0,
-          "away": 3
-        }
-      },
-      "startDelta": {
-        "home": 2,
-        "away": 0,
-        "minutes": 2.047633333333333,
-        "ready": true
-      },
-      "pressureHome": 34,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "Stoke",
-      "status": "HIT",
-      "predictedOutcome": "AWAY",
-      "rule": "aktuálne vedenie",
-      "pressureGap": -66,
-      "resultScore": "0:3",
-      "checkedAt": 1798581445298,
-      "actualOutcome": "AWAY"
-    },
-    {
-      "id": "4C8fwXsg|MODEL_15|17:1:0",
-      "matchId": "4C8fwXsg",
-      "source": "Flashscore",
-      "home": "Burnley",
-      "away": "Lincoln",
-      "competition": "Championship",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 86,
-      "deadlineMinute": 106,
-      "actionableAfterMinute": 91,
-      "createdAt": 1798579837585,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 3
-        },
-        "shots": {
-          "home": 13,
-          "away": 13
-        },
-        "off": {
-          "home": 6,
-          "away": 5
-        },
-        "corners": {
-          "home": 4,
-          "away": 2
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": {
-          "home": 0.85,
-          "away": 0.75
-        },
-        "xgot": {
-          "home": 0.27,
-          "away": 0.43
-        },
-        "box": {
-          "home": 9,
-          "away": 7
-        },
-        "touches": {
-          "home": 16,
-          "away": 21
-        },
-        "big": {
-          "home": 2,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.047633333333333,
-        "ready": true
-      },
-      "pressureHome": 87,
-      "pressureAway": 67,
-      "pressure": 87,
-      "pressureSide": "Burnley",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.445679,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 515.1773,
-      "modelCalibrationError": 0.0017,
-      "modelMinimumOdds": 2.37,
-      "simulationMinimumOdds": 2.37,
-      "simulationOddsLockedAt": 1798579837585,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T21:34:02.906Z",
-      "modelValidationMatches": 1623,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152,
-      "resultScore": "1:0",
-      "checkedAt": 1798581445298
-    },
-    {
-      "id": "CxC2yBC5|MODEL_15|17:2:2",
-      "matchId": "CxC2yBC5",
-      "source": "Flashscore",
-      "home": "Derby",
-      "away": "Sheffield Utd",
-      "competition": "Championship",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 85,
-      "deadlineMinute": 105,
-      "actionableAfterMinute": 90,
-      "createdAt": 1798579837585,
-      "startHome": 2,
-      "startAway": 2,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 4
-        },
-        "shots": {
-          "home": 11,
-          "away": 13
-        },
-        "off": {
-          "home": 5,
-          "away": 3
-        },
-        "corners": {
-          "home": 3,
-          "away": 5
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": {
-          "home": 2.48,
-          "away": 1.08
-        },
-        "xgot": {
-          "home": 2.19,
-          "away": 1.41
-        },
-        "box": {
-          "home": 10,
-          "away": 7
-        },
-        "touches": {
-          "home": 20,
-          "away": 20
-        },
-        "big": {
-          "home": 3,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 5,
-        "minutes": 2.047633333333333,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 86,
-      "pressure": 100,
-      "pressureSide": "Derby",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.497841,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 515.1773,
-      "modelCalibrationError": 0.0017,
-      "modelMinimumOdds": 2.12,
-      "simulationMinimumOdds": 2.12,
-      "simulationOddsLockedAt": 1798579837585,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T21:34:02.906Z",
-      "modelValidationMatches": 1623,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152,
-      "resultScore": "2:2",
-      "checkedAt": 1798580334203
-    },
-    {
-      "id": "CxC2yBC5|MODEL_FT|17:2:2",
-      "matchId": "CxC2yBC5",
-      "source": "Flashscore",
-      "home": "Derby",
-      "away": "Sheffield Utd",
-      "competition": "Championship",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 85,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 90,
-      "createdAt": 1798579837585,
-      "startHome": 2,
-      "startAway": 2,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 4
-        },
-        "shots": {
-          "home": 11,
-          "away": 13
-        },
-        "off": {
-          "home": 5,
-          "away": 3
-        },
-        "corners": {
-          "home": 3,
-          "away": 5
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": {
-          "home": 2.48,
-          "away": 1.08
-        },
-        "xgot": {
-          "home": 2.19,
-          "away": 1.41
-        },
-        "box": {
-          "home": 10,
-          "away": 7
-        },
-        "touches": {
-          "home": 20,
-          "away": 20
-        },
-        "big": {
-          "home": 3,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 5,
-        "minutes": 2.047633333333333,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 86,
-      "pressure": 100,
-      "pressureSide": "Derby",
-      "status": "MISS",
-      "modelProbability": 0.221433,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 575.0667,
-      "modelCalibrationError": 0.0057,
-      "modelMinimumOdds": 4.88,
-      "simulationMinimumOdds": 4.88,
-      "simulationOddsLockedAt": 1798579837585,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T21:34:42.804Z",
-      "modelValidationMatches": 1406,
-      "modelRelativeLogLossGain": 0.1023,
-      "modelRelativeBrierGain": 0.1337,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "2:2",
-      "checkedAt": 1798580334203
-    },
-    {
-      "id": "Ig5PpyyA|MODEL_15|7:1:1",
-      "matchId": "Ig5PpyyA",
-      "source": "Flashscore",
-      "home": "Benfica",
-      "away": "Sporting CP",
-      "competition": "Liga Portugal",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 36,
-      "deadlineMinute": 56,
-      "actionableAfterMinute": 41,
-      "createdAt": 1798579573563,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 2
-        },
-        "shots": {
-          "home": 8,
-          "away": 4
-        },
-        "off": {
-          "home": 2,
-          "away": 2
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 47,
-          "away": 53
-        },
-        "xg": {
-          "home": 0.94,
-          "away": 0.26
-        },
-        "xgot": {
-          "home": 1.84,
-          "away": 0.3
-        },
-        "box": {
-          "home": 5,
-          "away": 2
-        },
-        "touches": {
-          "home": 13,
-          "away": 3
-        },
-        "big": {
-          "home": 2,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 82,
-      "pressureAway": 39,
-      "pressure": 82,
-      "pressureSide": "Benfica",
-      "status": "OPEN",
-      "modelProbability": 0.413459,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 515.1773,
-      "modelCalibrationError": 0.0017,
-      "modelMinimumOdds": 2.56,
-      "simulationMinimumOdds": 2.56,
-      "simulationOddsLockedAt": 1798579573563,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T21:29:14.217Z",
-      "modelValidationMatches": 1623,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152
-    },
-    {
       "id": "Ig5PpyyA|MODEL_25|7:1:1",
       "matchId": "Ig5PpyyA",
       "source": "Flashscore",
@@ -10855,76 +10577,6 @@
       "modelValidationMatches": 1612,
       "modelRelativeLogLossGain": 0.0221,
       "modelRelativeBrierGain": 0.0286
-    },
-    {
-      "id": "Ig5PpyyA|15|7:1:1",
-      "matchId": "Ig5PpyyA",
-      "source": "Flashscore",
-      "home": "Benfica",
-      "away": "Sporting CP",
-      "competition": "Liga Portugal",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 36,
-      "deadlineMinute": 56,
-      "actionableAfterMinute": 41,
-      "createdAt": 1798579573563,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 2
-        },
-        "shots": {
-          "home": 8,
-          "away": 4
-        },
-        "off": {
-          "home": 2,
-          "away": 2
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 47,
-          "away": 53
-        },
-        "xg": {
-          "home": 0.94,
-          "away": 0.26
-        },
-        "xgot": {
-          "home": 1.84,
-          "away": 0.3
-        },
-        "box": {
-          "home": 5,
-          "away": 2
-        },
-        "touches": {
-          "home": 13,
-          "away": 3
-        },
-        "big": {
-          "home": 2,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 82,
-      "pressureAway": 39,
-      "pressure": 82,
-      "pressureSide": "Benfica",
-      "status": "OPEN"
     },
     {
       "id": "Ig5PpyyA|25|7:1:1",
