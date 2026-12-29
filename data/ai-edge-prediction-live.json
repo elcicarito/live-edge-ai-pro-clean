@@ -3,25 +3,25 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-29T10:11:53.760Z",
-  "feed_collected_at": "2026-12-29T10:07:24.600Z",
-  "total_predictions": 462994,
+  "updated_at": "2026-12-29T10:16:01.331Z",
+  "feed_collected_at": "2026-12-29T10:11:05.595Z",
+  "total_predictions": 462999,
   "counts": {
     "HIT": 220095,
-    "MISS": 203322,
+    "MISS": 203326,
     "UNRESOLVED": 39533,
-    "OPEN": 44
+    "OPEN": 45
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 63481,
+      "total": 63482,
       "HIT": 24593,
-      "MISS": 32955,
+      "MISS": 32956,
       "UNRESOLVED": 5927,
       "OPEN": 6,
-      "decided": 57548,
-      "accuracy": 0.4273476054771669,
+      "decided": 57549,
+      "accuracy": 0.42734017967297433,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8168,
@@ -37,13 +37,13 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 62051,
+      "total": 62052,
       "HIT": 33775,
-      "MISS": 23702,
+      "MISS": 23703,
       "UNRESOLVED": 4568,
       "OPEN": 6,
-      "decided": 57477,
-      "accuracy": 0.587626354889782,
+      "decided": 57478,
+      "accuracy": 0.5876161313894012,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8303,
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 40729,
+      "total": 40730,
       "HIT": 13436,
-      "MISS": 19311,
+      "MISS": 19312,
       "UNRESOLVED": 7976,
       "OPEN": 6,
-      "decided": 32747,
-      "accuracy": 0.4102971264543317,
+      "decided": 32748,
+      "accuracy": 0.41028459753267377,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 2816,
@@ -97,11 +97,11 @@
       "label": "AI Edge · gól do 25 min (tieňový model)",
       "total": 112011,
       "HIT": 57040,
-      "MISS": 41615,
+      "MISS": 41616,
       "UNRESOLVED": 13352,
-      "OPEN": 4,
-      "decided": 98655,
-      "accuracy": 0.57817647356951,
+      "OPEN": 3,
+      "decided": 98656,
+      "accuracy": 0.5781706130392474,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8249,
@@ -131,11 +131,11 @@
     },
     "MODEL_FT": {
       "label": "AI Edge · gól do konca zápasu (60–85)",
-      "total": 34513,
+      "total": 34514,
       "HIT": 14269,
       "MISS": 18503,
       "UNRESOLVED": 1737,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 32772,
       "accuracy": 0.4354021725863542,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 79032,
+      "total": 79033,
       "HIT": 29786,
       "MISS": 45952,
       "UNRESOLVED": 3283,
-      "OPEN": 11,
+      "OPEN": 12,
       "decided": 75738,
       "accuracy": 0.3932768227309937,
       "match_level": {
@@ -585,6 +585,384 @@
     }
   },
   "predictions": [
+    {
+      "id": "8U2ZiCUO|MODEL_15|13:1:2",
+      "matchId": "8U2ZiCUO",
+      "source": "Flashscore",
+      "home": "Melbourne Victory",
+      "away": "Wellington Phoenix",
+      "competition": "A-League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 65,
+      "deadlineMinute": 85,
+      "actionableAfterMinute": 70,
+      "createdAt": 1798539065595,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 3
+        },
+        "shots": {
+          "home": 20,
+          "away": 6
+        },
+        "off": {
+          "home": 11,
+          "away": 2
+        },
+        "corners": {
+          "home": 5,
+          "away": 1
+        },
+        "possession": {
+          "home": 74,
+          "away": 26
+        },
+        "xg": {
+          "home": 3.17,
+          "away": 1.06
+        },
+        "xgot": {
+          "home": 1.89,
+          "away": 1.44
+        },
+        "box": {
+          "home": 13,
+          "away": 4
+        },
+        "touches": {
+          "home": 47,
+          "away": 14
+        },
+        "big": {
+          "home": 5,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 1.74315,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 71,
+      "pressure": 100,
+      "pressureSide": "Melbourne Victory",
+      "status": "OPEN",
+      "modelProbability": 0.490573,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 509.9026,
+      "modelCalibrationError": 0.002,
+      "modelMinimumOdds": 2.15,
+      "simulationMinimumOdds": 2.15,
+      "simulationOddsLockedAt": 1798539065595,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T10:14:43.703Z",
+      "modelValidationMatches": 1615,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "8U2ZiCUO|MODEL_FT|13:1:2",
+      "matchId": "8U2ZiCUO",
+      "source": "Flashscore",
+      "home": "Melbourne Victory",
+      "away": "Wellington Phoenix",
+      "competition": "A-League",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 65,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 70,
+      "createdAt": 1798539065595,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 3
+        },
+        "shots": {
+          "home": 20,
+          "away": 6
+        },
+        "off": {
+          "home": 11,
+          "away": 2
+        },
+        "corners": {
+          "home": 5,
+          "away": 1
+        },
+        "possession": {
+          "home": 74,
+          "away": 26
+        },
+        "xg": {
+          "home": 3.17,
+          "away": 1.06
+        },
+        "xgot": {
+          "home": 1.89,
+          "away": 1.44
+        },
+        "box": {
+          "home": 13,
+          "away": 4
+        },
+        "touches": {
+          "home": 47,
+          "away": 14
+        },
+        "big": {
+          "home": 5,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 1.74315,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 71,
+      "pressure": 100,
+      "pressureSide": "Melbourne Victory",
+      "status": "OPEN",
+      "modelProbability": 0.604398,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 285.6333,
+      "modelCalibrationError": 0.0266,
+      "modelMinimumOdds": 1.82,
+      "simulationMinimumOdds": 1.82,
+      "simulationOddsLockedAt": 1798539065595,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T10:15:25.071Z",
+      "modelValidationMatches": 1398,
+      "modelRelativeLogLossGain": 0.1029,
+      "modelRelativeBrierGain": 0.1346,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "8U2ZiCUO|15|13:1:2",
+      "matchId": "8U2ZiCUO",
+      "source": "Flashscore",
+      "home": "Melbourne Victory",
+      "away": "Wellington Phoenix",
+      "competition": "A-League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 65,
+      "deadlineMinute": 85,
+      "actionableAfterMinute": 70,
+      "createdAt": 1798539065595,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 3
+        },
+        "shots": {
+          "home": 20,
+          "away": 6
+        },
+        "off": {
+          "home": 11,
+          "away": 2
+        },
+        "corners": {
+          "home": 5,
+          "away": 1
+        },
+        "possession": {
+          "home": 74,
+          "away": 26
+        },
+        "xg": {
+          "home": 3.17,
+          "away": 1.06
+        },
+        "xgot": {
+          "home": 1.89,
+          "away": 1.44
+        },
+        "box": {
+          "home": 13,
+          "away": 4
+        },
+        "touches": {
+          "home": 47,
+          "away": 14
+        },
+        "big": {
+          "home": 5,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 1.74315,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 71,
+      "pressure": 100,
+      "pressureSide": "Melbourne Victory",
+      "status": "OPEN"
+    },
+    {
+      "id": "8U2ZiCUO|25|13:1:2",
+      "matchId": "8U2ZiCUO",
+      "source": "Flashscore",
+      "home": "Melbourne Victory",
+      "away": "Wellington Phoenix",
+      "competition": "A-League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 65,
+      "deadlineMinute": 95,
+      "actionableAfterMinute": 70,
+      "createdAt": 1798539065595,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 3
+        },
+        "shots": {
+          "home": 20,
+          "away": 6
+        },
+        "off": {
+          "home": 11,
+          "away": 2
+        },
+        "corners": {
+          "home": 5,
+          "away": 1
+        },
+        "possession": {
+          "home": 74,
+          "away": 26
+        },
+        "xg": {
+          "home": 3.17,
+          "away": 1.06
+        },
+        "xgot": {
+          "home": 1.89,
+          "away": 1.44
+        },
+        "box": {
+          "home": 13,
+          "away": 4
+        },
+        "touches": {
+          "home": 47,
+          "away": 14
+        },
+        "big": {
+          "home": 5,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 1.74315,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 71,
+      "pressure": 100,
+      "pressureSide": "Melbourne Victory",
+      "status": "OPEN"
+    },
+    {
+      "id": "8U2ZiCUO|NEXT_TEAM|13:1:2",
+      "matchId": "8U2ZiCUO",
+      "source": "Flashscore",
+      "home": "Melbourne Victory",
+      "away": "Wellington Phoenix",
+      "competition": "A-League",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 65,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 70,
+      "createdAt": 1798539065595,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 3
+        },
+        "shots": {
+          "home": 20,
+          "away": 6
+        },
+        "off": {
+          "home": 11,
+          "away": 2
+        },
+        "corners": {
+          "home": 5,
+          "away": 1
+        },
+        "possession": {
+          "home": 74,
+          "away": 26
+        },
+        "xg": {
+          "home": 3.17,
+          "away": 1.06
+        },
+        "xgot": {
+          "home": 1.89,
+          "away": 1.44
+        },
+        "box": {
+          "home": 13,
+          "away": 4
+        },
+        "touches": {
+          "home": 47,
+          "away": 14
+        },
+        "big": {
+          "home": 5,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 1.74315,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 71,
+      "pressure": 100,
+      "pressureSide": "Melbourne Victory",
+      "status": "OPEN",
+      "predictedTeam": "Melbourne Victory"
+    },
     {
       "id": "8U2ZiCUO|MODEL_15|12:1:2",
       "matchId": "8U2ZiCUO",
@@ -2941,74 +3319,6 @@
       "pressureGap": 85
     },
     {
-      "id": "Kvocyg86|MODEL_15|11:4:0",
-      "matchId": "Kvocyg86",
-      "source": "Flashscore",
-      "home": "Bashundara Kings",
-      "away": "PWD Sports Club",
-      "competition": "Federation Cup",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 59,
-      "deadlineMinute": 79,
-      "actionableAfterMinute": 64,
-      "createdAt": 1798537886921,
-      "startHome": 4,
-      "startAway": 0,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 9,
-          "away": 1
-        },
-        "shots": {
-          "home": 16,
-          "away": 3
-        },
-        "off": {
-          "home": 7,
-          "away": 2
-        },
-        "corners": {
-          "home": 5,
-          "away": 0
-        },
-        "possession": {
-          "home": 64,
-          "away": 36
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 15,
-      "pressure": 100,
-      "pressureSide": "Bashundara Kings",
-      "status": "OPEN",
-      "modelProbability": 0.452967,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 509.9026,
-      "modelCalibrationError": 0.002,
-      "modelMinimumOdds": 2.33,
-      "simulationMinimumOdds": 2.33,
-      "simulationOddsLockedAt": 1798537886921,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T09:54:11.118Z",
-      "modelValidationMatches": 1615,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152
-    },
-    {
       "id": "Kvocyg86|MODEL_25|11:4:0",
       "matchId": "Kvocyg86",
       "source": "Flashscore",
@@ -3075,61 +3385,6 @@
       "modelValidationMatches": 1604,
       "modelRelativeLogLossGain": 0.0221,
       "modelRelativeBrierGain": 0.0286
-    },
-    {
-      "id": "Kvocyg86|15|11:4:0",
-      "matchId": "Kvocyg86",
-      "source": "Flashscore",
-      "home": "Bashundara Kings",
-      "away": "PWD Sports Club",
-      "competition": "Federation Cup",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 59,
-      "deadlineMinute": 79,
-      "actionableAfterMinute": 64,
-      "createdAt": 1798537886921,
-      "startHome": 4,
-      "startAway": 0,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 9,
-          "away": 1
-        },
-        "shots": {
-          "home": 16,
-          "away": 3
-        },
-        "off": {
-          "home": 7,
-          "away": 2
-        },
-        "corners": {
-          "home": 5,
-          "away": 0
-        },
-        "possession": {
-          "home": 64,
-          "away": 36
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 15,
-      "pressure": 100,
-      "pressureSide": "Bashundara Kings",
-      "status": "OPEN"
     },
     {
       "id": "Kvocyg86|25|11:4:0",
@@ -3241,6 +3496,133 @@
       "pressureSide": "Bashundara Kings",
       "status": "OPEN",
       "predictedTeam": "Bashundara Kings"
+    },
+    {
+      "id": "Kvocyg86|MODEL_15|11:4:0",
+      "matchId": "Kvocyg86",
+      "source": "Flashscore",
+      "home": "Bashundara Kings",
+      "away": "PWD Sports Club",
+      "competition": "Federation Cup",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 59,
+      "deadlineMinute": 79,
+      "actionableAfterMinute": 64,
+      "createdAt": 1798537886921,
+      "startHome": 4,
+      "startAway": 0,
+      "startGoals": 4,
+      "startStats": {
+        "sot": {
+          "home": 9,
+          "away": 1
+        },
+        "shots": {
+          "home": 16,
+          "away": 3
+        },
+        "off": {
+          "home": 7,
+          "away": 2
+        },
+        "corners": {
+          "home": 5,
+          "away": 0
+        },
+        "possession": {
+          "home": 64,
+          "away": 36
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 15,
+      "pressure": 100,
+      "pressureSide": "Bashundara Kings",
+      "status": "MISS",
+      "modelProbability": 0.452967,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 509.9026,
+      "modelCalibrationError": 0.002,
+      "modelMinimumOdds": 2.33,
+      "simulationMinimumOdds": 2.33,
+      "simulationOddsLockedAt": 1798537886921,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T09:54:11.118Z",
+      "modelValidationMatches": 1615,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152,
+      "checkedAt": 1798539065595,
+      "resultScore": "4:0"
+    },
+    {
+      "id": "Kvocyg86|15|11:4:0",
+      "matchId": "Kvocyg86",
+      "source": "Flashscore",
+      "home": "Bashundara Kings",
+      "away": "PWD Sports Club",
+      "competition": "Federation Cup",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 59,
+      "deadlineMinute": 79,
+      "actionableAfterMinute": 64,
+      "createdAt": 1798537886921,
+      "startHome": 4,
+      "startAway": 0,
+      "startGoals": 4,
+      "startStats": {
+        "sot": {
+          "home": 9,
+          "away": 1
+        },
+        "shots": {
+          "home": 16,
+          "away": 3
+        },
+        "off": {
+          "home": 7,
+          "away": 2
+        },
+        "corners": {
+          "home": 5,
+          "away": 0
+        },
+        "possession": {
+          "home": 64,
+          "away": 36
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 15,
+      "pressure": 100,
+      "pressureSide": "Bashundara Kings",
+      "status": "MISS",
+      "checkedAt": 1798539065595,
+      "resultScore": "4:0"
     },
     {
       "id": "Kvocyg86|MODEL_25|10:4:0",
@@ -3623,74 +4005,6 @@
       "resultScore": "4:0"
     },
     {
-      "id": "Kvocyg86|MODEL_25|9:4:0",
-      "matchId": "Kvocyg86",
-      "source": "Flashscore",
-      "home": "Bashundara Kings",
-      "away": "PWD Sports Club",
-      "competition": "Federation Cup",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 47,
-      "deadlineMinute": 77,
-      "actionableAfterMinute": 52,
-      "createdAt": 1798537154117,
-      "startHome": 4,
-      "startAway": 0,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 1
-        },
-        "shots": {
-          "home": 13,
-          "away": 3
-        },
-        "off": {
-          "home": 7,
-          "away": 2
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 62,
-          "away": 38
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.0561666666666665,
-        "ready": true
-      },
-      "pressureHome": 83,
-      "pressureAway": 15,
-      "pressure": 83,
-      "pressureSide": "Bashundara Kings",
-      "status": "OPEN",
-      "modelProbability": 0.65947,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 582.9928,
-      "modelCalibrationError": 0.0018,
-      "modelMinimumOdds": 1.6,
-      "simulationMinimumOdds": 1.6,
-      "simulationOddsLockedAt": 1798537154117,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T09:43:58.526Z",
-      "modelValidationMatches": 1604,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0286
-    },
-    {
       "id": "Kvocyg86|FT_EARLY_45_55|9:4:0",
       "matchId": "Kvocyg86",
       "source": "Flashscore",
@@ -3763,61 +4077,6 @@
       "captureWindow": "45-55",
       "separateTracking": true,
       "historicalAuditSamples": 3437
-    },
-    {
-      "id": "Kvocyg86|25|9:4:0",
-      "matchId": "Kvocyg86",
-      "source": "Flashscore",
-      "home": "Bashundara Kings",
-      "away": "PWD Sports Club",
-      "competition": "Federation Cup",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 47,
-      "deadlineMinute": 77,
-      "actionableAfterMinute": 52,
-      "createdAt": 1798537154117,
-      "startHome": 4,
-      "startAway": 0,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 1
-        },
-        "shots": {
-          "home": 13,
-          "away": 3
-        },
-        "off": {
-          "home": 7,
-          "away": 2
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 62,
-          "away": 38
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.0561666666666665,
-        "ready": true
-      },
-      "pressureHome": 83,
-      "pressureAway": 15,
-      "pressure": 83,
-      "pressureSide": "Bashundara Kings",
-      "status": "OPEN"
     },
     {
       "id": "Kvocyg86|NEXT_TEAM|9:4:0",
@@ -3946,6 +4205,76 @@
       "resultScore": "4:0"
     },
     {
+      "id": "Kvocyg86|MODEL_25|9:4:0",
+      "matchId": "Kvocyg86",
+      "source": "Flashscore",
+      "home": "Bashundara Kings",
+      "away": "PWD Sports Club",
+      "competition": "Federation Cup",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 47,
+      "deadlineMinute": 77,
+      "actionableAfterMinute": 52,
+      "createdAt": 1798537154117,
+      "startHome": 4,
+      "startAway": 0,
+      "startGoals": 4,
+      "startStats": {
+        "sot": {
+          "home": 6,
+          "away": 1
+        },
+        "shots": {
+          "home": 13,
+          "away": 3
+        },
+        "off": {
+          "home": 7,
+          "away": 2
+        },
+        "corners": {
+          "home": 3,
+          "away": 0
+        },
+        "possession": {
+          "home": 62,
+          "away": 38
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.0561666666666665,
+        "ready": true
+      },
+      "pressureHome": 83,
+      "pressureAway": 15,
+      "pressure": 83,
+      "pressureSide": "Bashundara Kings",
+      "status": "MISS",
+      "modelProbability": 0.65947,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 582.9928,
+      "modelCalibrationError": 0.0018,
+      "modelMinimumOdds": 1.6,
+      "simulationMinimumOdds": 1.6,
+      "simulationOddsLockedAt": 1798537154117,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T09:43:58.526Z",
+      "modelValidationMatches": 1604,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0286,
+      "checkedAt": 1798539065595,
+      "resultScore": "4:0"
+    },
+    {
       "id": "Kvocyg86|15|9:4:0",
       "matchId": "Kvocyg86",
       "source": "Flashscore",
@@ -4000,6 +4329,63 @@
       "pressureSide": "Bashundara Kings",
       "status": "MISS",
       "checkedAt": 1798538348023,
+      "resultScore": "4:0"
+    },
+    {
+      "id": "Kvocyg86|25|9:4:0",
+      "matchId": "Kvocyg86",
+      "source": "Flashscore",
+      "home": "Bashundara Kings",
+      "away": "PWD Sports Club",
+      "competition": "Federation Cup",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 47,
+      "deadlineMinute": 77,
+      "actionableAfterMinute": 52,
+      "createdAt": 1798537154117,
+      "startHome": 4,
+      "startAway": 0,
+      "startGoals": 4,
+      "startStats": {
+        "sot": {
+          "home": 6,
+          "away": 1
+        },
+        "shots": {
+          "home": 13,
+          "away": 3
+        },
+        "off": {
+          "home": 7,
+          "away": 2
+        },
+        "corners": {
+          "home": 3,
+          "away": 0
+        },
+        "possession": {
+          "home": 62,
+          "away": 38
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.0561666666666665,
+        "ready": true
+      },
+      "pressureHome": 83,
+      "pressureAway": 15,
+      "pressure": 83,
+      "pressureSide": "Bashundara Kings",
+      "status": "MISS",
+      "checkedAt": 1798539065595,
       "resultScore": "4:0"
     },
     {
@@ -8638,324 +9024,6 @@
       "checkedAt": 1798535031535,
       "resultMinute": 18,
       "resultScore": "0:2"
-    },
-    {
-      "id": "Kvocyg86|MODEL_15|4:3:0",
-      "matchId": "Kvocyg86",
-      "source": "Flashscore",
-      "home": "Bashundara Kings",
-      "away": "PWD Sports Club",
-      "competition": "Federation Cup",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 22,
-      "deadlineMinute": 42,
-      "actionableAfterMinute": 27,
-      "createdAt": 1798534506265,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 1
-        },
-        "shots": {
-          "home": 9,
-          "away": 3
-        },
-        "off": {
-          "home": 4,
-          "away": 2
-        },
-        "corners": {
-          "home": 1,
-          "away": 0
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.85285,
-        "ready": true
-      },
-      "pressureHome": 59,
-      "pressureAway": 15,
-      "pressure": 59,
-      "pressureSide": "Bashundara Kings",
-      "status": "HIT",
-      "modelProbability": 0.397771,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1088.1881,
-      "modelCalibrationError": 0.0053,
-      "modelMinimumOdds": 2.68,
-      "simulationMinimumOdds": 2.68,
-      "simulationOddsLockedAt": 1798534506265,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T08:59:00.067Z",
-      "modelValidationMatches": 1615,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152,
-      "checkedAt": 1798535388716,
-      "resultMinute": 37,
-      "resultScore": "4:0"
-    },
-    {
-      "id": "Kvocyg86|MODEL_25|4:3:0",
-      "matchId": "Kvocyg86",
-      "source": "Flashscore",
-      "home": "Bashundara Kings",
-      "away": "PWD Sports Club",
-      "competition": "Federation Cup",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 22,
-      "deadlineMinute": 52,
-      "actionableAfterMinute": 27,
-      "createdAt": 1798534506265,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 1
-        },
-        "shots": {
-          "home": 9,
-          "away": 3
-        },
-        "off": {
-          "home": 4,
-          "away": 2
-        },
-        "corners": {
-          "home": 1,
-          "away": 0
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.85285,
-        "ready": true
-      },
-      "pressureHome": 59,
-      "pressureAway": 15,
-      "pressure": 59,
-      "pressureSide": "Bashundara Kings",
-      "status": "HIT",
-      "modelProbability": 0.614058,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 582.9928,
-      "modelCalibrationError": 0.0018,
-      "modelMinimumOdds": 1.72,
-      "simulationMinimumOdds": 1.72,
-      "simulationOddsLockedAt": 1798534506265,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T08:59:00.067Z",
-      "modelValidationMatches": 1604,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0286,
-      "checkedAt": 1798535388716,
-      "resultMinute": 37,
-      "resultScore": "4:0"
-    },
-    {
-      "id": "Kvocyg86|15|4:3:0",
-      "matchId": "Kvocyg86",
-      "source": "Flashscore",
-      "home": "Bashundara Kings",
-      "away": "PWD Sports Club",
-      "competition": "Federation Cup",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 22,
-      "deadlineMinute": 42,
-      "actionableAfterMinute": 27,
-      "createdAt": 1798534506265,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 1
-        },
-        "shots": {
-          "home": 9,
-          "away": 3
-        },
-        "off": {
-          "home": 4,
-          "away": 2
-        },
-        "corners": {
-          "home": 1,
-          "away": 0
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.85285,
-        "ready": true
-      },
-      "pressureHome": 59,
-      "pressureAway": 15,
-      "pressure": 59,
-      "pressureSide": "Bashundara Kings",
-      "status": "HIT",
-      "checkedAt": 1798535388716,
-      "resultMinute": 37,
-      "resultScore": "4:0"
-    },
-    {
-      "id": "Kvocyg86|25|4:3:0",
-      "matchId": "Kvocyg86",
-      "source": "Flashscore",
-      "home": "Bashundara Kings",
-      "away": "PWD Sports Club",
-      "competition": "Federation Cup",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 22,
-      "deadlineMinute": 52,
-      "actionableAfterMinute": 27,
-      "createdAt": 1798534506265,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 1
-        },
-        "shots": {
-          "home": 9,
-          "away": 3
-        },
-        "off": {
-          "home": 4,
-          "away": 2
-        },
-        "corners": {
-          "home": 1,
-          "away": 0
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.85285,
-        "ready": true
-      },
-      "pressureHome": 59,
-      "pressureAway": 15,
-      "pressure": 59,
-      "pressureSide": "Bashundara Kings",
-      "status": "HIT",
-      "checkedAt": 1798535388716,
-      "resultMinute": 37,
-      "resultScore": "4:0"
-    },
-    {
-      "id": "Kvocyg86|NEXT_TEAM|4:3:0",
-      "matchId": "Kvocyg86",
-      "source": "Flashscore",
-      "home": "Bashundara Kings",
-      "away": "PWD Sports Club",
-      "competition": "Federation Cup",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 22,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 27,
-      "createdAt": 1798534506265,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 1
-        },
-        "shots": {
-          "home": 9,
-          "away": 3
-        },
-        "off": {
-          "home": 4,
-          "away": 2
-        },
-        "corners": {
-          "home": 1,
-          "away": 0
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.85285,
-        "ready": true
-      },
-      "pressureHome": 59,
-      "pressureAway": 15,
-      "pressure": 59,
-      "pressureSide": "Bashundara Kings",
-      "status": "HIT",
-      "predictedTeam": "Bashundara Kings",
-      "checkedAt": 1798535388716,
-      "resultMinute": 37,
-      "resultScore": "4:0",
-      "actualTeam": "Bashundara Kings"
     }
   ]
 }
