@@ -630,11 +630,6 @@
         marketNote.textContent="Nižšia MAE znamená menšiu priemernú chybu odhadu v bodoch. Porovnávaj vždy rovnaký trh; štvrtiny a celý zápas majú odlišné bodové rozpätia.";
         marketNote.style.cssText="font-size:9px;color:#a9bdd4;line-height:1.5;margin:3px 0 8px";
         performanceContent.appendChild(marketNote);
-        const marketHint=document.createElement("div");
-        marketHint.textContent="Presnosť už nie je zmiešaná naprieč ligami. Rozklikni konkrétnu ligu v PREHĽADE LÍG nižšie: nájdeš tam FULL GAME a každú štvrtinu samostatne, s MAE, priemerom bodov, biasom a OVER/UNDER úspešnosťou. Poradie ani priemer iných líg tieto hodnoty neovplyvňujú.";
-        marketHint.style.cssText="font-size:9px;color:#c5d5e7;line-height:1.55;background:#10263a;border:1px solid #28718a;border-radius:8px;padding:9px;margin:4px 0 8px";
-        performanceContent.appendChild(marketHint);
-
         // League-level overview: full-game scoring averages plus separate O/U line performance.
         const leagueOverview = new Map();
         const getLeague = name => {
@@ -669,6 +664,54 @@
             }
           }));
         });
+        // Compact per-league accuracy overview: all leagues, sorted by FULL GAME MAE.
+        const quickTitle=document.createElement("div");
+        quickTitle.textContent="🎯 RÝCHLA PRESNOSŤ · PREHĽAD VŠETKÝCH LÍG";
+        quickTitle.style.cssText="font-size:12px;font-weight:950;color:#75dff2;margin:16px 0 5px";
+        performanceContent.appendChild(quickTitle);
+        const quickNote=document.createElement("p");
+        quickNote.textContent="Priemer skutočného skóre, priemer modelu a MAE pre každú ligu. Nižšia MAE znamená menšiu chybu. Základné poradie je podľa FULL GAME MAE; pri každej lige sú zvlášť uvedené aj štvrtiny.";
+        quickNote.style.cssText="font-size:9px;color:#a9bdd4;line-height:1.5;margin:3px 0 8px";
+        performanceContent.appendChild(quickNote);
+        const quickGrid=document.createElement("div");
+        quickGrid.style.cssText="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:7px";
+        const quickRows=[...leagueOverview.values()].filter(g=>g.matches>0).sort((a,b)=>(a.absError/a.matches)-(b.absError/b.matches));
+        if(!quickRows.length){
+          const empty=document.createElement("div");
+          empty.textContent="Zatiaľ nie sú dostupné vyhodnotené FULL GAME zápasy.";
+          empty.style.cssText="padding:10px;border:1px solid #80652b;border-radius:8px;color:#f2c66d;font-size:10px";
+          quickGrid.appendChild(empty);
+        }
+        quickRows.forEach((g,index)=>{
+          const mae=g.absError/g.matches, avg=g.actual/g.matches, model=g.projected/g.matches;
+          const item=document.createElement("div");
+          item.style.cssText="background:#10263a;border:1px solid #28718a;border-left:4px solid "+(g.matches>=10?"#39e6a5":"#d6a84b")+";border-radius:8px;padding:8px";
+          const heading=document.createElement("div");
+          heading.textContent=(index+1)+". "+flagOf(g.league)+" "+g.league;
+          heading.style.cssText="font-size:10px;font-weight:950;color:#e7f0fb;line-height:1.4";
+          const stats=document.createElement("div");
+          stats.style.cssText="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:7px";
+          [["SKUTOČNÉ",avg.toFixed(1),"#55f0b2"],["MODEL",model.toFixed(1),"#75dff2"],["MAE",mae.toFixed(1),"#f2c66d"]].forEach(([label,value,color])=>{
+            const cell=document.createElement("div");cell.style.cssText="background:#172b43;border-radius:5px;padding:6px 3px;text-align:center;min-width:0";
+            const val=document.createElement("div");val.textContent=value;val.style.cssText="font-size:13px;font-weight:950;color:"+color;
+            const cap=document.createElement("div");cap.textContent=label;cap.style.cssText="font-size:7px;font-weight:900;color:#a9bdd4;margin-top:3px";
+            cell.append(val,cap);stats.appendChild(cell);
+          });
+          const sample=document.createElement("div");
+          sample.textContent="FULL GAME · n="+g.matches+" zápasov"+(g.matches<10?" · 🟡 malá vzorka":" · vzorka 10+");
+          sample.style.cssText="font-size:8px;color:#c5d5e7;margin-top:6px";
+          const quarter=document.createElement("div");
+          const qParts=["Q1","Q2","Q3","Q4"].map(m=>{
+            const p=g.periods.get(m);
+            return m+" MAE "+(p&&p.n?(p.absError/p.n).toFixed(1):"—")+" · n="+(p?p.n:0);
+          });
+          quarter.textContent=qParts.join("   |   ");
+          quarter.style.cssText="font-size:7px;color:#9fc5df;line-height:1.6;margin-top:5px;padding-top:5px;border-top:1px solid #2b4059";
+          item.append(heading,stats,sample,quarter);
+          quickGrid.appendChild(item);
+        });
+        performanceContent.appendChild(quickGrid);
+
         const leagueTitle = document.createElement("div");
         leagueTitle.textContent = "🏆 PREHĽAD LÍG · PRIEMERNÉ BODY / PRESNOSŤ / OVER-UNDER";
         leagueTitle.style.cssText = "font-size:12px;font-weight:900;color:#39e6a5;margin:18px 0 7px";
