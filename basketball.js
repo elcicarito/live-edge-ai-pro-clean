@@ -687,15 +687,15 @@
           ["FULL_GAME","Q1","Q2","Q3","Q4"].forEach(m=>{
             const p=m==="FULL_GAME"?{n:g.matches,actual:g.actual,projected:g.projected,absError:g.absError}:g.periods.get(m);
             if(!p||!p.n)return;
-            const avg=p.actual/p.n, model=p.projected/p.n, mae=p.absError/p.n;
+            const avg=p.actual/p.n, model=p.projected/p.n, mae=p.absError/p.n, bias=(p.projected-p.actual)/p.n;
             const panel=document.createElement("div");
             panel.style.cssText="background:#172b43;border:1px solid #30445c;border-radius:6px;padding:7px";
             const label=document.createElement("div");
             label.textContent=quickMarketName(m)+" · n="+p.n;
             label.style.cssText="font-size:8px;font-weight:950;color:#75dff2;margin-bottom:5px";
             const values=document.createElement("div");
-            values.style.cssText="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px";
-            [["SKUTOČNÉ",avg.toFixed(1),"#55f0b2"],["MODEL",model.toFixed(1),"#75dff2"],["MAE",mae.toFixed(1),"#f2c66d"]].forEach(([name,value,color])=>{
+            values.style.cssText="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px";
+            [["SKUTOČNÉ",avg.toFixed(1),"#55f0b2"],["MODEL",model.toFixed(1),"#75dff2"],["MAE",mae.toFixed(1),"#f2c66d"],["BIAS",(bias>0?"+":"")+bias.toFixed(1),"#c7a6ff"]].forEach(([name,value,color])=>{
               const cell=document.createElement("div");cell.style.cssText="background:#0f2034;border-radius:4px;padding:5px 2px;text-align:center;min-width:0";
               const v=document.createElement("div");v.textContent=value;v.style.cssText="font-size:12px;font-weight:950;color:"+color;
               const n=document.createElement("div");n.textContent=name;n.style.cssText="font-size:6px;font-weight:900;color:#a9bdd4;margin-top:3px";
