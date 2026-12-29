@@ -100,7 +100,7 @@
     return textOf(typeof teamScore === "object" ? teamScore.current ?? teamScore.total ?? teamScore.points : teamScore, match?.[side + "_score"], match?.[side + "Score"], match?.[side + "_points"]) || "–";
   };
   const leagueOf = m => textOf(m?.competition?.name, m?.league?.name, m?.tournament?.name, m?.competition, m?.league);
-  const isExcludedLeague = value => /\\bncaa\\b|national collegiate athletic association/i.test(String(value || ""));
+  const isExcludedLeague = value => /ncaa|national collegiate athletic association/i.test(String(value || ""));
   const isExcludedMatch = match => isExcludedLeague(leagueOf(match));
   const formatOf = m => {
     const league = leagueOf(m).toLowerCase();
