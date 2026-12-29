@@ -648,13 +648,13 @@
         const leagueOverview = new Map();
         const getLeague = name => {
           const key = name || "Liga neznáma";
-          if (!leagueOverview.has(key)) leagueOverview.set(key,{league:key,matches:0,actual:0,projected:0,absError:0,over:{win:0,loss:0,push:0,pnl:0,n:0},under:{win:0,loss:0,push:0,pnl:0,n:0},periods:new Map()});
+          if (!leagueOverview.has(key)) leagueOverview.set(key,{league:key,matches:0,actual:0,projected:0,absError:0,over:{win:0,loss:0,push:0,pnl:0,n:0,probability:0,fairSum:0,minSum:0,priced:0},under:{win:0,loss:0,push:0,pnl:0,n:0,probability:0,fairSum:0,minSum:0,priced:0},periods:new Map()});
           return leagueOverview.get(key);
         };
         settled.forEach(p => {
           const g = getLeague(p.league);
           const market = p.market || "NEZNÁME";
-          if (!g.periods.has(market)) g.periods.set(market,{market,n:0,actual:0,projected:0,absError:0,over:{win:0,loss:0,push:0,pnl:0,n:0},under:{win:0,loss:0,push:0,pnl:0,n:0}});
+          if (!g.periods.has(market)) g.periods.set(market,{market,n:0,actual:0,projected:0,absError:0,over:{win:0,loss:0,push:0,pnl:0,n:0,probability:0,fairSum:0,minSum:0,priced:0},under:{win:0,loss:0,push:0,pnl:0,n:0,probability:0,fairSum:0,minSum:0,priced:0}});
           const period = g.periods.get(market);
           const actual = Number(p.actual_total), projected = Number(p.projected_total);
           if (Number.isFinite(actual) && Number.isFinite(projected)) {
@@ -671,7 +671,9 @@
             else { x.push++; px.push++; }
             x.n++; px.n++;
             if (Number.isFinite(probability) && probability > 0 && probability <= 1) {
-              if (result === "win") { x.pnl += 1.05/probability-1; px.pnl += 1.05/probability-1; }
+              const fairOdds = 1 / probability, minOdds = 1.05 / probability;
+              [x,px].forEach(stats => { stats.probability += probability; stats.fairSum += fairOdds; stats.minSum += minOdds; stats.priced++; });
+              if (result === "win") { x.pnl += minOdds-1; px.pnl += minOdds-1; }
               if (result === "loss") { x.pnl -= 1; px.pnl -= 1; }
             }
           }));
@@ -726,7 +728,9 @@
             const rate=document.createElement("div");rate.textContent=leaguePct(x)+" úspešnosť";rate.style.cssText="font-size:12px;font-weight:900;color:#f1f6fc;margin-top:5px";
             const roiEl=document.createElement("div");roiEl.textContent="ROI @ MIN "+(roi===null?"—":(roi>=0?"+":"")+roi.toFixed(1)+"%");roiEl.style.cssText="font-size:12px;font-weight:950;color:"+(positive?"#55f0b2":negative?"#ff9b9b":"#c5d5e7")+";margin-top:3px";
             const sample=document.createElement("div");sample.textContent=x.win+" výh. · "+x.loss+" preh. · "+x.push+" vrat. · n="+x.n;sample.style.cssText="font-size:8px;color:#b9c9dc;margin-top:5px;line-height:1.5";
-            box.append(name,rate,roiEl,sample);return box;
+            const modelProb=document.createElement("div");modelProb.textContent="MODEL: "+(x.priced?(x.probability/x.priced*100).toFixed(1)+"% pravdep.":"—");modelProb.style.cssText="font-size:9px;font-weight:900;color:#dcecff;margin-top:6px";
+            const modelOdds=document.createElement("div");modelOdds.textContent="FAIR "+(x.priced?(x.fairSum/x.priced).toFixed(2):"—")+" · MIN +5% "+(x.priced?(x.minSum/x.priced).toFixed(2):"—");modelOdds.style.cssText="font-size:9px;font-weight:950;color:#8ee9d0;margin-top:3px";
+            box.append(name,rate,roiEl,sample,modelProb,modelOdds);return box;
           };
           signals.append(sideLine("▲ OVER",g.over,"#55f0b2"),sideLine("▼ UNDER",g.under,"#f2c66d"));
           card.appendChild(signals);
@@ -757,8 +761,9 @@
               const name=document.createElement("div");name.textContent=label;name.style.cssText="font-size:8px;font-weight:950;color:"+color;
               const hit=document.createElement("div");hit.textContent=rate(x)+" úspešnosť";hit.style.cssText="font-size:10px;font-weight:900;color:#f1f6fc;margin-top:3px";
               const roiText=document.createElement("div");roiText.textContent="ROI "+(value===null?"—":(value>=0?"+":"")+value.toFixed(1)+"%");roiText.style.cssText="font-size:9px;font-weight:950;color:"+(positive?"#55f0b2":negative?"#ff9b9b":"#c5d5e7")+";margin-top:3px";
-              const count=document.createElement("div");count.textContent=x.win+"W / "+x.loss+"L / "+x.push+"P";count.style.cssText="font-size:7px;color:#a9bdd4;margin-top:3px";
-              tile.append(name,hit,roiText,count);sides.appendChild(tile);
+              const count=document.createElement("div");count.textContent=x.win+"W / "+x.loss+"L / "+x.push+"P · n="+x.n;count.style.cssText="font-size:7px;color:#a9bdd4;margin-top:3px";
+              const modelOdds=document.createElement("div");modelOdds.textContent="MODEL "+(x.priced?(x.probability/x.priced*100).toFixed(1)+"%":"—")+" · FAIR "+(x.priced?(x.fairSum/x.priced).toFixed(2):"—")+" · MIN "+(x.priced?(x.minSum/x.priced).toFixed(2):"—");modelOdds.style.cssText="font-size:7px;font-weight:900;color:#8ee9d0;margin-top:4px;line-height:1.5";
+              tile.append(name,hit,roiText,count,modelOdds);sides.appendChild(tile);
             });
             row.append(header,metrics,sides);
             card.appendChild(row);
