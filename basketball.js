@@ -770,6 +770,60 @@
         oddsNote.textContent = "Hranice sú modelové, nie bookmakerové line. FAIR = férový kurz modelu. MIN +5% = minimálny kurz na očakávanú hodnotu +5% (1,05 ÷ pravdepodobnosť). ROI je spätná simulácia pri týchto MIN kurzoch a vklade 1 jednotka na tip; nie je to skutočný bookmakerový ROI, pretože Flashscore neposkytuje prijaté kurzy.";
         oddsNote.style.cssText = "font-size:10px;color:#a9bdd4;line-height:1.55;margin:5px 0 10px";
         performanceContent.appendChild(oddsNote);
+        if (lineGroups.size) {
+          const quickTitle=document.createElement("div");
+          quickTitle.textContent="⭐ RÝCHLY VÝBER · NAJSILNEJŠIE OVER / UNDER HRANICE";
+          quickTitle.style.cssText="font-size:11px;font-weight:900;color:#f2c66d;margin:12px 0 7px";
+          performanceContent.appendChild(quickTitle);
+          const quickNote=document.createElement("p");
+          quickNote.textContent="Zobrazuje iba kladné simulované ROI s aspoň 10 vyhodnotenými tipmi. Je to historický filter, nie záruka budúceho výsledku.";
+          quickNote.style.cssText="font-size:9px;color:#a9bdd4;line-height:1.5;margin:3px 0 8px";
+          performanceContent.appendChild(quickNote);
+          const controls=document.createElement("div");
+          controls.style.cssText="display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:8px";
+          const marketSelect=document.createElement("select");
+          marketSelect.style.cssText="min-width:0;background:#14243a;color:#e7f0fb;border:1px solid #38536e;border-radius:8px;padding:9px;font-size:10px";
+          [["ALL","Všetky obdobia"],["FULL_GAME","Celý zápas"],["Q1","1. štvrtina"],["Q2","2. štvrtina"],["Q3","3. štvrtina"],["Q4","4. štvrtina"]].forEach(([value,label])=>{const option=document.createElement("option");option.value=value;option.textContent=label;marketSelect.appendChild(option);});
+          const sideSelect=document.createElement("select");
+          sideSelect.style.cssText=marketSelect.style.cssText;
+          [["ALL","OVER aj UNDER"],["over","Iba OVER"],["under","Iba UNDER"]].forEach(([value,label])=>{const option=document.createElement("option");option.value=value;option.textContent=label;sideSelect.appendChild(option);});
+          controls.append(marketSelect,sideSelect);
+          performanceContent.appendChild(controls);
+          const quickList=document.createElement("div");
+          quickList.style.cssText="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:7px";
+          performanceContent.appendChild(quickList);
+          const marketNames={FULL_GAME:"CELÝ ZÁPAS",Q1:"1. ŠTVRTINA",Q2:"2. ŠTVRTINA",Q3:"3. ŠTVRTINA",Q4:"4. ŠTVRTINA"};
+          const candidates=[];
+          [...lineGroups.values()].forEach(g=>["over","under"].forEach(side=>{
+            const x=g[side],n=x.win+x.loss+x.push,roi=n?x.pnl/n*100:null;
+            if(n>=10&&roi!==null&&roi>0)candidates.push({league:g.league,market:g.market,line:g.line,side,x,n,roi,hit:x.win+x.loss?x.win/(x.win+x.loss)*100:0});
+          }));
+          const renderQuick=()=>{
+            quickList.replaceChildren();
+            const chosen=candidates.filter(c=>(marketSelect.value==="ALL"||c.market===marketSelect.value)&&(sideSelect.value==="ALL"||c.side===sideSelect.value)).sort((a,b)=>b.roi-a.roi||b.n-a.n).slice(0,8);
+            if(!chosen.length){const empty=document.createElement("div");empty.textContent="Zatiaľ nie sú kladné hranice s minimálne 10 vyhodnotenými tipmi pre tento filter.";empty.style.cssText="grid-column:1/-1;background:#132238;border:1px solid #354d69;border-radius:8px;padding:10px;color:#f2c66d;font-size:10px";quickList.appendChild(empty);return;}
+            chosen.forEach((c,index)=>{
+              const card=document.createElement("div");
+              card.style.cssText="background:#0b2a25;border:1px solid #16845f;border-left:4px solid #39e6a5;border-radius:9px;padding:9px";
+              const name=document.createElement("div");
+              name.textContent=(index+1)+". "+flagOf(c.league)+" "+c.league;
+              name.style.cssText="font-size:10px;font-weight:900;color:#e7f0fb;line-height:1.4";
+              const market=document.createElement("div");
+              market.textContent=(marketNames[c.market]||c.market)+" · "+(c.side==="over"?"▲ OVER ":"▼ UNDER ")+c.line;
+              market.style.cssText="font-size:10px;font-weight:900;color:#55f0b2;margin:5px 0";
+              const roi=document.createElement("div");
+              roi.textContent="ROI @ MIN "+(c.roi>=0?"+":"")+c.roi.toFixed(1)+"%";
+              roi.style.cssText="font-size:17px;font-weight:950;color:#55f0b2";
+              const detail=document.createElement("div");
+              detail.textContent="Úspešnosť "+c.hit.toFixed(1)+"% · n="+c.n+" · P/L "+(c.x.pnl>=0?"+":"")+c.x.pnl.toFixed(2)+" u";
+              detail.style.cssText="font-size:8px;color:#bcebd7;margin-top:4px;line-height:1.5";
+              card.append(name,market,roi,detail);quickList.appendChild(card);
+            });
+          };
+          marketSelect.addEventListener("change",renderQuick);
+          sideSelect.addEventListener("change",renderQuick);
+          renderQuick();
+        }
         if (!lineGroups.size) {
           const empty = document.createElement("p");
           empty.textContent = "Kurzové vyhodnotenie hraníc sa zobrazí po uzavretí prvých predikcií.";
