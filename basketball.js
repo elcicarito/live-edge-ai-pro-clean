@@ -708,6 +708,58 @@
         });
         performanceContent.appendChild(quickGrid);
 
+        // Calibration: compare model probability with observed win rate, separately by market.
+        const calibrationTitle=document.createElement("div");
+        calibrationTitle.textContent="🧪 KONTROLA SPOĽAHLIVOSTI · MODEL VS SKUTOČNOSŤ";
+        calibrationTitle.style.cssText="font-size:12px;font-weight:950;color:#c7a6ff;margin:18px 0 5px";
+        performanceContent.appendChild(calibrationTitle);
+        const calibrationNote=document.createElement("p");
+        calibrationNote.textContent="Porovnanie predikovanej pravdepodobnosti so skutočnou úspešnosťou. Iba vyhodnotené OVER/UNDER tipy s FAIR kurzom 1,40–2,10; push sa nezapočítava.";
+        calibrationNote.style.cssText="font-size:9px;color:#a9bdd4;line-height:1.5;margin:3px 0 8px";
+        performanceContent.appendChild(calibrationNote);
+        const calibration=new Map();
+        settled.forEach(p=>(Array.isArray(p.lines)?p.lines:[]).forEach(line=>{
+          ["over","under"].forEach(side=>{
+            const result=String(line[side+"_result"]||"").toLowerCase();
+            const probability=Number(line[side+"_probability"]);
+            if(!["win","loss"].includes(result)||!isEvaluationOddsInRange(probability))return;
+            const pct=probability*100, low=Math.floor(pct/5)*5, high=low+5;
+            const key=[p.market||"NEZNÁME",side,low].join("|");
+            if(!calibration.has(key))calibration.set(key,{market:p.market||"NEZNÁME",side,low,high,n:0,wins:0,probability:0,pnl:0});
+            const x=calibration.get(key);x.n++;x.probability+=probability;
+            if(result==="win"){x.wins++;x.pnl+=1.05/probability-1;}else{x.pnl-=1;}
+          });
+        }));
+        const calibrationRows=[...calibration.values()].sort((a,b)=>{
+          const order=["FULL_GAME","Q1","Q2","Q3","Q4"],ai=order.indexOf(a.market),bi=order.indexOf(b.market);
+          return (ai<0?99:ai)-(bi<0?99:bi)||a.low-b.low||a.side.localeCompare(b.side);
+        });
+        const calibrationGrid=document.createElement("div");
+        calibrationGrid.style.cssText="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:7px";
+        const calibrationMarketName=m=>m==="FULL_GAME"?"CELÝ ZÁPAS":m;
+        if(!calibrationRows.length){
+          const empty=document.createElement("div");
+          empty.textContent="Zatiaľ nie je dosť vyhodnotených tipov v rozsahu FAIR 1,40–2,10 na kontrolu spoľahlivosti.";
+          empty.style.cssText="padding:10px;border:1px solid #554477;border-radius:8px;color:#c7a6ff;font-size:9px";
+          calibrationGrid.appendChild(empty);
+        }
+        calibrationRows.forEach(x=>{
+          const predicted=x.probability/x.n*100,actual=x.wins/x.n*100,gap=actual-predicted,roi=x.pnl/x.n*100;
+          const item=document.createElement("div");
+          item.style.cssText="background:#171b31;border:1px solid #554477;border-left:4px solid "+(Math.abs(gap)<=5?"#39e6a5":gap<0?"#f2c66d":"#75dff2")+";border-radius:8px;padding:8px";
+          const head=document.createElement("div");
+          head.textContent=calibrationMarketName(x.market)+" · "+x.side.toUpperCase()+" · "+x.low+"–"+x.high+"%";
+          head.style.cssText="font-size:9px;font-weight:950;color:#e7f0fb";
+          const values=document.createElement("div");
+          values.textContent="MODEL "+predicted.toFixed(1)+"% → SKUTOČNOSŤ "+actual.toFixed(1)+"%";
+          values.style.cssText="font-size:11px;font-weight:950;color:#c7a6ff;margin:6px 0 4px";
+          const detail=document.createElement("div");
+          detail.textContent="Rozdiel "+(gap>0?"+":"")+gap.toFixed(1)+" p. b. · ROI @ MIN "+(roi>0?"+":"")+roi.toFixed(1)+"% · n="+x.n;
+          detail.style.cssText="font-size:8px;color:#b8c8dd;line-height:1.5";
+          item.append(head,values,detail);calibrationGrid.appendChild(item);
+        });
+        performanceContent.appendChild(calibrationGrid);
+
         const leagueTitle = document.createElement("div");
         leagueTitle.textContent = "🏆 PREHĽAD LÍG · PRIEMERNÉ BODY / PRESNOSŤ / OVER-UNDER";
         leagueTitle.style.cssText = "font-size:12px;font-weight:900;color:#39e6a5;margin:18px 0 7px";
