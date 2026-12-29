@@ -968,10 +968,19 @@
           if (!settledByMatch.has(key)) settledByMatch.set(key, []);
           settledByMatch.get(key).push(p);
         });
-        const detailTitle = document.createElement("div");
-        detailTitle.textContent = "📋 KONKRÉTNE VYHODNOTENÉ ZÁPASY · SKUTOČNÉ SKÓRE";
-        detailTitle.style.cssText = "font-size:11px;font-weight:900;color:#39e6a5;margin:18px 0 7px";
-        performanceContent.appendChild(detailTitle);
+        const detailPanel = document.createElement("details");
+        detailPanel.style.cssText = "background:#101b2b;border:1px solid #354d69;border-radius:10px;padding:10px;margin:18px 0 8px";
+        const detailSummary = document.createElement("summary");
+        detailSummary.textContent = "📋 KONKRÉTNE VYHODNOTENÉ ZÁPASY · SKUTOČNÉ SKÓRE · " + settledByMatch.size + " zápasov";
+        detailSummary.style.cssText = "cursor:pointer;font-size:11px;font-weight:900;color:#39e6a5;line-height:1.5";
+        const detailBody = document.createElement("div");
+        detailBody.style.cssText = "padding-top:6px";
+        detailPanel.append(detailSummary, detailBody);
+        performanceContent.appendChild(detailPanel);
+        let detailRendered = false;
+        detailPanel.addEventListener("toggle", () => {
+          if (!detailPanel.open || detailRendered) return;
+          detailRendered = true;
         [...settledByMatch.entries()].sort((a,b) => {
           const ta = Date.parse(a[1][0]?.start_time || "");
           const tb = Date.parse(b[1][0]?.start_time || "");
@@ -1042,7 +1051,8 @@
             });
             card.appendChild(section);
           });
-          performanceContent.appendChild(card);
+          detailBody.appendChild(card);
+        });
         });
         const note=document.createElement("p");note.textContent="Dôležité: Flashscore neposkytuje historické bookmakerové kurzy. FAIR a MIN sú modelové kurzy; ROI @ MIN je spätná simulácia pri 1 jednotke na tip, nie dôkaz skutočne dosiahnuteľného zisku. Push sa počíta ako vrátený vklad. Vzorky pod 10 tipov označujeme ako malé.";note.style.cssText="font-size:10px;color:#8296ad;line-height:1.5;margin-top:10px";performanceContent.appendChild(note);
       }
