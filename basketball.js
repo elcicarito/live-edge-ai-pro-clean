@@ -679,8 +679,12 @@
           const item=document.createElement("details");
           item.style.cssText="background:#10263a;border:1px solid #28718a;border-left:4px solid "+(g.matches>=10?"#39e6a5":"#d6a84b")+";border-radius:8px;padding:8px";
           const heading=document.createElement("summary");
-          heading.textContent=(index+1)+". "+flagOf(g.league)+" "+g.league+" · FULL GAME MAE "+(g.absError/g.matches).toFixed(1)+" · n="+g.matches;
-          heading.style.cssText="cursor:pointer;font-size:10px;font-weight:950;color:#e7f0fb;line-height:1.5";
+          const quickMae=m=>{
+            const p=m==="FULL_GAME"?{n:g.matches,absError:g.absError}:g.periods.get(m);
+            return p&&p.n?((p.absError/p.n).toFixed(1)+" ("+p.n+")"):"—";
+          };
+          heading.textContent=(index+1)+". "+flagOf(g.league)+" "+g.league+"  ·  FULL "+quickMae("FULL_GAME")+"  |  Q1 "+quickMae("Q1")+"  |  Q2 "+quickMae("Q2")+"  |  Q3 "+quickMae("Q3")+"  |  Q4 "+quickMae("Q4");
+          heading.style.cssText="cursor:pointer;font-size:9px;font-weight:950;color:#e7f0fb;line-height:1.8;display:block";
           item.appendChild(heading);
           const marketRows=document.createElement("div");
           marketRows.style.cssText="display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:5px;margin-top:8px";
