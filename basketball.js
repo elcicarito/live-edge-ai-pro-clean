@@ -540,38 +540,100 @@
         performanceContent.appendChild(grid);
         const byMarket=new Map();settled.forEach(p=>{if(!byMarket.has(p.market))byMarket.set(p.market,[]);byMarket.get(p.market).push(p);});
         [...byMarket.entries()].forEach(([market,items])=>{const row=document.createElement("div");row.style.cssText="display:flex;justify-content:space-between;padding:7px 2px;border-bottom:1px solid #263b55;font-size:11px";const name=document.createElement("span");name.textContent=market;const val=document.createElement("strong");const err=items.reduce((s,p)=>s+Math.abs(Number(p.actual_total)-Number(p.projected_total)),0)/items.length;val.textContent="MAE "+err.toFixed(1)+" b. · n="+items.length;row.append(name,val);performanceContent.appendChild(row);});
-        const lineGroups=new Map();
-        settled.forEach(p=>(p.lines||[]).forEach(line=>{
-          const key=[p.league||"Liga neznáma",p.market,line.line].join("|");
-          if(!lineGroups.has(key)) lineGroups.set(key,{league:p.league||"Liga neznáma",market:p.market,line:line.line,over:{win:0,loss:0,push:0},under:{win:0,loss:0,push:0}});
-          const g=lineGroups.get(key);
-          const over=String(line.over_result||"").toLowerCase(),under=String(line.under_result||"").toLowerCase();
-          if(over==="win")g.over.win++;else if(over==="loss")g.over.loss++;else if(over==="push")g.over.push++;
-          if(under==="win")g.under.win++;else if(under==="loss")g.under.loss++;else if(under==="push")g.under.push++;
+
+        const lineGroups = new Map();
+        const newSide = () => ({win:0,loss:0,push:0,probability:0,fair:0,min:0,priced:0,pnl:0});
+        const addResult = (stats,line,side) => {
+          const result = String(line[side+"_result"] || "").toLowerCase();
+          const probability = Number(line[side+"_probability"]);
+          const fair = Number(line[side+"_fair_odds"]);
+          if (result === "win") stats.win++;
+          else if (result === "loss") stats.loss++;
+          else if (result === "push") stats.push++;
+          else return;
+          if (Number.isFinite(probability) && probability > 0 && probability <= 1) {
+            const minOdds = 1.05 / probability;
+            stats.probability += probability;
+            stats.fair += Number.isFinite(fair) && fair > 1 ? fair : 1 / probability;
+            stats.min += minOdds;
+            stats.priced++;
+            if (result === "win") stats.pnl += minOdds - 1;
+            if (result === "loss") stats.pnl -= 1;
+          }
+        };
+        settled.forEach(p => (p.lines || []).forEach(line => {
+          const key = [p.league || "Liga neznáma",p.market,line.line].join("|");
+          if (!lineGroups.has(key)) lineGroups.set(key,{league:p.league || "Liga neznáma",market:p.market,line:line.line,over:newSide(),under:newSide()});
+          const g = lineGroups.get(key);
+          addResult(g.over,line,"over");
+          addResult(g.under,line,"under");
         }));
-        const lineTitle=document.createElement("div");
-        lineTitle.textContent="VÝSLEDKY KAŽDEJ HRANICE · LIGA / OBDOBIE / OVER / UNDER";
-        lineTitle.style.cssText="font-size:11px;font-weight:900;color:#39e6a5;margin:16px 0 7px";
+        const lineTitle = document.createElement("div");
+        lineTitle.textContent = "🎯 VÝHODNOSŤ KAŽDEJ HRANICE · OVER VS UNDER · KURZY / ROI";
+        lineTitle.style.cssText = "font-size:12px;font-weight:900;color:#39e6a5;margin:18px 0 7px";
         performanceContent.appendChild(lineTitle);
-        if(!lineGroups.size){
-          const empty=document.createElement("p");empty.textContent="Vyhodnotenie hraníc sa zobrazí po najbližšom úspešnom zbere a uzavretí zápasov.";empty.style.cssText="font-size:10px;color:#8296ad";performanceContent.appendChild(empty);
+        const oddsNote = document.createElement("p");
+        oddsNote.textContent = "FAIR = férový kurz modelu. MIN +5% = minimálny kurz na očakávanú hodnotu +5% (1,05 ÷ pravdepodobnosť). ROI je spätná simulácia pri týchto MIN kurzoch a vklade 1 jednotka na tip; nie je to skutočný bookmakerový ROI, pretože Flashscore neposkytuje prijaté kurzy.";
+        oddsNote.style.cssText = "font-size:10px;color:#a9bdd4;line-height:1.55;margin:5px 0 10px";
+        performanceContent.appendChild(oddsNote);
+        if (!lineGroups.size) {
+          const empty = document.createElement("p");
+          empty.textContent = "Kurzové vyhodnotenie hraníc sa zobrazí po uzavretí prvých predikcií.";
+          empty.style.cssText = "font-size:10px;color:#8296ad";
+          performanceContent.appendChild(empty);
         } else {
-          const leagues=new Map();
-          [...lineGroups.values()].forEach(g=>{if(!leagues.has(g.league))leagues.set(g.league,[]);leagues.get(g.league).push(g);});
-          [...leagues.entries()].sort((a,b)=>a[0].localeCompare(b[0],"sk")).forEach(([league,groups])=>{
-            const details=document.createElement("details");details.style.cssText="background:#0d1929;border:1px solid #263b55;border-radius:8px;padding:8px 10px;margin:7px 0";
-            const summary=document.createElement("summary");summary.textContent=flagOf(league)+" "+league+" · "+groups.length+" hraníc";summary.style.cssText="cursor:pointer;font-size:11px;font-weight:900;color:#e7f0fb";
+          const leagues = new Map();
+          [...lineGroups.values()].forEach(g => {
+            if (!leagues.has(g.league)) leagues.set(g.league,[]);
+            leagues.get(g.league).push(g);
+          });
+          const hitRate = x => x.win + x.loss ? (x.win / (x.win + x.loss) * 100).toFixed(1) + "%" : "—";
+          const average = (sum,n) => n ? (sum/n).toFixed(2) : "—";
+          const makeSideCard = (label,x,color) => {
+            const n = x.win + x.loss;
+            const total = n + x.push;
+            const roi = total ? x.pnl / total * 100 : null;
+            const card = document.createElement("div");
+            card.style.cssText = "min-width:0;background:#101d2d;border:1px solid #30445c;border-radius:8px;padding:8px";
+            const title = document.createElement("div");
+            title.textContent = label;
+            title.style.cssText = "font-size:10px;font-weight:900;color:"+color+";margin-bottom:5px";
+            const stats = document.createElement("div");
+            stats.style.cssText = "font-size:9px;color:#d4e0ee;line-height:1.65;white-space:pre-line";
+            stats.textContent = "Úspešnosť "+hitRate(x)+" · "+x.win+"W / "+x.loss+"L / "+x.push+"P · n="+total+
+              "\nP(model) "+(x.priced?(x.probability/x.priced*100).toFixed(1)+"%":"—")+
+              "\nFAIR "+average(x.fair,x.priced)+" · MIN +5% "+average(x.min,x.priced);
+            const roiLine = document.createElement("div");
+            roiLine.textContent = "ROI @ MIN "+(roi === null ? "—" : (roi >= 0 ? "+" : "")+roi.toFixed(1)+"%")+
+              " · P/L "+(x.pnl >= 0 ? "+" : "")+x.pnl.toFixed(2)+" u";
+            roiLine.style.cssText = "font-size:10px;font-weight:900;margin-top:5px;color:"+(roi === null ? "#9fb2c9" : roi >= 0 ? "#39e6a5" : "#ff9b83");
+            card.append(title,stats,roiLine);
+            if (total < 10) {
+              const small = document.createElement("div");
+              small.textContent = "MALÁ VZORKA · menej ako 10 tipov";
+              small.style.cssText = "font-size:8px;color:#f2c66d;margin-top:4px";
+              card.appendChild(small);
+            }
+            return card;
+          };
+          [...leagues.entries()].sort((a,b) => a[0].localeCompare(b[0],"sk")).forEach(([league,groups]) => {
+            const details = document.createElement("details");
+            details.style.cssText = "background:#0d1929;border:1px solid #263b55;border-radius:8px;padding:9px 10px;margin:8px 0";
+            details.open = leagues.size === 1;
+            const summary = document.createElement("summary");
+            summary.textContent = flagOf(league)+" "+league+" · "+groups.length+" hraníc";
+            summary.style.cssText = "cursor:pointer;font-size:11px;font-weight:900;color:#e7f0fb";
             details.appendChild(summary);
-            groups.sort((a,b)=>a.market.localeCompare(b.market)||Number(a.line)-Number(b.line));
-            groups.forEach(g=>{
-              const n=g.over.win+g.over.loss,nu=g.under.win+g.under.loss;
-              const pct=x=>x.win+x.loss?((x.win/(x.win+x.loss))*100).toFixed(1)+"%":"—";
-              const row=document.createElement("div");row.style.cssText="display:grid;grid-template-columns: minmax(0,1fr) minmax(0,1fr);gap:6px;padding:7px 0;border-top:1px solid #263b55";
-              const heading=document.createElement("div");heading.style.cssText="grid-column:1/-1;font-size:10px;font-weight:900;color:#75dff2";
-              heading.textContent=(g.market==="FULL_GAME"?"CELÝ ZÁPAS":g.market)+" · HRANICA "+g.line;
-              const over=document.createElement("div");over.style.cssText="font-size:10px;color:#39e6a5";over.textContent="OVER · "+pct(g.over)+" · "+g.over.win+"W / "+g.over.loss+"L / "+g.over.push+"P";
-              const under=document.createElement("div");under.style.cssText="font-size:10px;color:#f2c66d";under.textContent="UNDER · "+pct(g.under)+" · "+g.under.win+"W / "+g.under.loss+"L / "+g.under.push+"P";
-              row.append(heading,over,under);details.appendChild(row);
+            groups.sort((a,b) => a.market.localeCompare(b.market) || Number(a.line)-Number(b.line));
+            groups.forEach(g => {
+              const row = document.createElement("div");
+              row.style.cssText = "display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px;padding:8px 0;border-top:1px solid #263b55";
+              const heading = document.createElement("div");
+              heading.style.cssText = "grid-column:1/-1;font-size:10px;font-weight:900;color:#75dff2";
+              const marketName = g.market === "FULL_GAME" ? "CELÝ ZÁPAS" : g.market === "Q1" ? "1. ŠTVRTINA" : g.market === "Q2" ? "2. ŠTVRTINA" : g.market === "Q3" ? "3. ŠTVRTINA" : g.market === "Q4" ? "4. ŠTVRTINA" : g.market;
+              heading.textContent = marketName+" · HRANICA "+g.line;
+              row.append(heading,makeSideCard("▲ OVER",g.over,"#39e6a5"),makeSideCard("▼ UNDER",g.under,"#f2c66d"));
+              details.appendChild(row);
             });
             performanceContent.appendChild(details);
           });
@@ -641,28 +703,34 @@
             section.appendChild(head);
             (item.lines || []).forEach(line => {
               const row = document.createElement("div");
-              row.style.cssText = "display:grid;grid-template-columns:58px 1fr 1fr;gap:5px;padding:4px 0;font-size:9px;border-top:1px solid #1d2c40";
-              const threshold = document.createElement("strong");
-              threshold.textContent = String(line.line);
-              threshold.style.color = "#c8d5e5";
+              row.style.cssText = "display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:6px 0;font-size:9px;border-top:1px solid #1d2c40";
               const resultLabel = value => {
                 const v = String(value || "").toUpperCase();
                 return v === "WIN" ? "VÝHRA" : v === "LOSS" ? "PREHRA" : v === "PUSH" ? "VRÁTENÉ" : "ČAKÁ";
               };
-              const over = document.createElement("span");
-              over.textContent = "OVER " + resultLabel(line.over_result);
-              over.style.color = String(line.over_result).toUpperCase() === "WIN" ? "#39e6a5" : "#ff9b83";
-              const under = document.createElement("span");
-              under.textContent = "UNDER " + resultLabel(line.under_result);
-              under.style.color = String(line.under_result).toUpperCase() === "WIN" ? "#39e6a5" : "#f2c66d";
-              row.append(threshold, over, under);
+              const oddsText = side => {
+                const probability = Number(line[side+"_probability"]);
+                const fair = Number(line[side+"_fair_odds"]);
+                if (!Number.isFinite(probability) || probability <= 0 || probability > 1) return "kurz —";
+                return "P "+(probability*100).toFixed(1)+"% · FAIR "+(Number.isFinite(fair)&&fair>1?fair.toFixed(2):(1/probability).toFixed(2))+" · MIN "+(1.05/probability).toFixed(2);
+              };
+              const threshold = document.createElement("div");
+              threshold.textContent = "HRANICA "+line.line+" · SKUTOČNOSŤ "+(line.actual_total ?? item.actual_total ?? "—")+" b.";
+              threshold.style.cssText = "grid-column:1/-1;color:#c8d5e5;font-weight:900";
+              const over = document.createElement("div");
+              over.textContent = "▲ OVER · "+resultLabel(line.over_result)+"\n"+oddsText("over");
+              over.style.cssText = "white-space:pre-line;line-height:1.6;color:"+(String(line.over_result).toUpperCase()==="WIN"?"#39e6a5":"#ff9b83");
+              const under = document.createElement("div");
+              under.textContent = "▼ UNDER · "+resultLabel(line.under_result)+"\n"+oddsText("under");
+              under.style.cssText = "white-space:pre-line;line-height:1.6;color:"+(String(line.under_result).toUpperCase()==="WIN"?"#39e6a5":"#f2c66d");
+              row.append(threshold,over,under);
               section.appendChild(row);
             });
             card.appendChild(section);
           });
           performanceContent.appendChild(card);
         });
-        const note=document.createElement("p");note.textContent="Presnosť je zatiaľ hodnotená podľa absolútnej chyby projekcie bodov. Úspešnosť stávkových tipov ani ROI sa nevykazujú bez reálnej bookmakerovej hranice a kurzu.";note.style.cssText="font-size:10px;color:#8296ad;line-height:1.5;margin-top:10px";performanceContent.appendChild(note);
+        const note=document.createElement("p");note.textContent="Dôležité: Flashscore neposkytuje historické bookmakerové kurzy. FAIR a MIN sú modelové kurzy; ROI @ MIN je spätná simulácia pri 1 jednotke na tip, nie dôkaz skutočne dosiahnuteľného zisku. Push sa počíta ako vrátený vklad. Vzorky pod 10 tipov označujeme ako malé.";note.style.cssText="font-size:10px;color:#8296ad;line-height:1.5;margin-top:10px";performanceContent.appendChild(note);
       }
       predictorMeta.textContent = "Zdroj: Flashscore · Uzamknuté predzápasové projekcie: " + open.length +
         " · Vyhodnotené: " + settled.length + (mae===null ? "" : " · Priemerná chyba: " + mae.toFixed(1) + " b.");
