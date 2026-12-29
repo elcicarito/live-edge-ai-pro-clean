@@ -700,6 +700,7 @@
           summary.textContent = flagOf(g.league)+" "+g.league+" · "+g.matches+" záp. · "+leagueBadge;
           summary.style.cssText = "cursor:pointer;font-size:11px;font-weight:900;color:"+(signal.positive?"#55f0b2":signal.negative?"#ff9b9b":signal.n<10?"#f2c66d":"#e7f0fb");
           card.appendChild(summary);
+          leagueGrid.appendChild(card);
           const averages = document.createElement("div");
           averages.style.cssText = "display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:10px 0";
           [["PRIEMER SKUTOČ.",g.matches?(g.actual/g.matches).toFixed(1):"—","#173329","#55f0b2"],["PRIEMER MODEL",g.matches?(g.projected/g.matches).toFixed(1):"—","#172b43","#75dff2"],["CHYBA MAE",g.matches?(g.absError/g.matches).toFixed(1):"—","#30291b","#f2c66d"]].forEach(([label,value,bg,fg])=>{
@@ -808,7 +809,6 @@
                 : "⚪ BEZ JASNEJ VÝHODY · ROI @ MIN "+(signal.roi===null?"—":signal.roi.toFixed(1)+"%")+".";
           verdict.style.cssText="font-size:8px;font-weight:900;line-height:1.5;margin-top:8px;padding:6px 7px;border-radius:6px;background:"+(signal.positive?"#124b39":signal.negative?"#4a2430":"#263448")+";color:"+(signal.positive?"#55f0b2":signal.negative?"#ff9b9b":"#f2c66d");
           card.appendChild(verdict);
-          leagueGrid.appendChild(card);
         });
         performanceContent.appendChild(leagueGrid);
 
