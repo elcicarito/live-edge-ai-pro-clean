@@ -545,29 +545,31 @@
         const leagueOverview = new Map();
         const getLeague = name => {
           const key = name || "Liga neznáma";
-          if (!leagueOverview.has(key)) leagueOverview.set(key,{league:key,matches:0,actual:0,projected:0,absError:0,over:{win:0,loss:0,push:0,pnl:0,n:0},under:{win:0,loss:0,push:0,pnl:0,n:0}});
+          if (!leagueOverview.has(key)) leagueOverview.set(key,{league:key,matches:0,actual:0,projected:0,absError:0,over:{win:0,loss:0,push:0,pnl:0,n:0},under:{win:0,loss:0,push:0,pnl:0,n:0},periods:new Map()});
           return leagueOverview.get(key);
         };
         settled.forEach(p => {
           const g = getLeague(p.league);
-          if (p.market === "FULL_GAME") {
-            const actual = Number(p.actual_total), projected = Number(p.projected_total);
-            if (Number.isFinite(actual) && Number.isFinite(projected)) {
-              g.matches++; g.actual += actual; g.projected += projected; g.absError += Math.abs(actual-projected);
-            }
+          const market = p.market || "NEZNÁME";
+          if (!g.periods.has(market)) g.periods.set(market,{market,n:0,actual:0,projected:0,absError:0,over:{win:0,loss:0,push:0,pnl:0,n:0},under:{win:0,loss:0,push:0,pnl:0,n:0}});
+          const period = g.periods.get(market);
+          const actual = Number(p.actual_total), projected = Number(p.projected_total);
+          if (Number.isFinite(actual) && Number.isFinite(projected)) {
+            period.n++; period.actual += actual; period.projected += projected; period.absError += Math.abs(actual-projected);
+            if (market === "FULL_GAME") { g.matches++; g.actual += actual; g.projected += projected; g.absError += Math.abs(actual-projected); }
           }
           (p.lines || []).forEach(line => ["over","under"].forEach(side => {
             const result = String(line[side+"_result"] || "").toLowerCase();
             const probability = Number(line[side+"_probability"]);
-            const x = g[side];
+            const x = g[side], px = period[side];
             if (result !== "win" && result !== "loss" && result !== "push") return;
-            if (result === "win") x.win++;
-            else if (result === "loss") x.loss++;
-            else x.push++;
-            x.n++;
+            if (result === "win") { x.win++; px.win++; }
+            else if (result === "loss") { x.loss++; px.loss++; }
+            else { x.push++; px.push++; }
+            x.n++; px.n++;
             if (Number.isFinite(probability) && probability > 0 && probability <= 1) {
-              if (result === "win") x.pnl += 1.05/probability-1;
-              if (result === "loss") x.pnl -= 1;
+              if (result === "win") { x.pnl += 1.05/probability-1; px.pnl += 1.05/probability-1; }
+              if (result === "loss") { x.pnl -= 1; px.pnl -= 1; }
             }
           }));
         });
@@ -606,6 +608,21 @@
           };
           signals.textContent=sideLine("▲ OVER",g.over,"#39e6a5")+"\n"+sideLine("▼ UNDER",g.under,"#f2c66d");
           card.appendChild(signals);
+          const periodTitle=document.createElement("div");
+          periodTitle.textContent="VÝSLEDKY PODĽA OBDOBIA";
+          periodTitle.style.cssText="font-size:9px;font-weight:900;color:#75dff2;margin:10px 0 5px;border-top:1px solid #263b55;padding-top:7px";
+          card.appendChild(periodTitle);
+          const periodOrder=["FULL_GAME","Q1","Q2","Q3","Q4"];
+          const periodName=m=>m==="FULL_GAME"?"CELÝ ZÁPAS":m==="Q1"?"1. ŠTVRTINA":m==="Q2"?"2. ŠTVRTINA":m==="Q3"?"3. ŠTVRTINA":m==="Q4"?"4. ŠTVRTINA":m;
+          [...g.periods.values()].sort((a,b)=>(periodOrder.indexOf(a.market)<0?99:periodOrder.indexOf(a.market))-(periodOrder.indexOf(b.market)<0?99:periodOrder.indexOf(b.market))).forEach(p=>{
+            const row=document.createElement("div");
+            row.style.cssText="background:#132238;border-radius:6px;padding:7px;margin-top:5px;font-size:8px;line-height:1.6;color:#d4e0ee";
+            const avg=p.n?(p.actual/p.n).toFixed(1):"—",model=p.n?(p.projected/p.n).toFixed(1):"—",err=p.n?(p.absError/p.n).toFixed(1):"—";
+            const rate=x=>x.win+x.loss?(x.win/(x.win+x.loss)*100).toFixed(1)+"%":"—";
+            const roi=x=>x.n?(x.pnl/x.n*100).toFixed(1)+"%":"—";
+            row.textContent=periodName(p.market)+" · n="+p.n+" · body "+avg+" / model "+model+" · MAE "+err+"\nOVER "+rate(p.over)+" ("+p.over.win+"W/"+p.over.loss+"L) ROI "+roi(p.over)+" · UNDER "+rate(p.under)+" ("+p.under.win+"W/"+p.under.loss+"L) ROI "+roi(p.under);
+            card.appendChild(row);
+          });
           if(g.matches<10){
             const small=document.createElement("div");small.textContent="MALÁ VZORKA ZÁPASOV · interpretovať opatrne";small.style.cssText="font-size:8px;color:#f2c66d;margin-top:6px";card.appendChild(small);
           }
