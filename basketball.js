@@ -596,12 +596,25 @@
         const leagueGrid = document.createElement("div");
         leagueGrid.style.cssText = "display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:8px";
         const leaguePct = x => x.win+x.loss ? (x.win/(x.win+x.loss)*100).toFixed(1)+"%" : "—";
-        [...leagueOverview.values()].sort((a,b)=>b.matches-a.matches || a.league.localeCompare(b.league,"sk")).forEach(g => {
+        const leagueSignal = g => {
+          const n = g.over.n + g.under.n;
+          const pnl = g.over.pnl + g.under.pnl;
+          const roi = n ? pnl / n * 100 : null;
+          const positive = n >= 10 && roi !== null && roi > 0;
+          const negative = n >= 10 && roi !== null && roi < 0;
+          return {n,roi,positive,negative,rank:positive?0:negative?2:1};
+        };
+        [...leagueOverview.values()].sort((a,b)=>{
+          const x=leagueSignal(a),y=leagueSignal(b);
+          return x.rank-y.rank || (x.positive ? y.roi-x.roi : x.negative ? x.roi-y.roi : y.n-x.n) || a.league.localeCompare(b.league,"sk");
+        }).forEach(g => {
+          const signal = leagueSignal(g);
           const card = document.createElement("details");
-          card.style.cssText = "background:#0d1929;border:1px solid #30445c;border-radius:9px;padding:9px 10px";
+          card.style.cssText = "background:"+(signal.positive?"#0b2a25":signal.negative?"#2a1920":"#0d1929")+";border:1px solid "+(signal.positive?"#16845f":signal.negative?"#874052":"#30445c")+";border-left:4px solid "+(signal.positive?"#39e6a5":signal.negative?"#ff8b8b":"#f2c66d")+";border-radius:9px;padding:9px 10px";
           const summary = document.createElement("summary");
-          summary.textContent = flagOf(g.league)+" "+g.league+" · "+g.matches+" záp.";
-          summary.style.cssText = "cursor:pointer;font-size:11px;font-weight:900;color:#e7f0fb";
+          const leagueBadge = signal.n < 10 ? "🟡 MALÁ VZORKA" : signal.positive ? "🟢 PLUSOVÉ ROI" : signal.negative ? "🔴 MÍNUSOVÉ ROI" : "⚪ NEUTRÁLNE";
+          summary.textContent = flagOf(g.league)+" "+g.league+" · "+g.matches+" záp. · "+leagueBadge;
+          summary.style.cssText = "cursor:pointer;font-size:11px;font-weight:900;color:"+(signal.positive?"#55f0b2":signal.negative?"#ff9b9b":signal.n<10?"#f2c66d":"#e7f0fb");
           card.appendChild(summary);
           const averages = document.createElement("div");
           averages.style.cssText = "display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:9px 0";
@@ -635,9 +648,16 @@
             row.textContent=periodName(p.market)+" · n="+p.n+" · body "+avg+" / model "+model+" · MAE "+err+"\nOVER "+rate(p.over)+" ("+p.over.win+"W/"+p.over.loss+"L) ROI "+roi(p.over)+" · UNDER "+rate(p.under)+" ("+p.under.win+"W/"+p.under.loss+"L) ROI "+roi(p.under);
             card.appendChild(row);
           });
-          if(g.matches<10){
-            const small=document.createElement("div");small.textContent="MALÁ VZORKA ZÁPASOV · interpretovať opatrne";small.style.cssText="font-size:8px;color:#f2c66d;margin-top:6px";card.appendChild(small);
-          }
+          const verdict=document.createElement("div");
+          verdict.textContent=signal.n<10
+            ? "🟡 ZATIAĽ NEDOSTATOK TIPOV · "+signal.n+" vyhodnotených hraníc; liga sa ešte nedá spoľahlivo posúdiť."
+            : signal.positive
+              ? "🟢 KANDIDÁT NA ĎALŠIE SLEDOVANIE · ROI @ MIN +"+signal.roi.toFixed(1)+"% pri vzorke "+signal.n+" tipov. Nie je to garancia budúceho zisku."
+              : signal.negative
+                ? "🔴 ZATIAĽ NEVÝHODNÁ · ROI @ MIN "+signal.roi.toFixed(1)+"% pri vzorke "+signal.n+" tipov."
+                : "⚪ BEZ JASNEJ VÝHODY · ROI @ MIN "+(signal.roi===null?"—":signal.roi.toFixed(1)+"%")+".";
+          verdict.style.cssText="font-size:8px;font-weight:900;line-height:1.5;margin-top:8px;padding:6px 7px;border-radius:6px;background:"+(signal.positive?"#124b39":signal.negative?"#4a2430":"#263448")+";color:"+(signal.positive?"#55f0b2":signal.negative?"#ff9b9b":"#f2c66d");
+          card.appendChild(verdict);
           leagueGrid.appendChild(card);
         });
         performanceContent.appendChild(leagueGrid);
