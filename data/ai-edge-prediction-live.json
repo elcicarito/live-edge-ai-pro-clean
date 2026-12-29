@@ -3,32 +3,32 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-29T01:51:46.320Z",
-  "feed_collected_at": "2026-12-29T01:47:13.179Z",
-  "total_predictions": 462802,
+  "updated_at": "2026-12-29T01:55:57.077Z",
+  "feed_collected_at": "2026-12-29T01:51:20.692Z",
+  "total_predictions": 462808,
   "counts": {
     "HIT": 220026,
     "MISS": 203240,
     "UNRESOLVED": 39526,
-    "OPEN": 10
+    "OPEN": 16
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 63451,
+      "total": 63452,
       "HIT": 24585,
       "MISS": 32939,
       "UNRESOLVED": 5927,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 57524,
       "accuracy": 0.4273868298449343,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8165,
+        "total": 8166,
         "HIT": 3016,
         "MISS": 4529,
         "UNRESOLVED": 620,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 7545,
         "accuracy": 0.3997349237905898
       },
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 62024,
+      "total": 62025,
       "HIT": 33765,
       "MISS": 23691,
       "UNRESOLVED": 4567,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 57456,
       "accuracy": 0.5876670843776107,
       "match_level": {
@@ -59,11 +59,11 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 40688,
+      "total": 40689,
       "HIT": 13420,
       "MISS": 19293,
       "UNRESOLVED": 7972,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 32713,
       "accuracy": 0.410234463363189,
       "match_level": {
@@ -95,11 +95,11 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 111978,
+      "total": 111979,
       "HIT": 57023,
       "MISS": 41602,
       "UNRESOLVED": 13350,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 98625,
       "accuracy": 0.5781799746514575,
       "match_level": {
@@ -461,11 +461,11 @@
     },
     "FT_EARLY_45_55": {
       "label": "FT EARLY · gól do konca zápasu (45–55)",
-      "total": 11115,
+      "total": 11116,
       "HIT": 8082,
       "MISS": 2692,
       "UNRESOLVED": 340,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 10774,
       "accuracy": 0.7501392240579172,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 79000,
+      "total": 79001,
       "HIT": 29775,
       "MISS": 45941,
       "UNRESOLVED": 3283,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 75716,
       "accuracy": 0.3932458133023403,
       "match_level": {
@@ -585,6 +585,382 @@
     }
   },
   "predictions": [
+    {
+      "id": "G6CFqhQr|MODEL_15|10:1:0",
+      "matchId": "G6CFqhQr",
+      "source": "Flashscore",
+      "home": "Arnett Gardens",
+      "away": "Cavalier",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 50,
+      "deadlineMinute": 70,
+      "actionableAfterMinute": 55,
+      "createdAt": 1798509080692,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 6,
+          "away": 2
+        },
+        "off": {
+          "home": 3,
+          "away": 1
+        },
+        "corners": {
+          "home": 5,
+          "away": 3
+        },
+        "possession": {
+          "home": 56,
+          "away": 44
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 4.125216666666667,
+        "ready": true
+      },
+      "pressureHome": 50,
+      "pressureAway": 18,
+      "pressure": 50,
+      "pressureSide": "Arnett Gardens",
+      "status": "OPEN",
+      "modelProbability": 0.391008,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1088.0416,
+      "modelCalibrationError": 0.0054,
+      "modelMinimumOdds": 2.73,
+      "simulationMinimumOdds": 2.73,
+      "simulationOddsLockedAt": 1798509080692,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T01:54:40.752Z",
+      "modelValidationMatches": 1615,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0152
+    },
+    {
+      "id": "G6CFqhQr|MODEL_25|10:1:0",
+      "matchId": "G6CFqhQr",
+      "source": "Flashscore",
+      "home": "Arnett Gardens",
+      "away": "Cavalier",
+      "competition": "Premier League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 50,
+      "deadlineMinute": 80,
+      "actionableAfterMinute": 55,
+      "createdAt": 1798509080692,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 6,
+          "away": 2
+        },
+        "off": {
+          "home": 3,
+          "away": 1
+        },
+        "corners": {
+          "home": 5,
+          "away": 3
+        },
+        "possession": {
+          "home": 56,
+          "away": 44
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 4.125216666666667,
+        "ready": true
+      },
+      "pressureHome": 50,
+      "pressureAway": 18,
+      "pressure": 50,
+      "pressureSide": "Arnett Gardens",
+      "status": "OPEN",
+      "modelProbability": 0.611864,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 582.9928,
+      "modelCalibrationError": 0.0018,
+      "modelMinimumOdds": 1.73,
+      "simulationMinimumOdds": 1.73,
+      "simulationOddsLockedAt": 1798509080692,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-29T01:54:40.752Z",
+      "modelValidationMatches": 1604,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0286
+    },
+    {
+      "id": "G6CFqhQr|FT_EARLY_45_55|10:1:0",
+      "matchId": "G6CFqhQr",
+      "source": "Flashscore",
+      "home": "Arnett Gardens",
+      "away": "Cavalier",
+      "competition": "Premier League",
+      "target": "FT_EARLY_45_55",
+      "targetLabel": "FT EARLY · gól do konca zápasu (45–55)",
+      "startMinute": 50,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 55,
+      "createdAt": 1798509080692,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 6,
+          "away": 2
+        },
+        "off": {
+          "home": 3,
+          "away": 1
+        },
+        "corners": {
+          "home": 5,
+          "away": 3
+        },
+        "possession": {
+          "home": 56,
+          "away": 44
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 4.125216666666667,
+        "ready": true
+      },
+      "pressureHome": 50,
+      "pressureAway": 18,
+      "pressure": 50,
+      "pressureSide": "Arnett Gardens",
+      "status": "OPEN",
+      "modelProbability": 0.6511,
+      "modelFairOdds": 1.54,
+      "modelStatus": "SHADOW_VALIDATED",
+      "experimentalModel": false,
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 173,
+      "modelCalibrationError": 0.0181,
+      "modelMinimumOdds": 1.66,
+      "simulationMinimumOdds": 1.66,
+      "simulationOddsLockedAt": 1798509080692,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-11-27T17:32:46.676Z",
+      "modelValidationMatches": 364,
+      "modelRelativeLogLossGain": 0.0301,
+      "modelRelativeBrierGain": 0.0347,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "45-55",
+      "separateTracking": true,
+      "historicalAuditSamples": 3437
+    },
+    {
+      "id": "G6CFqhQr|15|10:1:0",
+      "matchId": "G6CFqhQr",
+      "source": "Flashscore",
+      "home": "Arnett Gardens",
+      "away": "Cavalier",
+      "competition": "Premier League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 50,
+      "deadlineMinute": 70,
+      "actionableAfterMinute": 55,
+      "createdAt": 1798509080692,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 6,
+          "away": 2
+        },
+        "off": {
+          "home": 3,
+          "away": 1
+        },
+        "corners": {
+          "home": 5,
+          "away": 3
+        },
+        "possession": {
+          "home": 56,
+          "away": 44
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 4.125216666666667,
+        "ready": true
+      },
+      "pressureHome": 50,
+      "pressureAway": 18,
+      "pressure": 50,
+      "pressureSide": "Arnett Gardens",
+      "status": "OPEN"
+    },
+    {
+      "id": "G6CFqhQr|25|10:1:0",
+      "matchId": "G6CFqhQr",
+      "source": "Flashscore",
+      "home": "Arnett Gardens",
+      "away": "Cavalier",
+      "competition": "Premier League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 50,
+      "deadlineMinute": 80,
+      "actionableAfterMinute": 55,
+      "createdAt": 1798509080692,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 6,
+          "away": 2
+        },
+        "off": {
+          "home": 3,
+          "away": 1
+        },
+        "corners": {
+          "home": 5,
+          "away": 3
+        },
+        "possession": {
+          "home": 56,
+          "away": 44
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 4.125216666666667,
+        "ready": true
+      },
+      "pressureHome": 50,
+      "pressureAway": 18,
+      "pressure": 50,
+      "pressureSide": "Arnett Gardens",
+      "status": "OPEN"
+    },
+    {
+      "id": "G6CFqhQr|NEXT_TEAM|10:1:0",
+      "matchId": "G6CFqhQr",
+      "source": "Flashscore",
+      "home": "Arnett Gardens",
+      "away": "Cavalier",
+      "competition": "Premier League",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 50,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 55,
+      "createdAt": 1798509080692,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 6,
+          "away": 2
+        },
+        "off": {
+          "home": 3,
+          "away": 1
+        },
+        "corners": {
+          "home": 5,
+          "away": 3
+        },
+        "possession": {
+          "home": 56,
+          "away": 44
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 4.125216666666667,
+        "ready": true
+      },
+      "pressureHome": 50,
+      "pressureAway": 18,
+      "pressure": 50,
+      "pressureSide": "Arnett Gardens",
+      "status": "OPEN",
+      "predictedTeam": "Arnett Gardens"
+    },
     {
       "id": "G6CFqhQr|MODEL_15|9:1:0",
       "matchId": "G6CFqhQr",
@@ -8595,478 +8971,6 @@
       "modelValidationMatches": 1615,
       "modelRelativeLogLossGain": 0.0114,
       "modelRelativeBrierGain": 0.0152,
-      "checkedAt": 1798496838912,
-      "resultScore": "3:1"
-    },
-    {
-      "id": "bueWOgEj|MODEL_25|11:3:1",
-      "matchId": "bueWOgEj",
-      "source": "Flashscore",
-      "home": "FC Porto",
-      "away": "Nacional",
-      "competition": "Liga Portugal",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 56,
-      "deadlineMinute": 86,
-      "actionableAfterMinute": 61,
-      "createdAt": 1798495306764,
-      "startHome": 3,
-      "startAway": 1,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 1
-        },
-        "shots": {
-          "home": 7,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 6,
-          "away": 1
-        },
-        "possession": {
-          "home": 74,
-          "away": 26
-        },
-        "xg": {
-          "home": 0.58,
-          "away": 0.28
-        },
-        "xgot": {
-          "home": 2.03,
-          "away": 0.8
-        },
-        "box": {
-          "home": 5,
-          "away": 2
-        },
-        "touches": {
-          "home": 17,
-          "away": 2
-        },
-        "big": {
-          "home": 3,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.508766666666667,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 32,
-      "pressure": 100,
-      "pressureSide": "FC Porto",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.677536,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 581.943,
-      "modelCalibrationError": 0.0016,
-      "modelMinimumOdds": 1.56,
-      "simulationMinimumOdds": 1.56,
-      "simulationOddsLockedAt": 1798495306764,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T22:05:16.114Z",
-      "modelValidationMatches": 1604,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0286,
-      "resultScore": "3:1",
-      "checkedAt": 1798497580513
-    },
-    {
-      "id": "bueWOgEj|15|11:3:1",
-      "matchId": "bueWOgEj",
-      "source": "Flashscore",
-      "home": "FC Porto",
-      "away": "Nacional",
-      "competition": "Liga Portugal",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 56,
-      "deadlineMinute": 76,
-      "actionableAfterMinute": 61,
-      "createdAt": 1798495306764,
-      "startHome": 3,
-      "startAway": 1,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 1
-        },
-        "shots": {
-          "home": 7,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 6,
-          "away": 1
-        },
-        "possession": {
-          "home": 74,
-          "away": 26
-        },
-        "xg": {
-          "home": 0.58,
-          "away": 0.28
-        },
-        "xgot": {
-          "home": 2.03,
-          "away": 0.8
-        },
-        "box": {
-          "home": 5,
-          "away": 2
-        },
-        "touches": {
-          "home": 17,
-          "away": 2
-        },
-        "big": {
-          "home": 3,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.508766666666667,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 32,
-      "pressure": 100,
-      "pressureSide": "FC Porto",
-      "status": "MISS",
-      "checkedAt": 1798496838912,
-      "resultScore": "3:1"
-    },
-    {
-      "id": "bueWOgEj|25|11:3:1",
-      "matchId": "bueWOgEj",
-      "source": "Flashscore",
-      "home": "FC Porto",
-      "away": "Nacional",
-      "competition": "Liga Portugal",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 56,
-      "deadlineMinute": 86,
-      "actionableAfterMinute": 61,
-      "createdAt": 1798495306764,
-      "startHome": 3,
-      "startAway": 1,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 1
-        },
-        "shots": {
-          "home": 7,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 6,
-          "away": 1
-        },
-        "possession": {
-          "home": 74,
-          "away": 26
-        },
-        "xg": {
-          "home": 0.58,
-          "away": 0.28
-        },
-        "xgot": {
-          "home": 2.03,
-          "away": 0.8
-        },
-        "box": {
-          "home": 5,
-          "away": 2
-        },
-        "touches": {
-          "home": 17,
-          "away": 2
-        },
-        "big": {
-          "home": 3,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.508766666666667,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 32,
-      "pressure": 100,
-      "pressureSide": "FC Porto",
-      "status": "UNRESOLVED",
-      "resultScore": "3:1",
-      "checkedAt": 1798497580513
-    },
-    {
-      "id": "bueWOgEj|NEXT_TEAM|11:3:1",
-      "matchId": "bueWOgEj",
-      "source": "Flashscore",
-      "home": "FC Porto",
-      "away": "Nacional",
-      "competition": "Liga Portugal",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 56,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 61,
-      "createdAt": 1798495306764,
-      "startHome": 3,
-      "startAway": 1,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 1
-        },
-        "shots": {
-          "home": 7,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 6,
-          "away": 1
-        },
-        "possession": {
-          "home": 74,
-          "away": 26
-        },
-        "xg": {
-          "home": 0.58,
-          "away": 0.28
-        },
-        "xgot": {
-          "home": 2.03,
-          "away": 0.8
-        },
-        "box": {
-          "home": 5,
-          "away": 2
-        },
-        "touches": {
-          "home": 17,
-          "away": 2
-        },
-        "big": {
-          "home": 3,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.508766666666667,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 32,
-      "pressure": 100,
-      "pressureSide": "FC Porto",
-      "status": "MISS",
-      "predictedTeam": "FC Porto",
-      "resultScore": "3:1",
-      "checkedAt": 1798497580513
-    },
-    {
-      "id": "bueWOgEj|MODEL_15|10:3:1",
-      "matchId": "bueWOgEj",
-      "source": "Flashscore",
-      "home": "FC Porto",
-      "away": "Nacional",
-      "competition": "Liga Portugal",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 51,
-      "deadlineMinute": 71,
-      "actionableAfterMinute": 56,
-      "createdAt": 1798495026312,
-      "startHome": 3,
-      "startAway": 1,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 1
-        },
-        "shots": {
-          "home": 7,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 6,
-          "away": 1
-        },
-        "possession": {
-          "home": 73,
-          "away": 27
-        },
-        "xg": {
-          "home": 0.58,
-          "away": 0.28
-        },
-        "xgot": {
-          "home": 2.03,
-          "away": 0.8
-        },
-        "box": {
-          "home": 5,
-          "away": 2
-        },
-        "touches": {
-          "home": 17,
-          "away": 2
-        },
-        "big": {
-          "home": 3,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 32,
-      "pressure": 100,
-      "pressureSide": "FC Porto",
-      "status": "MISS",
-      "modelProbability": 0.440739,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 509.7189,
-      "modelCalibrationError": 0.0018,
-      "modelMinimumOdds": 2.4,
-      "simulationMinimumOdds": 2.4,
-      "simulationOddsLockedAt": 1798495026312,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T22:00:07.074Z",
-      "modelValidationMatches": 1615,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152,
-      "checkedAt": 1798496234700,
-      "resultScore": "3:1"
-    },
-    {
-      "id": "bueWOgEj|MODEL_25|10:3:1",
-      "matchId": "bueWOgEj",
-      "source": "Flashscore",
-      "home": "FC Porto",
-      "away": "Nacional",
-      "competition": "Liga Portugal",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 51,
-      "deadlineMinute": 81,
-      "actionableAfterMinute": 56,
-      "createdAt": 1798495026312,
-      "startHome": 3,
-      "startAway": 1,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 1
-        },
-        "shots": {
-          "home": 7,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 6,
-          "away": 1
-        },
-        "possession": {
-          "home": 73,
-          "away": 27
-        },
-        "xg": {
-          "home": 0.58,
-          "away": 0.28
-        },
-        "xgot": {
-          "home": 2.03,
-          "away": 0.8
-        },
-        "box": {
-          "home": 5,
-          "away": 2
-        },
-        "touches": {
-          "home": 17,
-          "away": 2
-        },
-        "big": {
-          "home": 3,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 32,
-      "pressure": 100,
-      "pressureSide": "FC Porto",
-      "status": "MISS",
-      "modelProbability": 0.674484,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 581.943,
-      "modelCalibrationError": 0.0016,
-      "modelMinimumOdds": 1.56,
-      "simulationMinimumOdds": 1.56,
-      "simulationOddsLockedAt": 1798495026312,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-28T22:00:07.074Z",
-      "modelValidationMatches": 1604,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0286,
       "checkedAt": 1798496838912,
       "resultScore": "3:1"
     }
