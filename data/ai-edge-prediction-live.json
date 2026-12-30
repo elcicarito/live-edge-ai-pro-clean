@@ -3,45 +3,45 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-30T07:12:38.639Z",
-  "feed_collected_at": "2026-12-30T07:09:12.203Z",
-  "total_predictions": 468514,
+  "updated_at": "2026-12-30T07:16:42.448Z",
+  "feed_collected_at": "2026-12-30T07:11:33.781Z",
+  "total_predictions": 468520,
   "counts": {
     "HIT": 222629,
-    "MISS": 205907,
+    "MISS": 205909,
     "UNRESOLVED": 39953,
-    "OPEN": 25
+    "OPEN": 29
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 64029,
+      "total": 64030,
       "HIT": 24812,
-      "MISS": 33252,
+      "MISS": 33253,
       "UNRESOLVED": 5961,
       "OPEN": 4,
-      "decided": 58064,
-      "accuracy": 0.42732157619178834,
+      "decided": 58065,
+      "accuracy": 0.42731421682597087,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8243,
         "HIT": 3048,
-        "MISS": 4571,
+        "MISS": 4572,
         "UNRESOLVED": 623,
-        "OPEN": 1,
-        "decided": 7619,
-        "accuracy": 0.40005250032812706
+        "OPEN": 0,
+        "decided": 7620,
+        "accuracy": 0.4
       },
       "minimum_odds_simulation": null,
       "probability_thresholds": null
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 62576,
+      "total": 62577,
       "HIT": 34079,
       "MISS": 23902,
       "UNRESOLVED": 4591,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 57981,
       "accuracy": 0.5877615080802332,
       "match_level": {
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 42082,
+      "total": 42083,
       "HIT": 13907,
-      "MISS": 19985,
+      "MISS": 19986,
       "UNRESOLVED": 8186,
       "OPEN": 4,
-      "decided": 33892,
-      "accuracy": 0.4103328219048743,
+      "decided": 33893,
+      "accuracy": 0.41032071519192753,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 2900,
@@ -95,11 +95,11 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 113102,
+      "total": 113103,
       "HIT": 57610,
       "MISS": 42025,
       "UNRESOLVED": 13461,
-      "OPEN": 6,
+      "OPEN": 7,
       "decided": 99635,
       "accuracy": 0.5782104682089627,
       "match_level": {
@@ -131,30 +131,30 @@
     },
     "MODEL_FT": {
       "label": "AI Edge · gól do konca zápasu (60–85)",
-      "total": 34942,
+      "total": 34943,
       "HIT": 14458,
       "MISS": 18734,
       "UNRESOLVED": 1750,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 33192,
       "accuracy": 0.435586888406845,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 7412,
+        "total": 7413,
         "HIT": 4225,
         "MISS": 2898,
         "UNRESOLVED": 289,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 7123,
         "accuracy": 0.5931489540923768
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
-        "total": 7412,
+        "total": 7413,
         "HIT": 4225,
         "MISS": 2898,
         "UNRESOLVED": 289,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 7123,
         "accuracy": 0.5931489540923768,
         "stake_per_pick": 1,
@@ -167,10 +167,10 @@
         {
           "threshold": 60,
           "method": "first_prediction_per_match_and_model",
-          "total": 3895,
+          "total": 3896,
           "HIT": 2378,
           "MISS": 1369,
-          "OPEN": 0,
+          "OPEN": 1,
           "UNRESOLVED": 148,
           "decided": 3747,
           "accuracy": 0.634641,
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 79729,
+      "total": 79730,
       "HIT": 30042,
       "MISS": 46386,
       "UNRESOLVED": 3298,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 76428,
       "accuracy": 0.3930758360810174,
       "match_level": {
@@ -585,6 +585,467 @@
     }
   },
   "predictions": [
+    {
+      "id": "tvPAtis2|MODEL_15|12:0:0",
+      "matchId": "tvPAtis2",
+      "source": "Flashscore",
+      "home": "Brisbane Roar W",
+      "away": "Perth W",
+      "competition": "A-League Women",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 60,
+      "deadlineMinute": 80,
+      "actionableAfterMinute": 65,
+      "createdAt": 1798614693781,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 1
+        },
+        "shots": {
+          "home": 10,
+          "away": 11
+        },
+        "off": {
+          "home": 4,
+          "away": 7
+        },
+        "corners": {
+          "home": 6,
+          "away": 1
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": {
+          "home": 0.76,
+          "away": 0.89
+        },
+        "xgot": {
+          "home": 0.27,
+          "away": 0.08
+        },
+        "box": {
+          "home": 3,
+          "away": 6
+        },
+        "touches": {
+          "home": 12,
+          "away": 11
+        },
+        "big": {
+          "home": 1,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.3596333333333335,
+        "ready": true
+      },
+      "pressureHome": 66,
+      "pressureAway": 55,
+      "pressure": 66,
+      "pressureSide": "Brisbane Roar W",
+      "status": "OPEN",
+      "modelProbability": 0.407421,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 516.0718,
+      "modelCalibrationError": 0.0022,
+      "modelMinimumOdds": 2.6,
+      "simulationMinimumOdds": 2.6,
+      "simulationOddsLockedAt": 1798614693781,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T07:15:20.882Z",
+      "modelValidationMatches": 1633,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "tvPAtis2|MODEL_25|12:0:0",
+      "matchId": "tvPAtis2",
+      "source": "Flashscore",
+      "home": "Brisbane Roar W",
+      "away": "Perth W",
+      "competition": "A-League Women",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 60,
+      "deadlineMinute": 90,
+      "actionableAfterMinute": 65,
+      "createdAt": 1798614693781,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 1
+        },
+        "shots": {
+          "home": 10,
+          "away": 11
+        },
+        "off": {
+          "home": 4,
+          "away": 7
+        },
+        "corners": {
+          "home": 6,
+          "away": 1
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": {
+          "home": 0.76,
+          "away": 0.89
+        },
+        "xgot": {
+          "home": 0.27,
+          "away": 0.08
+        },
+        "box": {
+          "home": 3,
+          "away": 6
+        },
+        "touches": {
+          "home": 12,
+          "away": 11
+        },
+        "big": {
+          "home": 1,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.3596333333333335,
+        "ready": true
+      },
+      "pressureHome": 66,
+      "pressureAway": 55,
+      "pressure": 66,
+      "pressureSide": "Brisbane Roar W",
+      "status": "OPEN",
+      "modelProbability": 0.636828,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 588.9513,
+      "modelCalibrationError": 0.0008,
+      "modelMinimumOdds": 1.66,
+      "simulationMinimumOdds": 1.66,
+      "simulationOddsLockedAt": 1798614693781,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T07:15:20.882Z",
+      "modelValidationMatches": 1622,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "tvPAtis2|MODEL_FT|12:0:0",
+      "matchId": "tvPAtis2",
+      "source": "Flashscore",
+      "home": "Brisbane Roar W",
+      "away": "Perth W",
+      "competition": "A-League Women",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 60,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 65,
+      "createdAt": 1798614693781,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 1
+        },
+        "shots": {
+          "home": 10,
+          "away": 11
+        },
+        "off": {
+          "home": 4,
+          "away": 7
+        },
+        "corners": {
+          "home": 6,
+          "away": 1
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": {
+          "home": 0.76,
+          "away": 0.89
+        },
+        "xgot": {
+          "home": 0.27,
+          "away": 0.08
+        },
+        "box": {
+          "home": 3,
+          "away": 6
+        },
+        "touches": {
+          "home": 12,
+          "away": 11
+        },
+        "big": {
+          "home": 1,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.3596333333333335,
+        "ready": true
+      },
+      "pressureHome": 66,
+      "pressureAway": 55,
+      "pressure": 66,
+      "pressureSide": "Brisbane Roar W",
+      "status": "OPEN",
+      "modelProbability": 0.608132,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 287.9167,
+      "modelCalibrationError": 0.0287,
+      "modelMinimumOdds": 1.82,
+      "simulationMinimumOdds": 1.82,
+      "simulationOddsLockedAt": 1798614693781,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T07:16:04.785Z",
+      "modelValidationMatches": 1416,
+      "modelRelativeLogLossGain": 0.1027,
+      "modelRelativeBrierGain": 0.1341,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "tvPAtis2|15|12:0:0",
+      "matchId": "tvPAtis2",
+      "source": "Flashscore",
+      "home": "Brisbane Roar W",
+      "away": "Perth W",
+      "competition": "A-League Women",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 60,
+      "deadlineMinute": 80,
+      "actionableAfterMinute": 65,
+      "createdAt": 1798614693781,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 1
+        },
+        "shots": {
+          "home": 10,
+          "away": 11
+        },
+        "off": {
+          "home": 4,
+          "away": 7
+        },
+        "corners": {
+          "home": 6,
+          "away": 1
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": {
+          "home": 0.76,
+          "away": 0.89
+        },
+        "xgot": {
+          "home": 0.27,
+          "away": 0.08
+        },
+        "box": {
+          "home": 3,
+          "away": 6
+        },
+        "touches": {
+          "home": 12,
+          "away": 11
+        },
+        "big": {
+          "home": 1,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.3596333333333335,
+        "ready": true
+      },
+      "pressureHome": 66,
+      "pressureAway": 55,
+      "pressure": 66,
+      "pressureSide": "Brisbane Roar W",
+      "status": "OPEN"
+    },
+    {
+      "id": "tvPAtis2|25|12:0:0",
+      "matchId": "tvPAtis2",
+      "source": "Flashscore",
+      "home": "Brisbane Roar W",
+      "away": "Perth W",
+      "competition": "A-League Women",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 60,
+      "deadlineMinute": 90,
+      "actionableAfterMinute": 65,
+      "createdAt": 1798614693781,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 1
+        },
+        "shots": {
+          "home": 10,
+          "away": 11
+        },
+        "off": {
+          "home": 4,
+          "away": 7
+        },
+        "corners": {
+          "home": 6,
+          "away": 1
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": {
+          "home": 0.76,
+          "away": 0.89
+        },
+        "xgot": {
+          "home": 0.27,
+          "away": 0.08
+        },
+        "box": {
+          "home": 3,
+          "away": 6
+        },
+        "touches": {
+          "home": 12,
+          "away": 11
+        },
+        "big": {
+          "home": 1,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.3596333333333335,
+        "ready": true
+      },
+      "pressureHome": 66,
+      "pressureAway": 55,
+      "pressure": 66,
+      "pressureSide": "Brisbane Roar W",
+      "status": "OPEN"
+    },
+    {
+      "id": "tvPAtis2|NEXT_TEAM|12:0:0",
+      "matchId": "tvPAtis2",
+      "source": "Flashscore",
+      "home": "Brisbane Roar W",
+      "away": "Perth W",
+      "competition": "A-League Women",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 60,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 65,
+      "createdAt": 1798614693781,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 1
+        },
+        "shots": {
+          "home": 10,
+          "away": 11
+        },
+        "off": {
+          "home": 4,
+          "away": 7
+        },
+        "corners": {
+          "home": 6,
+          "away": 1
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": {
+          "home": 0.76,
+          "away": 0.89
+        },
+        "xgot": {
+          "home": 0.27,
+          "away": 0.08
+        },
+        "box": {
+          "home": 3,
+          "away": 6
+        },
+        "touches": {
+          "home": 12,
+          "away": 11
+        },
+        "big": {
+          "home": 1,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.3596333333333335,
+        "ready": true
+      },
+      "pressureHome": 66,
+      "pressureAway": 55,
+      "pressure": 66,
+      "pressureSide": "Brisbane Roar W",
+      "status": "OPEN",
+      "predictedTeam": "Brisbane Roar W"
+    },
     {
       "id": "tvPAtis2|MODEL_15|11:0:0",
       "matchId": "tvPAtis2",
@@ -1824,89 +2285,6 @@
       "predictedTeam": "Brisbane Roar W"
     },
     {
-      "id": "tvPAtis2|MODEL_15|8:0:0",
-      "matchId": "tvPAtis2",
-      "source": "Flashscore",
-      "home": "Brisbane Roar W",
-      "away": "Perth W",
-      "competition": "A-League Women",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 40,
-      "deadlineMinute": 60,
-      "actionableAfterMinute": 45,
-      "createdAt": 1798612299733,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 0
-        },
-        "shots": {
-          "home": 8,
-          "away": 3
-        },
-        "off": {
-          "home": 2,
-          "away": 2
-        },
-        "corners": {
-          "home": 6,
-          "away": 1
-        },
-        "possession": {
-          "home": 49,
-          "away": 51
-        },
-        "xg": {
-          "home": 0.73,
-          "away": 0.46
-        },
-        "xgot": {
-          "home": 0.27,
-          "away": 0
-        },
-        "box": {
-          "home": 3,
-          "away": 1
-        },
-        "touches": {
-          "home": 9,
-          "away": 4
-        },
-        "big": {
-          "home": 1,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 56,
-      "pressureAway": 25,
-      "pressure": 56,
-      "pressureSide": "Brisbane Roar W",
-      "status": "OPEN",
-      "modelProbability": 0.381466,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1098.3223,
-      "modelCalibrationError": 0.0048,
-      "modelMinimumOdds": 2.79,
-      "simulationMinimumOdds": 2.79,
-      "simulationOddsLockedAt": 1798612299733,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T06:34:30.152Z",
-      "modelValidationMatches": 1633,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "tvPAtis2|MODEL_25|8:0:0",
       "matchId": "tvPAtis2",
       "source": "Flashscore",
@@ -1988,76 +2366,6 @@
       "modelValidationMatches": 1622,
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0287
-    },
-    {
-      "id": "tvPAtis2|15|8:0:0",
-      "matchId": "tvPAtis2",
-      "source": "Flashscore",
-      "home": "Brisbane Roar W",
-      "away": "Perth W",
-      "competition": "A-League Women",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 40,
-      "deadlineMinute": 60,
-      "actionableAfterMinute": 45,
-      "createdAt": 1798612299733,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 0
-        },
-        "shots": {
-          "home": 8,
-          "away": 3
-        },
-        "off": {
-          "home": 2,
-          "away": 2
-        },
-        "corners": {
-          "home": 6,
-          "away": 1
-        },
-        "possession": {
-          "home": 49,
-          "away": 51
-        },
-        "xg": {
-          "home": 0.73,
-          "away": 0.46
-        },
-        "xgot": {
-          "home": 0.27,
-          "away": 0
-        },
-        "box": {
-          "home": 3,
-          "away": 1
-        },
-        "touches": {
-          "home": 9,
-          "away": 4
-        },
-        "big": {
-          "home": 1,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 56,
-      "pressureAway": 25,
-      "pressure": 56,
-      "pressureSide": "Brisbane Roar W",
-      "status": "OPEN"
     },
     {
       "id": "tvPAtis2|25|8:0:0",
@@ -2340,6 +2648,163 @@
       "pressureSide": "Brisbane Roar W",
       "status": "OPEN",
       "scorelessPressure": 25
+    },
+    {
+      "id": "tvPAtis2|MODEL_15|8:0:0",
+      "matchId": "tvPAtis2",
+      "source": "Flashscore",
+      "home": "Brisbane Roar W",
+      "away": "Perth W",
+      "competition": "A-League Women",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 40,
+      "deadlineMinute": 60,
+      "actionableAfterMinute": 45,
+      "createdAt": 1798612299733,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 8,
+          "away": 3
+        },
+        "off": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 6,
+          "away": 1
+        },
+        "possession": {
+          "home": 49,
+          "away": 51
+        },
+        "xg": {
+          "home": 0.73,
+          "away": 0.46
+        },
+        "xgot": {
+          "home": 0.27,
+          "away": 0
+        },
+        "box": {
+          "home": 3,
+          "away": 1
+        },
+        "touches": {
+          "home": 9,
+          "away": 4
+        },
+        "big": {
+          "home": 1,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 56,
+      "pressureAway": 25,
+      "pressure": 56,
+      "pressureSide": "Brisbane Roar W",
+      "status": "MISS",
+      "modelProbability": 0.381466,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1098.3223,
+      "modelCalibrationError": 0.0048,
+      "modelMinimumOdds": 2.79,
+      "simulationMinimumOdds": 2.79,
+      "simulationOddsLockedAt": 1798612299733,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T06:34:30.152Z",
+      "modelValidationMatches": 1633,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798614693781,
+      "resultScore": "0:0"
+    },
+    {
+      "id": "tvPAtis2|15|8:0:0",
+      "matchId": "tvPAtis2",
+      "source": "Flashscore",
+      "home": "Brisbane Roar W",
+      "away": "Perth W",
+      "competition": "A-League Women",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 40,
+      "deadlineMinute": 60,
+      "actionableAfterMinute": 45,
+      "createdAt": 1798612299733,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 8,
+          "away": 3
+        },
+        "off": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 6,
+          "away": 1
+        },
+        "possession": {
+          "home": 49,
+          "away": 51
+        },
+        "xg": {
+          "home": 0.73,
+          "away": 0.46
+        },
+        "xgot": {
+          "home": 0.27,
+          "away": 0
+        },
+        "box": {
+          "home": 3,
+          "away": 1
+        },
+        "touches": {
+          "home": 9,
+          "away": 4
+        },
+        "big": {
+          "home": 1,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 56,
+      "pressureAway": 25,
+      "pressure": 56,
+      "pressureSide": "Brisbane Roar W",
+      "status": "MISS",
+      "checkedAt": 1798614693781,
+      "resultScore": "0:0"
     },
     {
       "id": "tvPAtis2|MODEL_25|7:0:0",
@@ -9775,489 +10240,6 @@
       "checkedAt": 1798581562272,
       "resultMinute": 86,
       "resultScore": "0:2"
-    },
-    {
-      "id": "UeizjARb|MODEL_25|13:0:1",
-      "matchId": "UeizjARb",
-      "source": "Flashscore",
-      "home": "Southampton",
-      "away": "West Ham",
-      "competition": "Championship",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 66,
-      "deadlineMinute": 96,
-      "actionableAfterMinute": 71,
-      "createdAt": 1798580334203,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 5
-        },
-        "shots": {
-          "home": 2,
-          "away": 12
-        },
-        "off": {
-          "home": 1,
-          "away": 5
-        },
-        "corners": {
-          "home": 1,
-          "away": 1
-        },
-        "possession": {
-          "home": 46,
-          "away": 54
-        },
-        "xg": {
-          "home": 0.23,
-          "away": 2.02
-        },
-        "xgot": {
-          "home": 0,
-          "away": 1.44
-        },
-        "box": {
-          "home": 1,
-          "away": 8
-        },
-        "touches": {
-          "home": 5,
-          "away": 18
-        },
-        "big": {
-          "home": 0,
-          "away": 5
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 8,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "West Ham",
-      "status": "HIT",
-      "modelProbability": 0.648151,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 587.0435,
-      "modelCalibrationError": 0.0016,
-      "modelMinimumOdds": 1.63,
-      "simulationMinimumOdds": 1.63,
-      "simulationOddsLockedAt": 1798580334203,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T21:41:34.124Z",
-      "modelValidationMatches": 1612,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0286,
-      "checkedAt": 1798581562272,
-      "resultMinute": 86,
-      "resultScore": "0:2"
-    },
-    {
-      "id": "UeizjARb|MODEL_FT|13:0:1",
-      "matchId": "UeizjARb",
-      "source": "Flashscore",
-      "home": "Southampton",
-      "away": "West Ham",
-      "competition": "Championship",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 66,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 71,
-      "createdAt": 1798580334203,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 5
-        },
-        "shots": {
-          "home": 2,
-          "away": 12
-        },
-        "off": {
-          "home": 1,
-          "away": 5
-        },
-        "corners": {
-          "home": 1,
-          "away": 1
-        },
-        "possession": {
-          "home": 46,
-          "away": 54
-        },
-        "xg": {
-          "home": 0.23,
-          "away": 2.02
-        },
-        "xgot": {
-          "home": 0,
-          "away": 1.44
-        },
-        "box": {
-          "home": 1,
-          "away": 8
-        },
-        "touches": {
-          "home": 5,
-          "away": 18
-        },
-        "big": {
-          "home": 0,
-          "away": 5
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 8,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "West Ham",
-      "status": "HIT",
-      "modelProbability": 0.563619,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 284.8167,
-      "modelCalibrationError": 0.0204,
-      "modelMinimumOdds": 1.94,
-      "simulationMinimumOdds": 1.94,
-      "simulationOddsLockedAt": 1798580334203,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T21:42:16.596Z",
-      "modelValidationMatches": 1406,
-      "modelRelativeLogLossGain": 0.1023,
-      "modelRelativeBrierGain": 0.1337,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "checkedAt": 1798581562272,
-      "resultMinute": 86,
-      "resultScore": "0:2"
-    },
-    {
-      "id": "UeizjARb|15|13:0:1",
-      "matchId": "UeizjARb",
-      "source": "Flashscore",
-      "home": "Southampton",
-      "away": "West Ham",
-      "competition": "Championship",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 66,
-      "deadlineMinute": 86,
-      "actionableAfterMinute": 71,
-      "createdAt": 1798580334203,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 5
-        },
-        "shots": {
-          "home": 2,
-          "away": 12
-        },
-        "off": {
-          "home": 1,
-          "away": 5
-        },
-        "corners": {
-          "home": 1,
-          "away": 1
-        },
-        "possession": {
-          "home": 46,
-          "away": 54
-        },
-        "xg": {
-          "home": 0.23,
-          "away": 2.02
-        },
-        "xgot": {
-          "home": 0,
-          "away": 1.44
-        },
-        "box": {
-          "home": 1,
-          "away": 8
-        },
-        "touches": {
-          "home": 5,
-          "away": 18
-        },
-        "big": {
-          "home": 0,
-          "away": 5
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 8,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "West Ham",
-      "status": "HIT",
-      "checkedAt": 1798581562272,
-      "resultMinute": 86,
-      "resultScore": "0:2"
-    },
-    {
-      "id": "UeizjARb|NEXT_TEAM|13:0:1",
-      "matchId": "UeizjARb",
-      "source": "Flashscore",
-      "home": "Southampton",
-      "away": "West Ham",
-      "competition": "Championship",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 66,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 71,
-      "createdAt": 1798580334203,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 5
-        },
-        "shots": {
-          "home": 2,
-          "away": 12
-        },
-        "off": {
-          "home": 1,
-          "away": 5
-        },
-        "corners": {
-          "home": 1,
-          "away": 1
-        },
-        "possession": {
-          "home": 46,
-          "away": 54
-        },
-        "xg": {
-          "home": 0.23,
-          "away": 2.02
-        },
-        "xgot": {
-          "home": 0,
-          "away": 1.44
-        },
-        "box": {
-          "home": 1,
-          "away": 8
-        },
-        "touches": {
-          "home": 5,
-          "away": 18
-        },
-        "big": {
-          "home": 0,
-          "away": 5
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 8,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "West Ham",
-      "status": "HIT",
-      "predictedTeam": "West Ham",
-      "checkedAt": 1798581562272,
-      "resultMinute": 86,
-      "resultScore": "0:2",
-      "actualTeam": "West Ham"
-    },
-    {
-      "id": "UeizjARb|RESULT_1X2|6:0:1",
-      "matchId": "UeizjARb",
-      "source": "Flashscore",
-      "home": "Southampton",
-      "away": "West Ham",
-      "competition": "Championship",
-      "target": "RESULT_1X2",
-      "targetLabel": "1X2 · konečný výsledok",
-      "startMinute": 66,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 71,
-      "createdAt": 1798580334203,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 5
-        },
-        "shots": {
-          "home": 2,
-          "away": 12
-        },
-        "off": {
-          "home": 1,
-          "away": 5
-        },
-        "corners": {
-          "home": 1,
-          "away": 1
-        },
-        "possession": {
-          "home": 46,
-          "away": 54
-        },
-        "xg": {
-          "home": 0.23,
-          "away": 2.02
-        },
-        "xgot": {
-          "home": 0,
-          "away": 1.44
-        },
-        "box": {
-          "home": 1,
-          "away": 8
-        },
-        "touches": {
-          "home": 5,
-          "away": 18
-        },
-        "big": {
-          "home": 0,
-          "away": 5
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 8,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "West Ham",
-      "status": "HIT",
-      "predictedOutcome": "AWAY",
-      "rule": "aktuálne vedenie",
-      "pressureGap": -92,
-      "checkedAt": 1798581562272,
-      "resultMinute": 86,
-      "resultScore": "0:2"
-    },
-    {
-      "id": "A388owjJ|MODEL_15|15:1:0",
-      "matchId": "A388owjJ",
-      "source": "Flashscore",
-      "home": "Reading",
-      "away": "Peterborough",
-      "competition": "League One",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 78,
-      "deadlineMinute": 98,
-      "actionableAfterMinute": 83,
-      "createdAt": 1798580334203,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 2
-        },
-        "shots": {
-          "home": 23,
-          "away": 8
-        },
-        "off": {
-          "home": 5,
-          "away": 3
-        },
-        "corners": {
-          "home": 5,
-          "away": 3
-        },
-        "possession": {
-          "home": 57,
-          "away": 43
-        },
-        "xg": {
-          "home": 2.15,
-          "away": 0.59
-        },
-        "xgot": {
-          "home": 0.75,
-          "away": 0.72
-        },
-        "box": {
-          "home": 17,
-          "away": 3
-        },
-        "touches": {
-          "home": 30,
-          "away": 9
-        },
-        "big": {
-          "home": 1,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 41,
-      "pressure": 100,
-      "pressureSide": "Reading",
-      "status": "HIT",
-      "modelProbability": 0.46039,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 515.1773,
-      "modelCalibrationError": 0.0017,
-      "modelMinimumOdds": 2.29,
-      "simulationMinimumOdds": 2.29,
-      "simulationOddsLockedAt": 1798580334203,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-29T21:41:34.124Z",
-      "modelValidationMatches": 1623,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0152,
-      "checkedAt": 1798581104183,
-      "resultMinute": 91,
-      "resultScore": "1:2"
     }
   ]
 }
