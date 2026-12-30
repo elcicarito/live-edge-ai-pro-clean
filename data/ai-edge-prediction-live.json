@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-30T11:31:53.296Z",
-  "feed_collected_at": "2026-12-30T11:27:09.271Z",
-  "total_predictions": 468756,
+  "updated_at": "2026-12-30T11:36:15.018Z",
+  "feed_collected_at": "2026-12-30T11:31:41.555Z",
+  "total_predictions": 468766,
   "counts": {
     "HIT": 222718,
-    "MISS": 206035,
+    "MISS": 206037,
     "UNRESOLVED": 39966,
-    "OPEN": 37
+    "OPEN": 45
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 64046,
+      "total": 64047,
       "HIT": 24817,
       "MISS": 33267,
       "UNRESOLVED": 5961,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 58084,
       "accuracy": 0.4272605192479857,
       "match_level": {
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 62591,
+      "total": 62592,
       "HIT": 34085,
       "MISS": 23913,
       "UNRESOLVED": 4591,
-      "OPEN": 2,
+      "OPEN": 3,
       "decided": 57998,
       "accuracy": 0.5876926790578986,
       "match_level": {
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 42152,
+      "total": 42155,
       "HIT": 13925,
-      "MISS": 20018,
+      "MISS": 20020,
       "UNRESOLVED": 8195,
-      "OPEN": 14,
-      "decided": 33943,
-      "accuracy": 0.41024658987125473,
+      "OPEN": 15,
+      "decided": 33945,
+      "accuracy": 0.41022241861835324,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 2906,
@@ -95,11 +95,11 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 113159,
+      "total": 113162,
       "HIT": 57635,
       "MISS": 42042,
       "UNRESOLVED": 13464,
-      "OPEN": 18,
+      "OPEN": 21,
       "decided": 99677,
       "accuracy": 0.5782176429868475,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 79754,
+      "total": 79755,
       "HIT": 30045,
       "MISS": 46410,
       "UNRESOLVED": 3298,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 76455,
       "accuracy": 0.3929762605454189,
       "match_level": {
@@ -541,20 +541,20 @@
     },
     "BTTS": {
       "label": "BTTS · oba tímy skórujú",
-      "total": 10082,
+      "total": 10083,
       "HIT": 4003,
       "MISS": 5035,
       "UNRESOLVED": 1044,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 9038,
       "accuracy": 0.44290772294755476,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 6739,
+        "total": 6740,
         "HIT": 2743,
         "MISS": 3200,
         "UNRESOLVED": 796,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 5943,
         "accuracy": 0.46155140501430253
       },
@@ -585,6 +585,756 @@
     }
   },
   "predictions": [
+    {
+      "id": "lCxIvrvI|MODEL_15|6:0:0",
+      "matchId": "lCxIvrvI",
+      "source": "Flashscore",
+      "home": "Svay Rieng",
+      "away": "Phnom Penh Crown",
+      "competition": "CPL",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 31,
+      "deadlineMinute": 51,
+      "actionableAfterMinute": 36,
+      "createdAt": 1798630301555,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 0
+        },
+        "shots": {
+          "home": 4,
+          "away": 1
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 58,
+          "away": 42
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.4817,
+        "ready": true
+      },
+      "pressureHome": 31,
+      "pressureAway": 5,
+      "pressure": 31,
+      "pressureSide": "Svay Rieng",
+      "status": "OPEN",
+      "modelProbability": 0.354407,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1098.9616,
+      "modelCalibrationError": 0.0045,
+      "modelMinimumOdds": 3.01,
+      "simulationMinimumOdds": 3.01,
+      "simulationOddsLockedAt": 1798630301555,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T11:35:06.833Z",
+      "modelValidationMatches": 1634,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "lCxIvrvI|MODEL_25|6:0:0",
+      "matchId": "lCxIvrvI",
+      "source": "Flashscore",
+      "home": "Svay Rieng",
+      "away": "Phnom Penh Crown",
+      "competition": "CPL",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 31,
+      "deadlineMinute": 61,
+      "actionableAfterMinute": 36,
+      "createdAt": 1798630301555,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 0
+        },
+        "shots": {
+          "home": 4,
+          "away": 1
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 58,
+          "away": 42
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.4817,
+        "ready": true
+      },
+      "pressureHome": 31,
+      "pressureAway": 5,
+      "pressure": 31,
+      "pressureSide": "Svay Rieng",
+      "status": "OPEN",
+      "modelProbability": 0.554812,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 952.7228,
+      "modelCalibrationError": 0.0066,
+      "modelMinimumOdds": 1.92,
+      "simulationMinimumOdds": 1.92,
+      "simulationOddsLockedAt": 1798630301555,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T11:35:06.833Z",
+      "modelValidationMatches": 1623,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "EJgVIzRp|MODEL_15|6:0:0",
+      "matchId": "EJgVIzRp",
+      "source": "Flashscore",
+      "home": "Buriram",
+      "away": "Pathum United",
+      "competition": "Thai League 1",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 31,
+      "deadlineMinute": 51,
+      "actionableAfterMinute": 36,
+      "createdAt": 1798630301555,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 2
+        },
+        "shots": {
+          "home": 2,
+          "away": 7
+        },
+        "off": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 1,
+          "away": 1
+        },
+        "possession": {
+          "home": 47,
+          "away": 53
+        },
+        "xg": {
+          "home": 0.08,
+          "away": 0.28
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.24
+        },
+        "box": {
+          "home": 1,
+          "away": 3
+        },
+        "touches": {
+          "home": 2,
+          "away": 3
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.4817,
+        "ready": true
+      },
+      "pressureHome": 9,
+      "pressureAway": 30,
+      "pressure": 30,
+      "pressureSide": "Pathum United",
+      "status": "OPEN",
+      "modelProbability": 0.35972,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1098.9616,
+      "modelCalibrationError": 0.0045,
+      "modelMinimumOdds": 2.96,
+      "simulationMinimumOdds": 2.96,
+      "simulationOddsLockedAt": 1798630301555,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T11:35:06.833Z",
+      "modelValidationMatches": 1634,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "EJgVIzRp|MODEL_25|6:0:0",
+      "matchId": "EJgVIzRp",
+      "source": "Flashscore",
+      "home": "Buriram",
+      "away": "Pathum United",
+      "competition": "Thai League 1",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 31,
+      "deadlineMinute": 61,
+      "actionableAfterMinute": 36,
+      "createdAt": 1798630301555,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 2
+        },
+        "shots": {
+          "home": 2,
+          "away": 7
+        },
+        "off": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 1,
+          "away": 1
+        },
+        "possession": {
+          "home": 47,
+          "away": 53
+        },
+        "xg": {
+          "home": 0.08,
+          "away": 0.28
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.24
+        },
+        "box": {
+          "home": 1,
+          "away": 3
+        },
+        "touches": {
+          "home": 2,
+          "away": 3
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.4817,
+        "ready": true
+      },
+      "pressureHome": 9,
+      "pressureAway": 30,
+      "pressure": 30,
+      "pressureSide": "Pathum United",
+      "status": "OPEN",
+      "modelProbability": 0.563434,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 952.7228,
+      "modelCalibrationError": 0.0066,
+      "modelMinimumOdds": 1.89,
+      "simulationMinimumOdds": 1.89,
+      "simulationOddsLockedAt": 1798630301555,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T11:35:06.833Z",
+      "modelValidationMatches": 1623,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "043Vrv8U|MODEL_15|6:0:0",
+      "matchId": "043Vrv8U",
+      "source": "Flashscore",
+      "home": "Chiangrai Utd",
+      "away": "Port FC",
+      "competition": "Thai League 1",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 31,
+      "deadlineMinute": 51,
+      "actionableAfterMinute": 36,
+      "createdAt": 1798630301555,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 5,
+          "away": 6
+        },
+        "off": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 42,
+          "away": 58
+        },
+        "xg": {
+          "home": 0.54,
+          "away": 0.49
+        },
+        "xgot": {
+          "home": 0.38,
+          "away": 0.04
+        },
+        "box": {
+          "home": 2,
+          "away": 3
+        },
+        "touches": {
+          "home": 9,
+          "away": 4
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 15,
+        "away": 0,
+        "minutes": 2.4817,
+        "ready": true
+      },
+      "pressureHome": 70,
+      "pressureAway": 25,
+      "pressure": 70,
+      "pressureSide": "Chiangrai Utd",
+      "status": "OPEN",
+      "modelProbability": 0.376975,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1098.9616,
+      "modelCalibrationError": 0.0045,
+      "modelMinimumOdds": 2.83,
+      "simulationMinimumOdds": 2.83,
+      "simulationOddsLockedAt": 1798630301555,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T11:35:06.833Z",
+      "modelValidationMatches": 1634,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "043Vrv8U|MODEL_25|6:0:0",
+      "matchId": "043Vrv8U",
+      "source": "Flashscore",
+      "home": "Chiangrai Utd",
+      "away": "Port FC",
+      "competition": "Thai League 1",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 31,
+      "deadlineMinute": 61,
+      "actionableAfterMinute": 36,
+      "createdAt": 1798630301555,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 5,
+          "away": 6
+        },
+        "off": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 42,
+          "away": 58
+        },
+        "xg": {
+          "home": 0.54,
+          "away": 0.49
+        },
+        "xgot": {
+          "home": 0.38,
+          "away": 0.04
+        },
+        "box": {
+          "home": 2,
+          "away": 3
+        },
+        "touches": {
+          "home": 9,
+          "away": 4
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 15,
+        "away": 0,
+        "minutes": 2.4817,
+        "ready": true
+      },
+      "pressureHome": 70,
+      "pressureAway": 25,
+      "pressure": 70,
+      "pressureSide": "Chiangrai Utd",
+      "status": "OPEN",
+      "modelProbability": 0.587663,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 952.7228,
+      "modelCalibrationError": 0.0066,
+      "modelMinimumOdds": 1.81,
+      "simulationMinimumOdds": 1.81,
+      "simulationOddsLockedAt": 1798630301555,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T11:35:06.833Z",
+      "modelValidationMatches": 1623,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "043Vrv8U|15|6:0:0",
+      "matchId": "043Vrv8U",
+      "source": "Flashscore",
+      "home": "Chiangrai Utd",
+      "away": "Port FC",
+      "competition": "Thai League 1",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 31,
+      "deadlineMinute": 51,
+      "actionableAfterMinute": 36,
+      "createdAt": 1798630301555,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 5,
+          "away": 6
+        },
+        "off": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 42,
+          "away": 58
+        },
+        "xg": {
+          "home": 0.54,
+          "away": 0.49
+        },
+        "xgot": {
+          "home": 0.38,
+          "away": 0.04
+        },
+        "box": {
+          "home": 2,
+          "away": 3
+        },
+        "touches": {
+          "home": 9,
+          "away": 4
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 15,
+        "away": 0,
+        "minutes": 2.4817,
+        "ready": true
+      },
+      "pressureHome": 70,
+      "pressureAway": 25,
+      "pressure": 70,
+      "pressureSide": "Chiangrai Utd",
+      "status": "OPEN"
+    },
+    {
+      "id": "043Vrv8U|25|6:0:0",
+      "matchId": "043Vrv8U",
+      "source": "Flashscore",
+      "home": "Chiangrai Utd",
+      "away": "Port FC",
+      "competition": "Thai League 1",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 31,
+      "deadlineMinute": 61,
+      "actionableAfterMinute": 36,
+      "createdAt": 1798630301555,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 5,
+          "away": 6
+        },
+        "off": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 42,
+          "away": 58
+        },
+        "xg": {
+          "home": 0.54,
+          "away": 0.49
+        },
+        "xgot": {
+          "home": 0.38,
+          "away": 0.04
+        },
+        "box": {
+          "home": 2,
+          "away": 3
+        },
+        "touches": {
+          "home": 9,
+          "away": 4
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 15,
+        "away": 0,
+        "minutes": 2.4817,
+        "ready": true
+      },
+      "pressureHome": 70,
+      "pressureAway": 25,
+      "pressure": 70,
+      "pressureSide": "Chiangrai Utd",
+      "status": "OPEN"
+    },
+    {
+      "id": "043Vrv8U|NEXT_TEAM|6:0:0",
+      "matchId": "043Vrv8U",
+      "source": "Flashscore",
+      "home": "Chiangrai Utd",
+      "away": "Port FC",
+      "competition": "Thai League 1",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 31,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 36,
+      "createdAt": 1798630301555,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 5,
+          "away": 6
+        },
+        "off": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 42,
+          "away": 58
+        },
+        "xg": {
+          "home": 0.54,
+          "away": 0.49
+        },
+        "xgot": {
+          "home": 0.38,
+          "away": 0.04
+        },
+        "box": {
+          "home": 2,
+          "away": 3
+        },
+        "touches": {
+          "home": 9,
+          "away": 4
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 15,
+        "away": 0,
+        "minutes": 2.4817,
+        "ready": true
+      },
+      "pressureHome": 70,
+      "pressureAway": 25,
+      "pressure": 70,
+      "pressureSide": "Chiangrai Utd",
+      "status": "OPEN",
+      "predictedTeam": "Chiangrai Utd"
+    },
+    {
+      "id": "043Vrv8U|BTTS|0:0",
+      "matchId": "043Vrv8U",
+      "source": "Flashscore",
+      "home": "Chiangrai Utd",
+      "away": "Port FC",
+      "competition": "Thai League 1",
+      "target": "BTTS",
+      "targetLabel": "BTTS · oba tímy skórujú",
+      "startMinute": 31,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 36,
+      "createdAt": 1798630301555,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 5,
+          "away": 6
+        },
+        "off": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 42,
+          "away": 58
+        },
+        "xg": {
+          "home": 0.54,
+          "away": 0.49
+        },
+        "xgot": {
+          "home": 0.38,
+          "away": 0.04
+        },
+        "box": {
+          "home": 2,
+          "away": 3
+        },
+        "touches": {
+          "home": 9,
+          "away": 4
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 15,
+        "away": 0,
+        "minutes": 2.4817,
+        "ready": true
+      },
+      "pressureHome": 70,
+      "pressureAway": 25,
+      "pressure": 70,
+      "pressureSide": "Chiangrai Utd",
+      "status": "OPEN",
+      "scorelessPressure": 25
+    },
     {
       "id": "lCxIvrvI|MODEL_15|5:0:0",
       "matchId": "lCxIvrvI",
@@ -2739,74 +3489,6 @@
       "modelRelativeBrierGain": 0.0291
     },
     {
-      "id": "lCxIvrvI|MODEL_15|1:0:0",
-      "matchId": "lCxIvrvI",
-      "source": "Flashscore",
-      "home": "Svay Rieng",
-      "away": "Phnom Penh Crown",
-      "competition": "CPL",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 7,
-      "deadlineMinute": 27,
-      "actionableAfterMinute": 12,
-      "createdAt": 1798628863304,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 0
-        },
-        "shots": {
-          "home": 2,
-          "away": 0
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 1
-        },
-        "possession": {
-          "home": 64,
-          "away": 36
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 0,
-        "minutes": 1.95895,
-        "ready": true
-      },
-      "pressureHome": 36,
-      "pressureAway": 2,
-      "pressure": 36,
-      "pressureSide": "Svay Rieng",
-      "status": "OPEN",
-      "modelProbability": 0.340187,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1098.9616,
-      "modelCalibrationError": 0.0045,
-      "modelMinimumOdds": 3.14,
-      "simulationMinimumOdds": 3.14,
-      "simulationOddsLockedAt": 1798628863304,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T11:11:27.236Z",
-      "modelValidationMatches": 1634,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "lCxIvrvI|MODEL_25|1:0:0",
       "matchId": "lCxIvrvI",
       "source": "Flashscore",
@@ -3013,89 +3695,6 @@
       "modelRelativeBrierGain": 0.0291
     },
     {
-      "id": "043Vrv8U|MODEL_15|1:0:0",
-      "matchId": "043Vrv8U",
-      "source": "Flashscore",
-      "home": "Chiangrai Utd",
-      "away": "Port FC",
-      "competition": "Thai League 1",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 7,
-      "deadlineMinute": 27,
-      "actionableAfterMinute": 12,
-      "createdAt": 1798628863304,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 1
-        },
-        "shots": {
-          "home": 1,
-          "away": 2
-        },
-        "off": {
-          "home": 0,
-          "away": 1
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 37,
-          "away": 63
-        },
-        "xg": {
-          "home": 0.02,
-          "away": 0.1
-        },
-        "xgot": {
-          "home": 0.07,
-          "away": 0.04
-        },
-        "box": {
-          "home": 0,
-          "away": 1
-        },
-        "touches": {
-          "home": 0,
-          "away": 2
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 0,
-        "minutes": 1.95895,
-        "ready": true
-      },
-      "pressureHome": 24,
-      "pressureAway": 16,
-      "pressure": 24,
-      "pressureSide": "Chiangrai Utd",
-      "status": "OPEN",
-      "modelProbability": 0.340388,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1098.9616,
-      "modelCalibrationError": 0.0045,
-      "modelMinimumOdds": 3.13,
-      "simulationMinimumOdds": 3.13,
-      "simulationOddsLockedAt": 1798628863304,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T11:11:27.236Z",
-      "modelValidationMatches": 1634,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "043Vrv8U|MODEL_25|1:0:0",
       "matchId": "043Vrv8U",
       "source": "Flashscore",
@@ -3177,6 +3776,76 @@
       "modelValidationMatches": 1623,
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "lCxIvrvI|MODEL_15|1:0:0",
+      "matchId": "lCxIvrvI",
+      "source": "Flashscore",
+      "home": "Svay Rieng",
+      "away": "Phnom Penh Crown",
+      "competition": "CPL",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 7,
+      "deadlineMinute": 27,
+      "actionableAfterMinute": 12,
+      "createdAt": 1798628863304,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 2,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 64,
+          "away": 36
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 15,
+        "away": 0,
+        "minutes": 1.95895,
+        "ready": true
+      },
+      "pressureHome": 36,
+      "pressureAway": 2,
+      "pressure": 36,
+      "pressureSide": "Svay Rieng",
+      "status": "MISS",
+      "modelProbability": 0.340187,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1098.9616,
+      "modelCalibrationError": 0.0045,
+      "modelMinimumOdds": 3.14,
+      "simulationMinimumOdds": 3.14,
+      "simulationOddsLockedAt": 1798628863304,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T11:11:27.236Z",
+      "modelValidationMatches": 1634,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798630301555,
+      "resultScore": "0:0"
     },
     {
       "id": "EJgVIzRp|MODEL_15|1:0:0",
@@ -3261,6 +3930,91 @@
       "modelRelativeLogLossGain": 0.0116,
       "modelRelativeBrierGain": 0.0156,
       "checkedAt": 1798630029271,
+      "resultScore": "0:0"
+    },
+    {
+      "id": "043Vrv8U|MODEL_15|1:0:0",
+      "matchId": "043Vrv8U",
+      "source": "Flashscore",
+      "home": "Chiangrai Utd",
+      "away": "Port FC",
+      "competition": "Thai League 1",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 7,
+      "deadlineMinute": 27,
+      "actionableAfterMinute": 12,
+      "createdAt": 1798628863304,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 1
+        },
+        "shots": {
+          "home": 1,
+          "away": 2
+        },
+        "off": {
+          "home": 0,
+          "away": 1
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 37,
+          "away": 63
+        },
+        "xg": {
+          "home": 0.02,
+          "away": 0.1
+        },
+        "xgot": {
+          "home": 0.07,
+          "away": 0.04
+        },
+        "box": {
+          "home": 0,
+          "away": 1
+        },
+        "touches": {
+          "home": 0,
+          "away": 2
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 15,
+        "away": 0,
+        "minutes": 1.95895,
+        "ready": true
+      },
+      "pressureHome": 24,
+      "pressureAway": 16,
+      "pressure": 24,
+      "pressureSide": "Chiangrai Utd",
+      "status": "MISS",
+      "modelProbability": 0.340388,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1098.9616,
+      "modelCalibrationError": 0.0045,
+      "modelMinimumOdds": 3.13,
+      "simulationMinimumOdds": 3.13,
+      "simulationOddsLockedAt": 1798628863304,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T11:11:27.236Z",
+      "modelValidationMatches": 1634,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798630301555,
       "resultScore": "0:0"
     },
     {
@@ -8772,689 +9526,6 @@
       "modelRelativeBrierGain": 0.0156,
       "resultScore": "1:0",
       "checkedAt": 1798625611746
-    },
-    {
-      "id": "G8u8dCwn|MODEL_FT|15:1:0",
-      "matchId": "G8u8dCwn",
-      "source": "Flashscore",
-      "home": "Ayutthaya PK",
-      "away": "Ratchaburi",
-      "competition": "League Cup",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 79,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 84,
-      "createdAt": 1798623699693,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 4
-        },
-        "shots": {
-          "home": 5,
-          "away": 9
-        },
-        "off": {
-          "home": 3,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 41,
-          "away": 59
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 2.3217,
-        "ready": true
-      },
-      "pressureHome": 34,
-      "pressureAway": 61,
-      "pressure": 61,
-      "pressureSide": "Ratchaburi",
-      "status": "MISS",
-      "modelProbability": 0.227345,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 581.05,
-      "modelCalibrationError": 0.0068,
-      "modelMinimumOdds": 4.77,
-      "simulationMinimumOdds": 4.77,
-      "simulationOddsLockedAt": 1798623699693,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T09:45:00.416Z",
-      "modelValidationMatches": 1416,
-      "modelRelativeLogLossGain": 0.1027,
-      "modelRelativeBrierGain": 0.1341,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "1:0",
-      "checkedAt": 1798625611746
-    },
-    {
-      "id": "G8u8dCwn|MODEL_FT_69|15:1:0",
-      "matchId": "G8u8dCwn",
-      "source": "Flashscore",
-      "home": "Ayutthaya PK",
-      "away": "Ratchaburi",
-      "competition": "League Cup",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 79,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 84,
-      "createdAt": 1798623699693,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 4
-        },
-        "shots": {
-          "home": 5,
-          "away": 9
-        },
-        "off": {
-          "home": 3,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 41,
-          "away": 59
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 2.3217,
-        "ready": true
-      },
-      "pressureHome": 34,
-      "pressureAway": 61,
-      "pressure": 61,
-      "pressureSide": "Ratchaburi",
-      "status": "MISS",
-      "modelProbability": 0.227345,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 581.05,
-      "modelCalibrationError": 0.0068,
-      "modelMinimumOdds": 4.77,
-      "simulationMinimumOdds": 4.77,
-      "simulationOddsLockedAt": 1798623699693,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T09:45:00.416Z",
-      "modelValidationMatches": 1416,
-      "modelRelativeLogLossGain": 0.1027,
-      "modelRelativeBrierGain": 0.1341,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "resultScore": "1:0",
-      "checkedAt": 1798625611746
-    },
-    {
-      "id": "G8u8dCwn|NEXT_TEAM|15:1:0",
-      "matchId": "G8u8dCwn",
-      "source": "Flashscore",
-      "home": "Ayutthaya PK",
-      "away": "Ratchaburi",
-      "competition": "League Cup",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 79,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 84,
-      "createdAt": 1798623699693,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 4
-        },
-        "shots": {
-          "home": 5,
-          "away": 9
-        },
-        "off": {
-          "home": 3,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 41,
-          "away": 59
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 2.3217,
-        "ready": true
-      },
-      "pressureHome": 34,
-      "pressureAway": 61,
-      "pressure": 61,
-      "pressureSide": "Ratchaburi",
-      "status": "MISS",
-      "predictedTeam": "Ratchaburi",
-      "resultScore": "1:0",
-      "checkedAt": 1798625611746
-    },
-    {
-      "id": "KAqSmvdt|MODEL_15|7:0:1",
-      "matchId": "KAqSmvdt",
-      "source": "Flashscore",
-      "home": "Jordan U20",
-      "away": "Lebanon U20",
-      "competition": "Friendly International",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 36,
-      "deadlineMinute": 56,
-      "actionableAfterMinute": 41,
-      "createdAt": 1798623330361,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 2
-        },
-        "shots": {
-          "home": 3,
-          "away": 2
-        },
-        "off": {
-          "home": 2,
-          "away": 0
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 42,
-          "away": 58
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.8842666666666668,
-        "ready": true
-      },
-      "pressureHome": 19,
-      "pressureAway": 21,
-      "pressure": 21,
-      "pressureSide": "Lebanon U20",
-      "status": "MISS",
-      "modelProbability": 0.369181,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1098.6537,
-      "modelCalibrationError": 0.0047,
-      "modelMinimumOdds": 2.89,
-      "simulationMinimumOdds": 2.89,
-      "simulationOddsLockedAt": 1798623330361,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T09:39:48.530Z",
-      "modelValidationMatches": 1633,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798625843284,
-      "resultScore": "0:1"
-    },
-    {
-      "id": "KAqSmvdt|MODEL_25|7:0:1",
-      "matchId": "KAqSmvdt",
-      "source": "Flashscore",
-      "home": "Jordan U20",
-      "away": "Lebanon U20",
-      "competition": "Friendly International",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 36,
-      "deadlineMinute": 66,
-      "actionableAfterMinute": 41,
-      "createdAt": 1798623330361,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 2
-        },
-        "shots": {
-          "home": 3,
-          "away": 2
-        },
-        "off": {
-          "home": 2,
-          "away": 0
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 42,
-          "away": 58
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.8842666666666668,
-        "ready": true
-      },
-      "pressureHome": 19,
-      "pressureAway": 21,
-      "pressure": 21,
-      "pressureSide": "Lebanon U20",
-      "status": "MISS",
-      "modelProbability": 0.577311,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 952.6859,
-      "modelCalibrationError": 0.0069,
-      "modelMinimumOdds": 1.85,
-      "simulationMinimumOdds": 1.85,
-      "simulationOddsLockedAt": 1798623330361,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T09:39:48.530Z",
-      "modelValidationMatches": 1622,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0287,
-      "checkedAt": 1798626431136,
-      "resultScore": "0:1"
-    },
-    {
-      "id": "G8u8dCwn|MODEL_15|14:1:0",
-      "matchId": "G8u8dCwn",
-      "source": "Flashscore",
-      "home": "Ayutthaya PK",
-      "away": "Ratchaburi",
-      "competition": "League Cup",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 73,
-      "deadlineMinute": 93,
-      "actionableAfterMinute": 78,
-      "createdAt": 1798623330361,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 4
-        },
-        "shots": {
-          "home": 4,
-          "away": 9
-        },
-        "off": {
-          "home": 2,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 41,
-          "away": 59
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.8842666666666668,
-        "ready": true
-      },
-      "pressureHome": 28,
-      "pressureAway": 61,
-      "pressure": 61,
-      "pressureSide": "Ratchaburi",
-      "status": "MISS",
-      "modelProbability": 0.409341,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 515.7404,
-      "modelCalibrationError": 0.0022,
-      "modelMinimumOdds": 2.59,
-      "simulationMinimumOdds": 2.59,
-      "simulationOddsLockedAt": 1798623330361,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T09:39:48.530Z",
-      "modelValidationMatches": 1633,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798624640169,
-      "resultScore": "1:0"
-    },
-    {
-      "id": "G8u8dCwn|MODEL_25|14:1:0",
-      "matchId": "G8u8dCwn",
-      "source": "Flashscore",
-      "home": "Ayutthaya PK",
-      "away": "Ratchaburi",
-      "competition": "League Cup",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 73,
-      "deadlineMinute": 103,
-      "actionableAfterMinute": 78,
-      "createdAt": 1798623330361,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 4
-        },
-        "shots": {
-          "home": 4,
-          "away": 9
-        },
-        "off": {
-          "home": 2,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 41,
-          "away": 59
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.8842666666666668,
-        "ready": true
-      },
-      "pressureHome": 28,
-      "pressureAway": 61,
-      "pressure": 61,
-      "pressureSide": "Ratchaburi",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.639758,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 588.1792,
-      "modelCalibrationError": 0.0007,
-      "modelMinimumOdds": 1.65,
-      "simulationMinimumOdds": 1.65,
-      "simulationOddsLockedAt": 1798623330361,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T09:39:48.530Z",
-      "modelValidationMatches": 1622,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0287,
-      "resultScore": "1:0",
-      "checkedAt": 1798625611746
-    },
-    {
-      "id": "G8u8dCwn|MODEL_FT|14:1:0",
-      "matchId": "G8u8dCwn",
-      "source": "Flashscore",
-      "home": "Ayutthaya PK",
-      "away": "Ratchaburi",
-      "competition": "League Cup",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 73,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 78,
-      "createdAt": 1798623330361,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 4
-        },
-        "shots": {
-          "home": 4,
-          "away": 9
-        },
-        "off": {
-          "home": 2,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 41,
-          "away": 59
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.8842666666666668,
-        "ready": true
-      },
-      "pressureHome": 28,
-      "pressureAway": 61,
-      "pressure": 61,
-      "pressureSide": "Ratchaburi",
-      "status": "MISS",
-      "modelProbability": 0.439022,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 250.5833,
-      "modelCalibrationError": 0.0087,
-      "modelMinimumOdds": 2.45,
-      "simulationMinimumOdds": 2.45,
-      "simulationOddsLockedAt": 1798623330361,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T09:40:42.518Z",
-      "modelValidationMatches": 1416,
-      "modelRelativeLogLossGain": 0.1027,
-      "modelRelativeBrierGain": 0.1341,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "1:0",
-      "checkedAt": 1798625611746
-    },
-    {
-      "id": "G8u8dCwn|MODEL_FT_69|14:1:0",
-      "matchId": "G8u8dCwn",
-      "source": "Flashscore",
-      "home": "Ayutthaya PK",
-      "away": "Ratchaburi",
-      "competition": "League Cup",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 73,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 78,
-      "createdAt": 1798623330361,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 4
-        },
-        "shots": {
-          "home": 4,
-          "away": 9
-        },
-        "off": {
-          "home": 2,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 41,
-          "away": 59
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.8842666666666668,
-        "ready": true
-      },
-      "pressureHome": 28,
-      "pressureAway": 61,
-      "pressure": 61,
-      "pressureSide": "Ratchaburi",
-      "status": "MISS",
-      "modelProbability": 0.439022,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 250.5833,
-      "modelCalibrationError": 0.0087,
-      "modelMinimumOdds": 2.45,
-      "simulationMinimumOdds": 2.45,
-      "simulationOddsLockedAt": 1798623330361,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T09:40:42.518Z",
-      "modelValidationMatches": 1416,
-      "modelRelativeLogLossGain": 0.1027,
-      "modelRelativeBrierGain": 0.1341,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "resultScore": "1:0",
-      "checkedAt": 1798625611746
-    },
-    {
-      "id": "G8u8dCwn|15|14:1:0",
-      "matchId": "G8u8dCwn",
-      "source": "Flashscore",
-      "home": "Ayutthaya PK",
-      "away": "Ratchaburi",
-      "competition": "League Cup",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 73,
-      "deadlineMinute": 93,
-      "actionableAfterMinute": 78,
-      "createdAt": 1798623330361,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 4
-        },
-        "shots": {
-          "home": 4,
-          "away": 9
-        },
-        "off": {
-          "home": 2,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 41,
-          "away": 59
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.8842666666666668,
-        "ready": true
-      },
-      "pressureHome": 28,
-      "pressureAway": 61,
-      "pressure": 61,
-      "pressureSide": "Ratchaburi",
-      "status": "MISS",
-      "checkedAt": 1798624640169,
-      "resultScore": "1:0"
     }
   ]
 }
