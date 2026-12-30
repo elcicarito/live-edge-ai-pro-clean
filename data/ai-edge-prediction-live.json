@@ -3,32 +3,32 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-30T15:44:37.172Z",
-  "feed_collected_at": "2026-12-30T15:39:41.507Z",
-  "total_predictions": 470260,
+  "updated_at": "2026-12-30T15:48:17.304Z",
+  "feed_collected_at": "2026-12-30T15:43:50.147Z",
+  "total_predictions": 470273,
   "counts": {
     "HIT": 223281,
-    "MISS": 206816,
+    "MISS": 206819,
     "UNRESOLVED": 40093,
-    "OPEN": 70
+    "OPEN": 80
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 64171,
+      "total": 64173,
       "HIT": 24855,
       "MISS": 33348,
       "UNRESOLVED": 5966,
-      "OPEN": 2,
+      "OPEN": 4,
       "decided": 58203,
       "accuracy": 0.42703984330704603,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8264,
+        "total": 8265,
         "HIT": 3051,
         "MISS": 4589,
         "UNRESOLVED": 623,
-        "OPEN": 1,
+        "OPEN": 2,
         "decided": 7640,
         "accuracy": 0.3993455497382199
       },
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 62717,
+      "total": 62719,
       "HIT": 34133,
       "MISS": 23978,
       "UNRESOLVED": 4597,
-      "OPEN": 9,
+      "OPEN": 11,
       "decided": 58111,
       "accuracy": 0.5873758840839084,
       "match_level": {
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 42550,
+      "total": 42553,
       "HIT": 14032,
-      "MISS": 20248,
+      "MISS": 20250,
       "UNRESOLVED": 8248,
-      "OPEN": 22,
-      "decided": 34280,
-      "accuracy": 0.4093348891481914,
+      "OPEN": 23,
+      "decided": 34282,
+      "accuracy": 0.4093110086926084,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 2931,
@@ -95,13 +95,13 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 113490,
+      "total": 113493,
       "HIT": 57758,
-      "MISS": 42214,
+      "MISS": 42215,
       "UNRESOLVED": 13492,
-      "OPEN": 26,
-      "decided": 99972,
-      "accuracy": 0.5777417676949546,
+      "OPEN": 28,
+      "decided": 99973,
+      "accuracy": 0.5777359887169535,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8364,
@@ -461,11 +461,11 @@
     },
     "FT_EARLY_45_55": {
       "label": "FT EARLY · gól do konca zápasu (45–55)",
-      "total": 11345,
+      "total": 11346,
       "HIT": 8241,
       "MISS": 2757,
       "UNRESOLVED": 344,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 10998,
       "accuracy": 0.7493180578286961,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 79923,
+      "total": 79925,
       "HIT": 30088,
       "MISS": 46518,
       "UNRESOLVED": 3311,
-      "OPEN": 6,
+      "OPEN": 8,
       "decided": 76606,
       "accuracy": 0.3927629689580451,
       "match_level": {
@@ -585,6 +585,820 @@
     }
   },
   "predictions": [
+    {
+      "id": "MRqJRXj5|MODEL_15|9:3:1",
+      "matchId": "MRqJRXj5",
+      "source": "Flashscore",
+      "home": "Bamenda",
+      "away": "Victoria United",
+      "competition": "Elite One",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 47,
+      "deadlineMinute": 67,
+      "actionableAfterMinute": 52,
+      "createdAt": 1798645430147,
+      "startHome": 3,
+      "startAway": 1,
+      "startGoals": 4,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 9,
+          "away": 7
+        },
+        "off": {
+          "home": 6,
+          "away": 6
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 63,
+          "away": 37
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.0558833333333335,
+        "ready": true
+      },
+      "pressureHome": 54,
+      "pressureAway": 29,
+      "pressure": 54,
+      "pressureSide": "Bamenda",
+      "status": "OPEN",
+      "modelProbability": 0.418887,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 513.2227,
+      "modelCalibrationError": 0.0026,
+      "modelMinimumOdds": 2.53,
+      "simulationMinimumOdds": 2.53,
+      "simulationOddsLockedAt": 1798645430147,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T15:47:13.581Z",
+      "modelValidationMatches": 1635,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0161
+    },
+    {
+      "id": "MRqJRXj5|MODEL_25|9:3:1",
+      "matchId": "MRqJRXj5",
+      "source": "Flashscore",
+      "home": "Bamenda",
+      "away": "Victoria United",
+      "competition": "Elite One",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 47,
+      "deadlineMinute": 77,
+      "actionableAfterMinute": 52,
+      "createdAt": 1798645430147,
+      "startHome": 3,
+      "startAway": 1,
+      "startGoals": 4,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 9,
+          "away": 7
+        },
+        "off": {
+          "home": 6,
+          "away": 6
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 63,
+          "away": 37
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.0558833333333335,
+        "ready": true
+      },
+      "pressureHome": 54,
+      "pressureAway": 29,
+      "pressure": 54,
+      "pressureSide": "Bamenda",
+      "status": "OPEN",
+      "modelProbability": 0.644919,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 586.8675,
+      "modelCalibrationError": 0.0002,
+      "modelMinimumOdds": 1.63,
+      "simulationMinimumOdds": 1.63,
+      "simulationOddsLockedAt": 1798645430147,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T15:47:13.581Z",
+      "modelValidationMatches": 1624,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "MRqJRXj5|FT_EARLY_45_55|9:3:1",
+      "matchId": "MRqJRXj5",
+      "source": "Flashscore",
+      "home": "Bamenda",
+      "away": "Victoria United",
+      "competition": "Elite One",
+      "target": "FT_EARLY_45_55",
+      "targetLabel": "FT EARLY · gól do konca zápasu (45–55)",
+      "startMinute": 47,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 52,
+      "createdAt": 1798645430147,
+      "startHome": 3,
+      "startAway": 1,
+      "startGoals": 4,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 9,
+          "away": 7
+        },
+        "off": {
+          "home": 6,
+          "away": 6
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 63,
+          "away": 37
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.0558833333333335,
+        "ready": true
+      },
+      "pressureHome": 54,
+      "pressureAway": 29,
+      "pressure": 54,
+      "pressureSide": "Bamenda",
+      "status": "OPEN",
+      "modelProbability": 0.602984,
+      "modelFairOdds": 1.66,
+      "modelStatus": "SHADOW_VALIDATED",
+      "experimentalModel": false,
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 173,
+      "modelCalibrationError": 0.0181,
+      "modelMinimumOdds": 1.8,
+      "simulationMinimumOdds": 1.8,
+      "simulationOddsLockedAt": 1798645430147,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-11-27T17:32:46.676Z",
+      "modelValidationMatches": 364,
+      "modelRelativeLogLossGain": 0.0301,
+      "modelRelativeBrierGain": 0.0347,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "45-55",
+      "separateTracking": true,
+      "historicalAuditSamples": 3437
+    },
+    {
+      "id": "MRqJRXj5|15|9:3:1",
+      "matchId": "MRqJRXj5",
+      "source": "Flashscore",
+      "home": "Bamenda",
+      "away": "Victoria United",
+      "competition": "Elite One",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 47,
+      "deadlineMinute": 67,
+      "actionableAfterMinute": 52,
+      "createdAt": 1798645430147,
+      "startHome": 3,
+      "startAway": 1,
+      "startGoals": 4,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 9,
+          "away": 7
+        },
+        "off": {
+          "home": 6,
+          "away": 6
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 63,
+          "away": 37
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.0558833333333335,
+        "ready": true
+      },
+      "pressureHome": 54,
+      "pressureAway": 29,
+      "pressure": 54,
+      "pressureSide": "Bamenda",
+      "status": "OPEN"
+    },
+    {
+      "id": "MRqJRXj5|25|9:3:1",
+      "matchId": "MRqJRXj5",
+      "source": "Flashscore",
+      "home": "Bamenda",
+      "away": "Victoria United",
+      "competition": "Elite One",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 47,
+      "deadlineMinute": 77,
+      "actionableAfterMinute": 52,
+      "createdAt": 1798645430147,
+      "startHome": 3,
+      "startAway": 1,
+      "startGoals": 4,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 9,
+          "away": 7
+        },
+        "off": {
+          "home": 6,
+          "away": 6
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 63,
+          "away": 37
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.0558833333333335,
+        "ready": true
+      },
+      "pressureHome": 54,
+      "pressureAway": 29,
+      "pressure": 54,
+      "pressureSide": "Bamenda",
+      "status": "OPEN"
+    },
+    {
+      "id": "MRqJRXj5|NEXT_TEAM|9:3:1",
+      "matchId": "MRqJRXj5",
+      "source": "Flashscore",
+      "home": "Bamenda",
+      "away": "Victoria United",
+      "competition": "Elite One",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 47,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 52,
+      "createdAt": 1798645430147,
+      "startHome": 3,
+      "startAway": 1,
+      "startGoals": 4,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 1
+        },
+        "shots": {
+          "home": 9,
+          "away": 7
+        },
+        "off": {
+          "home": 6,
+          "away": 6
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 63,
+          "away": 37
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.0558833333333335,
+        "ready": true
+      },
+      "pressureHome": 54,
+      "pressureAway": 29,
+      "pressure": 54,
+      "pressureSide": "Bamenda",
+      "status": "OPEN",
+      "predictedTeam": "Bamenda"
+    },
+    {
+      "id": "K824h7oR|MODEL_15|8:0:0",
+      "matchId": "K824h7oR",
+      "source": "Flashscore",
+      "home": "Entebbe UPPC",
+      "away": "Villa",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 41,
+      "deadlineMinute": 61,
+      "actionableAfterMinute": 46,
+      "createdAt": 1798645430147,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 0,
+          "away": 8
+        },
+        "off": {
+          "home": 0,
+          "away": 5
+        },
+        "corners": {
+          "home": 0,
+          "away": 4
+        },
+        "possession": {
+          "home": 36,
+          "away": 64
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 2,
+        "minutes": 2.0558833333333335,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 55,
+      "pressure": 55,
+      "pressureSide": "Villa",
+      "status": "OPEN",
+      "modelProbability": 0.366607,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1103.15,
+      "modelCalibrationError": 0.0041,
+      "modelMinimumOdds": 2.9,
+      "simulationMinimumOdds": 2.9,
+      "simulationOddsLockedAt": 1798645430147,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T15:47:13.581Z",
+      "modelValidationMatches": 1635,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0161
+    },
+    {
+      "id": "K824h7oR|MODEL_25|8:0:0",
+      "matchId": "K824h7oR",
+      "source": "Flashscore",
+      "home": "Entebbe UPPC",
+      "away": "Villa",
+      "competition": "Premier League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 41,
+      "deadlineMinute": 71,
+      "actionableAfterMinute": 46,
+      "createdAt": 1798645430147,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 0,
+          "away": 8
+        },
+        "off": {
+          "home": 0,
+          "away": 5
+        },
+        "corners": {
+          "home": 0,
+          "away": 4
+        },
+        "possession": {
+          "home": 36,
+          "away": 64
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 2,
+        "minutes": 2.0558833333333335,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 55,
+      "pressure": 55,
+      "pressureSide": "Villa",
+      "status": "OPEN",
+      "modelProbability": 0.576146,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 957.1569,
+      "modelCalibrationError": 0.006,
+      "modelMinimumOdds": 1.85,
+      "simulationMinimumOdds": 1.85,
+      "simulationOddsLockedAt": 1798645430147,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T15:47:13.581Z",
+      "modelValidationMatches": 1624,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "K824h7oR|15|8:0:0",
+      "matchId": "K824h7oR",
+      "source": "Flashscore",
+      "home": "Entebbe UPPC",
+      "away": "Villa",
+      "competition": "Premier League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 41,
+      "deadlineMinute": 61,
+      "actionableAfterMinute": 46,
+      "createdAt": 1798645430147,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 0,
+          "away": 8
+        },
+        "off": {
+          "home": 0,
+          "away": 5
+        },
+        "corners": {
+          "home": 0,
+          "away": 4
+        },
+        "possession": {
+          "home": 36,
+          "away": 64
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 2,
+        "minutes": 2.0558833333333335,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 55,
+      "pressure": 55,
+      "pressureSide": "Villa",
+      "status": "OPEN"
+    },
+    {
+      "id": "K824h7oR|25|8:0:0",
+      "matchId": "K824h7oR",
+      "source": "Flashscore",
+      "home": "Entebbe UPPC",
+      "away": "Villa",
+      "competition": "Premier League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 41,
+      "deadlineMinute": 71,
+      "actionableAfterMinute": 46,
+      "createdAt": 1798645430147,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 0,
+          "away": 8
+        },
+        "off": {
+          "home": 0,
+          "away": 5
+        },
+        "corners": {
+          "home": 0,
+          "away": 4
+        },
+        "possession": {
+          "home": 36,
+          "away": 64
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 2,
+        "minutes": 2.0558833333333335,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 55,
+      "pressure": 55,
+      "pressureSide": "Villa",
+      "status": "OPEN"
+    },
+    {
+      "id": "K824h7oR|NEXT_TEAM|8:0:0",
+      "matchId": "K824h7oR",
+      "source": "Flashscore",
+      "home": "Entebbe UPPC",
+      "away": "Villa",
+      "competition": "Premier League",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 41,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 46,
+      "createdAt": 1798645430147,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 0,
+          "away": 8
+        },
+        "off": {
+          "home": 0,
+          "away": 5
+        },
+        "corners": {
+          "home": 0,
+          "away": 4
+        },
+        "possession": {
+          "home": 36,
+          "away": 64
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 2,
+        "minutes": 2.0558833333333335,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 55,
+      "pressure": 55,
+      "pressureSide": "Villa",
+      "status": "OPEN",
+      "predictedTeam": "Villa"
+    },
+    {
+      "id": "KlQxbF54|MODEL_15|5:0:0",
+      "matchId": "KlQxbF54",
+      "source": "Flashscore",
+      "home": "Al Seeb",
+      "away": "Al Shabab",
+      "competition": "Professional League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 26,
+      "deadlineMinute": 46,
+      "actionableAfterMinute": 31,
+      "createdAt": 1798645430147,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 1,
+          "away": 2
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        },
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.0558833333333335,
+        "ready": true
+      },
+      "pressureHome": 9,
+      "pressureAway": 14,
+      "pressure": 14,
+      "pressureSide": "Al Shabab",
+      "status": "OPEN",
+      "modelProbability": 0.348389,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1103.15,
+      "modelCalibrationError": 0.0041,
+      "modelMinimumOdds": 3.06,
+      "simulationMinimumOdds": 3.06,
+      "simulationOddsLockedAt": 1798645430147,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T15:47:13.581Z",
+      "modelValidationMatches": 1635,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0161
+    },
+    {
+      "id": "KlQxbF54|MODEL_25|5:0:0",
+      "matchId": "KlQxbF54",
+      "source": "Flashscore",
+      "home": "Al Seeb",
+      "away": "Al Shabab",
+      "competition": "Professional League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 26,
+      "deadlineMinute": 56,
+      "actionableAfterMinute": 31,
+      "createdAt": 1798645430147,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 1,
+          "away": 2
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        },
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.0558833333333335,
+        "ready": true
+      },
+      "pressureHome": 9,
+      "pressureAway": 14,
+      "pressure": 14,
+      "pressureSide": "Al Shabab",
+      "status": "OPEN",
+      "modelProbability": 0.545877,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 957.1569,
+      "modelCalibrationError": 0.006,
+      "modelMinimumOdds": 1.95,
+      "simulationMinimumOdds": 1.95,
+      "simulationOddsLockedAt": 1798645430147,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T15:47:13.581Z",
+      "modelValidationMatches": 1624,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
     {
       "id": "UimRPBLH|MODEL_15|10:1:0",
       "matchId": "UimRPBLH",
@@ -3439,74 +4253,6 @@
       "modelRelativeBrierGain": 0.0291
     },
     {
-      "id": "K824h7oR|MODEL_15|3:0:0",
-      "matchId": "K824h7oR",
-      "source": "Flashscore",
-      "home": "Entebbe UPPC",
-      "away": "Villa",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 18,
-      "deadlineMinute": 38,
-      "actionableAfterMinute": 23,
-      "createdAt": 1798644031705,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 3
-        },
-        "shots": {
-          "home": 0,
-          "away": 5
-        },
-        "off": {
-          "home": 0,
-          "away": 2
-        },
-        "corners": {
-          "home": 0,
-          "away": 3
-        },
-        "possession": {
-          "home": 40,
-          "away": 60
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 3,
-        "minutes": 2.0173666666666668,
-        "ready": true
-      },
-      "pressureHome": 0,
-      "pressureAway": 44,
-      "pressure": 44,
-      "pressureSide": "Villa",
-      "status": "OPEN",
-      "modelProbability": 0.353673,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1103.15,
-      "modelCalibrationError": 0.0041,
-      "modelMinimumOdds": 3.01,
-      "simulationMinimumOdds": 3.01,
-      "simulationOddsLockedAt": 1798644031705,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T15:24:12.786Z",
-      "modelValidationMatches": 1635,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0161
-    },
-    {
       "id": "K824h7oR|MODEL_25|3:0:0",
       "matchId": "K824h7oR",
       "source": "Flashscore",
@@ -3739,6 +4485,76 @@
       "pressureSide": "Villa",
       "status": "OPEN",
       "predictedTeam": "Villa"
+    },
+    {
+      "id": "K824h7oR|MODEL_15|3:0:0",
+      "matchId": "K824h7oR",
+      "source": "Flashscore",
+      "home": "Entebbe UPPC",
+      "away": "Villa",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 18,
+      "deadlineMinute": 38,
+      "actionableAfterMinute": 23,
+      "createdAt": 1798644031705,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 0,
+          "away": 5
+        },
+        "off": {
+          "home": 0,
+          "away": 2
+        },
+        "corners": {
+          "home": 0,
+          "away": 3
+        },
+        "possession": {
+          "home": 40,
+          "away": 60
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 2.0173666666666668,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 44,
+      "pressure": 44,
+      "pressureSide": "Villa",
+      "status": "MISS",
+      "modelProbability": 0.353673,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1103.15,
+      "modelCalibrationError": 0.0041,
+      "modelMinimumOdds": 3.01,
+      "simulationMinimumOdds": 3.01,
+      "simulationOddsLockedAt": 1798644031705,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T15:24:12.786Z",
+      "modelValidationMatches": 1635,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0161,
+      "checkedAt": 1798645430147,
+      "resultScore": "0:0"
     },
     {
       "id": "MF7sfQfd|MODEL_15|17:1:1",
@@ -5467,74 +6283,6 @@
       "status": "OPEN"
     },
     {
-      "id": "UimRPBLH|MODEL_15|6:1:0",
-      "matchId": "UimRPBLH",
-      "source": "Flashscore",
-      "home": "Stade Renard",
-      "away": "Aigle Moungo",
-      "competition": "Elite One",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 32,
-      "deadlineMinute": 52,
-      "actionableAfterMinute": 37,
-      "createdAt": 1798643516510,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 0
-        },
-        "shots": {
-          "home": 1,
-          "away": 0
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 10,
-      "pressureAway": 0,
-      "pressure": 10,
-      "pressureSide": "Stade Renard",
-      "status": "OPEN",
-      "modelProbability": 0.349645,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1103.6255,
-      "modelCalibrationError": 0.0041,
-      "modelMinimumOdds": 3.05,
-      "simulationMinimumOdds": 3.05,
-      "simulationOddsLockedAt": 1798643516510,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T15:14:46.868Z",
-      "modelValidationMatches": 1635,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "UimRPBLH|MODEL_25|6:1:0",
       "matchId": "UimRPBLH",
       "source": "Flashscore",
@@ -5601,6 +6349,76 @@
       "modelValidationMatches": 1624,
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "UimRPBLH|MODEL_15|6:1:0",
+      "matchId": "UimRPBLH",
+      "source": "Flashscore",
+      "home": "Stade Renard",
+      "away": "Aigle Moungo",
+      "competition": "Elite One",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 32,
+      "deadlineMinute": 52,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798643516510,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 0
+        },
+        "shots": {
+          "home": 1,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 53,
+          "away": 47
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 10,
+      "pressureAway": 0,
+      "pressure": 10,
+      "pressureSide": "Stade Renard",
+      "status": "MISS",
+      "modelProbability": 0.349645,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1103.6255,
+      "modelCalibrationError": 0.0041,
+      "modelMinimumOdds": 3.05,
+      "simulationMinimumOdds": 3.05,
+      "simulationOddsLockedAt": 1798643516510,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T15:14:46.868Z",
+      "modelValidationMatches": 1635,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798645430147,
+      "resultScore": "1:0"
     },
     {
       "id": "AgFe3UX9|MODEL_15|16:0:1",
@@ -7330,74 +8148,6 @@
       "modelRelativeBrierGain": 0.0291
     },
     {
-      "id": "UimRPBLH|MODEL_25|4:1:0",
-      "matchId": "UimRPBLH",
-      "source": "Flashscore",
-      "home": "Stade Renard",
-      "away": "Aigle Moungo",
-      "competition": "Elite One",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 22,
-      "deadlineMinute": 52,
-      "actionableAfterMinute": 27,
-      "createdAt": 1798642942232,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 0
-        },
-        "shots": {
-          "home": 1,
-          "away": 0
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.9806833333333334,
-        "ready": true
-      },
-      "pressureHome": 9,
-      "pressureAway": 0,
-      "pressure": 9,
-      "pressureSide": "Stade Renard",
-      "status": "OPEN",
-      "modelProbability": 0.539797,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 957.2093,
-      "modelCalibrationError": 0.006,
-      "modelMinimumOdds": 1.97,
-      "simulationMinimumOdds": 1.97,
-      "simulationOddsLockedAt": 1798642942232,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T15:06:26.500Z",
-      "modelValidationMatches": 1624,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0291
-    },
-    {
       "id": "O6lLz5Ok|MODEL_15|4:0:0",
       "matchId": "O6lLz5Ok",
       "source": "Flashscore",
@@ -7550,6 +8300,76 @@
       "modelRelativeLogLossGain": 0.0116,
       "modelRelativeBrierGain": 0.0156,
       "checkedAt": 1798645181507,
+      "resultScore": "1:0"
+    },
+    {
+      "id": "UimRPBLH|MODEL_25|4:1:0",
+      "matchId": "UimRPBLH",
+      "source": "Flashscore",
+      "home": "Stade Renard",
+      "away": "Aigle Moungo",
+      "competition": "Elite One",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 22,
+      "deadlineMinute": 52,
+      "actionableAfterMinute": 27,
+      "createdAt": 1798642942232,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 0
+        },
+        "shots": {
+          "home": 1,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 50,
+          "away": 50
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.9806833333333334,
+        "ready": true
+      },
+      "pressureHome": 9,
+      "pressureAway": 0,
+      "pressure": 9,
+      "pressureSide": "Stade Renard",
+      "status": "MISS",
+      "modelProbability": 0.539797,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 957.2093,
+      "modelCalibrationError": 0.006,
+      "modelMinimumOdds": 1.97,
+      "simulationMinimumOdds": 1.97,
+      "simulationOddsLockedAt": 1798642942232,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T15:06:26.500Z",
+      "modelValidationMatches": 1624,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291,
+      "checkedAt": 1798645430147,
       "resultScore": "1:0"
     },
     {
@@ -7993,823 +8813,6 @@
       "modelRelativeBrierGain": 0.0156,
       "checkedAt": 1798644031705,
       "resultScore": "0:0"
-    },
-    {
-      "id": "MRqJRXj5|MODEL_15|5:1:1",
-      "matchId": "MRqJRXj5",
-      "source": "Flashscore",
-      "home": "Bamenda",
-      "away": "Victoria United",
-      "competition": "Elite One",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 25,
-      "deadlineMinute": 45,
-      "actionableAfterMinute": 30,
-      "createdAt": 1798642763391,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 1
-        },
-        "shots": {
-          "home": 5,
-          "away": 2
-        },
-        "off": {
-          "home": 4,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 0
-        },
-        "possession": {
-          "home": 63,
-          "away": 37
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.9262,
-        "ready": true
-      },
-      "pressureHome": 27,
-      "pressureAway": 12,
-      "pressure": 27,
-      "pressureSide": "Bamenda",
-      "status": "HIT",
-      "modelProbability": 0.371278,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1101.7406,
-      "modelCalibrationError": 0.0043,
-      "modelMinimumOdds": 2.87,
-      "simulationMinimumOdds": 2.87,
-      "simulationOddsLockedAt": 1798642763391,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T15:02:06.954Z",
-      "modelValidationMatches": 1634,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798643780285,
-      "resultMinute": 42,
-      "resultScore": "2:1"
-    },
-    {
-      "id": "MRqJRXj5|MODEL_25|5:1:1",
-      "matchId": "MRqJRXj5",
-      "source": "Flashscore",
-      "home": "Bamenda",
-      "away": "Victoria United",
-      "competition": "Elite One",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 25,
-      "deadlineMinute": 55,
-      "actionableAfterMinute": 30,
-      "createdAt": 1798642763391,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 1
-        },
-        "shots": {
-          "home": 5,
-          "away": 2
-        },
-        "off": {
-          "home": 4,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 0
-        },
-        "possession": {
-          "home": 63,
-          "away": 37
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.9262,
-        "ready": true
-      },
-      "pressureHome": 27,
-      "pressureAway": 12,
-      "pressure": 27,
-      "pressureSide": "Bamenda",
-      "status": "HIT",
-      "modelProbability": 0.577449,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 956.0227,
-      "modelCalibrationError": 0.006,
-      "modelMinimumOdds": 1.84,
-      "simulationMinimumOdds": 1.84,
-      "simulationOddsLockedAt": 1798642763391,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T15:02:06.954Z",
-      "modelValidationMatches": 1623,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0291,
-      "checkedAt": 1798643780285,
-      "resultMinute": 42,
-      "resultScore": "2:1"
-    },
-    {
-      "id": "UimRPBLH|MODEL_15|3:1:0",
-      "matchId": "UimRPBLH",
-      "source": "Flashscore",
-      "home": "Stade Renard",
-      "away": "Aigle Moungo",
-      "competition": "Elite One",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 19,
-      "deadlineMinute": 39,
-      "actionableAfterMinute": 24,
-      "createdAt": 1798642763391,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 0
-        },
-        "shots": {
-          "home": 1,
-          "away": 0
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.9262,
-        "ready": true
-      },
-      "pressureHome": 9,
-      "pressureAway": 0,
-      "pressure": 9,
-      "pressureSide": "Stade Renard",
-      "status": "MISS",
-      "modelProbability": 0.345142,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1101.7406,
-      "modelCalibrationError": 0.0043,
-      "modelMinimumOdds": 3.09,
-      "simulationMinimumOdds": 3.09,
-      "simulationOddsLockedAt": 1798642763391,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T15:02:06.954Z",
-      "modelValidationMatches": 1634,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798644031705,
-      "resultScore": "1:0"
-    },
-    {
-      "id": "UimRPBLH|MODEL_25|3:1:0",
-      "matchId": "UimRPBLH",
-      "source": "Flashscore",
-      "home": "Stade Renard",
-      "away": "Aigle Moungo",
-      "competition": "Elite One",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 19,
-      "deadlineMinute": 49,
-      "actionableAfterMinute": 24,
-      "createdAt": 1798642763391,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 0
-        },
-        "shots": {
-          "home": 1,
-          "away": 0
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.9262,
-        "ready": true
-      },
-      "pressureHome": 9,
-      "pressureAway": 0,
-      "pressure": 9,
-      "pressureSide": "Stade Renard",
-      "status": "MISS",
-      "modelProbability": 0.537792,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 956.0227,
-      "modelCalibrationError": 0.006,
-      "modelMinimumOdds": 1.98,
-      "simulationMinimumOdds": 1.98,
-      "simulationOddsLockedAt": 1798642763391,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T15:02:06.954Z",
-      "modelValidationMatches": 1623,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0291,
-      "checkedAt": 1798645181507,
-      "resultScore": "1:0"
-    },
-    {
-      "id": "AgFe3UX9|MODEL_15|14:0:1",
-      "matchId": "AgFe3UX9",
-      "source": "Flashscore",
-      "home": "Al Minaa",
-      "away": "Al Shorta",
-      "competition": "Stars League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 70,
-      "deadlineMinute": 90,
-      "actionableAfterMinute": 75,
-      "createdAt": 1798642763391,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 3
-        },
-        "shots": {
-          "home": 6,
-          "away": 5
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 2,
-        "minutes": 1.9262,
-        "ready": true
-      },
-      "pressureHome": 40,
-      "pressureAway": 43,
-      "pressure": 43,
-      "pressureSide": "Al Shorta",
-      "status": "HIT",
-      "modelProbability": 0.405076,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 513.542,
-      "modelCalibrationError": 0.0027,
-      "modelMinimumOdds": 2.62,
-      "simulationMinimumOdds": 2.62,
-      "simulationOddsLockedAt": 1798642763391,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T15:02:06.954Z",
-      "modelValidationMatches": 1634,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798643780285,
-      "resultMinute": 87,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "AgFe3UX9|MODEL_25|14:0:1",
-      "matchId": "AgFe3UX9",
-      "source": "Flashscore",
-      "home": "Al Minaa",
-      "away": "Al Shorta",
-      "competition": "Stars League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 70,
-      "deadlineMinute": 100,
-      "actionableAfterMinute": 75,
-      "createdAt": 1798642763391,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 3
-        },
-        "shots": {
-          "home": 6,
-          "away": 5
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 2,
-        "minutes": 1.9262,
-        "ready": true
-      },
-      "pressureHome": 40,
-      "pressureAway": 43,
-      "pressure": 43,
-      "pressureSide": "Al Shorta",
-      "status": "HIT",
-      "modelProbability": 0.634862,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 586.529,
-      "modelCalibrationError": 0.0003,
-      "modelMinimumOdds": 1.66,
-      "simulationMinimumOdds": 1.66,
-      "simulationOddsLockedAt": 1798642763391,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T15:02:06.954Z",
-      "modelValidationMatches": 1623,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0291,
-      "checkedAt": 1798643780285,
-      "resultMinute": 87,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "AgFe3UX9|MODEL_FT|14:0:1",
-      "matchId": "AgFe3UX9",
-      "source": "Flashscore",
-      "home": "Al Minaa",
-      "away": "Al Shorta",
-      "competition": "Stars League",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 70,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 75,
-      "createdAt": 1798642763391,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 3
-        },
-        "shots": {
-          "home": 6,
-          "away": 5
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 2,
-        "minutes": 1.9262,
-        "ready": true
-      },
-      "pressureHome": 40,
-      "pressureAway": 43,
-      "pressure": 43,
-      "pressureSide": "Al Shorta",
-      "status": "HIT",
-      "modelProbability": 0.476752,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 251.6167,
-      "modelCalibrationError": 0.0094,
-      "modelMinimumOdds": 2.25,
-      "simulationMinimumOdds": 2.25,
-      "simulationOddsLockedAt": 1798642763391,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T15:02:41.258Z",
-      "modelValidationMatches": 1417,
-      "modelRelativeLogLossGain": 0.1024,
-      "modelRelativeBrierGain": 0.1341,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "checkedAt": 1798643780285,
-      "resultMinute": 87,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "AgFe3UX9|MODEL_FT_69|14:0:1",
-      "matchId": "AgFe3UX9",
-      "source": "Flashscore",
-      "home": "Al Minaa",
-      "away": "Al Shorta",
-      "competition": "Stars League",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 70,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 75,
-      "createdAt": 1798642763391,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 3
-        },
-        "shots": {
-          "home": 6,
-          "away": 5
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 2,
-        "minutes": 1.9262,
-        "ready": true
-      },
-      "pressureHome": 40,
-      "pressureAway": 43,
-      "pressure": 43,
-      "pressureSide": "Al Shorta",
-      "status": "HIT",
-      "modelProbability": 0.476752,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 251.6167,
-      "modelCalibrationError": 0.0094,
-      "modelMinimumOdds": 2.25,
-      "simulationMinimumOdds": 2.25,
-      "simulationOddsLockedAt": 1798642763391,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T15:02:41.258Z",
-      "modelValidationMatches": 1417,
-      "modelRelativeLogLossGain": 0.1024,
-      "modelRelativeBrierGain": 0.1341,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "checkedAt": 1798643780285,
-      "resultMinute": 87,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "AgFe3UX9|FT|FT",
-      "matchId": "AgFe3UX9",
-      "source": "Flashscore",
-      "home": "Al Minaa",
-      "away": "Al Shorta",
-      "competition": "Stars League",
-      "target": "FT",
-      "targetLabel": "Gól do konca zápasu",
-      "startMinute": 70,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 75,
-      "createdAt": 1798642763391,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 3
-        },
-        "shots": {
-          "home": 6,
-          "away": 5
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 2,
-        "minutes": 1.9262,
-        "ready": true
-      },
-      "pressureHome": 40,
-      "pressureAway": 43,
-      "pressure": 43,
-      "pressureSide": "Al Shorta",
-      "status": "HIT",
-      "checkedAt": 1798643780285,
-      "resultMinute": 87,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "AgFe3UX9|RESULT_1X2|7:0:1",
-      "matchId": "AgFe3UX9",
-      "source": "Flashscore",
-      "home": "Al Minaa",
-      "away": "Al Shorta",
-      "competition": "Stars League",
-      "target": "RESULT_1X2",
-      "targetLabel": "1X2 · konečný výsledok",
-      "startMinute": 70,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 75,
-      "createdAt": 1798642763391,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 3
-        },
-        "shots": {
-          "home": 6,
-          "away": 5
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 2,
-        "minutes": 1.9262,
-        "ready": true
-      },
-      "pressureHome": 40,
-      "pressureAway": 43,
-      "pressure": 43,
-      "pressureSide": "Al Shorta",
-      "status": "HIT",
-      "predictedOutcome": "AWAY",
-      "rule": "aktuálne vedenie",
-      "pressureGap": -3,
-      "checkedAt": 1798643780285,
-      "resultMinute": 87,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "AgFe3UX9|BTTS|0:1",
-      "matchId": "AgFe3UX9",
-      "source": "Flashscore",
-      "home": "Al Minaa",
-      "away": "Al Shorta",
-      "competition": "Stars League",
-      "target": "BTTS",
-      "targetLabel": "BTTS · oba tímy skórujú",
-      "startMinute": 70,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 75,
-      "createdAt": 1798642763391,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 3
-        },
-        "shots": {
-          "home": 6,
-          "away": 5
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 4
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 2,
-        "minutes": 1.9262,
-        "ready": true
-      },
-      "pressureHome": 40,
-      "pressureAway": 43,
-      "pressure": 43,
-      "pressureSide": "Al Shorta",
-      "status": "HIT",
-      "scorelessPressure": 40,
-      "checkedAt": 1798643780285,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "MF7sfQfd|MODEL_15|12:1:1",
-      "matchId": "MF7sfQfd",
-      "source": "Flashscore",
-      "home": "Al Naft",
-      "away": "Al Zawraa",
-      "competition": "Stars League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 63,
-      "deadlineMinute": 83,
-      "actionableAfterMinute": 68,
-      "createdAt": 1798642763391,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 1
-        },
-        "shots": {
-          "home": 2,
-          "away": 5
-        },
-        "off": {
-          "home": 1,
-          "away": 4
-        },
-        "corners": {
-          "home": 0,
-          "away": 4
-        },
-        "possession": {
-          "home": 29,
-          "away": 71
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 3,
-        "minutes": 1.9262,
-        "ready": true
-      },
-      "pressureHome": 12,
-      "pressureAway": 36,
-      "pressure": 36,
-      "pressureSide": "Al Zawraa",
-      "status": "MISS",
-      "modelProbability": 0.389801,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1101.7406,
-      "modelCalibrationError": 0.0043,
-      "modelMinimumOdds": 2.73,
-      "simulationMinimumOdds": 2.73,
-      "simulationOddsLockedAt": 1798642763391,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T15:02:06.954Z",
-      "modelValidationMatches": 1634,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798644031705,
-      "resultScore": "1:1"
     }
   ]
 }
