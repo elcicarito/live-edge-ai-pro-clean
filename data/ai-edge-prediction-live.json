@@ -3,14 +3,14 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-30T22:14:22.205Z",
-  "feed_collected_at": "2026-12-30T22:10:33.884Z",
+  "updated_at": "2026-12-30T22:18:43.257Z",
+  "feed_collected_at": "2026-12-30T22:14:13.212Z",
   "total_predictions": 472561,
   "counts": {
-    "HIT": 224225,
+    "HIT": 224231,
     "MISS": 208005,
     "UNRESOLVED": 40294,
-    "OPEN": 37
+    "OPEN": 31
   },
   "by_target": {
     "15": {
@@ -132,12 +132,12 @@
     "MODEL_FT": {
       "label": "AI Edge · gól do konca zápasu (60–85)",
       "total": 35260,
-      "HIT": 14583,
+      "HIT": 14585,
       "MISS": 18904,
       "UNRESOLVED": 1765,
-      "OPEN": 8,
-      "decided": 33487,
-      "accuracy": 0.43548242601606596,
+      "OPEN": 6,
+      "decided": 33489,
+      "accuracy": 0.4355161396279375,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 7476,
@@ -297,12 +297,12 @@
     "MODEL_FT_69": {
       "label": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
       "total": 15601,
-      "HIT": 5385,
+      "HIT": 5387,
       "MISS": 9315,
       "UNRESOLVED": 895,
-      "OPEN": 6,
-      "decided": 14700,
-      "accuracy": 0.3663265306122449,
+      "OPEN": 4,
+      "decided": 14702,
+      "accuracy": 0.36641273296150184,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 4728,
@@ -564,12 +564,12 @@
     "RESULT_1X2": {
       "label": "1X2 · konečný výsledok",
       "total": 26984,
-      "HIT": 23512,
+      "HIT": 23514,
       "MISS": 3246,
       "UNRESOLVED": 222,
-      "OPEN": 4,
-      "decided": 26758,
-      "accuracy": 0.8786904850885716,
+      "OPEN": 2,
+      "decided": 26760,
+      "accuracy": 0.8786995515695067,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8490,
@@ -736,7 +736,7 @@
       "pressureAway": 100,
       "pressure": 100,
       "pressureSide": "Vyrovnaný",
-      "status": "OPEN",
+      "status": "HIT",
       "modelProbability": 0.230343,
       "modelStatus": "SHADOW_VALIDATED",
       "modelCalibrationBin": "20-30",
@@ -750,7 +750,10 @@
       "modelValidationMatches": 1422,
       "modelRelativeLogLossGain": 0.1021,
       "modelRelativeBrierGain": 0.1333,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "checkedAt": 1798668748328,
+      "resultMinute": 92,
+      "resultScore": "2:5"
     },
     {
       "id": "2kB3CsDD|MODEL_FT_69|17:2:3",
@@ -820,7 +823,7 @@
       "pressureAway": 100,
       "pressure": 100,
       "pressureSide": "Vyrovnaný",
-      "status": "OPEN",
+      "status": "HIT",
       "modelProbability": 0.230343,
       "modelStatus": "SHADOW_VALIDATED",
       "modelCalibrationBin": "20-30",
@@ -836,7 +839,10 @@
       "modelRelativeBrierGain": 0.1333,
       "modelTarget": "GOAL_UNTIL_REGULATION_FT",
       "captureWindow": "69-85",
-      "separateTracking": true
+      "separateTracking": true,
+      "checkedAt": 1798668748328,
+      "resultMinute": 92,
+      "resultScore": "2:5"
     },
     {
       "id": "2kB3CsDD|RESULT_1X2|8:2:3",
@@ -906,10 +912,13 @@
       "pressureAway": 100,
       "pressure": 100,
       "pressureSide": "Vyrovnaný",
-      "status": "OPEN",
+      "status": "HIT",
       "predictedOutcome": "AWAY",
       "rule": "aktuálne vedenie",
-      "pressureGap": 0
+      "pressureGap": 0,
+      "checkedAt": 1798668748328,
+      "resultMinute": 92,
+      "resultScore": "2:5"
     },
     {
       "id": "dbmZUESs|MODEL_FT|17:2:3",
@@ -1440,249 +1449,6 @@
       "pressureSide": "Estoril",
       "status": "OPEN",
       "predictedTeam": "Estoril"
-    },
-    {
-      "id": "2kB3CsDD|MODEL_FT|15:2:3",
-      "matchId": "2kB3CsDD",
-      "source": "Flashscore",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "competition": "Premier League",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 76,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 81,
-      "createdAt": 1798667832467,
-      "startHome": 2,
-      "startAway": 3,
-      "startGoals": 5,
-      "startStats": {
-        "sot": {
-          "home": 7,
-          "away": 7
-        },
-        "shots": {
-          "home": 18,
-          "away": 19
-        },
-        "off": {
-          "home": 7,
-          "away": 5
-        },
-        "corners": {
-          "home": 9,
-          "away": 5
-        },
-        "possession": {
-          "home": 43,
-          "away": 57
-        },
-        "xg": {
-          "home": 2.24,
-          "away": 1.71
-        },
-        "xgot": {
-          "home": 3.3,
-          "away": 2.06
-        },
-        "box": {
-          "home": 13,
-          "away": 12
-        },
-        "touches": {
-          "home": 27,
-          "away": 34
-        },
-        "big": {
-          "home": 3,
-          "away": 3
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "Vyrovnaný",
-      "status": "OPEN",
-      "modelProbability": 0.272399,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 583.6167,
-      "modelCalibrationError": 0.0063,
-      "modelMinimumOdds": 3.96,
-      "simulationMinimumOdds": 3.96,
-      "simulationOddsLockedAt": 1798667832467,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T22:00:03.478Z",
-      "modelValidationMatches": 1422,
-      "modelRelativeLogLossGain": 0.1021,
-      "modelRelativeBrierGain": 0.1333,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
-    },
-    {
-      "id": "2kB3CsDD|MODEL_FT_69|15:2:3",
-      "matchId": "2kB3CsDD",
-      "source": "Flashscore",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "competition": "Premier League",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 76,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 81,
-      "createdAt": 1798667832467,
-      "startHome": 2,
-      "startAway": 3,
-      "startGoals": 5,
-      "startStats": {
-        "sot": {
-          "home": 7,
-          "away": 7
-        },
-        "shots": {
-          "home": 18,
-          "away": 19
-        },
-        "off": {
-          "home": 7,
-          "away": 5
-        },
-        "corners": {
-          "home": 9,
-          "away": 5
-        },
-        "possession": {
-          "home": 43,
-          "away": 57
-        },
-        "xg": {
-          "home": 2.24,
-          "away": 1.71
-        },
-        "xgot": {
-          "home": 3.3,
-          "away": 2.06
-        },
-        "box": {
-          "home": 13,
-          "away": 12
-        },
-        "touches": {
-          "home": 27,
-          "away": 34
-        },
-        "big": {
-          "home": 3,
-          "away": 3
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "Vyrovnaný",
-      "status": "OPEN",
-      "modelProbability": 0.272399,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 583.6167,
-      "modelCalibrationError": 0.0063,
-      "modelMinimumOdds": 3.96,
-      "simulationMinimumOdds": 3.96,
-      "simulationOddsLockedAt": 1798667832467,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T22:00:03.478Z",
-      "modelValidationMatches": 1422,
-      "modelRelativeLogLossGain": 0.1021,
-      "modelRelativeBrierGain": 0.1333,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true
-    },
-    {
-      "id": "2kB3CsDD|RESULT_1X2|7:2:3",
-      "matchId": "2kB3CsDD",
-      "source": "Flashscore",
-      "home": "Aston Villa",
-      "away": "Liverpool",
-      "competition": "Premier League",
-      "target": "RESULT_1X2",
-      "targetLabel": "1X2 · konečný výsledok",
-      "startMinute": 76,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 81,
-      "createdAt": 1798667832467,
-      "startHome": 2,
-      "startAway": 3,
-      "startGoals": 5,
-      "startStats": {
-        "sot": {
-          "home": 7,
-          "away": 7
-        },
-        "shots": {
-          "home": 18,
-          "away": 19
-        },
-        "off": {
-          "home": 7,
-          "away": 5
-        },
-        "corners": {
-          "home": 9,
-          "away": 5
-        },
-        "possession": {
-          "home": 43,
-          "away": 57
-        },
-        "xg": {
-          "home": 2.24,
-          "away": 1.71
-        },
-        "xgot": {
-          "home": 3.3,
-          "away": 2.06
-        },
-        "box": {
-          "home": 13,
-          "away": 12
-        },
-        "touches": {
-          "home": 27,
-          "away": 34
-        },
-        "big": {
-          "home": 3,
-          "away": 3
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "Vyrovnaný",
-      "status": "OPEN",
-      "predictedOutcome": "AWAY",
-      "rule": "aktuálne vedenie",
-      "pressureGap": 0
     },
     {
       "id": "KStVnOlQ|MODEL_15|16:0:3",
@@ -2347,6 +2113,258 @@
       "checkedAt": 1798668364289,
       "resultMinute": 92,
       "resultScore": "3:3"
+    },
+    {
+      "id": "2kB3CsDD|MODEL_FT|15:2:3",
+      "matchId": "2kB3CsDD",
+      "source": "Flashscore",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "competition": "Premier League",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 76,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 81,
+      "createdAt": 1798667832467,
+      "startHome": 2,
+      "startAway": 3,
+      "startGoals": 5,
+      "startStats": {
+        "sot": {
+          "home": 7,
+          "away": 7
+        },
+        "shots": {
+          "home": 18,
+          "away": 19
+        },
+        "off": {
+          "home": 7,
+          "away": 5
+        },
+        "corners": {
+          "home": 9,
+          "away": 5
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": {
+          "home": 2.24,
+          "away": 1.71
+        },
+        "xgot": {
+          "home": 3.3,
+          "away": 2.06
+        },
+        "box": {
+          "home": 13,
+          "away": 12
+        },
+        "touches": {
+          "home": 27,
+          "away": 34
+        },
+        "big": {
+          "home": 3,
+          "away": 3
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 100,
+      "pressure": 100,
+      "pressureSide": "Vyrovnaný",
+      "status": "HIT",
+      "modelProbability": 0.272399,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 583.6167,
+      "modelCalibrationError": 0.0063,
+      "modelMinimumOdds": 3.96,
+      "simulationMinimumOdds": 3.96,
+      "simulationOddsLockedAt": 1798667832467,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T22:00:03.478Z",
+      "modelValidationMatches": 1422,
+      "modelRelativeLogLossGain": 0.1021,
+      "modelRelativeBrierGain": 0.1333,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "checkedAt": 1798668748328,
+      "resultMinute": 92,
+      "resultScore": "2:5"
+    },
+    {
+      "id": "2kB3CsDD|MODEL_FT_69|15:2:3",
+      "matchId": "2kB3CsDD",
+      "source": "Flashscore",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "competition": "Premier League",
+      "target": "MODEL_FT_69",
+      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
+      "startMinute": 76,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 81,
+      "createdAt": 1798667832467,
+      "startHome": 2,
+      "startAway": 3,
+      "startGoals": 5,
+      "startStats": {
+        "sot": {
+          "home": 7,
+          "away": 7
+        },
+        "shots": {
+          "home": 18,
+          "away": 19
+        },
+        "off": {
+          "home": 7,
+          "away": 5
+        },
+        "corners": {
+          "home": 9,
+          "away": 5
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": {
+          "home": 2.24,
+          "away": 1.71
+        },
+        "xgot": {
+          "home": 3.3,
+          "away": 2.06
+        },
+        "box": {
+          "home": 13,
+          "away": 12
+        },
+        "touches": {
+          "home": 27,
+          "away": 34
+        },
+        "big": {
+          "home": 3,
+          "away": 3
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 100,
+      "pressure": 100,
+      "pressureSide": "Vyrovnaný",
+      "status": "HIT",
+      "modelProbability": 0.272399,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 583.6167,
+      "modelCalibrationError": 0.0063,
+      "modelMinimumOdds": 3.96,
+      "simulationMinimumOdds": 3.96,
+      "simulationOddsLockedAt": 1798667832467,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-30T22:00:03.478Z",
+      "modelValidationMatches": 1422,
+      "modelRelativeLogLossGain": 0.1021,
+      "modelRelativeBrierGain": 0.1333,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "69-85",
+      "separateTracking": true,
+      "checkedAt": 1798668748328,
+      "resultMinute": 92,
+      "resultScore": "2:5"
+    },
+    {
+      "id": "2kB3CsDD|RESULT_1X2|7:2:3",
+      "matchId": "2kB3CsDD",
+      "source": "Flashscore",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "competition": "Premier League",
+      "target": "RESULT_1X2",
+      "targetLabel": "1X2 · konečný výsledok",
+      "startMinute": 76,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 81,
+      "createdAt": 1798667832467,
+      "startHome": 2,
+      "startAway": 3,
+      "startGoals": 5,
+      "startStats": {
+        "sot": {
+          "home": 7,
+          "away": 7
+        },
+        "shots": {
+          "home": 18,
+          "away": 19
+        },
+        "off": {
+          "home": 7,
+          "away": 5
+        },
+        "corners": {
+          "home": 9,
+          "away": 5
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": {
+          "home": 2.24,
+          "away": 1.71
+        },
+        "xgot": {
+          "home": 3.3,
+          "away": 2.06
+        },
+        "box": {
+          "home": 13,
+          "away": 12
+        },
+        "touches": {
+          "home": 27,
+          "away": 34
+        },
+        "big": {
+          "home": 3,
+          "away": 3
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 100,
+      "pressure": 100,
+      "pressureSide": "Vyrovnaný",
+      "status": "HIT",
+      "predictedOutcome": "AWAY",
+      "rule": "aktuálne vedenie",
+      "pressureGap": 0,
+      "checkedAt": 1798668748328,
+      "resultMinute": 92,
+      "resultScore": "2:5"
     },
     {
       "id": "zF9xzKMi|MODEL_15|15:1:1",
