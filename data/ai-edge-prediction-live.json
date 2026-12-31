@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-31T15:45:45.959Z",
-  "feed_collected_at": "2026-12-31T15:41:37.094Z",
-  "total_predictions": 473974,
+  "updated_at": "2026-12-31T15:49:34.208Z",
+  "feed_collected_at": "2026-12-31T15:45:37.842Z",
+  "total_predictions": 473987,
   "counts": {
     "HIT": 224850,
-    "MISS": 208623,
+    "MISS": 208627,
     "UNRESOLVED": 40450,
-    "OPEN": 51
+    "OPEN": 60
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 64544,
+      "total": 64546,
       "HIT": 24994,
       "MISS": 33553,
       "UNRESOLVED": 5994,
-      "OPEN": 3,
+      "OPEN": 5,
       "decided": 58547,
       "accuracy": 0.4269048798401284,
       "match_level": {
@@ -37,20 +37,20 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 63077,
+      "total": 63080,
       "HIT": 34320,
       "MISS": 24136,
       "UNRESOLVED": 4615,
-      "OPEN": 6,
+      "OPEN": 9,
       "decided": 58456,
       "accuracy": 0.5871082523607499,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8458,
+        "total": 8459,
         "HIT": 4342,
         "MISS": 3625,
         "UNRESOLVED": 490,
-        "OPEN": 1,
+        "OPEN": 2,
         "decided": 7967,
         "accuracy": 0.5449981172335886
       },
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 43480,
+      "total": 43483,
       "HIT": 14322,
-      "MISS": 20731,
+      "MISS": 20734,
       "UNRESOLVED": 8412,
       "OPEN": 15,
-      "decided": 35053,
-      "accuracy": 0.40858129118763015,
+      "decided": 35056,
+      "accuracy": 0.40854632587859424,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 2989,
@@ -95,13 +95,13 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 114240,
+      "total": 114243,
       "HIT": 58117,
-      "MISS": 42527,
+      "MISS": 42528,
       "UNRESOLVED": 13577,
-      "OPEN": 19,
-      "decided": 100644,
-      "accuracy": 0.5774512141806765,
+      "OPEN": 21,
+      "decided": 100645,
+      "accuracy": 0.5774454766754434,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8422,
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 80378,
+      "total": 80379,
       "HIT": 30243,
       "MISS": 46798,
       "UNRESOLVED": 3333,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 77041,
       "accuracy": 0.3925572097973806,
       "match_level": {
@@ -541,20 +541,20 @@
     },
     "BTTS": {
       "label": "BTTS · oba tímy skórujú",
-      "total": 10155,
+      "total": 10156,
       "HIT": 4031,
       "MISS": 5069,
       "UNRESOLVED": 1055,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 9100,
       "accuracy": 0.442967032967033,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 6792,
+        "total": 6793,
         "HIT": 2759,
         "MISS": 3228,
         "UNRESOLVED": 805,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 5987,
         "accuracy": 0.4608318022381827
       },
@@ -585,6 +585,891 @@
     }
   },
   "predictions": [
+    {
+      "id": "nPNiLmFE|MODEL_15|11:1:1",
+      "matchId": "nPNiLmFE",
+      "source": "Flashscore",
+      "home": "Ammanford",
+      "away": "Trefelin",
+      "competition": "Cymru Premier",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 55,
+      "deadlineMinute": 75,
+      "actionableAfterMinute": 60,
+      "createdAt": 1798731937842,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 3
+        },
+        "shots": {
+          "home": 11,
+          "away": 8
+        },
+        "off": {
+          "home": 10,
+          "away": 5
+        },
+        "corners": {
+          "home": 8,
+          "away": 3
+        },
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 1.9079666666666666,
+        "ready": true
+      },
+      "pressureHome": 56,
+      "pressureAway": 51,
+      "pressure": 56,
+      "pressureSide": "Ammanford",
+      "status": "OPEN",
+      "modelProbability": 0.422475,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 514.3313,
+      "modelCalibrationError": 0.002,
+      "modelMinimumOdds": 2.5,
+      "simulationMinimumOdds": 2.5,
+      "simulationOddsLockedAt": 1798731937842,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T15:48:26.555Z",
+      "modelValidationMatches": 1641,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "nPNiLmFE|MODEL_25|11:1:1",
+      "matchId": "nPNiLmFE",
+      "source": "Flashscore",
+      "home": "Ammanford",
+      "away": "Trefelin",
+      "competition": "Cymru Premier",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 55,
+      "deadlineMinute": 85,
+      "actionableAfterMinute": 60,
+      "createdAt": 1798731937842,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 3
+        },
+        "shots": {
+          "home": 11,
+          "away": 8
+        },
+        "off": {
+          "home": 10,
+          "away": 5
+        },
+        "corners": {
+          "home": 8,
+          "away": 3
+        },
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 1.9079666666666666,
+        "ready": true
+      },
+      "pressureHome": 56,
+      "pressureAway": 51,
+      "pressure": 56,
+      "pressureSide": "Ammanford",
+      "status": "OPEN",
+      "modelProbability": 0.655028,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 588.6767,
+      "modelCalibrationError": 0.0004,
+      "modelMinimumOdds": 1.61,
+      "simulationMinimumOdds": 1.61,
+      "simulationOddsLockedAt": 1798731937842,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T15:48:26.555Z",
+      "modelValidationMatches": 1630,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "nPNiLmFE|15|11:1:1",
+      "matchId": "nPNiLmFE",
+      "source": "Flashscore",
+      "home": "Ammanford",
+      "away": "Trefelin",
+      "competition": "Cymru Premier",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 55,
+      "deadlineMinute": 75,
+      "actionableAfterMinute": 60,
+      "createdAt": 1798731937842,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 3
+        },
+        "shots": {
+          "home": 11,
+          "away": 8
+        },
+        "off": {
+          "home": 10,
+          "away": 5
+        },
+        "corners": {
+          "home": 8,
+          "away": 3
+        },
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 1.9079666666666666,
+        "ready": true
+      },
+      "pressureHome": 56,
+      "pressureAway": 51,
+      "pressure": 56,
+      "pressureSide": "Ammanford",
+      "status": "OPEN"
+    },
+    {
+      "id": "nPNiLmFE|25|11:1:1",
+      "matchId": "nPNiLmFE",
+      "source": "Flashscore",
+      "home": "Ammanford",
+      "away": "Trefelin",
+      "competition": "Cymru Premier",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 55,
+      "deadlineMinute": 85,
+      "actionableAfterMinute": 60,
+      "createdAt": 1798731937842,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 3
+        },
+        "shots": {
+          "home": 11,
+          "away": 8
+        },
+        "off": {
+          "home": 10,
+          "away": 5
+        },
+        "corners": {
+          "home": 8,
+          "away": 3
+        },
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 1.9079666666666666,
+        "ready": true
+      },
+      "pressureHome": 56,
+      "pressureAway": 51,
+      "pressure": 56,
+      "pressureSide": "Ammanford",
+      "status": "OPEN"
+    },
+    {
+      "id": "IP1fYuI0|25|11:0:0",
+      "matchId": "IP1fYuI0",
+      "source": "Flashscore",
+      "home": "Jerusalem FC",
+      "away": "Shimshon Tel Aviv",
+      "competition": "Liga Alef South",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 59,
+      "deadlineMinute": 89,
+      "actionableAfterMinute": 64,
+      "createdAt": 1798731937842,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 4,
+          "away": 2
+        },
+        "off": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 5,
+          "away": 0
+        },
+        "possession": {
+          "home": 63,
+          "away": 37
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.9079666666666666,
+        "ready": true
+      },
+      "pressureHome": 38,
+      "pressureAway": 6,
+      "pressure": 38,
+      "pressureSide": "Jerusalem FC",
+      "status": "OPEN"
+    },
+    {
+      "id": "0SRhfX4T|MODEL_15|4:0:0",
+      "matchId": "0SRhfX4T",
+      "source": "Flashscore",
+      "home": "Sohar",
+      "away": "Saham",
+      "competition": "Professional League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 23,
+      "deadlineMinute": 43,
+      "actionableAfterMinute": 28,
+      "createdAt": 1798731937842,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 1,
+          "away": 3
+        },
+        "off": {
+          "home": 1,
+          "away": 3
+        },
+        "corners": {
+          "home": 0,
+          "away": 3
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 5,
+        "minutes": 1.9079666666666666,
+        "ready": true
+      },
+      "pressureHome": 3,
+      "pressureAway": 21,
+      "pressure": 21,
+      "pressureSide": "Saham",
+      "status": "OPEN",
+      "modelProbability": 0.343334,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1107.7674,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 3.1,
+      "simulationMinimumOdds": 3.1,
+      "simulationOddsLockedAt": 1798731937842,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T15:48:26.555Z",
+      "modelValidationMatches": 1641,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "0SRhfX4T|MODEL_25|4:0:0",
+      "matchId": "0SRhfX4T",
+      "source": "Flashscore",
+      "home": "Sohar",
+      "away": "Saham",
+      "competition": "Professional League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 23,
+      "deadlineMinute": 53,
+      "actionableAfterMinute": 28,
+      "createdAt": 1798731937842,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 1,
+          "away": 3
+        },
+        "off": {
+          "home": 1,
+          "away": 3
+        },
+        "corners": {
+          "home": 0,
+          "away": 3
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 5,
+        "minutes": 1.9079666666666666,
+        "ready": true
+      },
+      "pressureHome": 3,
+      "pressureAway": 21,
+      "pressure": 21,
+      "pressureSide": "Saham",
+      "status": "OPEN",
+      "modelProbability": 0.537971,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 960.8087,
+      "modelCalibrationError": 0.0064,
+      "modelMinimumOdds": 1.98,
+      "simulationMinimumOdds": 1.98,
+      "simulationOddsLockedAt": 1798731937842,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T15:48:26.555Z",
+      "modelValidationMatches": 1630,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "h0mbtbbC|MODEL_15|6:0:0",
+      "matchId": "h0mbtbbC",
+      "source": "Flashscore",
+      "home": "Al Kholood",
+      "away": "Al Hazem",
+      "competition": "Saudi Professional League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 32,
+      "deadlineMinute": 52,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798731937842,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 2
+        },
+        "shots": {
+          "home": 4,
+          "away": 3
+        },
+        "off": {
+          "home": 2,
+          "away": 0
+        },
+        "corners": {
+          "home": 5,
+          "away": 0
+        },
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "xg": {
+          "home": 0.52,
+          "away": 0.09
+        },
+        "xgot": {
+          "home": 0.98,
+          "away": 0.07
+        },
+        "box": {
+          "home": 2,
+          "away": 2
+        },
+        "touches": {
+          "home": 11,
+          "away": 4
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 15,
+        "minutes": 1.9079666666666666,
+        "ready": true
+      },
+      "pressureHome": 53,
+      "pressureAway": 34,
+      "pressure": 53,
+      "pressureSide": "Al Kholood",
+      "status": "OPEN",
+      "modelProbability": 0.376251,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1107.7674,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 2.83,
+      "simulationMinimumOdds": 2.83,
+      "simulationOddsLockedAt": 1798731937842,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T15:48:26.555Z",
+      "modelValidationMatches": 1641,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "h0mbtbbC|MODEL_25|6:0:0",
+      "matchId": "h0mbtbbC",
+      "source": "Flashscore",
+      "home": "Al Kholood",
+      "away": "Al Hazem",
+      "competition": "Saudi Professional League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 32,
+      "deadlineMinute": 62,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798731937842,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 2
+        },
+        "shots": {
+          "home": 4,
+          "away": 3
+        },
+        "off": {
+          "home": 2,
+          "away": 0
+        },
+        "corners": {
+          "home": 5,
+          "away": 0
+        },
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "xg": {
+          "home": 0.52,
+          "away": 0.09
+        },
+        "xgot": {
+          "home": 0.98,
+          "away": 0.07
+        },
+        "box": {
+          "home": 2,
+          "away": 2
+        },
+        "touches": {
+          "home": 11,
+          "away": 4
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 15,
+        "minutes": 1.9079666666666666,
+        "ready": true
+      },
+      "pressureHome": 53,
+      "pressureAway": 34,
+      "pressure": 53,
+      "pressureSide": "Al Kholood",
+      "status": "OPEN",
+      "modelProbability": 0.587137,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 960.8087,
+      "modelCalibrationError": 0.0064,
+      "modelMinimumOdds": 1.81,
+      "simulationMinimumOdds": 1.81,
+      "simulationOddsLockedAt": 1798731937842,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T15:48:26.555Z",
+      "modelValidationMatches": 1630,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "h0mbtbbC|15|6:0:0",
+      "matchId": "h0mbtbbC",
+      "source": "Flashscore",
+      "home": "Al Kholood",
+      "away": "Al Hazem",
+      "competition": "Saudi Professional League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 32,
+      "deadlineMinute": 52,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798731937842,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 2
+        },
+        "shots": {
+          "home": 4,
+          "away": 3
+        },
+        "off": {
+          "home": 2,
+          "away": 0
+        },
+        "corners": {
+          "home": 5,
+          "away": 0
+        },
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "xg": {
+          "home": 0.52,
+          "away": 0.09
+        },
+        "xgot": {
+          "home": 0.98,
+          "away": 0.07
+        },
+        "box": {
+          "home": 2,
+          "away": 2
+        },
+        "touches": {
+          "home": 11,
+          "away": 4
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 15,
+        "minutes": 1.9079666666666666,
+        "ready": true
+      },
+      "pressureHome": 53,
+      "pressureAway": 34,
+      "pressure": 53,
+      "pressureSide": "Al Kholood",
+      "status": "OPEN"
+    },
+    {
+      "id": "h0mbtbbC|25|6:0:0",
+      "matchId": "h0mbtbbC",
+      "source": "Flashscore",
+      "home": "Al Kholood",
+      "away": "Al Hazem",
+      "competition": "Saudi Professional League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 32,
+      "deadlineMinute": 62,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798731937842,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 2
+        },
+        "shots": {
+          "home": 4,
+          "away": 3
+        },
+        "off": {
+          "home": 2,
+          "away": 0
+        },
+        "corners": {
+          "home": 5,
+          "away": 0
+        },
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "xg": {
+          "home": 0.52,
+          "away": 0.09
+        },
+        "xgot": {
+          "home": 0.98,
+          "away": 0.07
+        },
+        "box": {
+          "home": 2,
+          "away": 2
+        },
+        "touches": {
+          "home": 11,
+          "away": 4
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 15,
+        "minutes": 1.9079666666666666,
+        "ready": true
+      },
+      "pressureHome": 53,
+      "pressureAway": 34,
+      "pressure": 53,
+      "pressureSide": "Al Kholood",
+      "status": "OPEN"
+    },
+    {
+      "id": "h0mbtbbC|NEXT_TEAM|6:0:0",
+      "matchId": "h0mbtbbC",
+      "source": "Flashscore",
+      "home": "Al Kholood",
+      "away": "Al Hazem",
+      "competition": "Saudi Professional League",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 32,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798731937842,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 2
+        },
+        "shots": {
+          "home": 4,
+          "away": 3
+        },
+        "off": {
+          "home": 2,
+          "away": 0
+        },
+        "corners": {
+          "home": 5,
+          "away": 0
+        },
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "xg": {
+          "home": 0.52,
+          "away": 0.09
+        },
+        "xgot": {
+          "home": 0.98,
+          "away": 0.07
+        },
+        "box": {
+          "home": 2,
+          "away": 2
+        },
+        "touches": {
+          "home": 11,
+          "away": 4
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 15,
+        "minutes": 1.9079666666666666,
+        "ready": true
+      },
+      "pressureHome": 53,
+      "pressureAway": 34,
+      "pressure": 53,
+      "pressureSide": "Al Kholood",
+      "status": "OPEN",
+      "predictedTeam": "Al Kholood"
+    },
+    {
+      "id": "h0mbtbbC|BTTS|0:0",
+      "matchId": "h0mbtbbC",
+      "source": "Flashscore",
+      "home": "Al Kholood",
+      "away": "Al Hazem",
+      "competition": "Saudi Professional League",
+      "target": "BTTS",
+      "targetLabel": "BTTS · oba tímy skórujú",
+      "startMinute": 32,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798731937842,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 2
+        },
+        "shots": {
+          "home": 4,
+          "away": 3
+        },
+        "off": {
+          "home": 2,
+          "away": 0
+        },
+        "corners": {
+          "home": 5,
+          "away": 0
+        },
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "xg": {
+          "home": 0.52,
+          "away": 0.09
+        },
+        "xgot": {
+          "home": 0.98,
+          "away": 0.07
+        },
+        "box": {
+          "home": 2,
+          "away": 2
+        },
+        "touches": {
+          "home": 11,
+          "away": 4
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 15,
+        "minutes": 1.9079666666666666,
+        "ready": true
+      },
+      "pressureHome": 53,
+      "pressureAway": 34,
+      "pressure": 53,
+      "pressureSide": "Al Kholood",
+      "status": "OPEN",
+      "scorelessPressure": 34
+    },
     {
       "id": "nPNiLmFE|MODEL_15|10:1:1",
       "matchId": "nPNiLmFE",
@@ -2495,89 +3380,6 @@
       "modelRelativeBrierGain": 0.0291
     },
     {
-      "id": "h0mbtbbC|MODEL_15|2:0:0",
-      "matchId": "h0mbtbbC",
-      "source": "Flashscore",
-      "home": "Al Kholood",
-      "away": "Al Hazem",
-      "competition": "Saudi Professional League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 10,
-      "deadlineMinute": 30,
-      "actionableAfterMinute": 15,
-      "createdAt": 1798730593539,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 0
-        },
-        "shots": {
-          "home": 1,
-          "away": 1
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 2,
-          "away": 0
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": {
-          "home": 0.04,
-          "away": 0.03
-        },
-        "xgot": {
-          "home": 0.24,
-          "away": 0
-        },
-        "box": {
-          "home": 0,
-          "away": 1
-        },
-        "touches": {
-          "home": 0,
-          "away": 2
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 14,
-      "pressureAway": 1,
-      "pressure": 14,
-      "pressureSide": "Al Kholood",
-      "status": "OPEN",
-      "modelProbability": 0.338869,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1107.1509,
-      "modelCalibrationError": 0.004,
-      "modelMinimumOdds": 3.14,
-      "simulationMinimumOdds": 3.14,
-      "simulationOddsLockedAt": 1798730593539,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T15:25:47.253Z",
-      "modelValidationMatches": 1640,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "h0mbtbbC|MODEL_25|2:0:0",
       "matchId": "h0mbtbbC",
       "source": "Flashscore",
@@ -2659,6 +3461,91 @@
       "modelValidationMatches": 1629,
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "h0mbtbbC|MODEL_15|2:0:0",
+      "matchId": "h0mbtbbC",
+      "source": "Flashscore",
+      "home": "Al Kholood",
+      "away": "Al Hazem",
+      "competition": "Saudi Professional League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 10,
+      "deadlineMinute": 30,
+      "actionableAfterMinute": 15,
+      "createdAt": 1798730593539,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 0
+        },
+        "shots": {
+          "home": 1,
+          "away": 1
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 2,
+          "away": 0
+        },
+        "possession": {
+          "home": 45,
+          "away": 55
+        },
+        "xg": {
+          "home": 0.04,
+          "away": 0.03
+        },
+        "xgot": {
+          "home": 0.24,
+          "away": 0
+        },
+        "box": {
+          "home": 0,
+          "away": 1
+        },
+        "touches": {
+          "home": 0,
+          "away": 2
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 14,
+      "pressureAway": 1,
+      "pressure": 14,
+      "pressureSide": "Al Kholood",
+      "status": "MISS",
+      "modelProbability": 0.338869,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1107.1509,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 3.14,
+      "simulationMinimumOdds": 3.14,
+      "simulationOddsLockedAt": 1798730593539,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T15:25:47.253Z",
+      "modelValidationMatches": 1640,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798731937842,
+      "resultScore": "0:0"
     },
     {
       "id": "nPNiLmFE|MODEL_15|9:1:1",
@@ -3814,74 +4701,6 @@
       "modelRelativeBrierGain": 0.0287
     },
     {
-      "id": "nPNiLmFE|MODEL_15|7:1:1",
-      "matchId": "nPNiLmFE",
-      "source": "Flashscore",
-      "home": "Ammanford",
-      "away": "Trefelin",
-      "competition": "Cymru Premier",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 35,
-      "deadlineMinute": 55,
-      "actionableAfterMinute": 40,
-      "createdAt": 1798729734977,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 3
-        },
-        "shots": {
-          "home": 4,
-          "away": 6
-        },
-        "off": {
-          "home": 3,
-          "away": 3
-        },
-        "corners": {
-          "home": 6,
-          "away": 3
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 31,
-      "pressureAway": 42,
-      "pressure": 42,
-      "pressureSide": "Trefelin",
-      "status": "OPEN",
-      "modelProbability": 0.398621,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1107.1509,
-      "modelCalibrationError": 0.004,
-      "modelMinimumOdds": 2.67,
-      "simulationMinimumOdds": 2.67,
-      "simulationOddsLockedAt": 1798729734977,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T15:12:12.101Z",
-      "modelValidationMatches": 1640,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "nPNiLmFE|MODEL_25|7:1:1",
       "matchId": "nPNiLmFE",
       "source": "Flashscore",
@@ -4061,74 +4880,6 @@
       "predictedTeam": "Trefelin"
     },
     {
-      "id": "IP1fYuI0|MODEL_15|7:0:0",
-      "matchId": "IP1fYuI0",
-      "source": "Flashscore",
-      "home": "Jerusalem FC",
-      "away": "Shimshon Tel Aviv",
-      "competition": "Liga Alef South",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 38,
-      "deadlineMinute": 58,
-      "actionableAfterMinute": 43,
-      "createdAt": 1798729734977,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 0
-        },
-        "shots": {
-          "home": 4,
-          "away": 2
-        },
-        "off": {
-          "home": 2,
-          "away": 2
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 58,
-          "away": 42
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 31,
-      "pressureAway": 6,
-      "pressure": 31,
-      "pressureSide": "Jerusalem FC",
-      "status": "OPEN",
-      "modelProbability": 0.35792,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1107.1509,
-      "modelCalibrationError": 0.004,
-      "modelMinimumOdds": 2.97,
-      "simulationMinimumOdds": 2.97,
-      "simulationOddsLockedAt": 1798729734977,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T15:12:12.101Z",
-      "modelValidationMatches": 1640,
-      "modelRelativeLogLossGain": 0.0114,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "IP1fYuI0|MODEL_25|7:0:0",
       "matchId": "IP1fYuI0",
       "source": "Flashscore",
@@ -4195,6 +4946,146 @@
       "modelValidationMatches": 1629,
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "nPNiLmFE|MODEL_15|7:1:1",
+      "matchId": "nPNiLmFE",
+      "source": "Flashscore",
+      "home": "Ammanford",
+      "away": "Trefelin",
+      "competition": "Cymru Premier",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 35,
+      "deadlineMinute": 55,
+      "actionableAfterMinute": 40,
+      "createdAt": 1798729734977,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 3
+        },
+        "shots": {
+          "home": 4,
+          "away": 6
+        },
+        "off": {
+          "home": 3,
+          "away": 3
+        },
+        "corners": {
+          "home": 6,
+          "away": 3
+        },
+        "possession": {
+          "home": 54,
+          "away": 46
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 31,
+      "pressureAway": 42,
+      "pressure": 42,
+      "pressureSide": "Trefelin",
+      "status": "MISS",
+      "modelProbability": 0.398621,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1107.1509,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 2.67,
+      "simulationMinimumOdds": 2.67,
+      "simulationOddsLockedAt": 1798729734977,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T15:12:12.101Z",
+      "modelValidationMatches": 1640,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798731937842,
+      "resultScore": "1:1"
+    },
+    {
+      "id": "IP1fYuI0|MODEL_15|7:0:0",
+      "matchId": "IP1fYuI0",
+      "source": "Flashscore",
+      "home": "Jerusalem FC",
+      "away": "Shimshon Tel Aviv",
+      "competition": "Liga Alef South",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 38,
+      "deadlineMinute": 58,
+      "actionableAfterMinute": 43,
+      "createdAt": 1798729734977,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 4,
+          "away": 2
+        },
+        "off": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 3,
+          "away": 0
+        },
+        "possession": {
+          "home": 58,
+          "away": 42
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 31,
+      "pressureAway": 6,
+      "pressure": 31,
+      "pressureSide": "Jerusalem FC",
+      "status": "MISS",
+      "modelProbability": 0.35792,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1107.1509,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 2.97,
+      "simulationMinimumOdds": 2.97,
+      "simulationOddsLockedAt": 1798729734977,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T15:12:12.101Z",
+      "modelValidationMatches": 1640,
+      "modelRelativeLogLossGain": 0.0114,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798731937842,
+      "resultScore": "0:0"
     },
     {
       "id": "xtHm5j3c|MODEL_15|15:0:1",
@@ -6100,74 +6991,6 @@
       "actualTeam": "Al Karma"
     },
     {
-      "id": "IP1fYuI0|MODEL_25|5:0:0",
-      "matchId": "IP1fYuI0",
-      "source": "Flashscore",
-      "home": "Jerusalem FC",
-      "away": "Shimshon Tel Aviv",
-      "competition": "Liga Alef South",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 26,
-      "deadlineMinute": 56,
-      "actionableAfterMinute": 31,
-      "createdAt": 1798729005251,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 0
-        },
-        "shots": {
-          "home": 4,
-          "away": 1
-        },
-        "off": {
-          "home": 2,
-          "away": 1
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 65,
-          "away": 35
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 33,
-      "pressureAway": 3,
-      "pressure": 33,
-      "pressureSide": "Jerusalem FC",
-      "status": "OPEN",
-      "modelProbability": 0.551666,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 959.9447,
-      "modelCalibrationError": 0.0059,
-      "modelMinimumOdds": 1.93,
-      "simulationMinimumOdds": 1.93,
-      "simulationOddsLockedAt": 1798729005251,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T14:59:21.709Z",
-      "modelValidationMatches": 1628,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0287
-    },
-    {
       "id": "nPNiLmFE|MODEL_15|4:0:1",
       "matchId": "nPNiLmFE",
       "source": "Flashscore",
@@ -6553,6 +7376,76 @@
       "modelRelativeLogLossGain": 0.0116,
       "modelRelativeBrierGain": 0.0156,
       "checkedAt": 1798731350064,
+      "resultScore": "0:0"
+    },
+    {
+      "id": "IP1fYuI0|MODEL_25|5:0:0",
+      "matchId": "IP1fYuI0",
+      "source": "Flashscore",
+      "home": "Jerusalem FC",
+      "away": "Shimshon Tel Aviv",
+      "competition": "Liga Alef South",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 26,
+      "deadlineMinute": 56,
+      "actionableAfterMinute": 31,
+      "createdAt": 1798729005251,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 4,
+          "away": 1
+        },
+        "off": {
+          "home": 2,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 0
+        },
+        "possession": {
+          "home": 65,
+          "away": 35
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 33,
+      "pressureAway": 3,
+      "pressure": 33,
+      "pressureSide": "Jerusalem FC",
+      "status": "MISS",
+      "modelProbability": 0.551666,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 959.9447,
+      "modelCalibrationError": 0.0059,
+      "modelMinimumOdds": 1.93,
+      "simulationMinimumOdds": 1.93,
+      "simulationOddsLockedAt": 1798729005251,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T14:59:21.709Z",
+      "modelValidationMatches": 1628,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0287,
+      "checkedAt": 1798731937842,
       "resultScore": "0:0"
     },
     {
@@ -7842,942 +8735,6 @@
       "modelTarget": "GOAL_UNTIL_REGULATION_FT",
       "resultScore": "0:2",
       "checkedAt": 1798729991779
-    },
-    {
-      "id": "tlQKQZCD|MODEL_FT_69|15:0:2",
-      "matchId": "tlQKQZCD",
-      "source": "Flashscore",
-      "home": "Polisi Tanzania",
-      "away": "Simba",
-      "competition": "Ligi Kuu Bara",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 75,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 80,
-      "createdAt": 1798728635861,
-      "startHome": 0,
-      "startAway": 2,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 3
-        },
-        "shots": {
-          "home": 8,
-          "away": 6
-        },
-        "off": {
-          "home": 7,
-          "away": 3
-        },
-        "corners": {
-          "home": 1,
-          "away": 0
-        },
-        "possession": {
-          "home": 46,
-          "away": 54
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 32,
-      "pressureAway": 37,
-      "pressure": 37,
-      "pressureSide": "Simba",
-      "status": "MISS",
-      "modelProbability": 0.267291,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 584.1833,
-      "modelCalibrationError": 0.0063,
-      "modelMinimumOdds": 4.03,
-      "simulationMinimumOdds": 4.03,
-      "simulationOddsLockedAt": 1798728635861,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T14:54:58.347Z",
-      "modelValidationMatches": 1422,
-      "modelRelativeLogLossGain": 0.1021,
-      "modelRelativeBrierGain": 0.1333,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "resultScore": "0:2",
-      "checkedAt": 1798729991779
-    },
-    {
-      "id": "2DBLOdPa|MODEL_15|18:0:3",
-      "matchId": "2DBLOdPa",
-      "source": "Flashscore",
-      "home": "Bugesera",
-      "away": "APR",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 90,
-      "deadlineMinute": 110,
-      "actionableAfterMinute": 95,
-      "createdAt": 1798728635861,
-      "startHome": 0,
-      "startAway": 3,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 8
-        },
-        "shots": {
-          "home": 6,
-          "away": 15
-        },
-        "off": {
-          "home": 3,
-          "away": 7
-        },
-        "corners": {
-          "home": 2,
-          "away": 8
-        },
-        "possession": {
-          "home": 46,
-          "away": 54
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 40,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "APR",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.47145,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 514.0985,
-      "modelCalibrationError": 0.0021,
-      "modelMinimumOdds": 2.24,
-      "simulationMinimumOdds": 2.24,
-      "simulationOddsLockedAt": 1798728635861,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T14:54:02.498Z",
-      "modelValidationMatches": 1639,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "resultScore": "0:3",
-      "checkedAt": 1798729005251
-    },
-    {
-      "id": "KnkjrKTa|MODEL_15|16:2:0",
-      "matchId": "KnkjrKTa",
-      "source": "Flashscore",
-      "home": "Al Ettifaq",
-      "away": "Al Fayha",
-      "competition": "Saudi Professional League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 81,
-      "deadlineMinute": 101,
-      "actionableAfterMinute": 86,
-      "createdAt": 1798728635861,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 8,
-          "away": 2
-        },
-        "shots": {
-          "home": 13,
-          "away": 13
-        },
-        "off": {
-          "home": 3,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 8
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": {
-          "home": 1.99,
-          "away": 1.13
-        },
-        "xgot": {
-          "home": 2.15,
-          "away": 0.25
-        },
-        "box": {
-          "home": 9,
-          "away": 8
-        },
-        "touches": {
-          "home": 21,
-          "away": 18
-        },
-        "big": {
-          "home": 4,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 86,
-      "pressure": 100,
-      "pressureSide": "Al Ettifaq",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.492429,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 514.0985,
-      "modelCalibrationError": 0.0021,
-      "modelMinimumOdds": 2.15,
-      "simulationMinimumOdds": 2.15,
-      "simulationOddsLockedAt": 1798728635861,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T14:54:02.498Z",
-      "modelValidationMatches": 1639,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "resultScore": "2:1",
-      "checkedAt": 1798729734977
-    },
-    {
-      "id": "KnkjrKTa|MODEL_FT|16:2:0",
-      "matchId": "KnkjrKTa",
-      "source": "Flashscore",
-      "home": "Al Ettifaq",
-      "away": "Al Fayha",
-      "competition": "Saudi Professional League",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 81,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 86,
-      "createdAt": 1798728635861,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 8,
-          "away": 2
-        },
-        "shots": {
-          "home": 13,
-          "away": 13
-        },
-        "off": {
-          "home": 3,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 8
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": {
-          "home": 1.99,
-          "away": 1.13
-        },
-        "xgot": {
-          "home": 2.15,
-          "away": 0.25
-        },
-        "box": {
-          "home": 9,
-          "away": 8
-        },
-        "touches": {
-          "home": 21,
-          "away": 18
-        },
-        "big": {
-          "home": 4,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 86,
-      "pressure": 100,
-      "pressureSide": "Al Ettifaq",
-      "status": "MISS",
-      "modelProbability": 0.241473,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 584.1833,
-      "modelCalibrationError": 0.0063,
-      "modelMinimumOdds": 4.48,
-      "simulationMinimumOdds": 4.48,
-      "simulationOddsLockedAt": 1798728635861,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T14:54:58.347Z",
-      "modelValidationMatches": 1422,
-      "modelRelativeLogLossGain": 0.1021,
-      "modelRelativeBrierGain": 0.1333,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "2:1",
-      "checkedAt": 1798729734977
-    },
-    {
-      "id": "KnkjrKTa|MODEL_FT_69|16:2:0",
-      "matchId": "KnkjrKTa",
-      "source": "Flashscore",
-      "home": "Al Ettifaq",
-      "away": "Al Fayha",
-      "competition": "Saudi Professional League",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 81,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 86,
-      "createdAt": 1798728635861,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 8,
-          "away": 2
-        },
-        "shots": {
-          "home": 13,
-          "away": 13
-        },
-        "off": {
-          "home": 3,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 8
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": {
-          "home": 1.99,
-          "away": 1.13
-        },
-        "xgot": {
-          "home": 2.15,
-          "away": 0.25
-        },
-        "box": {
-          "home": 9,
-          "away": 8
-        },
-        "touches": {
-          "home": 21,
-          "away": 18
-        },
-        "big": {
-          "home": 4,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 86,
-      "pressure": 100,
-      "pressureSide": "Al Ettifaq",
-      "status": "MISS",
-      "modelProbability": 0.241473,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 584.1833,
-      "modelCalibrationError": 0.0063,
-      "modelMinimumOdds": 4.48,
-      "simulationMinimumOdds": 4.48,
-      "simulationOddsLockedAt": 1798728635861,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T14:54:58.347Z",
-      "modelValidationMatches": 1422,
-      "modelRelativeLogLossGain": 0.1021,
-      "modelRelativeBrierGain": 0.1333,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "resultScore": "2:1",
-      "checkedAt": 1798729734977
-    },
-    {
-      "id": "KnkjrKTa|NEXT_TEAM|16:2:0",
-      "matchId": "KnkjrKTa",
-      "source": "Flashscore",
-      "home": "Al Ettifaq",
-      "away": "Al Fayha",
-      "competition": "Saudi Professional League",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 81,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 86,
-      "createdAt": 1798728635861,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 8,
-          "away": 2
-        },
-        "shots": {
-          "home": 13,
-          "away": 13
-        },
-        "off": {
-          "home": 3,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 8
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": {
-          "home": 1.99,
-          "away": 1.13
-        },
-        "xgot": {
-          "home": 2.15,
-          "away": 0.25
-        },
-        "box": {
-          "home": 9,
-          "away": 8
-        },
-        "touches": {
-          "home": 21,
-          "away": 18
-        },
-        "big": {
-          "home": 4,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 86,
-      "pressure": 100,
-      "pressureSide": "Al Ettifaq",
-      "status": "MISS",
-      "predictedTeam": "Al Ettifaq",
-      "resultScore": "2:1",
-      "checkedAt": 1798729734977
-    },
-    {
-      "id": "KnkjrKTa|RESULT_1X2|8:2:0",
-      "matchId": "KnkjrKTa",
-      "source": "Flashscore",
-      "home": "Al Ettifaq",
-      "away": "Al Fayha",
-      "competition": "Saudi Professional League",
-      "target": "RESULT_1X2",
-      "targetLabel": "1X2 · konečný výsledok",
-      "startMinute": 81,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 86,
-      "createdAt": 1798728635861,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 8,
-          "away": 2
-        },
-        "shots": {
-          "home": 13,
-          "away": 13
-        },
-        "off": {
-          "home": 3,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 8
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": {
-          "home": 1.99,
-          "away": 1.13
-        },
-        "xgot": {
-          "home": 2.15,
-          "away": 0.25
-        },
-        "box": {
-          "home": 9,
-          "away": 8
-        },
-        "touches": {
-          "home": 21,
-          "away": 18
-        },
-        "big": {
-          "home": 4,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 86,
-      "pressure": 100,
-      "pressureSide": "Al Ettifaq",
-      "status": "HIT",
-      "predictedOutcome": "HOME",
-      "rule": "aktuálne vedenie",
-      "pressureGap": 14,
-      "resultScore": "2:1",
-      "checkedAt": 1798729734977,
-      "actualOutcome": "HOME"
-    },
-    {
-      "id": "xtHm5j3c|MODEL_15|11:0:1",
-      "matchId": "xtHm5j3c",
-      "source": "Flashscore",
-      "home": "Al Gharraf",
-      "away": "Al Karma",
-      "competition": "Stars League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 57,
-      "deadlineMinute": 77,
-      "actionableAfterMinute": 62,
-      "createdAt": 1798728635861,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 5
-        },
-        "shots": {
-          "home": 6,
-          "away": 7
-        },
-        "off": {
-          "home": 5,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 38,
-          "away": 62
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 28,
-      "pressureAway": 55,
-      "pressure": 55,
-      "pressureSide": "Al Karma",
-      "status": "MISS",
-      "modelProbability": 0.397759,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1106.0543,
-      "modelCalibrationError": 0.0039,
-      "modelMinimumOdds": 2.67,
-      "simulationMinimumOdds": 2.67,
-      "simulationOddsLockedAt": 1798728635861,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T14:54:02.498Z",
-      "modelValidationMatches": 1639,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798729991779,
-      "resultScore": "0:1"
-    },
-    {
-      "id": "xtHm5j3c|MODEL_25|11:0:1",
-      "matchId": "xtHm5j3c",
-      "source": "Flashscore",
-      "home": "Al Gharraf",
-      "away": "Al Karma",
-      "competition": "Stars League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 57,
-      "deadlineMinute": 87,
-      "actionableAfterMinute": 62,
-      "createdAt": 1798728635861,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 5
-        },
-        "shots": {
-          "home": 6,
-          "away": 7
-        },
-        "off": {
-          "home": 5,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 38,
-          "away": 62
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 28,
-      "pressureAway": 55,
-      "pressure": 55,
-      "pressureSide": "Al Karma",
-      "status": "MISS",
-      "modelProbability": 0.621322,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 588.1827,
-      "modelCalibrationError": 0.0002,
-      "modelMinimumOdds": 1.69,
-      "simulationMinimumOdds": 1.69,
-      "simulationOddsLockedAt": 1798728635861,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T14:54:02.498Z",
-      "modelValidationMatches": 1628,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0287,
-      "checkedAt": 1798730593539,
-      "resultScore": "0:1"
-    },
-    {
-      "id": "xtHm5j3c|15|11:0:1",
-      "matchId": "xtHm5j3c",
-      "source": "Flashscore",
-      "home": "Al Gharraf",
-      "away": "Al Karma",
-      "competition": "Stars League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 57,
-      "deadlineMinute": 77,
-      "actionableAfterMinute": 62,
-      "createdAt": 1798728635861,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 5
-        },
-        "shots": {
-          "home": 6,
-          "away": 7
-        },
-        "off": {
-          "home": 5,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 38,
-          "away": 62
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 28,
-      "pressureAway": 55,
-      "pressure": 55,
-      "pressureSide": "Al Karma",
-      "status": "MISS",
-      "checkedAt": 1798729991779,
-      "resultScore": "0:1"
-    },
-    {
-      "id": "xtHm5j3c|25|11:0:1",
-      "matchId": "xtHm5j3c",
-      "source": "Flashscore",
-      "home": "Al Gharraf",
-      "away": "Al Karma",
-      "competition": "Stars League",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 57,
-      "deadlineMinute": 87,
-      "actionableAfterMinute": 62,
-      "createdAt": 1798728635861,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 5
-        },
-        "shots": {
-          "home": 6,
-          "away": 7
-        },
-        "off": {
-          "home": 5,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 38,
-          "away": 62
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 28,
-      "pressureAway": 55,
-      "pressure": 55,
-      "pressureSide": "Al Karma",
-      "status": "MISS",
-      "checkedAt": 1798730593539,
-      "resultScore": "0:1"
-    },
-    {
-      "id": "xtHm5j3c|NEXT_TEAM|11:0:1",
-      "matchId": "xtHm5j3c",
-      "source": "Flashscore",
-      "home": "Al Gharraf",
-      "away": "Al Karma",
-      "competition": "Stars League",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 57,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 62,
-      "createdAt": 1798728635861,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 5
-        },
-        "shots": {
-          "home": 6,
-          "away": 7
-        },
-        "off": {
-          "home": 5,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 38,
-          "away": 62
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 28,
-      "pressureAway": 55,
-      "pressure": 55,
-      "pressureSide": "Al Karma",
-      "status": "HIT",
-      "predictedTeam": "Al Karma",
-      "checkedAt": 1798730714278,
-      "resultMinute": 91,
-      "resultScore": "0:2",
-      "actualTeam": "Al Karma"
-    },
-    {
-      "id": "nPNiLmFE|MODEL_15|2:0:0",
-      "matchId": "nPNiLmFE",
-      "source": "Flashscore",
-      "home": "Ammanford",
-      "away": "Trefelin",
-      "competition": "Cymru Premier",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 12,
-      "deadlineMinute": 32,
-      "actionableAfterMinute": 17,
-      "createdAt": 1798728349873,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 1
-        },
-        "shots": {
-          "home": 2,
-          "away": 1
-        },
-        "off": {
-          "home": 2,
-          "away": 0
-        },
-        "corners": {
-          "home": 1,
-          "away": 0
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 2,
-        "away": 0,
-        "minutes": 2.0406833333333334,
-        "ready": true
-      },
-      "pressureHome": 10,
-      "pressureAway": 9,
-      "pressure": 10,
-      "pressureSide": "Ammanford",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.338177,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1106.0543,
-      "modelCalibrationError": 0.0039,
-      "modelMinimumOdds": 3.15,
-      "simulationMinimumOdds": 3.15,
-      "simulationOddsLockedAt": 1798728349873,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T14:49:18.997Z",
-      "modelValidationMatches": 1639,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798729734977,
-      "resultMinute": 35,
-      "resultScore": "1:1"
     }
   ]
 }
