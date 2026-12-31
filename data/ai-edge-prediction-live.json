@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-31T09:07:14.809Z",
-  "feed_collected_at": "2026-12-31T09:03:32.284Z",
-  "total_predictions": 472793,
+  "updated_at": "2026-12-31T09:11:21.377Z",
+  "feed_collected_at": "2026-12-31T09:07:30.322Z",
+  "total_predictions": 472800,
   "counts": {
     "HIT": 224353,
     "MISS": 208092,
     "UNRESOLVED": 40342,
-    "OPEN": 6
+    "OPEN": 13
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 64430,
+      "total": 64431,
       "HIT": 24954,
       "MISS": 33491,
       "UNRESOLVED": 5984,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 58445,
       "accuracy": 0.426965523141415,
       "match_level": {
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 62966,
+      "total": 62967,
       "HIT": 34262,
       "MISS": 24093,
       "UNRESOLVED": 4610,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 58355,
       "accuracy": 0.5871304943877989,
       "match_level": {
@@ -59,11 +59,11 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 43175,
+      "total": 43176,
       "HIT": 14230,
       "MISS": 20578,
       "UNRESOLVED": 8366,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 34808,
       "accuracy": 0.4088140657320156,
       "match_level": {
@@ -95,11 +95,11 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 113986,
+      "total": 113987,
       "HIT": 58007,
       "MISS": 42425,
       "UNRESOLVED": 13553,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 100432,
       "accuracy": 0.5775748765333758,
       "match_level": {
@@ -461,30 +461,30 @@
     },
     "FT_EARLY_45_55": {
       "label": "FT EARLY · gól do konca zápasu (45–55)",
-      "total": 11423,
+      "total": 11424,
       "HIT": 8295,
       "MISS": 2781,
       "UNRESOLVED": 347,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 11076,
       "accuracy": 0.7489165763813651,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 5756,
+        "total": 5757,
         "HIT": 4256,
         "MISS": 1314,
         "UNRESOLVED": 186,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 5570,
         "accuracy": 0.7640933572710952
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
-        "total": 5756,
+        "total": 5757,
         "HIT": 4256,
         "MISS": 1314,
         "UNRESOLVED": 186,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 5570,
         "accuracy": 0.7640933572710952,
         "stake_per_pick": 1,
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 80239,
+      "total": 80240,
       "HIT": 30190,
       "MISS": 46723,
       "UNRESOLVED": 3325,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 76913,
       "accuracy": 0.3925214203060601,
       "match_level": {
@@ -541,11 +541,11 @@
     },
     "BTTS": {
       "label": "BTTS · oba tímy skórujú",
-      "total": 10138,
+      "total": 10139,
       "HIT": 4026,
       "MISS": 5060,
       "UNRESOLVED": 1051,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 9086,
       "accuracy": 0.4430992736077482,
       "match_level": {
@@ -585,6 +585,543 @@
     }
   },
   "predictions": [
+    {
+      "id": "d8jjAgpg|MODEL_15|9:0:2",
+      "matchId": "d8jjAgpg",
+      "source": "Flashscore",
+      "home": "Central Coast Mariners",
+      "away": "Melbourne City",
+      "competition": "A-League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 49,
+      "deadlineMinute": 69,
+      "actionableAfterMinute": 54,
+      "createdAt": 1798708050322,
+      "startHome": 0,
+      "startAway": 2,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 4
+        },
+        "shots": {
+          "home": 6,
+          "away": 12
+        },
+        "off": {
+          "home": 2,
+          "away": 5
+        },
+        "corners": {
+          "home": 1,
+          "away": 6
+        },
+        "possession": {
+          "home": 54,
+          "away": 46
+        },
+        "xg": {
+          "home": 0.39,
+          "away": 1.55
+        },
+        "xgot": {
+          "home": 0.21,
+          "away": 1.72
+        },
+        "box": {
+          "home": 5,
+          "away": 12
+        },
+        "touches": {
+          "home": 5,
+          "away": 22
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 74,
+      "pressureAway": 94,
+      "pressure": 94,
+      "pressureSide": "Melbourne City",
+      "status": "OPEN",
+      "modelProbability": 0.439207,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 512.743,
+      "modelCalibrationError": 0.0022,
+      "modelMinimumOdds": 2.41,
+      "simulationMinimumOdds": 2.41,
+      "simulationOddsLockedAt": 1798708050322,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T09:10:01.920Z",
+      "modelValidationMatches": 1639,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "d8jjAgpg|MODEL_25|9:0:2",
+      "matchId": "d8jjAgpg",
+      "source": "Flashscore",
+      "home": "Central Coast Mariners",
+      "away": "Melbourne City",
+      "competition": "A-League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 49,
+      "deadlineMinute": 79,
+      "actionableAfterMinute": 54,
+      "createdAt": 1798708050322,
+      "startHome": 0,
+      "startAway": 2,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 4
+        },
+        "shots": {
+          "home": 6,
+          "away": 12
+        },
+        "off": {
+          "home": 2,
+          "away": 5
+        },
+        "corners": {
+          "home": 1,
+          "away": 6
+        },
+        "possession": {
+          "home": 54,
+          "away": 46
+        },
+        "xg": {
+          "home": 0.39,
+          "away": 1.55
+        },
+        "xgot": {
+          "home": 0.21,
+          "away": 1.72
+        },
+        "box": {
+          "home": 5,
+          "away": 12
+        },
+        "touches": {
+          "home": 5,
+          "away": 22
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 74,
+      "pressureAway": 94,
+      "pressure": 94,
+      "pressureSide": "Melbourne City",
+      "status": "OPEN",
+      "modelProbability": 0.675074,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 588.5215,
+      "modelCalibrationError": 0.0004,
+      "modelMinimumOdds": 1.56,
+      "simulationMinimumOdds": 1.56,
+      "simulationOddsLockedAt": 1798708050322,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T09:10:01.920Z",
+      "modelValidationMatches": 1628,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "d8jjAgpg|FT_EARLY_45_55|9:0:2",
+      "matchId": "d8jjAgpg",
+      "source": "Flashscore",
+      "home": "Central Coast Mariners",
+      "away": "Melbourne City",
+      "competition": "A-League",
+      "target": "FT_EARLY_45_55",
+      "targetLabel": "FT EARLY · gól do konca zápasu (45–55)",
+      "startMinute": 49,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 54,
+      "createdAt": 1798708050322,
+      "startHome": 0,
+      "startAway": 2,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 4
+        },
+        "shots": {
+          "home": 6,
+          "away": 12
+        },
+        "off": {
+          "home": 2,
+          "away": 5
+        },
+        "corners": {
+          "home": 1,
+          "away": 6
+        },
+        "possession": {
+          "home": 54,
+          "away": 46
+        },
+        "xg": {
+          "home": 0.39,
+          "away": 1.55
+        },
+        "xgot": {
+          "home": 0.21,
+          "away": 1.72
+        },
+        "box": {
+          "home": 5,
+          "away": 12
+        },
+        "touches": {
+          "home": 5,
+          "away": 22
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 74,
+      "pressureAway": 94,
+      "pressure": 94,
+      "pressureSide": "Melbourne City",
+      "status": "OPEN",
+      "modelProbability": 0.620373,
+      "modelFairOdds": 1.61,
+      "modelStatus": "SHADOW_VALIDATED",
+      "experimentalModel": false,
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 173,
+      "modelCalibrationError": 0.0181,
+      "modelMinimumOdds": 1.75,
+      "simulationMinimumOdds": 1.75,
+      "simulationOddsLockedAt": 1798708050322,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-11-27T17:32:46.676Z",
+      "modelValidationMatches": 364,
+      "modelRelativeLogLossGain": 0.0301,
+      "modelRelativeBrierGain": 0.0347,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "45-55",
+      "separateTracking": true,
+      "historicalAuditSamples": 3437
+    },
+    {
+      "id": "d8jjAgpg|15|9:0:2",
+      "matchId": "d8jjAgpg",
+      "source": "Flashscore",
+      "home": "Central Coast Mariners",
+      "away": "Melbourne City",
+      "competition": "A-League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 49,
+      "deadlineMinute": 69,
+      "actionableAfterMinute": 54,
+      "createdAt": 1798708050322,
+      "startHome": 0,
+      "startAway": 2,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 4
+        },
+        "shots": {
+          "home": 6,
+          "away": 12
+        },
+        "off": {
+          "home": 2,
+          "away": 5
+        },
+        "corners": {
+          "home": 1,
+          "away": 6
+        },
+        "possession": {
+          "home": 54,
+          "away": 46
+        },
+        "xg": {
+          "home": 0.39,
+          "away": 1.55
+        },
+        "xgot": {
+          "home": 0.21,
+          "away": 1.72
+        },
+        "box": {
+          "home": 5,
+          "away": 12
+        },
+        "touches": {
+          "home": 5,
+          "away": 22
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 74,
+      "pressureAway": 94,
+      "pressure": 94,
+      "pressureSide": "Melbourne City",
+      "status": "OPEN"
+    },
+    {
+      "id": "d8jjAgpg|25|9:0:2",
+      "matchId": "d8jjAgpg",
+      "source": "Flashscore",
+      "home": "Central Coast Mariners",
+      "away": "Melbourne City",
+      "competition": "A-League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 49,
+      "deadlineMinute": 79,
+      "actionableAfterMinute": 54,
+      "createdAt": 1798708050322,
+      "startHome": 0,
+      "startAway": 2,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 4
+        },
+        "shots": {
+          "home": 6,
+          "away": 12
+        },
+        "off": {
+          "home": 2,
+          "away": 5
+        },
+        "corners": {
+          "home": 1,
+          "away": 6
+        },
+        "possession": {
+          "home": 54,
+          "away": 46
+        },
+        "xg": {
+          "home": 0.39,
+          "away": 1.55
+        },
+        "xgot": {
+          "home": 0.21,
+          "away": 1.72
+        },
+        "box": {
+          "home": 5,
+          "away": 12
+        },
+        "touches": {
+          "home": 5,
+          "away": 22
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 74,
+      "pressureAway": 94,
+      "pressure": 94,
+      "pressureSide": "Melbourne City",
+      "status": "OPEN"
+    },
+    {
+      "id": "d8jjAgpg|NEXT_TEAM|9:0:2",
+      "matchId": "d8jjAgpg",
+      "source": "Flashscore",
+      "home": "Central Coast Mariners",
+      "away": "Melbourne City",
+      "competition": "A-League",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 49,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 54,
+      "createdAt": 1798708050322,
+      "startHome": 0,
+      "startAway": 2,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 4
+        },
+        "shots": {
+          "home": 6,
+          "away": 12
+        },
+        "off": {
+          "home": 2,
+          "away": 5
+        },
+        "corners": {
+          "home": 1,
+          "away": 6
+        },
+        "possession": {
+          "home": 54,
+          "away": 46
+        },
+        "xg": {
+          "home": 0.39,
+          "away": 1.55
+        },
+        "xgot": {
+          "home": 0.21,
+          "away": 1.72
+        },
+        "box": {
+          "home": 5,
+          "away": 12
+        },
+        "touches": {
+          "home": 5,
+          "away": 22
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 74,
+      "pressureAway": 94,
+      "pressure": 94,
+      "pressureSide": "Melbourne City",
+      "status": "OPEN",
+      "predictedTeam": "Melbourne City"
+    },
+    {
+      "id": "d8jjAgpg|BTTS|0:2",
+      "matchId": "d8jjAgpg",
+      "source": "Flashscore",
+      "home": "Central Coast Mariners",
+      "away": "Melbourne City",
+      "competition": "A-League",
+      "target": "BTTS",
+      "targetLabel": "BTTS · oba tímy skórujú",
+      "startMinute": 49,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 54,
+      "createdAt": 1798708050322,
+      "startHome": 0,
+      "startAway": 2,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 4
+        },
+        "shots": {
+          "home": 6,
+          "away": 12
+        },
+        "off": {
+          "home": 2,
+          "away": 5
+        },
+        "corners": {
+          "home": 1,
+          "away": 6
+        },
+        "possession": {
+          "home": 54,
+          "away": 46
+        },
+        "xg": {
+          "home": 0.39,
+          "away": 1.55
+        },
+        "xgot": {
+          "home": 0.21,
+          "away": 1.72
+        },
+        "box": {
+          "home": 5,
+          "away": 12
+        },
+        "touches": {
+          "home": 5,
+          "away": 22
+        },
+        "big": {
+          "home": 3,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 74,
+      "pressureAway": 94,
+      "pressure": 94,
+      "pressureSide": "Melbourne City",
+      "status": "OPEN",
+      "scorelessPressure": 74
+    },
     {
       "id": "d8jjAgpg|MODEL_15|8:0:1",
       "matchId": "d8jjAgpg",
@@ -9527,457 +10064,6 @@
       "pressureHome": 25,
       "pressureAway": 58,
       "pressure": 58,
-      "pressureSide": "Saprissa",
-      "status": "HIT",
-      "checkedAt": 1798688513020,
-      "resultMinute": 80,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "vJxxBPaL|NEXT_TEAM|14:0:1",
-      "matchId": "vJxxBPaL",
-      "source": "Flashscore",
-      "home": "Cartagines",
-      "away": "Saprissa",
-      "competition": "Primera Division - Apertura - Final",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 70,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 75,
-      "createdAt": 1798687906660,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 4
-        },
-        "shots": {
-          "home": 4,
-          "away": 8
-        },
-        "off": {
-          "home": 3,
-          "away": 4
-        },
-        "corners": {
-          "home": 2,
-          "away": 5
-        },
-        "possession": {
-          "home": 64,
-          "away": 36
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 25,
-      "pressureAway": 58,
-      "pressure": 58,
-      "pressureSide": "Saprissa",
-      "status": "MISS",
-      "predictedTeam": "Saprissa",
-      "checkedAt": 1798688513020,
-      "resultMinute": 80,
-      "resultScore": "1:1",
-      "actualTeam": "Cartagines"
-    },
-    {
-      "id": "vJxxBPaL|RESULT_1X2|7:0:1",
-      "matchId": "vJxxBPaL",
-      "source": "Flashscore",
-      "home": "Cartagines",
-      "away": "Saprissa",
-      "competition": "Primera Division - Apertura - Final",
-      "target": "RESULT_1X2",
-      "targetLabel": "1X2 · konečný výsledok",
-      "startMinute": 70,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 75,
-      "createdAt": 1798687906660,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 4
-        },
-        "shots": {
-          "home": 4,
-          "away": 8
-        },
-        "off": {
-          "home": 3,
-          "away": 4
-        },
-        "corners": {
-          "home": 2,
-          "away": 5
-        },
-        "possession": {
-          "home": 64,
-          "away": 36
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 25,
-      "pressureAway": 58,
-      "pressure": 58,
-      "pressureSide": "Saprissa",
-      "status": "HIT",
-      "predictedOutcome": "AWAY",
-      "rule": "aktuálne vedenie",
-      "pressureGap": -33,
-      "checkedAt": 1798688513020,
-      "resultMinute": 80,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "vJxxBPaL|BTTS|0:1",
-      "matchId": "vJxxBPaL",
-      "source": "Flashscore",
-      "home": "Cartagines",
-      "away": "Saprissa",
-      "competition": "Primera Division - Apertura - Final",
-      "target": "BTTS",
-      "targetLabel": "BTTS · oba tímy skórujú",
-      "startMinute": 70,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 75,
-      "createdAt": 1798687906660,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 4
-        },
-        "shots": {
-          "home": 4,
-          "away": 8
-        },
-        "off": {
-          "home": 3,
-          "away": 4
-        },
-        "corners": {
-          "home": 2,
-          "away": 5
-        },
-        "possession": {
-          "home": 64,
-          "away": 36
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 25,
-      "pressureAway": 58,
-      "pressure": 58,
-      "pressureSide": "Saprissa",
-      "status": "HIT",
-      "scorelessPressure": 25,
-      "checkedAt": 1798688513020,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "vJxxBPaL|MODEL_15|12:0:1",
-      "matchId": "vJxxBPaL",
-      "source": "Flashscore",
-      "home": "Cartagines",
-      "away": "Saprissa",
-      "competition": "Primera Division - Apertura - Final",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 60,
-      "deadlineMinute": 80,
-      "actionableAfterMinute": 65,
-      "createdAt": 1798687294669,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 4
-        },
-        "shots": {
-          "home": 2,
-          "away": 7
-        },
-        "off": {
-          "home": 1,
-          "away": 3
-        },
-        "corners": {
-          "home": 1,
-          "away": 4
-        },
-        "possession": {
-          "home": 62,
-          "away": 38
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 15,
-        "minutes": 2.0117333333333334,
-        "ready": true
-      },
-      "pressureHome": 16,
-      "pressureAway": 68,
-      "pressure": 68,
-      "pressureSide": "Saprissa",
-      "status": "HIT",
-      "modelProbability": 0.394448,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1107.6585,
-      "modelCalibrationError": 0.0038,
-      "modelMinimumOdds": 2.69,
-      "simulationMinimumOdds": 2.69,
-      "simulationOddsLockedAt": 1798687294669,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T03:25:07.673Z",
-      "modelValidationMatches": 1639,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798688513020,
-      "resultMinute": 80,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "vJxxBPaL|MODEL_25|12:0:1",
-      "matchId": "vJxxBPaL",
-      "source": "Flashscore",
-      "home": "Cartagines",
-      "away": "Saprissa",
-      "competition": "Primera Division - Apertura - Final",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 60,
-      "deadlineMinute": 90,
-      "actionableAfterMinute": 65,
-      "createdAt": 1798687294669,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 4
-        },
-        "shots": {
-          "home": 2,
-          "away": 7
-        },
-        "off": {
-          "home": 1,
-          "away": 3
-        },
-        "corners": {
-          "home": 1,
-          "away": 4
-        },
-        "possession": {
-          "home": 62,
-          "away": 38
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 15,
-        "minutes": 2.0117333333333334,
-        "ready": true
-      },
-      "pressureHome": 16,
-      "pressureAway": 68,
-      "pressure": 68,
-      "pressureSide": "Saprissa",
-      "status": "HIT",
-      "modelProbability": 0.616331,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 588.7124,
-      "modelCalibrationError": 0.0004,
-      "modelMinimumOdds": 1.71,
-      "simulationMinimumOdds": 1.71,
-      "simulationOddsLockedAt": 1798687294669,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T03:25:07.673Z",
-      "modelValidationMatches": 1628,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0287,
-      "checkedAt": 1798688513020,
-      "resultMinute": 80,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "vJxxBPaL|MODEL_FT|12:0:1",
-      "matchId": "vJxxBPaL",
-      "source": "Flashscore",
-      "home": "Cartagines",
-      "away": "Saprissa",
-      "competition": "Primera Division - Apertura - Final",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 60,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 65,
-      "createdAt": 1798687294669,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 4
-        },
-        "shots": {
-          "home": 2,
-          "away": 7
-        },
-        "off": {
-          "home": 1,
-          "away": 3
-        },
-        "corners": {
-          "home": 1,
-          "away": 4
-        },
-        "possession": {
-          "home": 62,
-          "away": 38
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 15,
-        "minutes": 2.0117333333333334,
-        "ready": true
-      },
-      "pressureHome": 16,
-      "pressureAway": 68,
-      "pressure": 68,
-      "pressureSide": "Saprissa",
-      "status": "HIT",
-      "modelProbability": 0.632447,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 286.75,
-      "modelCalibrationError": 0.0285,
-      "modelMinimumOdds": 1.74,
-      "simulationMinimumOdds": 1.74,
-      "simulationOddsLockedAt": 1798687294669,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T03:25:49.919Z",
-      "modelValidationMatches": 1422,
-      "modelRelativeLogLossGain": 0.1021,
-      "modelRelativeBrierGain": 0.1333,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "checkedAt": 1798688513020,
-      "resultMinute": 80,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "vJxxBPaL|15|12:0:1",
-      "matchId": "vJxxBPaL",
-      "source": "Flashscore",
-      "home": "Cartagines",
-      "away": "Saprissa",
-      "competition": "Primera Division - Apertura - Final",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 60,
-      "deadlineMinute": 80,
-      "actionableAfterMinute": 65,
-      "createdAt": 1798687294669,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 4
-        },
-        "shots": {
-          "home": 2,
-          "away": 7
-        },
-        "off": {
-          "home": 1,
-          "away": 3
-        },
-        "corners": {
-          "home": 1,
-          "away": 4
-        },
-        "possession": {
-          "home": 62,
-          "away": 38
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 15,
-        "minutes": 2.0117333333333334,
-        "ready": true
-      },
-      "pressureHome": 16,
-      "pressureAway": 68,
-      "pressure": 68,
       "pressureSide": "Saprissa",
       "status": "HIT",
       "checkedAt": 1798688513020,
