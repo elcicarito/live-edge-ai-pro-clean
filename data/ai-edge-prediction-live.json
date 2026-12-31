@@ -3,25 +3,25 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-31T01:48:31.808Z",
-  "feed_collected_at": "2026-12-31T01:43:29.862Z",
-  "total_predictions": 472628,
+  "updated_at": "2026-12-31T01:53:19.644Z",
+  "feed_collected_at": "2026-12-31T01:47:53.420Z",
+  "total_predictions": 472632,
   "counts": {
     "HIT": 224273,
-    "MISS": 208023,
+    "MISS": 208025,
     "UNRESOLVED": 40308,
-    "OPEN": 24
+    "OPEN": 26
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
       "total": 64415,
       "HIT": 24947,
-      "MISS": 33483,
+      "MISS": 33484,
       "UNRESOLVED": 5982,
-      "OPEN": 3,
-      "decided": 58430,
-      "accuracy": 0.42695533116549717,
+      "OPEN": 2,
+      "decided": 58431,
+      "accuracy": 0.42694802416525474,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8295,
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 43133,
+      "total": 43134,
       "HIT": 14218,
-      "MISS": 20555,
+      "MISS": 20556,
       "UNRESOLVED": 8356,
       "OPEN": 4,
-      "decided": 34773,
-      "accuracy": 0.40888045322520344,
+      "decided": 34774,
+      "accuracy": 0.408868695002013,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 2966,
@@ -131,11 +131,11 @@
     },
     "MODEL_FT": {
       "label": "AI Edge · gól do konca zápasu (60–85)",
-      "total": 35264,
+      "total": 35265,
       "HIT": 14585,
       "MISS": 18910,
       "UNRESOLVED": 1765,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 33495,
       "accuracy": 0.4354381250932975,
       "match_level": {
@@ -296,11 +296,11 @@
     },
     "MODEL_FT_69": {
       "label": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "total": 15603,
+      "total": 15604,
       "HIT": 5387,
       "MISS": 9319,
       "UNRESOLVED": 895,
-      "OPEN": 2,
+      "OPEN": 3,
       "decided": 14706,
       "accuracy": 0.366313069495444,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 80217,
+      "total": 80218,
       "HIT": 30181,
       "MISS": 46712,
       "UNRESOLVED": 3320,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 76893,
       "accuracy": 0.3925064700297816,
       "match_level": {
@@ -585,6 +585,270 @@
     }
   },
   "predictions": [
+    {
+      "id": "xSBBgqXG|MODEL_15|17:5:1",
+      "matchId": "xSBBgqXG",
+      "source": "Flashscore",
+      "home": "Waterhouse",
+      "away": "Chapelton",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 85,
+      "deadlineMinute": 105,
+      "actionableAfterMinute": 90,
+      "createdAt": 1798681673420,
+      "startHome": 5,
+      "startAway": 1,
+      "startGoals": 6,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 3
+        },
+        "shots": {
+          "home": 14,
+          "away": 7
+        },
+        "off": {
+          "home": 9,
+          "away": 4
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 59,
+          "away": 41
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.10265,
+        "ready": true
+      },
+      "pressureHome": 78,
+      "pressureAway": 45,
+      "pressure": 78,
+      "pressureSide": "Waterhouse",
+      "status": "OPEN",
+      "modelProbability": 0.46794,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 512.7985,
+      "modelCalibrationError": 0.0022,
+      "modelMinimumOdds": 2.26,
+      "simulationMinimumOdds": 2.26,
+      "simulationOddsLockedAt": 1798681673420,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T01:51:50.400Z",
+      "modelValidationMatches": 1639,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "xSBBgqXG|MODEL_FT|17:5:1",
+      "matchId": "xSBBgqXG",
+      "source": "Flashscore",
+      "home": "Waterhouse",
+      "away": "Chapelton",
+      "competition": "Premier League",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 85,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 90,
+      "createdAt": 1798681673420,
+      "startHome": 5,
+      "startAway": 1,
+      "startGoals": 6,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 3
+        },
+        "shots": {
+          "home": 14,
+          "away": 7
+        },
+        "off": {
+          "home": 9,
+          "away": 4
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 59,
+          "away": 41
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.10265,
+        "ready": true
+      },
+      "pressureHome": 78,
+      "pressureAway": 45,
+      "pressure": 78,
+      "pressureSide": "Waterhouse",
+      "status": "OPEN",
+      "modelProbability": 0.225216,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 583.2167,
+      "modelCalibrationError": 0.0061,
+      "modelMinimumOdds": 4.8,
+      "simulationMinimumOdds": 4.8,
+      "simulationOddsLockedAt": 1798681673420,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T01:52:36.722Z",
+      "modelValidationMatches": 1422,
+      "modelRelativeLogLossGain": 0.1021,
+      "modelRelativeBrierGain": 0.1333,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "xSBBgqXG|MODEL_FT_69|17:5:1",
+      "matchId": "xSBBgqXG",
+      "source": "Flashscore",
+      "home": "Waterhouse",
+      "away": "Chapelton",
+      "competition": "Premier League",
+      "target": "MODEL_FT_69",
+      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
+      "startMinute": 85,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 90,
+      "createdAt": 1798681673420,
+      "startHome": 5,
+      "startAway": 1,
+      "startGoals": 6,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 3
+        },
+        "shots": {
+          "home": 14,
+          "away": 7
+        },
+        "off": {
+          "home": 9,
+          "away": 4
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 59,
+          "away": 41
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.10265,
+        "ready": true
+      },
+      "pressureHome": 78,
+      "pressureAway": 45,
+      "pressure": 78,
+      "pressureSide": "Waterhouse",
+      "status": "OPEN",
+      "modelProbability": 0.225216,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 583.2167,
+      "modelCalibrationError": 0.0061,
+      "modelMinimumOdds": 4.8,
+      "simulationMinimumOdds": 4.8,
+      "simulationOddsLockedAt": 1798681673420,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T01:52:36.722Z",
+      "modelValidationMatches": 1422,
+      "modelRelativeLogLossGain": 0.1021,
+      "modelRelativeBrierGain": 0.1333,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "69-85",
+      "separateTracking": true
+    },
+    {
+      "id": "xSBBgqXG|NEXT_TEAM|17:5:1",
+      "matchId": "xSBBgqXG",
+      "source": "Flashscore",
+      "home": "Waterhouse",
+      "away": "Chapelton",
+      "competition": "Premier League",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 85,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 90,
+      "createdAt": 1798681673420,
+      "startHome": 5,
+      "startAway": 1,
+      "startGoals": 6,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 3
+        },
+        "shots": {
+          "home": 14,
+          "away": 7
+        },
+        "off": {
+          "home": 9,
+          "away": 4
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 59,
+          "away": 41
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.10265,
+        "ready": true
+      },
+      "pressureHome": 78,
+      "pressureAway": 45,
+      "pressure": 78,
+      "pressureSide": "Waterhouse",
+      "status": "OPEN",
+      "predictedTeam": "Waterhouse"
+    },
     {
       "id": "xSBBgqXG|MODEL_15|16:5:1",
       "matchId": "xSBBgqXG",
@@ -1669,74 +1933,6 @@
       "predictedTeam": "Waterhouse"
     },
     {
-      "id": "xSBBgqXG|MODEL_15|12:5:1",
-      "matchId": "xSBBgqXG",
-      "source": "Flashscore",
-      "home": "Waterhouse",
-      "away": "Chapelton",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 63,
-      "deadlineMinute": 83,
-      "actionableAfterMinute": 68,
-      "createdAt": 1798680358701,
-      "startHome": 5,
-      "startAway": 1,
-      "startGoals": 6,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 3
-        },
-        "shots": {
-          "home": 12,
-          "away": 6
-        },
-        "off": {
-          "home": 7,
-          "away": 3
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 61,
-          "away": 39
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.95035,
-        "ready": true
-      },
-      "pressureHome": 72,
-      "pressureAway": 42,
-      "pressure": 72,
-      "pressureSide": "Waterhouse",
-      "status": "OPEN",
-      "modelProbability": 0.455497,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 512.7985,
-      "modelCalibrationError": 0.0022,
-      "modelMinimumOdds": 2.32,
-      "simulationMinimumOdds": 2.32,
-      "simulationOddsLockedAt": 1798680358701,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T01:29:25.106Z",
-      "modelValidationMatches": 1639,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "xSBBgqXG|MODEL_25|12:5:1",
       "matchId": "xSBBgqXG",
       "source": "Flashscore",
@@ -1872,61 +2068,6 @@
       "modelRelativeLogLossGain": 0.1021,
       "modelRelativeBrierGain": 0.1333,
       "modelTarget": "GOAL_UNTIL_REGULATION_FT"
-    },
-    {
-      "id": "xSBBgqXG|15|12:5:1",
-      "matchId": "xSBBgqXG",
-      "source": "Flashscore",
-      "home": "Waterhouse",
-      "away": "Chapelton",
-      "competition": "Premier League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 63,
-      "deadlineMinute": 83,
-      "actionableAfterMinute": 68,
-      "createdAt": 1798680358701,
-      "startHome": 5,
-      "startAway": 1,
-      "startGoals": 6,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 3
-        },
-        "shots": {
-          "home": 12,
-          "away": 6
-        },
-        "off": {
-          "home": 7,
-          "away": 3
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 61,
-          "away": 39
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.95035,
-        "ready": true
-      },
-      "pressureHome": 72,
-      "pressureAway": 42,
-      "pressure": 72,
-      "pressureSide": "Waterhouse",
-      "status": "OPEN"
     },
     {
       "id": "xSBBgqXG|25|12:5:1",
@@ -2096,6 +2237,133 @@
       "predictedOutcome": "HOME",
       "rule": "aktuálne vedenie",
       "pressureGap": 30
+    },
+    {
+      "id": "xSBBgqXG|MODEL_15|12:5:1",
+      "matchId": "xSBBgqXG",
+      "source": "Flashscore",
+      "home": "Waterhouse",
+      "away": "Chapelton",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 63,
+      "deadlineMinute": 83,
+      "actionableAfterMinute": 68,
+      "createdAt": 1798680358701,
+      "startHome": 5,
+      "startAway": 1,
+      "startGoals": 6,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 3
+        },
+        "shots": {
+          "home": 12,
+          "away": 6
+        },
+        "off": {
+          "home": 7,
+          "away": 3
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 61,
+          "away": 39
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.95035,
+        "ready": true
+      },
+      "pressureHome": 72,
+      "pressureAway": 42,
+      "pressure": 72,
+      "pressureSide": "Waterhouse",
+      "status": "MISS",
+      "modelProbability": 0.455497,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 512.7985,
+      "modelCalibrationError": 0.0022,
+      "modelMinimumOdds": 2.32,
+      "simulationMinimumOdds": 2.32,
+      "simulationOddsLockedAt": 1798680358701,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T01:29:25.106Z",
+      "modelValidationMatches": 1639,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798681673420,
+      "resultScore": "5:1"
+    },
+    {
+      "id": "xSBBgqXG|15|12:5:1",
+      "matchId": "xSBBgqXG",
+      "source": "Flashscore",
+      "home": "Waterhouse",
+      "away": "Chapelton",
+      "competition": "Premier League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 63,
+      "deadlineMinute": 83,
+      "actionableAfterMinute": 68,
+      "createdAt": 1798680358701,
+      "startHome": 5,
+      "startAway": 1,
+      "startGoals": 6,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 3
+        },
+        "shots": {
+          "home": 12,
+          "away": 6
+        },
+        "off": {
+          "home": 7,
+          "away": 3
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 61,
+          "away": 39
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.95035,
+        "ready": true
+      },
+      "pressureHome": 72,
+      "pressureAway": 42,
+      "pressure": 72,
+      "pressureSide": "Waterhouse",
+      "status": "MISS",
+      "checkedAt": 1798681673420,
+      "resultScore": "5:1"
     },
     {
       "id": "xSBBgqXG|MODEL_15|11:4:1",
@@ -8767,270 +9035,6 @@
       "checkedAt": 1798667832467,
       "resultMinute": 83,
       "resultScore": "2:3"
-    },
-    {
-      "id": "dbmZUESs|MODEL_FT|14:1:3",
-      "matchId": "dbmZUESs",
-      "source": "Flashscore",
-      "home": "Lusitania FC",
-      "away": "Leiria",
-      "competition": "Liga Portugal 2",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 72,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798667207763,
-      "startHome": 1,
-      "startAway": 3,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 9
-        },
-        "shots": {
-          "home": 9,
-          "away": 15
-        },
-        "off": {
-          "home": 6,
-          "away": 3
-        },
-        "corners": {
-          "home": 7,
-          "away": 3
-        },
-        "possession": {
-          "home": 55,
-          "away": 45
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 1.99655,
-        "ready": true
-      },
-      "pressureHome": 63,
-      "pressureAway": 96,
-      "pressure": 96,
-      "pressureSide": "Leiria",
-      "status": "HIT",
-      "modelProbability": 0.47011,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 252.8667,
-      "modelCalibrationError": 0.0085,
-      "modelMinimumOdds": 2.28,
-      "simulationMinimumOdds": 2.28,
-      "simulationOddsLockedAt": 1798667207763,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T21:51:08.043Z",
-      "modelValidationMatches": 1422,
-      "modelRelativeLogLossGain": 0.1021,
-      "modelRelativeBrierGain": 0.1333,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "checkedAt": 1798667832467,
-      "resultMinute": 83,
-      "resultScore": "2:3"
-    },
-    {
-      "id": "dbmZUESs|MODEL_FT_69|14:1:3",
-      "matchId": "dbmZUESs",
-      "source": "Flashscore",
-      "home": "Lusitania FC",
-      "away": "Leiria",
-      "competition": "Liga Portugal 2",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 72,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798667207763,
-      "startHome": 1,
-      "startAway": 3,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 9
-        },
-        "shots": {
-          "home": 9,
-          "away": 15
-        },
-        "off": {
-          "home": 6,
-          "away": 3
-        },
-        "corners": {
-          "home": 7,
-          "away": 3
-        },
-        "possession": {
-          "home": 55,
-          "away": 45
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 1.99655,
-        "ready": true
-      },
-      "pressureHome": 63,
-      "pressureAway": 96,
-      "pressure": 96,
-      "pressureSide": "Leiria",
-      "status": "HIT",
-      "modelProbability": 0.47011,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 252.8667,
-      "modelCalibrationError": 0.0085,
-      "modelMinimumOdds": 2.28,
-      "simulationMinimumOdds": 2.28,
-      "simulationOddsLockedAt": 1798667207763,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-30T21:51:08.043Z",
-      "modelValidationMatches": 1422,
-      "modelRelativeLogLossGain": 0.1021,
-      "modelRelativeBrierGain": 0.1333,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "checkedAt": 1798667832467,
-      "resultMinute": 83,
-      "resultScore": "2:3"
-    },
-    {
-      "id": "dbmZUESs|15|14:1:3",
-      "matchId": "dbmZUESs",
-      "source": "Flashscore",
-      "home": "Lusitania FC",
-      "away": "Leiria",
-      "competition": "Liga Portugal 2",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 72,
-      "deadlineMinute": 92,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798667207763,
-      "startHome": 1,
-      "startAway": 3,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 9
-        },
-        "shots": {
-          "home": 9,
-          "away": 15
-        },
-        "off": {
-          "home": 6,
-          "away": 3
-        },
-        "corners": {
-          "home": 7,
-          "away": 3
-        },
-        "possession": {
-          "home": 55,
-          "away": 45
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 1.99655,
-        "ready": true
-      },
-      "pressureHome": 63,
-      "pressureAway": 96,
-      "pressure": 96,
-      "pressureSide": "Leiria",
-      "status": "HIT",
-      "checkedAt": 1798667832467,
-      "resultMinute": 83,
-      "resultScore": "2:3"
-    },
-    {
-      "id": "dbmZUESs|NEXT_TEAM|14:1:3",
-      "matchId": "dbmZUESs",
-      "source": "Flashscore",
-      "home": "Lusitania FC",
-      "away": "Leiria",
-      "competition": "Liga Portugal 2",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 72,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798667207763,
-      "startHome": 1,
-      "startAway": 3,
-      "startGoals": 4,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 9
-        },
-        "shots": {
-          "home": 9,
-          "away": 15
-        },
-        "off": {
-          "home": 6,
-          "away": 3
-        },
-        "corners": {
-          "home": 7,
-          "away": 3
-        },
-        "possession": {
-          "home": 55,
-          "away": 45
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 1.99655,
-        "ready": true
-      },
-      "pressureHome": 63,
-      "pressureAway": 96,
-      "pressure": 96,
-      "pressureSide": "Leiria",
-      "status": "MISS",
-      "predictedTeam": "Leiria",
-      "checkedAt": 1798667832467,
-      "resultMinute": 83,
-      "resultScore": "2:3",
-      "actualTeam": "Lusitania FC"
     }
   ]
 }
