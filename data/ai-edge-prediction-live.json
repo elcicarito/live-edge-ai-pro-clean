@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2026-12-31T06:32:03.603Z",
-  "feed_collected_at": "2026-12-31T06:27:14.023Z",
-  "total_predictions": 472719,
+  "updated_at": "2026-12-31T06:36:33.818Z",
+  "feed_collected_at": "2026-12-31T06:31:50.700Z",
+  "total_predictions": 472724,
   "counts": {
     "HIT": 224302,
-    "MISS": 208064,
+    "MISS": 208065,
     "UNRESOLVED": 40336,
-    "OPEN": 17
+    "OPEN": 21
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 64421,
+      "total": 64422,
       "HIT": 24949,
       "MISS": 33488,
       "UNRESOLVED": 5983,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 58437,
       "accuracy": 0.4269384123072711,
       "match_level": {
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 62959,
+      "total": 62960,
       "HIT": 34255,
       "MISS": 24090,
       "UNRESOLVED": 4610,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 58345,
       "accuracy": 0.5871111491987316,
       "match_level": {
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 43158,
+      "total": 43159,
       "HIT": 14222,
-      "MISS": 20571,
+      "MISS": 20572,
       "UNRESOLVED": 8362,
       "OPEN": 3,
-      "decided": 34793,
-      "accuracy": 0.4087603828356279,
+      "decided": 34794,
+      "accuracy": 0.4087486348220958,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 2968,
@@ -95,11 +95,11 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 113972,
+      "total": 113973,
       "HIT": 57995,
       "MISS": 42421,
       "UNRESOLVED": 13552,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 100416,
       "accuracy": 0.5775474028043339,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 80228,
+      "total": 80229,
       "HIT": 30181,
       "MISS": 46719,
       "UNRESOLVED": 3325,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 76900,
       "accuracy": 0.3924707412223667,
       "match_level": {
@@ -585,6 +585,383 @@
     }
   },
   "predictions": [
+    {
+      "id": "8pHd4fZ8|MODEL_15|11:0:0",
+      "matchId": "8pHd4fZ8",
+      "source": "Flashscore",
+      "home": "Central Coast Mariners W",
+      "away": "Melbourne City W",
+      "competition": "A-League Women",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 58,
+      "deadlineMinute": 78,
+      "actionableAfterMinute": 63,
+      "createdAt": 1798698710700,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 5
+        },
+        "shots": {
+          "home": 3,
+          "away": 10
+        },
+        "off": {
+          "home": 2,
+          "away": 4
+        },
+        "corners": {
+          "home": 3,
+          "away": 4
+        },
+        "possession": {
+          "home": 37,
+          "away": 63
+        },
+        "xg": {
+          "home": 0.08,
+          "away": 0.29
+        },
+        "xgot": {
+          "home": 0.02,
+          "away": 0.33
+        },
+        "box": {
+          "home": 0,
+          "away": 2
+        },
+        "touches": {
+          "home": 3,
+          "away": 11
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 2.5107166666666667,
+        "ready": true
+      },
+      "pressureHome": 24,
+      "pressureAway": 71,
+      "pressure": 71,
+      "pressureSide": "Melbourne City W",
+      "status": "OPEN",
+      "modelProbability": 0.39779,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1107.6585,
+      "modelCalibrationError": 0.0038,
+      "modelMinimumOdds": 2.67,
+      "simulationMinimumOdds": 2.67,
+      "simulationOddsLockedAt": 1798698710700,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T06:35:13.494Z",
+      "modelValidationMatches": 1639,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "8pHd4fZ8|MODEL_25|11:0:0",
+      "matchId": "8pHd4fZ8",
+      "source": "Flashscore",
+      "home": "Central Coast Mariners W",
+      "away": "Melbourne City W",
+      "competition": "A-League Women",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 58,
+      "deadlineMinute": 88,
+      "actionableAfterMinute": 63,
+      "createdAt": 1798698710700,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 5
+        },
+        "shots": {
+          "home": 3,
+          "away": 10
+        },
+        "off": {
+          "home": 2,
+          "away": 4
+        },
+        "corners": {
+          "home": 3,
+          "away": 4
+        },
+        "possession": {
+          "home": 37,
+          "away": 63
+        },
+        "xg": {
+          "home": 0.08,
+          "away": 0.29
+        },
+        "xgot": {
+          "home": 0.02,
+          "away": 0.33
+        },
+        "box": {
+          "home": 0,
+          "away": 2
+        },
+        "touches": {
+          "home": 3,
+          "away": 11
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 2.5107166666666667,
+        "ready": true
+      },
+      "pressureHome": 24,
+      "pressureAway": 71,
+      "pressure": 71,
+      "pressureSide": "Melbourne City W",
+      "status": "OPEN",
+      "modelProbability": 0.623878,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 588.7124,
+      "modelCalibrationError": 0.0004,
+      "modelMinimumOdds": 1.69,
+      "simulationMinimumOdds": 1.69,
+      "simulationOddsLockedAt": 1798698710700,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T06:35:13.494Z",
+      "modelValidationMatches": 1628,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "8pHd4fZ8|15|11:0:0",
+      "matchId": "8pHd4fZ8",
+      "source": "Flashscore",
+      "home": "Central Coast Mariners W",
+      "away": "Melbourne City W",
+      "competition": "A-League Women",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 58,
+      "deadlineMinute": 78,
+      "actionableAfterMinute": 63,
+      "createdAt": 1798698710700,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 5
+        },
+        "shots": {
+          "home": 3,
+          "away": 10
+        },
+        "off": {
+          "home": 2,
+          "away": 4
+        },
+        "corners": {
+          "home": 3,
+          "away": 4
+        },
+        "possession": {
+          "home": 37,
+          "away": 63
+        },
+        "xg": {
+          "home": 0.08,
+          "away": 0.29
+        },
+        "xgot": {
+          "home": 0.02,
+          "away": 0.33
+        },
+        "box": {
+          "home": 0,
+          "away": 2
+        },
+        "touches": {
+          "home": 3,
+          "away": 11
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 2.5107166666666667,
+        "ready": true
+      },
+      "pressureHome": 24,
+      "pressureAway": 71,
+      "pressure": 71,
+      "pressureSide": "Melbourne City W",
+      "status": "OPEN"
+    },
+    {
+      "id": "8pHd4fZ8|25|11:0:0",
+      "matchId": "8pHd4fZ8",
+      "source": "Flashscore",
+      "home": "Central Coast Mariners W",
+      "away": "Melbourne City W",
+      "competition": "A-League Women",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 58,
+      "deadlineMinute": 88,
+      "actionableAfterMinute": 63,
+      "createdAt": 1798698710700,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 5
+        },
+        "shots": {
+          "home": 3,
+          "away": 10
+        },
+        "off": {
+          "home": 2,
+          "away": 4
+        },
+        "corners": {
+          "home": 3,
+          "away": 4
+        },
+        "possession": {
+          "home": 37,
+          "away": 63
+        },
+        "xg": {
+          "home": 0.08,
+          "away": 0.29
+        },
+        "xgot": {
+          "home": 0.02,
+          "away": 0.33
+        },
+        "box": {
+          "home": 0,
+          "away": 2
+        },
+        "touches": {
+          "home": 3,
+          "away": 11
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 2.5107166666666667,
+        "ready": true
+      },
+      "pressureHome": 24,
+      "pressureAway": 71,
+      "pressure": 71,
+      "pressureSide": "Melbourne City W",
+      "status": "OPEN"
+    },
+    {
+      "id": "8pHd4fZ8|NEXT_TEAM|11:0:0",
+      "matchId": "8pHd4fZ8",
+      "source": "Flashscore",
+      "home": "Central Coast Mariners W",
+      "away": "Melbourne City W",
+      "competition": "A-League Women",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 58,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 63,
+      "createdAt": 1798698710700,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 5
+        },
+        "shots": {
+          "home": 3,
+          "away": 10
+        },
+        "off": {
+          "home": 2,
+          "away": 4
+        },
+        "corners": {
+          "home": 3,
+          "away": 4
+        },
+        "possession": {
+          "home": 37,
+          "away": 63
+        },
+        "xg": {
+          "home": 0.08,
+          "away": 0.29
+        },
+        "xgot": {
+          "home": 0.02,
+          "away": 0.33
+        },
+        "box": {
+          "home": 0,
+          "away": 2
+        },
+        "touches": {
+          "home": 3,
+          "away": 11
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 2.5107166666666667,
+        "ready": true
+      },
+      "pressureHome": 24,
+      "pressureAway": 71,
+      "pressure": 71,
+      "pressureSide": "Melbourne City W",
+      "status": "OPEN",
+      "predictedTeam": "Melbourne City W"
+    },
     {
       "id": "8pHd4fZ8|MODEL_15|10:0:0",
       "matchId": "8pHd4fZ8",
@@ -1359,89 +1736,6 @@
       "predictedTeam": "Melbourne City W"
     },
     {
-      "id": "8pHd4fZ8|MODEL_15|7:0:0",
-      "matchId": "8pHd4fZ8",
-      "source": "Flashscore",
-      "home": "Central Coast Mariners W",
-      "away": "Melbourne City W",
-      "competition": "A-League Women",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 36,
-      "deadlineMinute": 56,
-      "actionableAfterMinute": 41,
-      "createdAt": 1798696286105,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 2
-        },
-        "shots": {
-          "home": 2,
-          "away": 6
-        },
-        "off": {
-          "home": 2,
-          "away": 3
-        },
-        "corners": {
-          "home": 1,
-          "away": 2
-        },
-        "possession": {
-          "home": 31,
-          "away": 69
-        },
-        "xg": {
-          "home": 0.02,
-          "away": 0.18
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.04
-        },
-        "box": {
-          "home": 0,
-          "away": 1
-        },
-        "touches": {
-          "home": 1,
-          "away": 7
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 2.064783333333333,
-        "ready": true
-      },
-      "pressureHome": 11,
-      "pressureAway": 37,
-      "pressure": 37,
-      "pressureSide": "Melbourne City W",
-      "status": "OPEN",
-      "modelProbability": 0.361031,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1107.6585,
-      "modelCalibrationError": 0.0038,
-      "modelMinimumOdds": 2.95,
-      "simulationMinimumOdds": 2.95,
-      "simulationOddsLockedAt": 1798696286105,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T05:55:16.785Z",
-      "modelValidationMatches": 1639,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "8pHd4fZ8|MODEL_25|7:0:0",
       "matchId": "8pHd4fZ8",
       "source": "Flashscore",
@@ -1593,6 +1887,91 @@
       "pressure": 37,
       "pressureSide": "Melbourne City W",
       "status": "OPEN"
+    },
+    {
+      "id": "8pHd4fZ8|MODEL_15|7:0:0",
+      "matchId": "8pHd4fZ8",
+      "source": "Flashscore",
+      "home": "Central Coast Mariners W",
+      "away": "Melbourne City W",
+      "competition": "A-League Women",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 36,
+      "deadlineMinute": 56,
+      "actionableAfterMinute": 41,
+      "createdAt": 1798696286105,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 2
+        },
+        "shots": {
+          "home": 2,
+          "away": 6
+        },
+        "off": {
+          "home": 2,
+          "away": 3
+        },
+        "corners": {
+          "home": 1,
+          "away": 2
+        },
+        "possession": {
+          "home": 31,
+          "away": 69
+        },
+        "xg": {
+          "home": 0.02,
+          "away": 0.18
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.04
+        },
+        "box": {
+          "home": 0,
+          "away": 1
+        },
+        "touches": {
+          "home": 1,
+          "away": 7
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 2.064783333333333,
+        "ready": true
+      },
+      "pressureHome": 11,
+      "pressureAway": 37,
+      "pressure": 37,
+      "pressureSide": "Melbourne City W",
+      "status": "MISS",
+      "modelProbability": 0.361031,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1107.6585,
+      "modelCalibrationError": 0.0038,
+      "modelMinimumOdds": 2.95,
+      "simulationMinimumOdds": 2.95,
+      "simulationOddsLockedAt": 1798696286105,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2026-12-31T05:55:16.785Z",
+      "modelValidationMatches": 1639,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798698710700,
+      "resultScore": "0:0"
     },
     {
       "id": "8pHd4fZ8|MODEL_25|6:0:0",
@@ -8557,324 +8936,6 @@
       "resultScore": "6:1",
       "checkedAt": 1798682289381,
       "actualOutcome": "HOME"
-    },
-    {
-      "id": "xSBBgqXG|MODEL_15|11:4:1",
-      "matchId": "xSBBgqXG",
-      "source": "Flashscore",
-      "home": "Waterhouse",
-      "away": "Chapelton",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 55,
-      "deadlineMinute": 75,
-      "actionableAfterMinute": 60,
-      "createdAt": 1798679879618,
-      "startHome": 4,
-      "startAway": 1,
-      "startGoals": 5,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 2
-        },
-        "shots": {
-          "home": 11,
-          "away": 5
-        },
-        "off": {
-          "home": 7,
-          "away": 3
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 62,
-          "away": 38
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.8526333333333334,
-        "ready": true
-      },
-      "pressureHome": 63,
-      "pressureAway": 29,
-      "pressure": 63,
-      "pressureSide": "Waterhouse",
-      "status": "HIT",
-      "modelProbability": 0.438366,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 512.7985,
-      "modelCalibrationError": 0.0022,
-      "modelMinimumOdds": 2.41,
-      "simulationMinimumOdds": 2.41,
-      "simulationOddsLockedAt": 1798679879618,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T01:21:32.903Z",
-      "modelValidationMatches": 1639,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798680241680,
-      "resultMinute": 61,
-      "resultScore": "5:1"
-    },
-    {
-      "id": "xSBBgqXG|MODEL_25|11:4:1",
-      "matchId": "xSBBgqXG",
-      "source": "Flashscore",
-      "home": "Waterhouse",
-      "away": "Chapelton",
-      "competition": "Premier League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 55,
-      "deadlineMinute": 85,
-      "actionableAfterMinute": 60,
-      "createdAt": 1798679879618,
-      "startHome": 4,
-      "startAway": 1,
-      "startGoals": 5,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 2
-        },
-        "shots": {
-          "home": 11,
-          "away": 5
-        },
-        "off": {
-          "home": 7,
-          "away": 3
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 62,
-          "away": 38
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.8526333333333334,
-        "ready": true
-      },
-      "pressureHome": 63,
-      "pressureAway": 29,
-      "pressure": 63,
-      "pressureSide": "Waterhouse",
-      "status": "HIT",
-      "modelProbability": 0.670529,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 588.2479,
-      "modelCalibrationError": 0.0002,
-      "modelMinimumOdds": 1.57,
-      "simulationMinimumOdds": 1.57,
-      "simulationOddsLockedAt": 1798679879618,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T01:21:32.903Z",
-      "modelValidationMatches": 1628,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0287,
-      "checkedAt": 1798680241680,
-      "resultMinute": 61,
-      "resultScore": "5:1"
-    },
-    {
-      "id": "xSBBgqXG|15|11:4:1",
-      "matchId": "xSBBgqXG",
-      "source": "Flashscore",
-      "home": "Waterhouse",
-      "away": "Chapelton",
-      "competition": "Premier League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 55,
-      "deadlineMinute": 75,
-      "actionableAfterMinute": 60,
-      "createdAt": 1798679879618,
-      "startHome": 4,
-      "startAway": 1,
-      "startGoals": 5,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 2
-        },
-        "shots": {
-          "home": 11,
-          "away": 5
-        },
-        "off": {
-          "home": 7,
-          "away": 3
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 62,
-          "away": 38
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.8526333333333334,
-        "ready": true
-      },
-      "pressureHome": 63,
-      "pressureAway": 29,
-      "pressure": 63,
-      "pressureSide": "Waterhouse",
-      "status": "HIT",
-      "checkedAt": 1798680241680,
-      "resultMinute": 61,
-      "resultScore": "5:1"
-    },
-    {
-      "id": "xSBBgqXG|25|11:4:1",
-      "matchId": "xSBBgqXG",
-      "source": "Flashscore",
-      "home": "Waterhouse",
-      "away": "Chapelton",
-      "competition": "Premier League",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 55,
-      "deadlineMinute": 85,
-      "actionableAfterMinute": 60,
-      "createdAt": 1798679879618,
-      "startHome": 4,
-      "startAway": 1,
-      "startGoals": 5,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 2
-        },
-        "shots": {
-          "home": 11,
-          "away": 5
-        },
-        "off": {
-          "home": 7,
-          "away": 3
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 62,
-          "away": 38
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.8526333333333334,
-        "ready": true
-      },
-      "pressureHome": 63,
-      "pressureAway": 29,
-      "pressure": 63,
-      "pressureSide": "Waterhouse",
-      "status": "HIT",
-      "checkedAt": 1798680241680,
-      "resultMinute": 61,
-      "resultScore": "5:1"
-    },
-    {
-      "id": "xSBBgqXG|NEXT_TEAM|11:4:1",
-      "matchId": "xSBBgqXG",
-      "source": "Flashscore",
-      "home": "Waterhouse",
-      "away": "Chapelton",
-      "competition": "Premier League",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 55,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 60,
-      "createdAt": 1798679879618,
-      "startHome": 4,
-      "startAway": 1,
-      "startGoals": 5,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 2
-        },
-        "shots": {
-          "home": 11,
-          "away": 5
-        },
-        "off": {
-          "home": 7,
-          "away": 3
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 62,
-          "away": 38
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.8526333333333334,
-        "ready": true
-      },
-      "pressureHome": 63,
-      "pressureAway": 29,
-      "pressure": 63,
-      "pressureSide": "Waterhouse",
-      "status": "HIT",
-      "predictedTeam": "Waterhouse",
-      "checkedAt": 1798680241680,
-      "resultMinute": 61,
-      "resultScore": "5:1",
-      "actualTeam": "Waterhouse"
     }
   ]
 }
