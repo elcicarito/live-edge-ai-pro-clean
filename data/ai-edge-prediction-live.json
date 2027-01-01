@@ -3,25 +3,25 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-01T18:20:18.412Z",
-  "feed_collected_at": "2027-01-01T18:14:18.739Z",
-  "total_predictions": 479439,
+  "updated_at": "2027-01-01T18:24:48.191Z",
+  "feed_collected_at": "2027-01-01T18:20:02.097Z",
+  "total_predictions": 479440,
   "counts": {
     "HIT": 227283,
-    "MISS": 211228,
+    "MISS": 211232,
     "UNRESOLVED": 40849,
-    "OPEN": 79
+    "OPEN": 76
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
       "total": 65124,
       "HIT": 25197,
-      "MISS": 33897,
+      "MISS": 33898,
       "UNRESOLVED": 6024,
-      "OPEN": 6,
-      "decided": 59094,
-      "accuracy": 0.42638846583409484,
+      "OPEN": 5,
+      "decided": 59095,
+      "accuracy": 0.42638125052880954,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8388,
@@ -39,11 +39,11 @@
       "label": "Gól do 25 min",
       "total": 63636,
       "HIT": 34604,
-      "MISS": 24379,
+      "MISS": 24380,
       "UNRESOLVED": 4641,
-      "OPEN": 12,
-      "decided": 58983,
-      "accuracy": 0.5866775172507332,
+      "OPEN": 11,
+      "decided": 58984,
+      "accuracy": 0.5866675708666758,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8535,
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 44787,
+      "total": 44788,
       "HIT": 14770,
-      "MISS": 21394,
+      "MISS": 21395,
       "UNRESOLVED": 8611,
       "OPEN": 12,
-      "decided": 36164,
-      "accuracy": 0.40841721048556573,
+      "decided": 36165,
+      "accuracy": 0.40840591732337894,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 3066,
@@ -97,11 +97,11 @@
       "label": "AI Edge · gól do 25 min (tieňový model)",
       "total": 115296,
       "HIT": 58669,
-      "MISS": 42940,
+      "MISS": 42941,
       "UNRESOLVED": 13673,
-      "OPEN": 14,
-      "decided": 101609,
-      "accuracy": 0.5773996397956874,
+      "OPEN": 13,
+      "decided": 101610,
+      "accuracy": 0.5773939572876685,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8499,
@@ -585,6 +585,89 @@
     }
   },
   "predictions": [
+    {
+      "id": "lMVFbuEt|MODEL_15|18:0:1",
+      "matchId": "lMVFbuEt",
+      "source": "Flashscore",
+      "home": "Al Nassr",
+      "away": "Al Hilal",
+      "competition": "Saudi Professional League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 90,
+      "deadlineMinute": 110,
+      "actionableAfterMinute": 95,
+      "createdAt": 1798827602097,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 4
+        },
+        "shots": {
+          "home": 11,
+          "away": 7
+        },
+        "off": {
+          "home": 7,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 4
+        },
+        "possession": {
+          "home": 49,
+          "away": 51
+        },
+        "xg": {
+          "home": 1,
+          "away": 0.61
+        },
+        "xgot": {
+          "home": 0.91,
+          "away": 0.85
+        },
+        "box": {
+          "home": 7,
+          "away": 5
+        },
+        "touches": {
+          "home": 20,
+          "away": 18
+        },
+        "big": {
+          "home": 2,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 17,
+        "minutes": 1.7207333333333332,
+        "ready": true
+      },
+      "pressureHome": 78,
+      "pressureAway": 97,
+      "pressure": 97,
+      "pressureSide": "Al Hilal",
+      "status": "OPEN",
+      "modelProbability": 0.44152,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 518.7085,
+      "modelCalibrationError": 0.003,
+      "modelMinimumOdds": 2.4,
+      "simulationMinimumOdds": 2.4,
+      "simulationOddsLockedAt": 1798827602097,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T18:23:27.844Z",
+      "modelValidationMatches": 1657,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
     {
       "id": "v9ZF2mB4|MODEL_15|8:0:2",
       "matchId": "v9ZF2mB4",
@@ -4482,89 +4565,6 @@
       "predictedTeam": "Colwyn Bay"
     },
     {
-      "id": "lMVFbuEt|MODEL_15|13:0:1",
-      "matchId": "lMVFbuEt",
-      "source": "Flashscore",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "competition": "Saudi Professional League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 67,
-      "deadlineMinute": 87,
-      "actionableAfterMinute": 72,
-      "createdAt": 1798826258821,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 2
-        },
-        "shots": {
-          "home": 9,
-          "away": 4
-        },
-        "off": {
-          "home": 6,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 46,
-          "away": 54
-        },
-        "xg": {
-          "home": 0.89,
-          "away": 0.44
-        },
-        "xgot": {
-          "home": 0.91,
-          "away": 0.64
-        },
-        "box": {
-          "home": 5,
-          "away": 3
-        },
-        "touches": {
-          "home": 15,
-          "away": 9
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 74,
-      "pressureAway": 55,
-      "pressure": 74,
-      "pressureSide": "Al Nassr",
-      "status": "OPEN",
-      "modelProbability": 0.413986,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 518.7085,
-      "modelCalibrationError": 0.003,
-      "modelMinimumOdds": 2.56,
-      "simulationMinimumOdds": 2.56,
-      "simulationOddsLockedAt": 1798826258821,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T18:00:16.687Z",
-      "modelValidationMatches": 1657,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "lMVFbuEt|MODEL_25|13:0:1",
       "matchId": "lMVFbuEt",
       "source": "Flashscore",
@@ -4732,76 +4732,6 @@
       "modelTarget": "GOAL_UNTIL_REGULATION_FT"
     },
     {
-      "id": "lMVFbuEt|15|13:0:1",
-      "matchId": "lMVFbuEt",
-      "source": "Flashscore",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "competition": "Saudi Professional League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 67,
-      "deadlineMinute": 87,
-      "actionableAfterMinute": 72,
-      "createdAt": 1798826258821,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 2
-        },
-        "shots": {
-          "home": 9,
-          "away": 4
-        },
-        "off": {
-          "home": 6,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 46,
-          "away": 54
-        },
-        "xg": {
-          "home": 0.89,
-          "away": 0.44
-        },
-        "xgot": {
-          "home": 0.91,
-          "away": 0.64
-        },
-        "box": {
-          "home": 5,
-          "away": 3
-        },
-        "touches": {
-          "home": 15,
-          "away": 9
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 74,
-      "pressureAway": 55,
-      "pressure": 74,
-      "pressureSide": "Al Nassr",
-      "status": "OPEN"
-    },
-    {
       "id": "lMVFbuEt|NEXT_TEAM|13:0:1",
       "matchId": "lMVFbuEt",
       "source": "Flashscore",
@@ -4871,6 +4801,163 @@
       "pressureSide": "Al Nassr",
       "status": "OPEN",
       "predictedTeam": "Al Nassr"
+    },
+    {
+      "id": "lMVFbuEt|MODEL_15|13:0:1",
+      "matchId": "lMVFbuEt",
+      "source": "Flashscore",
+      "home": "Al Nassr",
+      "away": "Al Hilal",
+      "competition": "Saudi Professional League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 67,
+      "deadlineMinute": 87,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798826258821,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 2
+        },
+        "shots": {
+          "home": 9,
+          "away": 4
+        },
+        "off": {
+          "home": 6,
+          "away": 1
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 0.89,
+          "away": 0.44
+        },
+        "xgot": {
+          "home": 0.91,
+          "away": 0.64
+        },
+        "box": {
+          "home": 5,
+          "away": 3
+        },
+        "touches": {
+          "home": 15,
+          "away": 9
+        },
+        "big": {
+          "home": 2,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 74,
+      "pressureAway": 55,
+      "pressure": 74,
+      "pressureSide": "Al Nassr",
+      "status": "MISS",
+      "modelProbability": 0.413986,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 518.7085,
+      "modelCalibrationError": 0.003,
+      "modelMinimumOdds": 2.56,
+      "simulationMinimumOdds": 2.56,
+      "simulationOddsLockedAt": 1798826258821,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T18:00:16.687Z",
+      "modelValidationMatches": 1657,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798827602097,
+      "resultScore": "0:1"
+    },
+    {
+      "id": "lMVFbuEt|15|13:0:1",
+      "matchId": "lMVFbuEt",
+      "source": "Flashscore",
+      "home": "Al Nassr",
+      "away": "Al Hilal",
+      "competition": "Saudi Professional League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 67,
+      "deadlineMinute": 87,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798826258821,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 2
+        },
+        "shots": {
+          "home": 9,
+          "away": 4
+        },
+        "off": {
+          "home": 6,
+          "away": 1
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 0.89,
+          "away": 0.44
+        },
+        "xgot": {
+          "home": 0.91,
+          "away": 0.64
+        },
+        "box": {
+          "home": 5,
+          "away": 3
+        },
+        "touches": {
+          "home": 15,
+          "away": 9
+        },
+        "big": {
+          "home": 2,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 74,
+      "pressureAway": 55,
+      "pressure": 74,
+      "pressureSide": "Al Nassr",
+      "status": "MISS",
+      "checkedAt": 1798827602097,
+      "resultScore": "0:1"
     },
     {
       "id": "v9ZF2mB4|MODEL_25|4:0:2",
@@ -6158,159 +6245,6 @@
       "predictedTeam": "Sheffield Utd"
     },
     {
-      "id": "lMVFbuEt|MODEL_25|11:0:1",
-      "matchId": "lMVFbuEt",
-      "source": "Flashscore",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "competition": "Saudi Professional League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 58,
-      "deadlineMinute": 88,
-      "actionableAfterMinute": 63,
-      "createdAt": 1798825686058,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 2
-        },
-        "shots": {
-          "home": 6,
-          "away": 3
-        },
-        "off": {
-          "home": 5,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 47,
-          "away": 53
-        },
-        "xg": {
-          "home": 0.52,
-          "away": 0.4
-        },
-        "xgot": {
-          "home": 0.71,
-          "away": 0.64
-        },
-        "box": {
-          "home": 4,
-          "away": 3
-        },
-        "touches": {
-          "home": 11,
-          "away": 9
-        },
-        "big": {
-          "home": 1,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.222166666666667,
-        "ready": true
-      },
-      "pressureHome": 46,
-      "pressureAway": 55,
-      "pressure": 55,
-      "pressureSide": "Al Hilal",
-      "status": "OPEN",
-      "modelProbability": 0.621891,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 595.8834,
-      "modelCalibrationError": 0.0002,
-      "modelMinimumOdds": 1.69,
-      "simulationMinimumOdds": 1.69,
-      "simulationOddsLockedAt": 1798825686058,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T17:51:40.555Z",
-      "modelValidationMatches": 1646,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0287
-    },
-    {
-      "id": "lMVFbuEt|25|11:0:1",
-      "matchId": "lMVFbuEt",
-      "source": "Flashscore",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "competition": "Saudi Professional League",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 58,
-      "deadlineMinute": 88,
-      "actionableAfterMinute": 63,
-      "createdAt": 1798825686058,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 2
-        },
-        "shots": {
-          "home": 6,
-          "away": 3
-        },
-        "off": {
-          "home": 5,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 47,
-          "away": 53
-        },
-        "xg": {
-          "home": 0.52,
-          "away": 0.4
-        },
-        "xgot": {
-          "home": 0.71,
-          "away": 0.64
-        },
-        "box": {
-          "home": 4,
-          "away": 3
-        },
-        "touches": {
-          "home": 11,
-          "away": 9
-        },
-        "big": {
-          "home": 1,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.222166666666667,
-        "ready": true
-      },
-      "pressureHome": 46,
-      "pressureAway": 55,
-      "pressure": 55,
-      "pressureSide": "Al Hilal",
-      "status": "OPEN"
-    },
-    {
       "id": "lMVFbuEt|NEXT_TEAM|11:0:1",
       "matchId": "lMVFbuEt",
       "source": "Flashscore",
@@ -6836,6 +6770,91 @@
       "resultScore": "0:1"
     },
     {
+      "id": "lMVFbuEt|MODEL_25|11:0:1",
+      "matchId": "lMVFbuEt",
+      "source": "Flashscore",
+      "home": "Al Nassr",
+      "away": "Al Hilal",
+      "competition": "Saudi Professional League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 58,
+      "deadlineMinute": 88,
+      "actionableAfterMinute": 63,
+      "createdAt": 1798825686058,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 2
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 5,
+          "away": 1
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 47,
+          "away": 53
+        },
+        "xg": {
+          "home": 0.52,
+          "away": 0.4
+        },
+        "xgot": {
+          "home": 0.71,
+          "away": 0.64
+        },
+        "box": {
+          "home": 4,
+          "away": 3
+        },
+        "touches": {
+          "home": 11,
+          "away": 9
+        },
+        "big": {
+          "home": 1,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.222166666666667,
+        "ready": true
+      },
+      "pressureHome": 46,
+      "pressureAway": 55,
+      "pressure": 55,
+      "pressureSide": "Al Hilal",
+      "status": "MISS",
+      "modelProbability": 0.621891,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 595.8834,
+      "modelCalibrationError": 0.0002,
+      "modelMinimumOdds": 1.69,
+      "simulationMinimumOdds": 1.69,
+      "simulationOddsLockedAt": 1798825686058,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T17:51:40.555Z",
+      "modelValidationMatches": 1646,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0287,
+      "checkedAt": 1798827602097,
+      "resultScore": "0:1"
+    },
+    {
       "id": "lMVFbuEt|15|11:0:1",
       "matchId": "lMVFbuEt",
       "source": "Flashscore",
@@ -6905,6 +6924,78 @@
       "pressureSide": "Al Hilal",
       "status": "MISS",
       "checkedAt": 1798827015810,
+      "resultScore": "0:1"
+    },
+    {
+      "id": "lMVFbuEt|25|11:0:1",
+      "matchId": "lMVFbuEt",
+      "source": "Flashscore",
+      "home": "Al Nassr",
+      "away": "Al Hilal",
+      "competition": "Saudi Professional League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 58,
+      "deadlineMinute": 88,
+      "actionableAfterMinute": 63,
+      "createdAt": 1798825686058,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 2
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 5,
+          "away": 1
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 47,
+          "away": 53
+        },
+        "xg": {
+          "home": 0.52,
+          "away": 0.4
+        },
+        "xgot": {
+          "home": 0.71,
+          "away": 0.64
+        },
+        "box": {
+          "home": 4,
+          "away": 3
+        },
+        "touches": {
+          "home": 11,
+          "away": 9
+        },
+        "big": {
+          "home": 1,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.222166666666667,
+        "ready": true
+      },
+      "pressureHome": 46,
+      "pressureAway": 55,
+      "pressure": 55,
+      "pressureSide": "Al Hilal",
+      "status": "MISS",
+      "checkedAt": 1798827602097,
       "resultScore": "0:1"
     },
     {
@@ -9382,77 +9473,6 @@
       "modelValidationMatches": 1646,
       "modelRelativeLogLossGain": 0.0221,
       "modelRelativeBrierGain": 0.0287,
-      "resultScore": "2:1",
-      "checkedAt": 1798826514061
-    },
-    {
-      "id": "rg8znlAb|MODEL_FT|14:2:1",
-      "matchId": "rg8znlAb",
-      "source": "Flashscore",
-      "home": "Al Kharitiyath",
-      "away": "Al Waab",
-      "competition": "Emir Cup",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 74,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 79,
-      "createdAt": 1798824923144,
-      "startHome": 2,
-      "startAway": 1,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 4
-        },
-        "shots": {
-          "home": 8,
-          "away": 8
-        },
-        "off": {
-          "home": 5,
-          "away": 4
-        },
-        "corners": {
-          "home": 1,
-          "away": 1
-        },
-        "possession": {
-          "home": 48,
-          "away": 52
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.6757833333333334,
-        "ready": true
-      },
-      "pressureHome": 44,
-      "pressureAway": 50,
-      "pressure": 50,
-      "pressureSide": "Al Waab",
-      "status": "MISS",
-      "modelProbability": 0.439388,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 255.3667,
-      "modelCalibrationError": 0.0066,
-      "modelMinimumOdds": 2.43,
-      "simulationMinimumOdds": 2.43,
-      "simulationOddsLockedAt": 1798824923144,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T17:38:39.730Z",
-      "modelValidationMatches": 1439,
-      "modelRelativeLogLossGain": 0.1018,
-      "modelRelativeBrierGain": 0.1332,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
       "resultScore": "2:1",
       "checkedAt": 1798826514061
     },
