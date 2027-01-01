@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-01T10:00:23.259Z",
-  "feed_collected_at": "2027-01-01T09:55:45.622Z",
-  "total_predictions": 475508,
+  "updated_at": "2027-01-01T10:04:28.759Z",
+  "feed_collected_at": "2027-01-01T09:59:13.654Z",
+  "total_predictions": 475516,
   "counts": {
     "HIT": 225644,
-    "MISS": 209228,
+    "MISS": 209230,
     "UNRESOLVED": 40561,
-    "OPEN": 75
+    "OPEN": 81
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 64697,
+      "total": 64698,
       "HIT": 25060,
       "MISS": 33631,
       "UNRESOLVED": 6000,
-      "OPEN": 6,
+      "OPEN": 7,
       "decided": 58691,
       "accuracy": 0.42698199042442625,
       "match_level": {
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 43862,
+      "total": 43864,
       "HIT": 14476,
-      "MISS": 20906,
+      "MISS": 20908,
       "UNRESOLVED": 8464,
       "OPEN": 16,
-      "decided": 35382,
-      "accuracy": 0.4091345882086937,
+      "decided": 35384,
+      "accuracy": 0.40911146280804883,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 3011,
@@ -95,11 +95,11 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 114549,
+      "total": 114551,
       "HIT": 58305,
       "MISS": 42624,
       "UNRESOLVED": 13605,
-      "OPEN": 15,
+      "OPEN": 17,
       "decided": 100929,
       "accuracy": 0.5776833219391849,
       "match_level": {
@@ -131,11 +131,11 @@
     },
     "MODEL_FT": {
       "label": "AI Edge · gól do konca zápasu (60–85)",
-      "total": 35469,
+      "total": 35471,
       "HIT": 14677,
       "MISS": 19006,
       "UNRESOLVED": 1780,
-      "OPEN": 6,
+      "OPEN": 8,
       "decided": 33683,
       "accuracy": 0.4357390968737939,
       "match_level": {
@@ -296,30 +296,30 @@
     },
     "MODEL_FT_69": {
       "label": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "total": 15735,
+      "total": 15736,
       "HIT": 5440,
       "MISS": 9391,
       "UNRESOLVED": 904,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 14831,
       "accuracy": 0.3667992717955633,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 4769,
+        "total": 4770,
         "HIT": 2241,
         "MISS": 2305,
         "UNRESOLVED": 223,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 4546,
         "accuracy": 0.49296084469863616
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
-        "total": 4769,
+        "total": 4770,
         "HIT": 2241,
         "MISS": 2305,
         "UNRESOLVED": 223,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 4546,
         "accuracy": 0.49296084469863616,
         "stake_per_pick": 1,
@@ -585,6 +585,542 @@
     }
   },
   "predictions": [
+    {
+      "id": "jofzCy2U|MODEL_FT_69|13:0:1",
+      "matchId": "jofzCy2U",
+      "source": "Flashscore",
+      "home": "Arambagh",
+      "away": "PWD Sports Club",
+      "competition": "BFL",
+      "target": "MODEL_FT_69",
+      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
+      "startMinute": 69,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 74,
+      "createdAt": 1798797553654,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 0,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 50,
+          "away": 50
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.78365,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 0,
+      "pressure": 0,
+      "pressureSide": "Vyrovnaný",
+      "status": "OPEN",
+      "modelProbability": 0.544821,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 291.75,
+      "modelCalibrationError": 0.0233,
+      "modelMinimumOdds": 2.02,
+      "simulationMinimumOdds": 2.02,
+      "simulationOddsLockedAt": 1798797553654,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T10:03:52.005Z",
+      "modelValidationMatches": 1429,
+      "modelRelativeLogLossGain": 0.1017,
+      "modelRelativeBrierGain": 0.1329,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "69-85",
+      "separateTracking": true
+    },
+    {
+      "id": "A7hKFJ25|MODEL_15|13:1:0",
+      "matchId": "A7hKFJ25",
+      "source": "Flashscore",
+      "home": "Bangladesh Police",
+      "away": "Bashundara Kings",
+      "competition": "BFL",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 66,
+      "deadlineMinute": 86,
+      "actionableAfterMinute": 71,
+      "createdAt": 1798797553654,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 3
+        },
+        "shots": {
+          "home": 7,
+          "away": 6
+        },
+        "off": {
+          "home": 3,
+          "away": 3
+        },
+        "corners": {
+          "home": 1,
+          "away": 4
+        },
+        "possession": {
+          "home": 40,
+          "away": 60
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.78365,
+        "ready": true
+      },
+      "pressureHome": 47,
+      "pressureAway": 46,
+      "pressure": 47,
+      "pressureSide": "Bangladesh Police",
+      "status": "OPEN",
+      "modelProbability": 0.408218,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 517.5259,
+      "modelCalibrationError": 0.0022,
+      "modelMinimumOdds": 2.59,
+      "simulationMinimumOdds": 2.59,
+      "simulationOddsLockedAt": 1798797553654,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T10:03:10.014Z",
+      "modelValidationMatches": 1647,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "A7hKFJ25|MODEL_25|13:1:0",
+      "matchId": "A7hKFJ25",
+      "source": "Flashscore",
+      "home": "Bangladesh Police",
+      "away": "Bashundara Kings",
+      "competition": "BFL",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 66,
+      "deadlineMinute": 96,
+      "actionableAfterMinute": 71,
+      "createdAt": 1798797553654,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 3
+        },
+        "shots": {
+          "home": 7,
+          "away": 6
+        },
+        "off": {
+          "home": 3,
+          "away": 3
+        },
+        "corners": {
+          "home": 1,
+          "away": 4
+        },
+        "possession": {
+          "home": 40,
+          "away": 60
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.78365,
+        "ready": true
+      },
+      "pressureHome": 47,
+      "pressureAway": 46,
+      "pressure": 47,
+      "pressureSide": "Bangladesh Police",
+      "status": "OPEN",
+      "modelProbability": 0.636906,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 591.9948,
+      "modelCalibrationError": 0.0003,
+      "modelMinimumOdds": 1.65,
+      "simulationMinimumOdds": 1.65,
+      "simulationOddsLockedAt": 1798797553654,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T10:03:10.014Z",
+      "modelValidationMatches": 1636,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "A7hKFJ25|MODEL_FT|13:1:0",
+      "matchId": "A7hKFJ25",
+      "source": "Flashscore",
+      "home": "Bangladesh Police",
+      "away": "Bashundara Kings",
+      "competition": "BFL",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 66,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 71,
+      "createdAt": 1798797553654,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 3
+        },
+        "shots": {
+          "home": 7,
+          "away": 6
+        },
+        "off": {
+          "home": 3,
+          "away": 3
+        },
+        "corners": {
+          "home": 1,
+          "away": 4
+        },
+        "possession": {
+          "home": 40,
+          "away": 60
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.78365,
+        "ready": true
+      },
+      "pressureHome": 47,
+      "pressureAway": 46,
+      "pressure": 47,
+      "pressureSide": "Bangladesh Police",
+      "status": "OPEN",
+      "modelProbability": 0.549575,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 291.75,
+      "modelCalibrationError": 0.0233,
+      "modelMinimumOdds": 2,
+      "simulationMinimumOdds": 2,
+      "simulationOddsLockedAt": 1798797553654,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T10:03:52.005Z",
+      "modelValidationMatches": 1429,
+      "modelRelativeLogLossGain": 0.1017,
+      "modelRelativeBrierGain": 0.1329,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "A7hKFJ25|15|13:1:0",
+      "matchId": "A7hKFJ25",
+      "source": "Flashscore",
+      "home": "Bangladesh Police",
+      "away": "Bashundara Kings",
+      "competition": "BFL",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 66,
+      "deadlineMinute": 86,
+      "actionableAfterMinute": 71,
+      "createdAt": 1798797553654,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 3
+        },
+        "shots": {
+          "home": 7,
+          "away": 6
+        },
+        "off": {
+          "home": 3,
+          "away": 3
+        },
+        "corners": {
+          "home": 1,
+          "away": 4
+        },
+        "possession": {
+          "home": 40,
+          "away": 60
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.78365,
+        "ready": true
+      },
+      "pressureHome": 47,
+      "pressureAway": 46,
+      "pressure": 47,
+      "pressureSide": "Bangladesh Police",
+      "status": "OPEN"
+    },
+    {
+      "id": "IazDHuYh|MODEL_15|13:1:2",
+      "matchId": "IazDHuYh",
+      "source": "Flashscore",
+      "home": "Fakirerpool YMC",
+      "away": "Chattogram",
+      "competition": "BFL",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 67,
+      "deadlineMinute": 87,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798797553654,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 0,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 50,
+          "away": 50
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.78365,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 0,
+      "pressure": 0,
+      "pressureSide": "Vyrovnaný",
+      "status": "OPEN",
+      "modelProbability": 0.374871,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1110.5486,
+      "modelCalibrationError": 0.0041,
+      "modelMinimumOdds": 2.84,
+      "simulationMinimumOdds": 2.84,
+      "simulationOddsLockedAt": 1798797553654,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T10:03:10.014Z",
+      "modelValidationMatches": 1647,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "IazDHuYh|MODEL_25|13:1:2",
+      "matchId": "IazDHuYh",
+      "source": "Flashscore",
+      "home": "Fakirerpool YMC",
+      "away": "Chattogram",
+      "competition": "BFL",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 67,
+      "deadlineMinute": 97,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798797553654,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 0,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 50,
+          "away": 50
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.78365,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 0,
+      "pressure": 0,
+      "pressureSide": "Vyrovnaný",
+      "status": "OPEN",
+      "modelProbability": 0.588067,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 963.0785,
+      "modelCalibrationError": 0.0064,
+      "modelMinimumOdds": 1.81,
+      "simulationMinimumOdds": 1.81,
+      "simulationOddsLockedAt": 1798797553654,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T10:03:10.014Z",
+      "modelValidationMatches": 1636,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "IazDHuYh|MODEL_FT|13:1:2",
+      "matchId": "IazDHuYh",
+      "source": "Flashscore",
+      "home": "Fakirerpool YMC",
+      "away": "Chattogram",
+      "competition": "BFL",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 67,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798797553654,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 0,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 50,
+          "away": 50
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.78365,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 0,
+      "pressure": 0,
+      "pressureSide": "Vyrovnaný",
+      "status": "OPEN",
+      "modelProbability": 0.566652,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 291.75,
+      "modelCalibrationError": 0.0233,
+      "modelMinimumOdds": 1.94,
+      "simulationMinimumOdds": 1.94,
+      "simulationOddsLockedAt": 1798797553654,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T10:03:52.005Z",
+      "modelValidationMatches": 1429,
+      "modelRelativeLogLossGain": 0.1017,
+      "modelRelativeBrierGain": 0.1329,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
     {
       "id": "jofzCy2U|MODEL_15|13:0:1",
       "matchId": "jofzCy2U",
@@ -8134,250 +8670,6 @@
       "resultScore": "0:3"
     },
     {
-      "id": "YiSGNyde|15|4:0:2",
-      "matchId": "YiSGNyde",
-      "source": "Flashscore",
-      "home": "Sagaing Utd",
-      "away": "Yangon Utd",
-      "competition": "M League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 23,
-      "deadlineMinute": 43,
-      "actionableAfterMinute": 28,
-      "createdAt": 1798795513155,
-      "startHome": 0,
-      "startAway": 2,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 3
-        },
-        "shots": {
-          "home": 1,
-          "away": 6
-        },
-        "off": {
-          "home": 1,
-          "away": 3
-        },
-        "corners": {
-          "home": 2,
-          "away": 2
-        },
-        "possession": {
-          "home": 39,
-          "away": 61
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 3,
-        "minutes": 1.6953833333333332,
-        "ready": true
-      },
-      "pressureHome": 7,
-      "pressureAway": 45,
-      "pressure": 45,
-      "pressureSide": "Yangon Utd",
-      "status": "HIT",
-      "checkedAt": 1798796236134,
-      "resultMinute": 35,
-      "resultScore": "0:3"
-    },
-    {
-      "id": "YiSGNyde|25|4:0:2",
-      "matchId": "YiSGNyde",
-      "source": "Flashscore",
-      "home": "Sagaing Utd",
-      "away": "Yangon Utd",
-      "competition": "M League",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 23,
-      "deadlineMinute": 53,
-      "actionableAfterMinute": 28,
-      "createdAt": 1798795513155,
-      "startHome": 0,
-      "startAway": 2,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 3
-        },
-        "shots": {
-          "home": 1,
-          "away": 6
-        },
-        "off": {
-          "home": 1,
-          "away": 3
-        },
-        "corners": {
-          "home": 2,
-          "away": 2
-        },
-        "possession": {
-          "home": 39,
-          "away": 61
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 3,
-        "minutes": 1.6953833333333332,
-        "ready": true
-      },
-      "pressureHome": 7,
-      "pressureAway": 45,
-      "pressure": 45,
-      "pressureSide": "Yangon Utd",
-      "status": "HIT",
-      "checkedAt": 1798796236134,
-      "resultMinute": 35,
-      "resultScore": "0:3"
-    },
-    {
-      "id": "YiSGNyde|NEXT_TEAM|4:0:2",
-      "matchId": "YiSGNyde",
-      "source": "Flashscore",
-      "home": "Sagaing Utd",
-      "away": "Yangon Utd",
-      "competition": "M League",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 23,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 28,
-      "createdAt": 1798795513155,
-      "startHome": 0,
-      "startAway": 2,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 3
-        },
-        "shots": {
-          "home": 1,
-          "away": 6
-        },
-        "off": {
-          "home": 1,
-          "away": 3
-        },
-        "corners": {
-          "home": 2,
-          "away": 2
-        },
-        "possession": {
-          "home": 39,
-          "away": 61
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 3,
-        "minutes": 1.6953833333333332,
-        "ready": true
-      },
-      "pressureHome": 7,
-      "pressureAway": 45,
-      "pressure": 45,
-      "pressureSide": "Yangon Utd",
-      "status": "HIT",
-      "predictedTeam": "Yangon Utd",
-      "checkedAt": 1798796236134,
-      "resultMinute": 35,
-      "resultScore": "0:3",
-      "actualTeam": "Yangon Utd"
-    },
-    {
-      "id": "A7hKFJ25|MODEL_15|9:1:0",
-      "matchId": "A7hKFJ25",
-      "source": "Flashscore",
-      "home": "Bangladesh Police",
-      "away": "Bashundara Kings",
-      "competition": "BFL",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 45,
-      "deadlineMinute": 65,
-      "actionableAfterMinute": 50,
-      "createdAt": 1798795162769,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 1
-        },
-        "shots": {
-          "home": 6,
-          "away": 2
-        },
-        "off": {
-          "home": 2,
-          "away": 1
-        },
-        "corners": {
-          "home": 1,
-          "away": 3
-        },
-        "possession": {
-          "home": 41,
-          "away": 59
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.17355,
-        "ready": true
-      },
-      "pressureHome": 44,
-      "pressureAway": 20,
-      "pressure": 44,
-      "pressureSide": "Bangladesh Police",
-      "status": "OPEN",
-      "modelProbability": 0.384877,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1110.5486,
-      "modelCalibrationError": 0.004,
-      "modelMinimumOdds": 2.76,
-      "simulationMinimumOdds": 2.76,
-      "simulationOddsLockedAt": 1798795162769,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T09:23:48.711Z",
-      "modelValidationMatches": 1647,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "A7hKFJ25|MODEL_25|9:1:0",
       "matchId": "A7hKFJ25",
       "source": "Flashscore",
@@ -8629,74 +8921,6 @@
       "pressureSide": "Bangladesh Police",
       "status": "OPEN",
       "predictedTeam": "Bangladesh Police"
-    },
-    {
-      "id": "A7hKFJ25|MODEL_15|8:0:0",
-      "matchId": "A7hKFJ25",
-      "source": "Flashscore",
-      "home": "Bangladesh Police",
-      "away": "Bashundara Kings",
-      "competition": "BFL",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 43,
-      "deadlineMinute": 63,
-      "actionableAfterMinute": 48,
-      "createdAt": 1798795032356,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 1
-        },
-        "shots": {
-          "home": 6,
-          "away": 2
-        },
-        "off": {
-          "home": 2,
-          "away": 1
-        },
-        "corners": {
-          "home": 1,
-          "away": 3
-        },
-        "possession": {
-          "home": 41,
-          "away": 59
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 44,
-      "pressureAway": 20,
-      "pressure": 44,
-      "pressureSide": "Bangladesh Police",
-      "status": "OPEN",
-      "modelProbability": 0.375056,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1110.5486,
-      "modelCalibrationError": 0.004,
-      "modelMinimumOdds": 2.84,
-      "simulationMinimumOdds": 2.84,
-      "simulationOddsLockedAt": 1798795032356,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T09:19:35.059Z",
-      "modelValidationMatches": 1647,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
     },
     {
       "id": "A7hKFJ25|MODEL_25|8:0:0",
