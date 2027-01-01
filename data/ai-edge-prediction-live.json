@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-01T06:09:37.624Z",
-  "feed_collected_at": "2027-01-01T06:05:57.856Z",
-  "total_predictions": 475079,
+  "updated_at": "2027-01-01T06:13:06.979Z",
+  "feed_collected_at": "2027-01-01T06:09:30.545Z",
+  "total_predictions": 475085,
   "counts": {
     "HIT": 225465,
     "MISS": 209050,
     "UNRESOLVED": 40534,
-    "OPEN": 30
+    "OPEN": 36
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 64660,
+      "total": 64661,
       "HIT": 25048,
       "MISS": 33608,
       "UNRESOLVED": 6000,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 58656,
       "accuracy": 0.42703218767048556,
       "match_level": {
@@ -59,11 +59,11 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 43749,
+      "total": 43750,
       "HIT": 14436,
       "MISS": 20851,
       "UNRESOLVED": 8457,
-      "OPEN": 5,
+      "OPEN": 6,
       "decided": 35287,
       "accuracy": 0.4091025023379715,
       "match_level": {
@@ -95,11 +95,11 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 114449,
+      "total": 114450,
       "HIT": 58253,
       "MISS": 42590,
       "UNRESOLVED": 13600,
-      "OPEN": 6,
+      "OPEN": 7,
       "decided": 100843,
       "accuracy": 0.5776603234731216,
       "match_level": {
@@ -131,11 +131,11 @@
     },
     "MODEL_FT": {
       "label": "AI Edge · gól do konca zápasu (60–85)",
-      "total": 35445,
+      "total": 35446,
       "HIT": 14674,
       "MISS": 18995,
       "UNRESOLVED": 1775,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 33669,
       "accuracy": 0.43583118001722654,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 80521,
+      "total": 80522,
       "HIT": 30309,
       "MISS": 46870,
       "UNRESOLVED": 3337,
-      "OPEN": 5,
+      "OPEN": 6,
       "decided": 77179,
       "accuracy": 0.39271045232511437,
       "match_level": {
@@ -563,20 +563,20 @@
     },
     "RESULT_1X2": {
       "label": "1X2 · konečný výsledok",
-      "total": 27097,
+      "total": 27098,
       "HIT": 23616,
       "MISS": 3259,
       "UNRESOLVED": 222,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 26875,
       "accuracy": 0.8787348837209302,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8527,
+        "total": 8528,
         "HIT": 7490,
         "MISS": 972,
         "UNRESOLVED": 65,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 8462,
         "accuracy": 0.8851335381706452
       },
@@ -585,6 +585,380 @@
     }
   },
   "predictions": [
+    {
+      "id": "29oF3she|MODEL_15|13:0:0",
+      "matchId": "29oF3she",
+      "source": "Flashscore",
+      "home": "Kashima Antlers",
+      "away": "Gamba Osaka",
+      "competition": "Emperors Cup",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 67,
+      "deadlineMinute": 87,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798783770545,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 7,
+          "away": 2
+        },
+        "shots": {
+          "home": 15,
+          "away": 5
+        },
+        "off": {
+          "home": 7,
+          "away": 3
+        },
+        "corners": {
+          "home": 5,
+          "away": 2
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.8115833333333333,
+        "ready": true
+      },
+      "pressureHome": 96,
+      "pressureAway": 32,
+      "pressure": 96,
+      "pressureSide": "Kashima Antlers",
+      "status": "OPEN",
+      "modelProbability": 0.419973,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 517.1219,
+      "modelCalibrationError": 0.0024,
+      "modelMinimumOdds": 2.52,
+      "simulationMinimumOdds": 2.52,
+      "simulationOddsLockedAt": 1798783770545,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T06:12:09.770Z",
+      "modelValidationMatches": 1646,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "29oF3she|MODEL_25|13:0:0",
+      "matchId": "29oF3she",
+      "source": "Flashscore",
+      "home": "Kashima Antlers",
+      "away": "Gamba Osaka",
+      "competition": "Emperors Cup",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 67,
+      "deadlineMinute": 97,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798783770545,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 7,
+          "away": 2
+        },
+        "shots": {
+          "home": 15,
+          "away": 5
+        },
+        "off": {
+          "home": 7,
+          "away": 3
+        },
+        "corners": {
+          "home": 5,
+          "away": 2
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.8115833333333333,
+        "ready": true
+      },
+      "pressureHome": 96,
+      "pressureAway": 32,
+      "pressure": 96,
+      "pressureSide": "Kashima Antlers",
+      "status": "OPEN",
+      "modelProbability": 0.655015,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 591.5322,
+      "modelCalibrationError": 0.0004,
+      "modelMinimumOdds": 1.61,
+      "simulationMinimumOdds": 1.61,
+      "simulationOddsLockedAt": 1798783770545,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T06:12:09.770Z",
+      "modelValidationMatches": 1635,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "29oF3she|MODEL_FT|13:0:0",
+      "matchId": "29oF3she",
+      "source": "Flashscore",
+      "home": "Kashima Antlers",
+      "away": "Gamba Osaka",
+      "competition": "Emperors Cup",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 67,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798783770545,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 7,
+          "away": 2
+        },
+        "shots": {
+          "home": 15,
+          "away": 5
+        },
+        "off": {
+          "home": 7,
+          "away": 3
+        },
+        "corners": {
+          "home": 5,
+          "away": 2
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.8115833333333333,
+        "ready": true
+      },
+      "pressureHome": 96,
+      "pressureAway": 32,
+      "pressure": 96,
+      "pressureSide": "Kashima Antlers",
+      "status": "OPEN",
+      "modelProbability": 0.529365,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 291.55,
+      "modelCalibrationError": 0.023,
+      "modelMinimumOdds": 2.08,
+      "simulationMinimumOdds": 2.08,
+      "simulationOddsLockedAt": 1798783770545,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T06:12:39.759Z",
+      "modelValidationMatches": 1428,
+      "modelRelativeLogLossGain": 0.1018,
+      "modelRelativeBrierGain": 0.1332,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "29oF3she|15|13:0:0",
+      "matchId": "29oF3she",
+      "source": "Flashscore",
+      "home": "Kashima Antlers",
+      "away": "Gamba Osaka",
+      "competition": "Emperors Cup",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 67,
+      "deadlineMinute": 87,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798783770545,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 7,
+          "away": 2
+        },
+        "shots": {
+          "home": 15,
+          "away": 5
+        },
+        "off": {
+          "home": 7,
+          "away": 3
+        },
+        "corners": {
+          "home": 5,
+          "away": 2
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.8115833333333333,
+        "ready": true
+      },
+      "pressureHome": 96,
+      "pressureAway": 32,
+      "pressure": 96,
+      "pressureSide": "Kashima Antlers",
+      "status": "OPEN"
+    },
+    {
+      "id": "29oF3she|NEXT_TEAM|13:0:0",
+      "matchId": "29oF3she",
+      "source": "Flashscore",
+      "home": "Kashima Antlers",
+      "away": "Gamba Osaka",
+      "competition": "Emperors Cup",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 67,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798783770545,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 7,
+          "away": 2
+        },
+        "shots": {
+          "home": 15,
+          "away": 5
+        },
+        "off": {
+          "home": 7,
+          "away": 3
+        },
+        "corners": {
+          "home": 5,
+          "away": 2
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.8115833333333333,
+        "ready": true
+      },
+      "pressureHome": 96,
+      "pressureAway": 32,
+      "pressure": 96,
+      "pressureSide": "Kashima Antlers",
+      "status": "OPEN",
+      "predictedTeam": "Kashima Antlers"
+    },
+    {
+      "id": "29oF3she|RESULT_1X2|6:0:0",
+      "matchId": "29oF3she",
+      "source": "Flashscore",
+      "home": "Kashima Antlers",
+      "away": "Gamba Osaka",
+      "competition": "Emperors Cup",
+      "target": "RESULT_1X2",
+      "targetLabel": "1X2 · konečný výsledok",
+      "startMinute": 67,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798783770545,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 7,
+          "away": 2
+        },
+        "shots": {
+          "home": 15,
+          "away": 5
+        },
+        "off": {
+          "home": 7,
+          "away": 3
+        },
+        "corners": {
+          "home": 5,
+          "away": 2
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.8115833333333333,
+        "ready": true
+      },
+      "pressureHome": 96,
+      "pressureAway": 32,
+      "pressure": 96,
+      "pressureSide": "Kashima Antlers",
+      "status": "OPEN",
+      "predictedOutcome": "HOME",
+      "rule": "vyrovnané skóre · výrazný tlak domácich",
+      "pressureGap": 64
+    },
     {
       "id": "tbF42Y3L|MODEL_15|1:0:0",
       "matchId": "tbF42Y3L",
@@ -9075,421 +9449,6 @@
       "modelRelativeLogLossGain": 0.1018,
       "modelRelativeBrierGain": 0.1332,
       "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "2:1",
-      "checkedAt": 1798772148616
-    },
-    {
-      "id": "fsccdLXQ|MODEL_FT_69|15:2:1",
-      "matchId": "fsccdLXQ",
-      "source": "Flashscore",
-      "home": "Mynavi Sendai W",
-      "away": "Albirex Niigata W",
-      "competition": "Empress's Cup Women",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 76,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 81,
-      "createdAt": 1798771068069,
-      "startHome": 2,
-      "startAway": 1,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 6
-        },
-        "shots": {
-          "home": 7,
-          "away": 13
-        },
-        "off": {
-          "home": 4,
-          "away": 7
-        },
-        "corners": {
-          "home": 4,
-          "away": 4
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 6,
-        "minutes": 2.03605,
-        "ready": true
-      },
-      "pressureHome": 47,
-      "pressureAway": 90,
-      "pressure": 90,
-      "pressureSide": "Albirex Niigata W",
-      "status": "MISS",
-      "modelProbability": 0.243885,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 586.2667,
-      "modelCalibrationError": 0.0056,
-      "modelMinimumOdds": 4.42,
-      "simulationMinimumOdds": 4.42,
-      "simulationOddsLockedAt": 1798771068069,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T02:41:51.998Z",
-      "modelValidationMatches": 1428,
-      "modelRelativeLogLossGain": 0.1018,
-      "modelRelativeBrierGain": 0.1332,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "resultScore": "2:1",
-      "checkedAt": 1798772148616
-    },
-    {
-      "id": "fsccdLXQ|NEXT_TEAM|15:2:1",
-      "matchId": "fsccdLXQ",
-      "source": "Flashscore",
-      "home": "Mynavi Sendai W",
-      "away": "Albirex Niigata W",
-      "competition": "Empress's Cup Women",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 76,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 81,
-      "createdAt": 1798771068069,
-      "startHome": 2,
-      "startAway": 1,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 6
-        },
-        "shots": {
-          "home": 7,
-          "away": 13
-        },
-        "off": {
-          "home": 4,
-          "away": 7
-        },
-        "corners": {
-          "home": 4,
-          "away": 4
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 6,
-        "minutes": 2.03605,
-        "ready": true
-      },
-      "pressureHome": 47,
-      "pressureAway": 90,
-      "pressure": 90,
-      "pressureSide": "Albirex Niigata W",
-      "status": "MISS",
-      "predictedTeam": "Albirex Niigata W",
-      "resultScore": "2:1",
-      "checkedAt": 1798772148616
-    },
-    {
-      "id": "fsccdLXQ|MODEL_15|14:2:1",
-      "matchId": "fsccdLXQ",
-      "source": "Flashscore",
-      "home": "Mynavi Sendai W",
-      "away": "Albirex Niigata W",
-      "competition": "Empress's Cup Women",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 72,
-      "deadlineMinute": 92,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798770828166,
-      "startHome": 2,
-      "startAway": 1,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 6
-        },
-        "shots": {
-          "home": 7,
-          "away": 10
-        },
-        "off": {
-          "home": 4,
-          "away": 4
-        },
-        "corners": {
-          "home": 4,
-          "away": 4
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 47,
-      "pressureAway": 75,
-      "pressure": 75,
-      "pressureSide": "Albirex Niigata W",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.448017,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 517.0631,
-      "modelCalibrationError": 0.0024,
-      "modelMinimumOdds": 2.36,
-      "simulationMinimumOdds": 2.36,
-      "simulationOddsLockedAt": 1798770828166,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T02:36:42.587Z",
-      "modelValidationMatches": 1646,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "resultScore": "2:1",
-      "checkedAt": 1798772148616
-    },
-    {
-      "id": "fsccdLXQ|MODEL_25|14:2:1",
-      "matchId": "fsccdLXQ",
-      "source": "Flashscore",
-      "home": "Mynavi Sendai W",
-      "away": "Albirex Niigata W",
-      "competition": "Empress's Cup Women",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 72,
-      "deadlineMinute": 102,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798770828166,
-      "startHome": 2,
-      "startAway": 1,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 6
-        },
-        "shots": {
-          "home": 7,
-          "away": 10
-        },
-        "off": {
-          "home": 4,
-          "away": 4
-        },
-        "corners": {
-          "home": 4,
-          "away": 4
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 47,
-      "pressureAway": 75,
-      "pressure": 75,
-      "pressureSide": "Albirex Niigata W",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.687739,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 590.9681,
-      "modelCalibrationError": 0.0004,
-      "modelMinimumOdds": 1.53,
-      "simulationMinimumOdds": 1.53,
-      "simulationOddsLockedAt": 1798770828166,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T02:36:42.587Z",
-      "modelValidationMatches": 1635,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0291,
-      "resultScore": "2:1",
-      "checkedAt": 1798772148616
-    },
-    {
-      "id": "fsccdLXQ|MODEL_FT|14:2:1",
-      "matchId": "fsccdLXQ",
-      "source": "Flashscore",
-      "home": "Mynavi Sendai W",
-      "away": "Albirex Niigata W",
-      "competition": "Empress's Cup Women",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 72,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798770828166,
-      "startHome": 2,
-      "startAway": 1,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 6
-        },
-        "shots": {
-          "home": 7,
-          "away": 10
-        },
-        "off": {
-          "home": 4,
-          "away": 4
-        },
-        "corners": {
-          "home": 4,
-          "away": 4
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 47,
-      "pressureAway": 75,
-      "pressure": 75,
-      "pressureSide": "Albirex Niigata W",
-      "status": "MISS",
-      "modelProbability": 0.445614,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 253.1667,
-      "modelCalibrationError": 0.0076,
-      "modelMinimumOdds": 2.4,
-      "simulationMinimumOdds": 2.4,
-      "simulationOddsLockedAt": 1798770828166,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T02:37:28.967Z",
-      "modelValidationMatches": 1428,
-      "modelRelativeLogLossGain": 0.1018,
-      "modelRelativeBrierGain": 0.1332,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "2:1",
-      "checkedAt": 1798772148616
-    },
-    {
-      "id": "fsccdLXQ|MODEL_FT_69|14:2:1",
-      "matchId": "fsccdLXQ",
-      "source": "Flashscore",
-      "home": "Mynavi Sendai W",
-      "away": "Albirex Niigata W",
-      "competition": "Empress's Cup Women",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 72,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798770828166,
-      "startHome": 2,
-      "startAway": 1,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 6
-        },
-        "shots": {
-          "home": 7,
-          "away": 10
-        },
-        "off": {
-          "home": 4,
-          "away": 4
-        },
-        "corners": {
-          "home": 4,
-          "away": 4
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 47,
-      "pressureAway": 75,
-      "pressure": 75,
-      "pressureSide": "Albirex Niigata W",
-      "status": "MISS",
-      "modelProbability": 0.445614,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 253.1667,
-      "modelCalibrationError": 0.0076,
-      "modelMinimumOdds": 2.4,
-      "simulationMinimumOdds": 2.4,
-      "simulationOddsLockedAt": 1798770828166,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T02:37:28.967Z",
-      "modelValidationMatches": 1428,
-      "modelRelativeLogLossGain": 0.1018,
-      "modelRelativeBrierGain": 0.1332,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
       "resultScore": "2:1",
       "checkedAt": 1798772148616
     }
