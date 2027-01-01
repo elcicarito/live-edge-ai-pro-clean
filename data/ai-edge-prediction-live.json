@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-01T02:19:03.659Z",
-  "feed_collected_at": "2027-01-01T02:15:12.825Z",
-  "total_predictions": 474939,
+  "updated_at": "2027-01-01T02:24:15.380Z",
+  "feed_collected_at": "2027-01-01T02:19:03.196Z",
+  "total_predictions": 474944,
   "counts": {
     "HIT": 225416,
     "MISS": 208992,
     "UNRESOLVED": 40517,
-    "OPEN": 14
+    "OPEN": 19
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 64645,
+      "total": 64646,
       "HIT": 25043,
       "MISS": 33602,
       "UNRESOLVED": 5999,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 58645,
       "accuracy": 0.42702702702702705,
       "match_level": {
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 63171,
+      "total": 63172,
       "HIT": 34383,
       "MISS": 24167,
       "UNRESOLVED": 4620,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 58550,
       "accuracy": 0.5872416737830913,
       "match_level": {
@@ -59,11 +59,11 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 43714,
+      "total": 43715,
       "HIT": 14427,
       "MISS": 20834,
       "UNRESOLVED": 8449,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 35261,
       "accuracy": 0.4091489180681206,
       "match_level": {
@@ -95,11 +95,11 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 114422,
+      "total": 114423,
       "HIT": 58240,
       "MISS": 42582,
       "UNRESOLVED": 13595,
-      "OPEN": 5,
+      "OPEN": 6,
       "decided": 100822,
       "accuracy": 0.5776517030013291,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 80502,
+      "total": 80503,
       "HIT": 30308,
       "MISS": 46860,
       "UNRESOLVED": 3334,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 77168,
       "accuracy": 0.3927534729421522,
       "match_level": {
@@ -585,6 +585,308 @@
     }
   },
   "predictions": [
+    {
+      "id": "fsccdLXQ|MODEL_15|11:2:0",
+      "matchId": "fsccdLXQ",
+      "source": "Flashscore",
+      "home": "Mynavi Sendai W",
+      "away": "Albirex Niigata W",
+      "competition": "Empress's Cup Women",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 57,
+      "deadlineMinute": 77,
+      "actionableAfterMinute": 62,
+      "createdAt": 1798769943196,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 3
+        },
+        "shots": {
+          "home": 7,
+          "away": 5
+        },
+        "off": {
+          "home": 4,
+          "away": 2
+        },
+        "corners": {
+          "home": 4,
+          "away": 2
+        },
+        "possession": {
+          "home": 47,
+          "away": 53
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.9364666666666666,
+        "ready": true
+      },
+      "pressureHome": 49,
+      "pressureAway": 38,
+      "pressure": 49,
+      "pressureSide": "Mynavi Sendai W",
+      "status": "OPEN",
+      "modelProbability": 0.410972,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 517.0631,
+      "modelCalibrationError": 0.0024,
+      "modelMinimumOdds": 2.58,
+      "simulationMinimumOdds": 2.58,
+      "simulationOddsLockedAt": 1798769943196,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T02:22:27.320Z",
+      "modelValidationMatches": 1646,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "fsccdLXQ|MODEL_25|11:2:0",
+      "matchId": "fsccdLXQ",
+      "source": "Flashscore",
+      "home": "Mynavi Sendai W",
+      "away": "Albirex Niigata W",
+      "competition": "Empress's Cup Women",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 57,
+      "deadlineMinute": 87,
+      "actionableAfterMinute": 62,
+      "createdAt": 1798769943196,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 3
+        },
+        "shots": {
+          "home": 7,
+          "away": 5
+        },
+        "off": {
+          "home": 4,
+          "away": 2
+        },
+        "corners": {
+          "home": 4,
+          "away": 2
+        },
+        "possession": {
+          "home": 47,
+          "away": 53
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.9364666666666666,
+        "ready": true
+      },
+      "pressureHome": 49,
+      "pressureAway": 38,
+      "pressure": 49,
+      "pressureSide": "Mynavi Sendai W",
+      "status": "OPEN",
+      "modelProbability": 0.63985,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 590.9681,
+      "modelCalibrationError": 0.0004,
+      "modelMinimumOdds": 1.65,
+      "simulationMinimumOdds": 1.65,
+      "simulationOddsLockedAt": 1798769943196,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T02:22:27.320Z",
+      "modelValidationMatches": 1635,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "fsccdLXQ|15|11:2:0",
+      "matchId": "fsccdLXQ",
+      "source": "Flashscore",
+      "home": "Mynavi Sendai W",
+      "away": "Albirex Niigata W",
+      "competition": "Empress's Cup Women",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 57,
+      "deadlineMinute": 77,
+      "actionableAfterMinute": 62,
+      "createdAt": 1798769943196,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 3
+        },
+        "shots": {
+          "home": 7,
+          "away": 5
+        },
+        "off": {
+          "home": 4,
+          "away": 2
+        },
+        "corners": {
+          "home": 4,
+          "away": 2
+        },
+        "possession": {
+          "home": 47,
+          "away": 53
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.9364666666666666,
+        "ready": true
+      },
+      "pressureHome": 49,
+      "pressureAway": 38,
+      "pressure": 49,
+      "pressureSide": "Mynavi Sendai W",
+      "status": "OPEN"
+    },
+    {
+      "id": "fsccdLXQ|25|11:2:0",
+      "matchId": "fsccdLXQ",
+      "source": "Flashscore",
+      "home": "Mynavi Sendai W",
+      "away": "Albirex Niigata W",
+      "competition": "Empress's Cup Women",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 57,
+      "deadlineMinute": 87,
+      "actionableAfterMinute": 62,
+      "createdAt": 1798769943196,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 3
+        },
+        "shots": {
+          "home": 7,
+          "away": 5
+        },
+        "off": {
+          "home": 4,
+          "away": 2
+        },
+        "corners": {
+          "home": 4,
+          "away": 2
+        },
+        "possession": {
+          "home": 47,
+          "away": 53
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.9364666666666666,
+        "ready": true
+      },
+      "pressureHome": 49,
+      "pressureAway": 38,
+      "pressure": 49,
+      "pressureSide": "Mynavi Sendai W",
+      "status": "OPEN"
+    },
+    {
+      "id": "fsccdLXQ|NEXT_TEAM|11:2:0",
+      "matchId": "fsccdLXQ",
+      "source": "Flashscore",
+      "home": "Mynavi Sendai W",
+      "away": "Albirex Niigata W",
+      "competition": "Empress's Cup Women",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 57,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 62,
+      "createdAt": 1798769943196,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 3
+        },
+        "shots": {
+          "home": 7,
+          "away": 5
+        },
+        "off": {
+          "home": 4,
+          "away": 2
+        },
+        "corners": {
+          "home": 4,
+          "away": 2
+        },
+        "possession": {
+          "home": 47,
+          "away": 53
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.9364666666666666,
+        "ready": true
+      },
+      "pressureHome": 49,
+      "pressureAway": 38,
+      "pressure": 49,
+      "pressureSide": "Mynavi Sendai W",
+      "status": "OPEN",
+      "predictedTeam": "Mynavi Sendai W"
+    },
     {
       "id": "fsccdLXQ|MODEL_15|10:2:0",
       "matchId": "fsccdLXQ",
@@ -8272,319 +8574,6 @@
       "modelRelativeBrierGain": 0.0156,
       "checkedAt": 1798753887078,
       "resultScore": "1:0"
-    },
-    {
-      "id": "rPEJiN1T|MODEL_25|13:1:0",
-      "matchId": "rPEJiN1T",
-      "source": "Flashscore",
-      "home": "Portmore",
-      "away": "Arnett Gardens",
-      "competition": "Premier League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 65,
-      "deadlineMinute": 95,
-      "actionableAfterMinute": 70,
-      "createdAt": 1798752556972,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 3
-        },
-        "shots": {
-          "home": 9,
-          "away": 4
-        },
-        "off": {
-          "home": 4,
-          "away": 1
-        },
-        "corners": {
-          "home": 9,
-          "away": 3
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 75,
-      "pressureAway": 36,
-      "pressure": 75,
-      "pressureSide": "Portmore",
-      "status": "MISS",
-      "modelProbability": 0.660777,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 592.1949,
-      "modelCalibrationError": 0.0004,
-      "modelMinimumOdds": 1.59,
-      "simulationMinimumOdds": 1.59,
-      "simulationOddsLockedAt": 1798752556972,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T21:31:51.051Z",
-      "modelValidationMatches": 1635,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0291,
-      "checkedAt": 1798754351157,
-      "resultScore": "1:0"
-    },
-    {
-      "id": "rPEJiN1T|MODEL_FT|13:1:0",
-      "matchId": "rPEJiN1T",
-      "source": "Flashscore",
-      "home": "Portmore",
-      "away": "Arnett Gardens",
-      "competition": "Premier League",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 65,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 70,
-      "createdAt": 1798752556972,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 3
-        },
-        "shots": {
-          "home": 9,
-          "away": 4
-        },
-        "off": {
-          "home": 4,
-          "away": 1
-        },
-        "corners": {
-          "home": 9,
-          "away": 3
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 75,
-      "pressureAway": 36,
-      "pressure": 75,
-      "pressureSide": "Portmore",
-      "status": "MISS",
-      "modelProbability": 0.541401,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 290.7,
-      "modelCalibrationError": 0.0237,
-      "modelMinimumOdds": 2.03,
-      "simulationMinimumOdds": 2.03,
-      "simulationOddsLockedAt": 1798752556972,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T21:32:35.068Z",
-      "modelValidationMatches": 1428,
-      "modelRelativeLogLossGain": 0.1018,
-      "modelRelativeBrierGain": 0.1332,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "1:0",
-      "checkedAt": 1798754631691
-    },
-    {
-      "id": "rPEJiN1T|15|13:1:0",
-      "matchId": "rPEJiN1T",
-      "source": "Flashscore",
-      "home": "Portmore",
-      "away": "Arnett Gardens",
-      "competition": "Premier League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 65,
-      "deadlineMinute": 85,
-      "actionableAfterMinute": 70,
-      "createdAt": 1798752556972,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 3
-        },
-        "shots": {
-          "home": 9,
-          "away": 4
-        },
-        "off": {
-          "home": 4,
-          "away": 1
-        },
-        "corners": {
-          "home": 9,
-          "away": 3
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 75,
-      "pressureAway": 36,
-      "pressure": 75,
-      "pressureSide": "Portmore",
-      "status": "MISS",
-      "checkedAt": 1798753887078,
-      "resultScore": "1:0"
-    },
-    {
-      "id": "rPEJiN1T|25|13:1:0",
-      "matchId": "rPEJiN1T",
-      "source": "Flashscore",
-      "home": "Portmore",
-      "away": "Arnett Gardens",
-      "competition": "Premier League",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 65,
-      "deadlineMinute": 95,
-      "actionableAfterMinute": 70,
-      "createdAt": 1798752556972,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 3
-        },
-        "shots": {
-          "home": 9,
-          "away": 4
-        },
-        "off": {
-          "home": 4,
-          "away": 1
-        },
-        "corners": {
-          "home": 9,
-          "away": 3
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 75,
-      "pressureAway": 36,
-      "pressure": 75,
-      "pressureSide": "Portmore",
-      "status": "MISS",
-      "checkedAt": 1798754351157,
-      "resultScore": "1:0"
-    },
-    {
-      "id": "rPEJiN1T|NEXT_TEAM|13:1:0",
-      "matchId": "rPEJiN1T",
-      "source": "Flashscore",
-      "home": "Portmore",
-      "away": "Arnett Gardens",
-      "competition": "Premier League",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 65,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 70,
-      "createdAt": 1798752556972,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 3
-        },
-        "shots": {
-          "home": 9,
-          "away": 4
-        },
-        "off": {
-          "home": 4,
-          "away": 1
-        },
-        "corners": {
-          "home": 9,
-          "away": 3
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 75,
-      "pressureAway": 36,
-      "pressure": 75,
-      "pressureSide": "Portmore",
-      "status": "MISS",
-      "predictedTeam": "Portmore",
-      "resultScore": "1:0",
-      "checkedAt": 1798754631691
     }
   ]
 }
