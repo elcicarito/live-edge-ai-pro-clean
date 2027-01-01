@@ -3,45 +3,45 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-01T17:39:13.228Z",
-  "feed_collected_at": "2027-01-01T17:35:23.144Z",
-  "total_predictions": 479329,
+  "updated_at": "2027-01-01T17:43:26.878Z",
+  "feed_collected_at": "2027-01-01T17:39:31.527Z",
+  "total_predictions": 479337,
   "counts": {
     "HIT": 227264,
-    "MISS": 211178,
+    "MISS": 211180,
     "UNRESOLVED": 40842,
-    "OPEN": 45
+    "OPEN": 51
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
       "total": 65112,
       "HIT": 25197,
-      "MISS": 33888,
+      "MISS": 33889,
       "UNRESOLVED": 6024,
-      "OPEN": 3,
-      "decided": 59085,
-      "accuracy": 0.42645341457222646,
+      "OPEN": 2,
+      "decided": 59086,
+      "accuracy": 0.42644619706867953,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8386,
         "HIT": 3096,
-        "MISS": 4662,
+        "MISS": 4663,
         "UNRESOLVED": 627,
-        "OPEN": 1,
-        "decided": 7758,
-        "accuracy": 0.3990719257540603
+        "OPEN": 0,
+        "decided": 7759,
+        "accuracy": 0.399020492331486
       },
       "minimum_odds_simulation": null,
       "probability_thresholds": null
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 63621,
+      "total": 63622,
       "HIT": 34603,
       "MISS": 24373,
       "UNRESOLVED": 4641,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 58976,
       "accuracy": 0.5867301953336951,
       "match_level": {
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 44761,
+      "total": 44764,
       "HIT": 14764,
-      "MISS": 21379,
+      "MISS": 21380,
       "UNRESOLVED": 8607,
-      "OPEN": 11,
-      "decided": 36143,
-      "accuracy": 0.4084885039980079,
+      "OPEN": 13,
+      "decided": 36144,
+      "accuracy": 0.4084772023019035,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 3066,
@@ -95,11 +95,11 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 115275,
+      "total": 115277,
       "HIT": 58662,
       "MISS": 42931,
       "UNRESOLVED": 13671,
-      "OPEN": 11,
+      "OPEN": 13,
       "decided": 101593,
       "accuracy": 0.577421672753044,
       "match_level": {
@@ -131,11 +131,11 @@
     },
     "MODEL_FT": {
       "label": "AI Edge · gól do konca zápasu (60–85)",
-      "total": 35759,
+      "total": 35760,
       "HIT": 14797,
       "MISS": 19169,
       "UNRESOLVED": 1790,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 33966,
       "accuracy": 0.435641523876818,
       "match_level": {
@@ -296,11 +296,11 @@
     },
     "MODEL_FT_69": {
       "label": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "total": 15933,
+      "total": 15934,
       "HIT": 5509,
       "MISS": 9511,
       "UNRESOLVED": 912,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 15020,
       "accuracy": 0.3667776298268975,
       "match_level": {
@@ -585,6 +585,586 @@
     }
   },
   "predictions": [
+    {
+      "id": "v9ZF2mB4|MODEL_15|1:0:1",
+      "matchId": "v9ZF2mB4",
+      "source": "Flashscore",
+      "home": "Burnley",
+      "away": "Sheffield Utd",
+      "competition": "Championship",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 9,
+      "deadlineMinute": 29,
+      "actionableAfterMinute": 14,
+      "createdAt": 1798825171527,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 1,
+          "away": 2
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 82,
+          "away": 18
+        },
+        "xg": {
+          "home": 0.01,
+          "away": 0.5
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.54
+        },
+        "box": {
+          "home": 0,
+          "away": 2
+        },
+        "touches": {
+          "home": 2,
+          "away": 2
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 8,
+      "pressureAway": 38,
+      "pressure": 38,
+      "pressureSide": "Sheffield Utd",
+      "status": "OPEN",
+      "modelProbability": 0.351867,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1119.3865,
+      "modelCalibrationError": 0.0041,
+      "modelMinimumOdds": 3.03,
+      "simulationMinimumOdds": 3.03,
+      "simulationOddsLockedAt": 1798825171527,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T17:42:05.655Z",
+      "modelValidationMatches": 1657,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "v9ZF2mB4|MODEL_25|1:0:1",
+      "matchId": "v9ZF2mB4",
+      "source": "Flashscore",
+      "home": "Burnley",
+      "away": "Sheffield Utd",
+      "competition": "Championship",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 9,
+      "deadlineMinute": 39,
+      "actionableAfterMinute": 14,
+      "createdAt": 1798825171527,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 1,
+          "away": 2
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 82,
+          "away": 18
+        },
+        "xg": {
+          "home": 0.01,
+          "away": 0.5
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.54
+        },
+        "box": {
+          "home": 0,
+          "away": 2
+        },
+        "touches": {
+          "home": 2,
+          "away": 2
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 8,
+      "pressureAway": 38,
+      "pressure": 38,
+      "pressureSide": "Sheffield Utd",
+      "status": "OPEN",
+      "modelProbability": 0.546443,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 970.3421,
+      "modelCalibrationError": 0.0061,
+      "modelMinimumOdds": 1.95,
+      "simulationMinimumOdds": 1.95,
+      "simulationOddsLockedAt": 1798825171527,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T17:42:05.655Z",
+      "modelValidationMatches": 1646,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "v9ZF2mB4|25|1:0:1",
+      "matchId": "v9ZF2mB4",
+      "source": "Flashscore",
+      "home": "Burnley",
+      "away": "Sheffield Utd",
+      "competition": "Championship",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 9,
+      "deadlineMinute": 39,
+      "actionableAfterMinute": 14,
+      "createdAt": 1798825171527,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 1,
+          "away": 2
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 82,
+          "away": 18
+        },
+        "xg": {
+          "home": 0.01,
+          "away": 0.5
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.54
+        },
+        "box": {
+          "home": 0,
+          "away": 2
+        },
+        "touches": {
+          "home": 2,
+          "away": 2
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 8,
+      "pressureAway": 38,
+      "pressure": 38,
+      "pressureSide": "Sheffield Utd",
+      "status": "OPEN"
+    },
+    {
+      "id": "rTUxCqx1|MODEL_15|3:0:0",
+      "matchId": "rTUxCqx1",
+      "source": "Flashscore",
+      "home": "Colwyn Bay",
+      "away": "Caernarfon",
+      "competition": "Cymru Premier",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 17,
+      "deadlineMinute": 37,
+      "actionableAfterMinute": 22,
+      "createdAt": 1798825171527,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 1
+        },
+        "shots": {
+          "home": 2,
+          "away": 2
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 14,
+      "pressureAway": 12,
+      "pressure": 14,
+      "pressureSide": "Colwyn Bay",
+      "status": "OPEN",
+      "modelProbability": 0.344609,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1119.3865,
+      "modelCalibrationError": 0.0041,
+      "modelMinimumOdds": 3.09,
+      "simulationMinimumOdds": 3.09,
+      "simulationOddsLockedAt": 1798825171527,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T17:42:05.655Z",
+      "modelValidationMatches": 1657,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "rTUxCqx1|MODEL_25|3:0:0",
+      "matchId": "rTUxCqx1",
+      "source": "Flashscore",
+      "home": "Colwyn Bay",
+      "away": "Caernarfon",
+      "competition": "Cymru Premier",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 17,
+      "deadlineMinute": 47,
+      "actionableAfterMinute": 22,
+      "createdAt": 1798825171527,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 1
+        },
+        "shots": {
+          "home": 2,
+          "away": 2
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 14,
+      "pressureAway": 12,
+      "pressure": 14,
+      "pressureSide": "Colwyn Bay",
+      "status": "OPEN",
+      "modelProbability": 0.538051,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 970.3421,
+      "modelCalibrationError": 0.0061,
+      "modelMinimumOdds": 1.98,
+      "simulationMinimumOdds": 1.98,
+      "simulationOddsLockedAt": 1798825171527,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T17:42:05.655Z",
+      "modelValidationMatches": 1646,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "rg8znlAb|MODEL_15|15:2:1",
+      "matchId": "rg8znlAb",
+      "source": "Flashscore",
+      "home": "Al Kharitiyath",
+      "away": "Al Waab",
+      "competition": "Emir Cup",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 78,
+      "deadlineMinute": 98,
+      "actionableAfterMinute": 83,
+      "createdAt": 1798825171527,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 4
+        },
+        "shots": {
+          "home": 8,
+          "away": 8
+        },
+        "off": {
+          "home": 5,
+          "away": 4
+        },
+        "corners": {
+          "home": 1,
+          "away": 1
+        },
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 44,
+      "pressureAway": 50,
+      "pressure": 50,
+      "pressureSide": "Al Waab",
+      "status": "OPEN",
+      "modelProbability": 0.429263,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 519.078,
+      "modelCalibrationError": 0.0031,
+      "modelMinimumOdds": 2.47,
+      "simulationMinimumOdds": 2.47,
+      "simulationOddsLockedAt": 1798825171527,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T17:42:05.655Z",
+      "modelValidationMatches": 1657,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "rg8znlAb|MODEL_FT|15:2:1",
+      "matchId": "rg8znlAb",
+      "source": "Flashscore",
+      "home": "Al Kharitiyath",
+      "away": "Al Waab",
+      "competition": "Emir Cup",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 78,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 83,
+      "createdAt": 1798825171527,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 4
+        },
+        "shots": {
+          "home": 8,
+          "away": 8
+        },
+        "off": {
+          "home": 5,
+          "away": 4
+        },
+        "corners": {
+          "home": 1,
+          "away": 1
+        },
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 44,
+      "pressureAway": 50,
+      "pressure": 50,
+      "pressureSide": "Al Waab",
+      "status": "OPEN",
+      "modelProbability": 0.23671,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 589.55,
+      "modelCalibrationError": 0.0043,
+      "modelMinimumOdds": 4.53,
+      "simulationMinimumOdds": 4.53,
+      "simulationOddsLockedAt": 1798825171527,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T17:42:49.270Z",
+      "modelValidationMatches": 1439,
+      "modelRelativeLogLossGain": 0.1018,
+      "modelRelativeBrierGain": 0.1332,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "rg8znlAb|MODEL_FT_69|15:2:1",
+      "matchId": "rg8znlAb",
+      "source": "Flashscore",
+      "home": "Al Kharitiyath",
+      "away": "Al Waab",
+      "competition": "Emir Cup",
+      "target": "MODEL_FT_69",
+      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
+      "startMinute": 78,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 83,
+      "createdAt": 1798825171527,
+      "startHome": 2,
+      "startAway": 1,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 4
+        },
+        "shots": {
+          "home": 8,
+          "away": 8
+        },
+        "off": {
+          "home": 5,
+          "away": 4
+        },
+        "corners": {
+          "home": 1,
+          "away": 1
+        },
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 44,
+      "pressureAway": 50,
+      "pressure": 50,
+      "pressureSide": "Al Waab",
+      "status": "OPEN",
+      "modelProbability": 0.23671,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 589.55,
+      "modelCalibrationError": 0.0043,
+      "modelMinimumOdds": 4.53,
+      "simulationMinimumOdds": 4.53,
+      "simulationOddsLockedAt": 1798825171527,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T17:42:49.270Z",
+      "modelValidationMatches": 1439,
+      "modelRelativeLogLossGain": 0.1018,
+      "modelRelativeBrierGain": 0.1332,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "69-85",
+      "separateTracking": true
+    },
     {
       "id": "v9ZF2mB4|MODEL_15|0:0:1",
       "matchId": "v9ZF2mB4",
@@ -2258,74 +2838,6 @@
       "pressureGap": 9
     },
     {
-      "id": "rg8znlAb|MODEL_15|11:0:1",
-      "matchId": "rg8znlAb",
-      "source": "Flashscore",
-      "home": "Al Kharitiyath",
-      "away": "Al Waab",
-      "competition": "Emir Cup",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 56,
-      "deadlineMinute": 76,
-      "actionableAfterMinute": 61,
-      "createdAt": 1798823829193,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 3
-        },
-        "shots": {
-          "home": 7,
-          "away": 4
-        },
-        "off": {
-          "home": 4,
-          "away": 1
-        },
-        "corners": {
-          "home": 1,
-          "away": 0
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 0,
-        "minutes": 1.8393,
-        "ready": true
-      },
-      "pressureHome": 56,
-      "pressureAway": 30,
-      "pressure": 56,
-      "pressureSide": "Al Kharitiyath",
-      "status": "OPEN",
-      "modelProbability": 0.391903,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1118.9883,
-      "modelCalibrationError": 0.0041,
-      "modelMinimumOdds": 2.71,
-      "simulationMinimumOdds": 2.71,
-      "simulationOddsLockedAt": 1798823829193,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T17:20:38.506Z",
-      "modelValidationMatches": 1656,
-      "modelRelativeLogLossGain": 0.0117,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "rg8znlAb|MODEL_25|11:0:1",
       "matchId": "rg8znlAb",
       "source": "Flashscore",
@@ -2392,61 +2904,6 @@
       "modelValidationMatches": 1645,
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0287
-    },
-    {
-      "id": "rg8znlAb|15|11:0:1",
-      "matchId": "rg8znlAb",
-      "source": "Flashscore",
-      "home": "Al Kharitiyath",
-      "away": "Al Waab",
-      "competition": "Emir Cup",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 56,
-      "deadlineMinute": 76,
-      "actionableAfterMinute": 61,
-      "createdAt": 1798823829193,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 3
-        },
-        "shots": {
-          "home": 7,
-          "away": 4
-        },
-        "off": {
-          "home": 4,
-          "away": 1
-        },
-        "corners": {
-          "home": 1,
-          "away": 0
-        },
-        "possession": {
-          "home": 50,
-          "away": 50
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 0,
-        "minutes": 1.8393,
-        "ready": true
-      },
-      "pressureHome": 56,
-      "pressureAway": 30,
-      "pressure": 56,
-      "pressureSide": "Al Kharitiyath",
-      "status": "OPEN"
     },
     {
       "id": "rg8znlAb|25|11:0:1",
@@ -3206,6 +3663,133 @@
       "pressureSide": "Al Nassr",
       "status": "OPEN",
       "scorelessPressure": 44
+    },
+    {
+      "id": "rg8znlAb|MODEL_15|11:0:1",
+      "matchId": "rg8znlAb",
+      "source": "Flashscore",
+      "home": "Al Kharitiyath",
+      "away": "Al Waab",
+      "competition": "Emir Cup",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 56,
+      "deadlineMinute": 76,
+      "actionableAfterMinute": 61,
+      "createdAt": 1798823829193,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 3
+        },
+        "shots": {
+          "home": 7,
+          "away": 4
+        },
+        "off": {
+          "home": 4,
+          "away": 1
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 50,
+          "away": 50
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 15,
+        "away": 0,
+        "minutes": 1.8393,
+        "ready": true
+      },
+      "pressureHome": 56,
+      "pressureAway": 30,
+      "pressure": 56,
+      "pressureSide": "Al Kharitiyath",
+      "status": "MISS",
+      "modelProbability": 0.391903,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1118.9883,
+      "modelCalibrationError": 0.0041,
+      "modelMinimumOdds": 2.71,
+      "simulationMinimumOdds": 2.71,
+      "simulationOddsLockedAt": 1798823829193,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T17:20:38.506Z",
+      "modelValidationMatches": 1656,
+      "modelRelativeLogLossGain": 0.0117,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798825171527,
+      "resultScore": "2:1"
+    },
+    {
+      "id": "rg8znlAb|15|11:0:1",
+      "matchId": "rg8znlAb",
+      "source": "Flashscore",
+      "home": "Al Kharitiyath",
+      "away": "Al Waab",
+      "competition": "Emir Cup",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 56,
+      "deadlineMinute": 76,
+      "actionableAfterMinute": 61,
+      "createdAt": 1798823829193,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 3
+        },
+        "shots": {
+          "home": 7,
+          "away": 4
+        },
+        "off": {
+          "home": 4,
+          "away": 1
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 50,
+          "away": 50
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 15,
+        "away": 0,
+        "minutes": 1.8393,
+        "ready": true
+      },
+      "pressureHome": 56,
+      "pressureAway": 30,
+      "pressure": 56,
+      "pressureSide": "Al Kharitiyath",
+      "status": "MISS",
+      "checkedAt": 1798825171527,
+      "resultScore": "2:1"
     },
     {
       "id": "lMVFbuEt|MODEL_15|8:0:1",
@@ -9094,664 +9678,6 @@
       "modelRelativeBrierGain": 0.0156,
       "resultScore": "1:2",
       "checkedAt": 1798822633941
-    },
-    {
-      "id": "WrW749th|MODEL_FT|17:1:1",
-      "matchId": "WrW749th",
-      "source": "Flashscore",
-      "home": "Bristol City",
-      "away": "West Ham",
-      "competition": "Championship",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 85,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 90,
-      "createdAt": 1798821726514,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 5
-        },
-        "shots": {
-          "home": 7,
-          "away": 10
-        },
-        "off": {
-          "home": 0,
-          "away": 2
-        },
-        "corners": {
-          "home": 3,
-          "away": 5
-        },
-        "possession": {
-          "home": 48,
-          "away": 52
-        },
-        "xg": {
-          "home": 0.85,
-          "away": 1.29
-        },
-        "xgot": {
-          "home": 1.73,
-          "away": 1.25
-        },
-        "box": {
-          "home": 5,
-          "away": 7
-        },
-        "touches": {
-          "home": 15,
-          "away": 19
-        },
-        "big": {
-          "home": 3,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 17,
-        "minutes": 2.09205,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "Vyrovnaný",
-      "status": "MISS",
-      "modelProbability": 0.214495,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 588.3,
-      "modelCalibrationError": 0.0047,
-      "modelMinimumOdds": 5.02,
-      "simulationMinimumOdds": 5.02,
-      "simulationOddsLockedAt": 1798821726514,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T16:46:39.538Z",
-      "modelValidationMatches": 1436,
-      "modelRelativeLogLossGain": 0.1017,
-      "modelRelativeBrierGain": 0.1329,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "1:2",
-      "checkedAt": 1798822633941
-    },
-    {
-      "id": "WrW749th|MODEL_FT_69|17:1:1",
-      "matchId": "WrW749th",
-      "source": "Flashscore",
-      "home": "Bristol City",
-      "away": "West Ham",
-      "competition": "Championship",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 85,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 90,
-      "createdAt": 1798821726514,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 5
-        },
-        "shots": {
-          "home": 7,
-          "away": 10
-        },
-        "off": {
-          "home": 0,
-          "away": 2
-        },
-        "corners": {
-          "home": 3,
-          "away": 5
-        },
-        "possession": {
-          "home": 48,
-          "away": 52
-        },
-        "xg": {
-          "home": 0.85,
-          "away": 1.29
-        },
-        "xgot": {
-          "home": 1.73,
-          "away": 1.25
-        },
-        "box": {
-          "home": 5,
-          "away": 7
-        },
-        "touches": {
-          "home": 15,
-          "away": 19
-        },
-        "big": {
-          "home": 3,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 17,
-        "minutes": 2.09205,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "Vyrovnaný",
-      "status": "MISS",
-      "modelProbability": 0.214495,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 588.3,
-      "modelCalibrationError": 0.0047,
-      "modelMinimumOdds": 5.02,
-      "simulationMinimumOdds": 5.02,
-      "simulationOddsLockedAt": 1798821726514,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T16:46:39.538Z",
-      "modelValidationMatches": 1436,
-      "modelRelativeLogLossGain": 0.1017,
-      "modelRelativeBrierGain": 0.1329,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "resultScore": "1:2",
-      "checkedAt": 1798822633941
-    },
-    {
-      "id": "WrW749th|RESULT_1X2|8:1:1",
-      "matchId": "WrW749th",
-      "source": "Flashscore",
-      "home": "Bristol City",
-      "away": "West Ham",
-      "competition": "Championship",
-      "target": "RESULT_1X2",
-      "targetLabel": "1X2 · konečný výsledok",
-      "startMinute": 85,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 90,
-      "createdAt": 1798821726514,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 5
-        },
-        "shots": {
-          "home": 7,
-          "away": 10
-        },
-        "off": {
-          "home": 0,
-          "away": 2
-        },
-        "corners": {
-          "home": 3,
-          "away": 5
-        },
-        "possession": {
-          "home": 48,
-          "away": 52
-        },
-        "xg": {
-          "home": 0.85,
-          "away": 1.29
-        },
-        "xgot": {
-          "home": 1.73,
-          "away": 1.25
-        },
-        "box": {
-          "home": 5,
-          "away": 7
-        },
-        "touches": {
-          "home": 15,
-          "away": 19
-        },
-        "big": {
-          "home": 3,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 17,
-        "minutes": 2.09205,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "Vyrovnaný",
-      "status": "MISS",
-      "predictedOutcome": "DRAW",
-      "rule": "neskoré vyrovnané skóre a tlak",
-      "pressureGap": 0,
-      "resultScore": "1:2",
-      "checkedAt": 1798822633941,
-      "actualOutcome": "AWAY"
-    },
-    {
-      "id": "nZxO0RuH|MODEL_15|15:1:1",
-      "matchId": "nZxO0RuH",
-      "source": "Flashscore",
-      "home": "Derby",
-      "away": "Blackburn",
-      "competition": "Championship",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 78,
-      "deadlineMinute": 98,
-      "actionableAfterMinute": 83,
-      "createdAt": 1798821726514,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 3
-        },
-        "shots": {
-          "home": 11,
-          "away": 12
-        },
-        "off": {
-          "home": 4,
-          "away": 6
-        },
-        "corners": {
-          "home": 7,
-          "away": 5
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": {
-          "home": 1.55,
-          "away": 2.62
-        },
-        "xgot": {
-          "home": 0.87,
-          "away": 2.13
-        },
-        "box": {
-          "home": 7,
-          "away": 10
-        },
-        "touches": {
-          "home": 15,
-          "away": 22
-        },
-        "big": {
-          "home": 1,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 15,
-        "minutes": 2.09205,
-        "ready": true
-      },
-      "pressureHome": 76,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "Blackburn",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.471427,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 518.3217,
-      "modelCalibrationError": 0.0026,
-      "modelMinimumOdds": 2.25,
-      "simulationMinimumOdds": 2.25,
-      "simulationOddsLockedAt": 1798821726514,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T16:45:52.755Z",
-      "modelValidationMatches": 1654,
-      "modelRelativeLogLossGain": 0.0117,
-      "modelRelativeBrierGain": 0.0156,
-      "resultScore": "1:1",
-      "checkedAt": 1798822633941
-    },
-    {
-      "id": "nZxO0RuH|MODEL_FT|15:1:1",
-      "matchId": "nZxO0RuH",
-      "source": "Flashscore",
-      "home": "Derby",
-      "away": "Blackburn",
-      "competition": "Championship",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 78,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 83,
-      "createdAt": 1798821726514,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 3
-        },
-        "shots": {
-          "home": 11,
-          "away": 12
-        },
-        "off": {
-          "home": 4,
-          "away": 6
-        },
-        "corners": {
-          "home": 7,
-          "away": 5
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": {
-          "home": 1.55,
-          "away": 2.62
-        },
-        "xgot": {
-          "home": 0.87,
-          "away": 2.13
-        },
-        "box": {
-          "home": 7,
-          "away": 10
-        },
-        "touches": {
-          "home": 15,
-          "away": 22
-        },
-        "big": {
-          "home": 1,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 15,
-        "minutes": 2.09205,
-        "ready": true
-      },
-      "pressureHome": 76,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "Blackburn",
-      "status": "MISS",
-      "modelProbability": 0.23587,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 588.3,
-      "modelCalibrationError": 0.0047,
-      "modelMinimumOdds": 4.55,
-      "simulationMinimumOdds": 4.55,
-      "simulationOddsLockedAt": 1798821726514,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T16:46:39.538Z",
-      "modelValidationMatches": 1436,
-      "modelRelativeLogLossGain": 0.1017,
-      "modelRelativeBrierGain": 0.1329,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "1:1",
-      "checkedAt": 1798822633941
-    },
-    {
-      "id": "nZxO0RuH|MODEL_FT_69|15:1:1",
-      "matchId": "nZxO0RuH",
-      "source": "Flashscore",
-      "home": "Derby",
-      "away": "Blackburn",
-      "competition": "Championship",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 78,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 83,
-      "createdAt": 1798821726514,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 3
-        },
-        "shots": {
-          "home": 11,
-          "away": 12
-        },
-        "off": {
-          "home": 4,
-          "away": 6
-        },
-        "corners": {
-          "home": 7,
-          "away": 5
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": {
-          "home": 1.55,
-          "away": 2.62
-        },
-        "xgot": {
-          "home": 0.87,
-          "away": 2.13
-        },
-        "box": {
-          "home": 7,
-          "away": 10
-        },
-        "touches": {
-          "home": 15,
-          "away": 22
-        },
-        "big": {
-          "home": 1,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 15,
-        "minutes": 2.09205,
-        "ready": true
-      },
-      "pressureHome": 76,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "Blackburn",
-      "status": "MISS",
-      "modelProbability": 0.23587,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 588.3,
-      "modelCalibrationError": 0.0047,
-      "modelMinimumOdds": 4.55,
-      "simulationMinimumOdds": 4.55,
-      "simulationOddsLockedAt": 1798821726514,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T16:46:39.538Z",
-      "modelValidationMatches": 1436,
-      "modelRelativeLogLossGain": 0.1017,
-      "modelRelativeBrierGain": 0.1329,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "resultScore": "1:1",
-      "checkedAt": 1798822633941
-    },
-    {
-      "id": "nZxO0RuH|NEXT_TEAM|15:1:1",
-      "matchId": "nZxO0RuH",
-      "source": "Flashscore",
-      "home": "Derby",
-      "away": "Blackburn",
-      "competition": "Championship",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 78,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 83,
-      "createdAt": 1798821726514,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 3
-        },
-        "shots": {
-          "home": 11,
-          "away": 12
-        },
-        "off": {
-          "home": 4,
-          "away": 6
-        },
-        "corners": {
-          "home": 7,
-          "away": 5
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": {
-          "home": 1.55,
-          "away": 2.62
-        },
-        "xgot": {
-          "home": 0.87,
-          "away": 2.13
-        },
-        "box": {
-          "home": 7,
-          "away": 10
-        },
-        "touches": {
-          "home": 15,
-          "away": 22
-        },
-        "big": {
-          "home": 1,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 15,
-        "minutes": 2.09205,
-        "ready": true
-      },
-      "pressureHome": 76,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "Blackburn",
-      "status": "MISS",
-      "predictedTeam": "Blackburn",
-      "resultScore": "1:1",
-      "checkedAt": 1798822633941
-    },
-    {
-      "id": "nZxO0RuH|RESULT_1X2|7:1:1",
-      "matchId": "nZxO0RuH",
-      "source": "Flashscore",
-      "home": "Derby",
-      "away": "Blackburn",
-      "competition": "Championship",
-      "target": "RESULT_1X2",
-      "targetLabel": "1X2 · konečný výsledok",
-      "startMinute": 78,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 83,
-      "createdAt": 1798821726514,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 3
-        },
-        "shots": {
-          "home": 11,
-          "away": 12
-        },
-        "off": {
-          "home": 4,
-          "away": 6
-        },
-        "corners": {
-          "home": 7,
-          "away": 5
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": {
-          "home": 1.55,
-          "away": 2.62
-        },
-        "xgot": {
-          "home": 0.87,
-          "away": 2.13
-        },
-        "box": {
-          "home": 7,
-          "away": 10
-        },
-        "touches": {
-          "home": 15,
-          "away": 22
-        },
-        "big": {
-          "home": 1,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 15,
-        "minutes": 2.09205,
-        "ready": true
-      },
-      "pressureHome": 76,
-      "pressureAway": 100,
-      "pressure": 100,
-      "pressureSide": "Blackburn",
-      "status": "MISS",
-      "predictedOutcome": "AWAY",
-      "rule": "vyrovnané skóre · výrazný tlak hostí",
-      "pressureGap": -24,
-      "resultScore": "1:1",
-      "checkedAt": 1798822633941,
-      "actualOutcome": "DRAW"
     }
   ]
 }
