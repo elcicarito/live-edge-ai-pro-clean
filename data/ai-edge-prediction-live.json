@@ -3,14 +3,14 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-01T08:30:41.213Z",
-  "feed_collected_at": "2027-01-01T08:25:15.074Z",
-  "total_predictions": 475229,
+  "updated_at": "2027-01-01T08:34:02.943Z",
+  "feed_collected_at": "2027-01-01T08:29:12.802Z",
+  "total_predictions": 475231,
   "counts": {
     "HIT": 225509,
-    "MISS": 209136,
+    "MISS": 209137,
     "UNRESOLVED": 40554,
-    "OPEN": 30
+    "OPEN": 31
   },
   "by_target": {
     "15": {
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 63197,
+      "total": 63198,
       "HIT": 34396,
       "MISS": 24177,
       "UNRESOLVED": 4620,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 58573,
       "accuracy": 0.5872330254554146,
       "match_level": {
@@ -61,11 +61,11 @@
       "label": "AI Edge · gól do 15 min (tieňový model)",
       "total": 43791,
       "HIT": 14447,
-      "MISS": 20875,
+      "MISS": 20876,
       "UNRESOLVED": 8461,
-      "OPEN": 8,
-      "decided": 35322,
-      "accuracy": 0.409008549912236,
+      "OPEN": 7,
+      "decided": 35323,
+      "accuracy": 0.40899697081221864,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 3006,
@@ -296,30 +296,30 @@
     },
     "MODEL_FT_69": {
       "label": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "total": 15727,
+      "total": 15728,
       "HIT": 5437,
       "MISS": 9386,
       "UNRESOLVED": 904,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 14823,
       "accuracy": 0.36679484584766914,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 4767,
+        "total": 4768,
         "HIT": 2240,
         "MISS": 2304,
         "UNRESOLVED": 223,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 4544,
         "accuracy": 0.49295774647887325
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
-        "total": 4767,
+        "total": 4768,
         "HIT": 2240,
         "MISS": 2304,
         "UNRESOLVED": 223,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 4544,
         "accuracy": 0.49295774647887325,
         "stake_per_pick": 1,
@@ -585,6 +585,147 @@
     }
   },
   "predictions": [
+    {
+      "id": "xnh66BqI|25|5:0:1",
+      "matchId": "xnh66BqI",
+      "source": "Flashscore",
+      "home": "WS Wanderers",
+      "away": "Macarthur FC",
+      "competition": "A-League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 29,
+      "deadlineMinute": 59,
+      "actionableAfterMinute": 34,
+      "createdAt": 1798792152802,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 2,
+          "away": 4
+        },
+        "off": {
+          "home": 1,
+          "away": 2
+        },
+        "corners": {
+          "home": 4,
+          "away": 1
+        },
+        "possession": {
+          "home": 59,
+          "away": 41
+        },
+        "xg": {
+          "home": 0.07,
+          "away": 0.35
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.34
+        },
+        "box": {
+          "home": 1,
+          "away": 1
+        },
+        "touches": {
+          "home": 7,
+          "away": 8
+        },
+        "big": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 2.118133333333333,
+        "ready": true
+      },
+      "pressureHome": 14,
+      "pressureAway": 36,
+      "pressure": 36,
+      "pressureSide": "Macarthur FC",
+      "status": "OPEN"
+    },
+    {
+      "id": "KOpL903t|MODEL_FT_69|13:1:0",
+      "matchId": "KOpL903t",
+      "source": "Flashscore",
+      "home": "North District",
+      "away": "Eastern AA",
+      "competition": "Premier League",
+      "target": "MODEL_FT_69",
+      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
+      "startMinute": 69,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 74,
+      "createdAt": 1798792152802,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 3
+        },
+        "shots": {
+          "home": 10,
+          "away": 5
+        },
+        "off": {
+          "home": 6,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 4
+        },
+        "possession": {
+          "home": 44,
+          "away": 56
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.118133333333333,
+        "ready": true
+      },
+      "pressureHome": 58,
+      "pressureAway": 42,
+      "pressure": 58,
+      "pressureSide": "North District",
+      "status": "OPEN",
+      "modelProbability": 0.534425,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 291.55,
+      "modelCalibrationError": 0.023,
+      "modelMinimumOdds": 2.06,
+      "simulationMinimumOdds": 2.06,
+      "simulationOddsLockedAt": 1798792152802,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T08:33:37.399Z",
+      "modelValidationMatches": 1429,
+      "modelRelativeLogLossGain": 0.1017,
+      "modelRelativeBrierGain": 0.1329,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "69-85",
+      "separateTracking": true
+    },
     {
       "id": "xnh66BqI|MODEL_15|5:0:1",
       "matchId": "xnh66BqI",
@@ -2699,89 +2840,6 @@
       "resultScore": "1:0"
     },
     {
-      "id": "xnh66BqI|MODEL_15|1:0:1",
-      "matchId": "xnh66BqI",
-      "source": "Flashscore",
-      "home": "WS Wanderers",
-      "away": "Macarthur FC",
-      "competition": "A-League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 9,
-      "deadlineMinute": 29,
-      "actionableAfterMinute": 14,
-      "createdAt": 1798790963783,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 2
-        },
-        "shots": {
-          "home": 0,
-          "away": 2
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 2,
-          "away": 0
-        },
-        "possession": {
-          "home": 63,
-          "away": 37
-        },
-        "xg": {
-          "home": 0,
-          "away": 0.29
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.34
-        },
-        "box": {
-          "home": 0,
-          "away": 1
-        },
-        "touches": {
-          "home": 2,
-          "away": 4
-        },
-        "big": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 6,
-      "pressureAway": 33,
-      "pressure": 33,
-      "pressureSide": "Macarthur FC",
-      "status": "OPEN",
-      "modelProbability": 0.353294,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1110.4791,
-      "modelCalibrationError": 0.004,
-      "modelMinimumOdds": 3.01,
-      "simulationMinimumOdds": 3.01,
-      "simulationOddsLockedAt": 1798790963783,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T08:12:00.534Z",
-      "modelValidationMatches": 1647,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "xnh66BqI|MODEL_25|1:0:1",
       "matchId": "xnh66BqI",
       "source": "Flashscore",
@@ -2863,6 +2921,91 @@
       "modelValidationMatches": 1636,
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "xnh66BqI|MODEL_15|1:0:1",
+      "matchId": "xnh66BqI",
+      "source": "Flashscore",
+      "home": "WS Wanderers",
+      "away": "Macarthur FC",
+      "competition": "A-League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 9,
+      "deadlineMinute": 29,
+      "actionableAfterMinute": 14,
+      "createdAt": 1798790963783,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 2
+        },
+        "shots": {
+          "home": 0,
+          "away": 2
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 2,
+          "away": 0
+        },
+        "possession": {
+          "home": 63,
+          "away": 37
+        },
+        "xg": {
+          "home": 0,
+          "away": 0.29
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.34
+        },
+        "box": {
+          "home": 0,
+          "away": 1
+        },
+        "touches": {
+          "home": 2,
+          "away": 4
+        },
+        "big": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 6,
+      "pressureAway": 33,
+      "pressure": 33,
+      "pressureSide": "Macarthur FC",
+      "status": "MISS",
+      "modelProbability": 0.353294,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1110.4791,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 3.01,
+      "simulationMinimumOdds": 3.01,
+      "simulationOddsLockedAt": 1798790963783,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T08:12:00.534Z",
+      "modelValidationMatches": 1647,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798792152802,
+      "resultScore": "0:1"
     },
     {
       "id": "KOpL903t|25|9:0:0",
@@ -9406,178 +9549,6 @@
       "checkedAt": 1798785907790,
       "resultMinute": 44,
       "resultScore": "1:1"
-    },
-    {
-      "id": "tbF42Y3L|MODEL_25|6:0:0",
-      "matchId": "tbF42Y3L",
-      "source": "Flashscore",
-      "home": "Newcastle W",
-      "away": "Wellington Phoenix W",
-      "competition": "A-League Women",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 33,
-      "deadlineMinute": 63,
-      "actionableAfterMinute": 38,
-      "createdAt": 1798785222541,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 0
-        },
-        "shots": {
-          "home": 0,
-          "away": 3
-        },
-        "off": {
-          "home": 0,
-          "away": 2
-        },
-        "corners": {
-          "home": 0,
-          "away": 1
-        },
-        "possession": {
-          "home": 55,
-          "away": 45
-        },
-        "xg": {
-          "home": 0,
-          "away": 0.26
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0
-        },
-        "box": {
-          "home": 0,
-          "away": 3
-        },
-        "touches": {
-          "home": 2,
-          "away": 9
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.8587666666666667,
-        "ready": true
-      },
-      "pressureHome": 1,
-      "pressureAway": 11,
-      "pressure": 11,
-      "pressureSide": "Wellington Phoenix W",
-      "status": "HIT",
-      "modelProbability": 0.537247,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 962.5133,
-      "modelCalibrationError": 0.0066,
-      "modelMinimumOdds": 1.98,
-      "simulationMinimumOdds": 1.98,
-      "simulationOddsLockedAt": 1798785222541,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T06:36:49.705Z",
-      "modelValidationMatches": 1635,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0291,
-      "checkedAt": 1798785907790,
-      "resultMinute": 44,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "tbF42Y3L|MODEL_15|5:0:0",
-      "matchId": "tbF42Y3L",
-      "source": "Flashscore",
-      "home": "Newcastle W",
-      "away": "Wellington Phoenix W",
-      "competition": "A-League Women",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 28,
-      "deadlineMinute": 48,
-      "actionableAfterMinute": 33,
-      "createdAt": 1798784948845,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 0
-        },
-        "shots": {
-          "home": 0,
-          "away": 2
-        },
-        "off": {
-          "home": 0,
-          "away": 1
-        },
-        "corners": {
-          "home": 0,
-          "away": 1
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": {
-          "home": 0,
-          "away": 0.18
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0
-        },
-        "box": {
-          "home": 0,
-          "away": 2
-        },
-        "touches": {
-          "home": 1,
-          "away": 5
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.0540166666666666,
-        "ready": true
-      },
-      "pressureHome": 1,
-      "pressureAway": 7,
-      "pressure": 7,
-      "pressureSide": "Wellington Phoenix W",
-      "status": "HIT",
-      "modelProbability": 0.339456,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1109.8006,
-      "modelCalibrationError": 0.0042,
-      "modelMinimumOdds": 3.14,
-      "simulationMinimumOdds": 3.14,
-      "simulationOddsLockedAt": 1798784948845,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T06:32:33.945Z",
-      "modelValidationMatches": 1646,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798785338167,
-      "resultMinute": 35,
-      "resultScore": "1:0"
     }
   ]
 }
