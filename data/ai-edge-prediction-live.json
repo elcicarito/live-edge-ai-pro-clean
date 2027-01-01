@@ -3,32 +3,32 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-01T20:24:20.129Z",
-  "feed_collected_at": "2027-01-01T20:19:44.138Z",
-  "total_predictions": 479531,
+  "updated_at": "2027-01-01T20:29:24.759Z",
+  "feed_collected_at": "2027-01-01T20:23:11.037Z",
+  "total_predictions": 479537,
   "counts": {
     "HIT": 227363,
     "MISS": 211302,
     "UNRESOLVED": 40860,
-    "OPEN": 6
+    "OPEN": 12
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 65134,
+      "total": 65135,
       "HIT": 25205,
       "MISS": 33904,
       "UNRESOLVED": 6025,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 59109,
       "accuracy": 0.4264156050686021,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8389,
+        "total": 8390,
         "HIT": 3096,
         "MISS": 4666,
         "UNRESOLVED": 627,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 7762,
         "accuracy": 0.39886627157948984
       },
@@ -37,20 +37,20 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 63642,
+      "total": 63643,
       "HIT": 34613,
       "MISS": 24388,
       "UNRESOLVED": 4641,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 59001,
       "accuracy": 0.5866510737106151,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8535,
+        "total": 8536,
         "HIT": 4381,
         "MISS": 3664,
         "UNRESOLVED": 490,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 8045,
         "accuracy": 0.5445618396519577
       },
@@ -59,11 +59,11 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 44807,
+      "total": 44808,
       "HIT": 14780,
       "MISS": 21405,
       "UNRESOLVED": 8619,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 36185,
       "accuracy": 0.40845654276633964,
       "match_level": {
@@ -95,11 +95,11 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 115308,
+      "total": 115309,
       "HIT": 58681,
       "MISS": 42949,
       "UNRESOLVED": 13675,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 101630,
       "accuracy": 0.5773984059824855,
       "match_level": {
@@ -497,20 +497,20 @@
     },
     "FT": {
       "label": "Gól do konca zápasu",
-      "total": 8652,
+      "total": 8653,
       "HIT": 6959,
       "MISS": 1474,
       "UNRESOLVED": 219,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 8433,
       "accuracy": 0.8252104826277719,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8652,
+        "total": 8653,
         "HIT": 6959,
         "MISS": 1474,
         "UNRESOLVED": 219,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 8433,
         "accuracy": 0.8252104826277719
       },
@@ -519,20 +519,20 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 81097,
+      "total": 81098,
       "HIT": 30496,
       "MISS": 47261,
       "UNRESOLVED": 3340,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 77757,
       "accuracy": 0.3921962009851203,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8638,
+        "total": 8639,
         "HIT": 4113,
         "MISS": 4208,
         "UNRESOLVED": 317,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 8321,
         "accuracy": 0.4942915514962144
       },
@@ -585,6 +585,453 @@
     }
   },
   "predictions": [
+    {
+      "id": "EVuRHc6j|MODEL_15|4:1:0",
+      "matchId": "EVuRHc6j",
+      "source": "Flashscore",
+      "home": "Leeds",
+      "away": "Everton",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 22,
+      "deadlineMinute": 42,
+      "actionableAfterMinute": 27,
+      "createdAt": 1798834991037,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 0
+        },
+        "shots": {
+          "home": 3,
+          "away": 0
+        },
+        "off": {
+          "home": 2,
+          "away": 0
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 44,
+          "away": 56
+        },
+        "xg": {
+          "home": 0.98,
+          "away": 0
+        },
+        "xgot": {
+          "home": 0.63,
+          "away": 0
+        },
+        "box": {
+          "home": 3,
+          "away": 0
+        },
+        "touches": {
+          "home": 9,
+          "away": 2
+        },
+        "big": {
+          "home": 2,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 3.4483166666666665,
+        "ready": true
+      },
+      "pressureHome": 57,
+      "pressureAway": 3,
+      "pressure": 57,
+      "pressureSide": "Leeds",
+      "status": "OPEN",
+      "modelProbability": 0.364029,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1120.104,
+      "modelCalibrationError": 0.0041,
+      "modelMinimumOdds": 2.92,
+      "simulationMinimumOdds": 2.92,
+      "simulationOddsLockedAt": 1798834991037,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T20:27:39.481Z",
+      "modelValidationMatches": 1658,
+      "modelRelativeLogLossGain": 0.0117,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "EVuRHc6j|MODEL_25|4:1:0",
+      "matchId": "EVuRHc6j",
+      "source": "Flashscore",
+      "home": "Leeds",
+      "away": "Everton",
+      "competition": "Premier League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 22,
+      "deadlineMinute": 52,
+      "actionableAfterMinute": 27,
+      "createdAt": 1798834991037,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 0
+        },
+        "shots": {
+          "home": 3,
+          "away": 0
+        },
+        "off": {
+          "home": 2,
+          "away": 0
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 44,
+          "away": 56
+        },
+        "xg": {
+          "home": 0.98,
+          "away": 0
+        },
+        "xgot": {
+          "home": 0.63,
+          "away": 0
+        },
+        "box": {
+          "home": 3,
+          "away": 0
+        },
+        "touches": {
+          "home": 9,
+          "away": 2
+        },
+        "big": {
+          "home": 2,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 3.4483166666666665,
+        "ready": true
+      },
+      "pressureHome": 57,
+      "pressureAway": 3,
+      "pressure": 57,
+      "pressureSide": "Leeds",
+      "status": "OPEN",
+      "modelProbability": 0.566651,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 971.0595,
+      "modelCalibrationError": 0.0061,
+      "modelMinimumOdds": 1.88,
+      "simulationMinimumOdds": 1.88,
+      "simulationOddsLockedAt": 1798834991037,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T20:27:39.481Z",
+      "modelValidationMatches": 1647,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "EVuRHc6j|15|4:1:0",
+      "matchId": "EVuRHc6j",
+      "source": "Flashscore",
+      "home": "Leeds",
+      "away": "Everton",
+      "competition": "Premier League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 22,
+      "deadlineMinute": 42,
+      "actionableAfterMinute": 27,
+      "createdAt": 1798834991037,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 0
+        },
+        "shots": {
+          "home": 3,
+          "away": 0
+        },
+        "off": {
+          "home": 2,
+          "away": 0
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 44,
+          "away": 56
+        },
+        "xg": {
+          "home": 0.98,
+          "away": 0
+        },
+        "xgot": {
+          "home": 0.63,
+          "away": 0
+        },
+        "box": {
+          "home": 3,
+          "away": 0
+        },
+        "touches": {
+          "home": 9,
+          "away": 2
+        },
+        "big": {
+          "home": 2,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 3.4483166666666665,
+        "ready": true
+      },
+      "pressureHome": 57,
+      "pressureAway": 3,
+      "pressure": 57,
+      "pressureSide": "Leeds",
+      "status": "OPEN"
+    },
+    {
+      "id": "EVuRHc6j|25|4:1:0",
+      "matchId": "EVuRHc6j",
+      "source": "Flashscore",
+      "home": "Leeds",
+      "away": "Everton",
+      "competition": "Premier League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 22,
+      "deadlineMinute": 52,
+      "actionableAfterMinute": 27,
+      "createdAt": 1798834991037,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 0
+        },
+        "shots": {
+          "home": 3,
+          "away": 0
+        },
+        "off": {
+          "home": 2,
+          "away": 0
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 44,
+          "away": 56
+        },
+        "xg": {
+          "home": 0.98,
+          "away": 0
+        },
+        "xgot": {
+          "home": 0.63,
+          "away": 0
+        },
+        "box": {
+          "home": 3,
+          "away": 0
+        },
+        "touches": {
+          "home": 9,
+          "away": 2
+        },
+        "big": {
+          "home": 2,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 3.4483166666666665,
+        "ready": true
+      },
+      "pressureHome": 57,
+      "pressureAway": 3,
+      "pressure": 57,
+      "pressureSide": "Leeds",
+      "status": "OPEN"
+    },
+    {
+      "id": "EVuRHc6j|FT|FT",
+      "matchId": "EVuRHc6j",
+      "source": "Flashscore",
+      "home": "Leeds",
+      "away": "Everton",
+      "competition": "Premier League",
+      "target": "FT",
+      "targetLabel": "Gól do konca zápasu",
+      "startMinute": 22,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 27,
+      "createdAt": 1798834991037,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 0
+        },
+        "shots": {
+          "home": 3,
+          "away": 0
+        },
+        "off": {
+          "home": 2,
+          "away": 0
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 44,
+          "away": 56
+        },
+        "xg": {
+          "home": 0.98,
+          "away": 0
+        },
+        "xgot": {
+          "home": 0.63,
+          "away": 0
+        },
+        "box": {
+          "home": 3,
+          "away": 0
+        },
+        "touches": {
+          "home": 9,
+          "away": 2
+        },
+        "big": {
+          "home": 2,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 3.4483166666666665,
+        "ready": true
+      },
+      "pressureHome": 57,
+      "pressureAway": 3,
+      "pressure": 57,
+      "pressureSide": "Leeds",
+      "status": "OPEN"
+    },
+    {
+      "id": "EVuRHc6j|NEXT_TEAM|4:1:0",
+      "matchId": "EVuRHc6j",
+      "source": "Flashscore",
+      "home": "Leeds",
+      "away": "Everton",
+      "competition": "Premier League",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 22,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 27,
+      "createdAt": 1798834991037,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 0
+        },
+        "shots": {
+          "home": 3,
+          "away": 0
+        },
+        "off": {
+          "home": 2,
+          "away": 0
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 44,
+          "away": 56
+        },
+        "xg": {
+          "home": 0.98,
+          "away": 0
+        },
+        "xgot": {
+          "home": 0.63,
+          "away": 0
+        },
+        "box": {
+          "home": 3,
+          "away": 0
+        },
+        "touches": {
+          "home": 9,
+          "away": 2
+        },
+        "big": {
+          "home": 2,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 3,
+        "away": 0,
+        "minutes": 3.4483166666666665,
+        "ready": true
+      },
+      "pressureHome": 57,
+      "pressureAway": 3,
+      "pressure": 57,
+      "pressureSide": "Leeds",
+      "status": "OPEN",
+      "predictedTeam": "Leeds"
+    },
     {
       "id": "EVuRHc6j|MODEL_15|3:1:0",
       "matchId": "EVuRHc6j",
@@ -9120,455 +9567,6 @@
       "modelRelativeBrierGain": 0.0287,
       "checkedAt": 1798829830285,
       "resultScore": "2:0"
-    },
-    {
-      "id": "rTUxCqx1|25|8:2:0",
-      "matchId": "rTUxCqx1",
-      "source": "Flashscore",
-      "home": "Colwyn Bay",
-      "away": "Caernarfon",
-      "competition": "Cymru Premier",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 44,
-      "deadlineMinute": 74,
-      "actionableAfterMinute": 49,
-      "createdAt": 1798826756608,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 6,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 1
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 43,
-      "pressureAway": 21,
-      "pressure": 43,
-      "pressureSide": "Colwyn Bay",
-      "status": "MISS",
-      "checkedAt": 1798829830285,
-      "resultScore": "2:0"
-    },
-    {
-      "id": "rTUxCqx1|NEXT_TEAM|8:2:0",
-      "matchId": "rTUxCqx1",
-      "source": "Flashscore",
-      "home": "Colwyn Bay",
-      "away": "Caernarfon",
-      "competition": "Cymru Premier",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 44,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 49,
-      "createdAt": 1798826756608,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 6,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 1
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 43,
-      "pressureAway": 21,
-      "pressure": 43,
-      "pressureSide": "Colwyn Bay",
-      "status": "HIT",
-      "predictedTeam": "Colwyn Bay",
-      "checkedAt": 1798830100935,
-      "resultMinute": 82,
-      "resultScore": "3:0",
-      "actualTeam": "Colwyn Bay"
-    },
-    {
-      "id": "lMVFbuEt|MODEL_15|15:0:1",
-      "matchId": "lMVFbuEt",
-      "source": "Flashscore",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "competition": "Saudi Professional League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 76,
-      "deadlineMinute": 96,
-      "actionableAfterMinute": 81,
-      "createdAt": 1798826756608,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 2
-        },
-        "shots": {
-          "home": 9,
-          "away": 4
-        },
-        "off": {
-          "home": 6,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 47,
-          "away": 53
-        },
-        "xg": {
-          "home": 0.89,
-          "away": 0.44
-        },
-        "xgot": {
-          "home": 0.91,
-          "away": 0.64
-        },
-        "box": {
-          "home": 5,
-          "away": 3
-        },
-        "touches": {
-          "home": 15,
-          "away": 9
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 74,
-      "pressureAway": 55,
-      "pressure": 74,
-      "pressureSide": "Al Nassr",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.417301,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 518.7085,
-      "modelCalibrationError": 0.003,
-      "modelMinimumOdds": 2.54,
-      "simulationMinimumOdds": 2.54,
-      "simulationOddsLockedAt": 1798826756608,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T18:09:06.057Z",
-      "modelValidationMatches": 1657,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "resultScore": "0:1",
-      "checkedAt": 1798828160680
-    },
-    {
-      "id": "lMVFbuEt|MODEL_FT|15:0:1",
-      "matchId": "lMVFbuEt",
-      "source": "Flashscore",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "competition": "Saudi Professional League",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 76,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 81,
-      "createdAt": 1798826756608,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 2
-        },
-        "shots": {
-          "home": 9,
-          "away": 4
-        },
-        "off": {
-          "home": 6,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 47,
-          "away": 53
-        },
-        "xg": {
-          "home": 0.89,
-          "away": 0.44
-        },
-        "xgot": {
-          "home": 0.91,
-          "away": 0.64
-        },
-        "box": {
-          "home": 5,
-          "away": 3
-        },
-        "touches": {
-          "home": 15,
-          "away": 9
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 74,
-      "pressureAway": 55,
-      "pressure": 74,
-      "pressureSide": "Al Nassr",
-      "status": "MISS",
-      "modelProbability": 0.261468,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 589.55,
-      "modelCalibrationError": 0.0043,
-      "modelMinimumOdds": 4.09,
-      "simulationMinimumOdds": 4.09,
-      "simulationOddsLockedAt": 1798826756608,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T18:09:51.146Z",
-      "modelValidationMatches": 1439,
-      "modelRelativeLogLossGain": 0.1018,
-      "modelRelativeBrierGain": 0.1332,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "0:1",
-      "checkedAt": 1798828160680
-    },
-    {
-      "id": "lMVFbuEt|MODEL_FT_69|15:0:1",
-      "matchId": "lMVFbuEt",
-      "source": "Flashscore",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "competition": "Saudi Professional League",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 76,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 81,
-      "createdAt": 1798826756608,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 2
-        },
-        "shots": {
-          "home": 9,
-          "away": 4
-        },
-        "off": {
-          "home": 6,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 47,
-          "away": 53
-        },
-        "xg": {
-          "home": 0.89,
-          "away": 0.44
-        },
-        "xgot": {
-          "home": 0.91,
-          "away": 0.64
-        },
-        "box": {
-          "home": 5,
-          "away": 3
-        },
-        "touches": {
-          "home": 15,
-          "away": 9
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 74,
-      "pressureAway": 55,
-      "pressure": 74,
-      "pressureSide": "Al Nassr",
-      "status": "MISS",
-      "modelProbability": 0.261468,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 589.55,
-      "modelCalibrationError": 0.0043,
-      "modelMinimumOdds": 4.09,
-      "simulationMinimumOdds": 4.09,
-      "simulationOddsLockedAt": 1798826756608,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T18:09:51.146Z",
-      "modelValidationMatches": 1439,
-      "modelRelativeLogLossGain": 0.1018,
-      "modelRelativeBrierGain": 0.1332,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "resultScore": "0:1",
-      "checkedAt": 1798828160680
-    },
-    {
-      "id": "lMVFbuEt|NEXT_TEAM|15:0:1",
-      "matchId": "lMVFbuEt",
-      "source": "Flashscore",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "competition": "Saudi Professional League",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 76,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 81,
-      "createdAt": 1798826756608,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 2
-        },
-        "shots": {
-          "home": 9,
-          "away": 4
-        },
-        "off": {
-          "home": 6,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 47,
-          "away": 53
-        },
-        "xg": {
-          "home": 0.89,
-          "away": 0.44
-        },
-        "xgot": {
-          "home": 0.91,
-          "away": 0.64
-        },
-        "box": {
-          "home": 5,
-          "away": 3
-        },
-        "touches": {
-          "home": 15,
-          "away": 9
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 74,
-      "pressureAway": 55,
-      "pressure": 74,
-      "pressureSide": "Al Nassr",
-      "status": "MISS",
-      "predictedTeam": "Al Nassr",
-      "resultScore": "0:1",
-      "checkedAt": 1798828160680
     }
   ]
 }
