@@ -3,14 +3,14 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-01T08:16:59.642Z",
-  "feed_collected_at": "2027-01-01T08:13:30.126Z",
-  "total_predictions": 475204,
+  "updated_at": "2027-01-01T08:22:03.517Z",
+  "feed_collected_at": "2027-01-01T08:17:19.430Z",
+  "total_predictions": 475210,
   "counts": {
     "HIT": 225499,
-    "MISS": 209132,
+    "MISS": 209133,
     "UNRESOLVED": 40553,
-    "OPEN": 20
+    "OPEN": 25
   },
   "by_target": {
     "15": {
@@ -37,20 +37,20 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 63193,
+      "total": 63195,
       "HIT": 34394,
       "MISS": 24177,
       "UNRESOLVED": 4620,
-      "OPEN": 2,
+      "OPEN": 4,
       "decided": 58571,
       "accuracy": 0.5872189308702259,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8476,
+        "total": 8477,
         "HIT": 4355,
         "MISS": 3630,
         "UNRESOLVED": 490,
-        "OPEN": 1,
+        "OPEN": 2,
         "decided": 7985,
         "accuracy": 0.5453976205385097
       },
@@ -59,11 +59,11 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 43785,
+      "total": 43787,
       "HIT": 14445,
       "MISS": 20873,
       "UNRESOLVED": 8460,
-      "OPEN": 7,
+      "OPEN": 9,
       "decided": 35318,
       "accuracy": 0.4089982445212073,
       "match_level": {
@@ -95,13 +95,13 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 114479,
+      "total": 114481,
       "HIT": 58264,
-      "MISS": 42604,
+      "MISS": 42605,
       "UNRESOLVED": 13602,
-      "OPEN": 9,
-      "decided": 100868,
-      "accuracy": 0.5776262045445533,
+      "OPEN": 10,
+      "decided": 100869,
+      "accuracy": 0.5776204780457822,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8439,
@@ -585,6 +585,433 @@
     }
   },
   "predictions": [
+    {
+      "id": "xnh66BqI|MODEL_15|3:0:1",
+      "matchId": "xnh66BqI",
+      "source": "Flashscore",
+      "home": "WS Wanderers",
+      "away": "Macarthur FC",
+      "competition": "A-League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 17,
+      "deadlineMinute": 37,
+      "actionableAfterMinute": 22,
+      "createdAt": 1798791439430,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 2
+        },
+        "shots": {
+          "home": 1,
+          "away": 3
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        },
+        "possession": {
+          "home": 69,
+          "away": 31
+        },
+        "xg": {
+          "home": 0.02,
+          "away": 0.33
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.34
+        },
+        "box": {
+          "home": 0,
+          "away": 1
+        },
+        "touches": {
+          "home": 3,
+          "away": 4
+        },
+        "big": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 10,
+      "pressureAway": 35,
+      "pressure": 35,
+      "pressureSide": "Macarthur FC",
+      "status": "OPEN",
+      "modelProbability": 0.362539,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1110.4791,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 2.94,
+      "simulationMinimumOdds": 2.94,
+      "simulationOddsLockedAt": 1798791439430,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T08:20:19.545Z",
+      "modelValidationMatches": 1647,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "xnh66BqI|MODEL_25|3:0:1",
+      "matchId": "xnh66BqI",
+      "source": "Flashscore",
+      "home": "WS Wanderers",
+      "away": "Macarthur FC",
+      "competition": "A-League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 17,
+      "deadlineMinute": 47,
+      "actionableAfterMinute": 22,
+      "createdAt": 1798791439430,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 2
+        },
+        "shots": {
+          "home": 1,
+          "away": 3
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        },
+        "possession": {
+          "home": 69,
+          "away": 31
+        },
+        "xg": {
+          "home": 0.02,
+          "away": 0.33
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.34
+        },
+        "box": {
+          "home": 0,
+          "away": 1
+        },
+        "touches": {
+          "home": 3,
+          "away": 4
+        },
+        "big": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 10,
+      "pressureAway": 35,
+      "pressure": 35,
+      "pressureSide": "Macarthur FC",
+      "status": "OPEN",
+      "modelProbability": 0.564473,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 963.0785,
+      "modelCalibrationError": 0.0064,
+      "modelMinimumOdds": 1.89,
+      "simulationMinimumOdds": 1.89,
+      "simulationOddsLockedAt": 1798791439430,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T08:20:19.545Z",
+      "modelValidationMatches": 1636,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "xnh66BqI|25|3:0:1",
+      "matchId": "xnh66BqI",
+      "source": "Flashscore",
+      "home": "WS Wanderers",
+      "away": "Macarthur FC",
+      "competition": "A-League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 17,
+      "deadlineMinute": 47,
+      "actionableAfterMinute": 22,
+      "createdAt": 1798791439430,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 2
+        },
+        "shots": {
+          "home": 1,
+          "away": 3
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        },
+        "possession": {
+          "home": 69,
+          "away": 31
+        },
+        "xg": {
+          "home": 0.02,
+          "away": 0.33
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.34
+        },
+        "box": {
+          "home": 0,
+          "away": 1
+        },
+        "touches": {
+          "home": 3,
+          "away": 4
+        },
+        "big": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 10,
+      "pressureAway": 35,
+      "pressure": 35,
+      "pressureSide": "Macarthur FC",
+      "status": "OPEN"
+    },
+    {
+      "id": "KOpL903t|MODEL_15|11:0:0",
+      "matchId": "KOpL903t",
+      "source": "Flashscore",
+      "home": "North District",
+      "away": "Eastern AA",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 57,
+      "deadlineMinute": 77,
+      "actionableAfterMinute": 62,
+      "createdAt": 1798791439430,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 2
+        },
+        "shots": {
+          "home": 7,
+          "away": 4
+        },
+        "off": {
+          "home": 5,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 37,
+      "pressureAway": 30,
+      "pressure": 37,
+      "pressureSide": "North District",
+      "status": "OPEN",
+      "modelProbability": 0.383287,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1110.4791,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 2.78,
+      "simulationMinimumOdds": 2.78,
+      "simulationOddsLockedAt": 1798791439430,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T08:20:19.545Z",
+      "modelValidationMatches": 1647,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "KOpL903t|MODEL_25|11:0:0",
+      "matchId": "KOpL903t",
+      "source": "Flashscore",
+      "home": "North District",
+      "away": "Eastern AA",
+      "competition": "Premier League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 57,
+      "deadlineMinute": 87,
+      "actionableAfterMinute": 62,
+      "createdAt": 1798791439430,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 2
+        },
+        "shots": {
+          "home": 7,
+          "away": 4
+        },
+        "off": {
+          "home": 5,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 37,
+      "pressureAway": 30,
+      "pressure": 37,
+      "pressureSide": "North District",
+      "status": "OPEN",
+      "modelProbability": 0.603919,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 591.9948,
+      "modelCalibrationError": 0.0003,
+      "modelMinimumOdds": 1.74,
+      "simulationMinimumOdds": 1.74,
+      "simulationOddsLockedAt": 1798791439430,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T08:20:19.545Z",
+      "modelValidationMatches": 1636,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "KOpL903t|25|11:0:0",
+      "matchId": "KOpL903t",
+      "source": "Flashscore",
+      "home": "North District",
+      "away": "Eastern AA",
+      "competition": "Premier League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 57,
+      "deadlineMinute": 87,
+      "actionableAfterMinute": 62,
+      "createdAt": 1798791439430,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 2
+        },
+        "shots": {
+          "home": 7,
+          "away": 4
+        },
+        "off": {
+          "home": 5,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 37,
+      "pressureAway": 30,
+      "pressure": 37,
+      "pressureSide": "North District",
+      "status": "OPEN"
+    },
     {
       "id": "xnh66BqI|MODEL_15|2:0:1",
       "matchId": "xnh66BqI",
@@ -3414,74 +3841,6 @@
       "resultScore": "0:0"
     },
     {
-      "id": "KOpL903t|MODEL_25|5:0:0",
-      "matchId": "KOpL903t",
-      "source": "Flashscore",
-      "home": "North District",
-      "away": "Eastern AA",
-      "competition": "Premier League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 26,
-      "deadlineMinute": 56,
-      "actionableAfterMinute": 31,
-      "createdAt": 1798788442302,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 1
-        },
-        "shots": {
-          "home": 0,
-          "away": 3
-        },
-        "off": {
-          "home": 0,
-          "away": 2
-        },
-        "corners": {
-          "home": 0,
-          "away": 2
-        },
-        "possession": {
-          "home": 42,
-          "away": 58
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 0,
-      "pressureAway": 20,
-      "pressure": 20,
-      "pressureSide": "Eastern AA",
-      "status": "OPEN",
-      "modelProbability": 0.539604,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 962.5133,
-      "modelCalibrationError": 0.0066,
-      "modelMinimumOdds": 1.97,
-      "simulationMinimumOdds": 1.97,
-      "simulationOddsLockedAt": 1798788442302,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T07:30:10.761Z",
-      "modelValidationMatches": 1635,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0291
-    },
-    {
       "id": "tbF42Y3L|MODEL_15|13:1:2",
       "matchId": "tbF42Y3L",
       "source": "Flashscore",
@@ -3950,6 +4309,76 @@
       "modelRelativeLogLossGain": 0.0116,
       "modelRelativeBrierGain": 0.0156,
       "checkedAt": 1798789756467,
+      "resultScore": "0:0"
+    },
+    {
+      "id": "KOpL903t|MODEL_25|5:0:0",
+      "matchId": "KOpL903t",
+      "source": "Flashscore",
+      "home": "North District",
+      "away": "Eastern AA",
+      "competition": "Premier League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 26,
+      "deadlineMinute": 56,
+      "actionableAfterMinute": 31,
+      "createdAt": 1798788442302,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 0,
+          "away": 3
+        },
+        "off": {
+          "home": 0,
+          "away": 2
+        },
+        "corners": {
+          "home": 0,
+          "away": 2
+        },
+        "possession": {
+          "home": 42,
+          "away": 58
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 0,
+      "pressureAway": 20,
+      "pressure": 20,
+      "pressureSide": "Eastern AA",
+      "status": "MISS",
+      "modelProbability": 0.539604,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 962.5133,
+      "modelCalibrationError": 0.0066,
+      "modelMinimumOdds": 1.97,
+      "simulationMinimumOdds": 1.97,
+      "simulationOddsLockedAt": 1798788442302,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T07:30:10.761Z",
+      "modelValidationMatches": 1635,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291,
+      "checkedAt": 1798791439430,
       "resultScore": "0:0"
     },
     {
@@ -9279,395 +9708,6 @@
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0291,
       "checkedAt": 1798786397783,
-      "resultScore": "0:0"
-    },
-    {
-      "id": "29oF3she|MODEL_FT|14:0:0",
-      "matchId": "29oF3she",
-      "source": "Flashscore",
-      "home": "Kashima Antlers",
-      "away": "Gamba Osaka",
-      "competition": "Emperors Cup",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 71,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 76,
-      "createdAt": 1798784013495,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 7,
-          "away": 2
-        },
-        "shots": {
-          "home": 15,
-          "away": 5
-        },
-        "off": {
-          "home": 7,
-          "away": 3
-        },
-        "corners": {
-          "home": 5,
-          "away": 2
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 94,
-      "pressureAway": 32,
-      "pressure": 94,
-      "pressureSide": "Kashima Antlers",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.439856,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 253.3667,
-      "modelCalibrationError": 0.0078,
-      "modelMinimumOdds": 2.44,
-      "simulationMinimumOdds": 2.44,
-      "simulationOddsLockedAt": 1798784013495,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T06:16:10.459Z",
-      "modelValidationMatches": 1428,
-      "modelRelativeLogLossGain": 0.1018,
-      "modelRelativeBrierGain": 0.1332,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "0:0",
-      "checkedAt": 1798788442302
-    },
-    {
-      "id": "29oF3she|MODEL_FT_69|14:0:0",
-      "matchId": "29oF3she",
-      "source": "Flashscore",
-      "home": "Kashima Antlers",
-      "away": "Gamba Osaka",
-      "competition": "Emperors Cup",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 71,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 76,
-      "createdAt": 1798784013495,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 7,
-          "away": 2
-        },
-        "shots": {
-          "home": 15,
-          "away": 5
-        },
-        "off": {
-          "home": 7,
-          "away": 3
-        },
-        "corners": {
-          "home": 5,
-          "away": 2
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 94,
-      "pressureAway": 32,
-      "pressure": 94,
-      "pressureSide": "Kashima Antlers",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.439856,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 253.3667,
-      "modelCalibrationError": 0.0078,
-      "modelMinimumOdds": 2.44,
-      "simulationMinimumOdds": 2.44,
-      "simulationOddsLockedAt": 1798784013495,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T06:16:10.459Z",
-      "modelValidationMatches": 1428,
-      "modelRelativeLogLossGain": 0.1018,
-      "modelRelativeBrierGain": 0.1332,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "resultScore": "0:0",
-      "checkedAt": 1798788442302
-    },
-    {
-      "id": "29oF3she|15|14:0:0",
-      "matchId": "29oF3she",
-      "source": "Flashscore",
-      "home": "Kashima Antlers",
-      "away": "Gamba Osaka",
-      "competition": "Emperors Cup",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 71,
-      "deadlineMinute": 91,
-      "actionableAfterMinute": 76,
-      "createdAt": 1798784013495,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 7,
-          "away": 2
-        },
-        "shots": {
-          "home": 15,
-          "away": 5
-        },
-        "off": {
-          "home": 7,
-          "away": 3
-        },
-        "corners": {
-          "home": 5,
-          "away": 2
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 94,
-      "pressureAway": 32,
-      "pressure": 94,
-      "pressureSide": "Kashima Antlers",
-      "status": "MISS",
-      "checkedAt": 1798785222541,
-      "resultScore": "0:0"
-    },
-    {
-      "id": "29oF3she|NEXT_TEAM|14:0:0",
-      "matchId": "29oF3she",
-      "source": "Flashscore",
-      "home": "Kashima Antlers",
-      "away": "Gamba Osaka",
-      "competition": "Emperors Cup",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 71,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 76,
-      "createdAt": 1798784013495,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 7,
-          "away": 2
-        },
-        "shots": {
-          "home": 15,
-          "away": 5
-        },
-        "off": {
-          "home": 7,
-          "away": 3
-        },
-        "corners": {
-          "home": 5,
-          "away": 2
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 94,
-      "pressureAway": 32,
-      "pressure": 94,
-      "pressureSide": "Kashima Antlers",
-      "status": "MISS",
-      "predictedTeam": "Kashima Antlers",
-      "resultScore": "0:0",
-      "checkedAt": 1798788442302
-    },
-    {
-      "id": "29oF3she|RESULT_1X2|7:0:0",
-      "matchId": "29oF3she",
-      "source": "Flashscore",
-      "home": "Kashima Antlers",
-      "away": "Gamba Osaka",
-      "competition": "Emperors Cup",
-      "target": "RESULT_1X2",
-      "targetLabel": "1X2 · konečný výsledok",
-      "startMinute": 71,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 76,
-      "createdAt": 1798784013495,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 7,
-          "away": 2
-        },
-        "shots": {
-          "home": 15,
-          "away": 5
-        },
-        "off": {
-          "home": 7,
-          "away": 3
-        },
-        "corners": {
-          "home": 5,
-          "away": 2
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 94,
-      "pressureAway": 32,
-      "pressure": 94,
-      "pressureSide": "Kashima Antlers",
-      "status": "UNRESOLVED",
-      "predictedOutcome": "HOME",
-      "rule": "vyrovnané skóre · výrazný tlak domácich",
-      "pressureGap": 62,
-      "resultScore": "0:0",
-      "checkedAt": 1798788442302
-    },
-    {
-      "id": "29oF3she|MODEL_15|13:0:0",
-      "matchId": "29oF3she",
-      "source": "Flashscore",
-      "home": "Kashima Antlers",
-      "away": "Gamba Osaka",
-      "competition": "Emperors Cup",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 67,
-      "deadlineMinute": 87,
-      "actionableAfterMinute": 72,
-      "createdAt": 1798783770545,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 7,
-          "away": 2
-        },
-        "shots": {
-          "home": 15,
-          "away": 5
-        },
-        "off": {
-          "home": 7,
-          "away": 3
-        },
-        "corners": {
-          "home": 5,
-          "away": 2
-        },
-        "possession": {
-          "home": 43,
-          "away": 57
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 2,
-        "away": 0,
-        "minutes": 1.8115833333333333,
-        "ready": true
-      },
-      "pressureHome": 96,
-      "pressureAway": 32,
-      "pressure": 96,
-      "pressureSide": "Kashima Antlers",
-      "status": "MISS",
-      "modelProbability": 0.419973,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 517.1219,
-      "modelCalibrationError": 0.0024,
-      "modelMinimumOdds": 2.52,
-      "simulationMinimumOdds": 2.52,
-      "simulationOddsLockedAt": 1798783770545,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T06:12:09.770Z",
-      "modelValidationMatches": 1646,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798785222541,
       "resultScore": "0:0"
     }
   ]
