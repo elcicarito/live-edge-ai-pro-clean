@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-01T02:29:25.519Z",
-  "feed_collected_at": "2027-01-01T02:23:35.378Z",
-  "total_predictions": 474951,
+  "updated_at": "2027-01-01T02:33:42.199Z",
+  "feed_collected_at": "2027-01-01T02:29:07.033Z",
+  "total_predictions": 474956,
   "counts": {
     "HIT": 225416,
-    "MISS": 208994,
+    "MISS": 208996,
     "UNRESOLVED": 40517,
-    "OPEN": 24
+    "OPEN": 27
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 64647,
+      "total": 64648,
       "HIT": 25043,
       "MISS": 33602,
       "UNRESOLVED": 5999,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 58645,
       "accuracy": 0.42702702702702705,
       "match_level": {
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 43716,
+      "total": 43717,
       "HIT": 14427,
-      "MISS": 20836,
+      "MISS": 20837,
       "UNRESOLVED": 8449,
       "OPEN": 4,
-      "decided": 35263,
-      "accuracy": 0.4091257125031903,
+      "decided": 35264,
+      "accuracy": 0.409114110707804,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 3001,
@@ -95,13 +95,13 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 114424,
+      "total": 114425,
       "HIT": 58240,
-      "MISS": 42582,
+      "MISS": 42583,
       "UNRESOLVED": 13595,
       "OPEN": 7,
-      "decided": 100822,
-      "accuracy": 0.5776517030013291,
+      "decided": 100823,
+      "accuracy": 0.5776459736369678,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8434,
@@ -131,11 +131,11 @@
     },
     "MODEL_FT": {
       "label": "AI Edge · gól do konca zápasu (60–85)",
-      "total": 35435,
+      "total": 35436,
       "HIT": 14673,
       "MISS": 18986,
       "UNRESOLVED": 1775,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 33659,
       "accuracy": 0.4359309545738138,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 80504,
+      "total": 80505,
       "HIT": 30308,
       "MISS": 46860,
       "UNRESOLVED": 3334,
-      "OPEN": 2,
+      "OPEN": 3,
       "decided": 77168,
       "accuracy": 0.3927534729421522,
       "match_level": {
@@ -585,6 +585,322 @@
     }
   },
   "predictions": [
+    {
+      "id": "fsccdLXQ|MODEL_15|13:2:0",
+      "matchId": "fsccdLXQ",
+      "source": "Flashscore",
+      "home": "Mynavi Sendai W",
+      "away": "Albirex Niigata W",
+      "competition": "Empress's Cup Women",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 67,
+      "deadlineMinute": 87,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798770547033,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 6
+        },
+        "shots": {
+          "home": 7,
+          "away": 9
+        },
+        "off": {
+          "home": 4,
+          "away": 3
+        },
+        "corners": {
+          "home": 4,
+          "away": 3
+        },
+        "possession": {
+          "home": 45,
+          "away": 55
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 32,
+        "minutes": 1.915,
+        "ready": true
+      },
+      "pressureHome": 47,
+      "pressureAway": 100,
+      "pressure": 100,
+      "pressureSide": "Albirex Niigata W",
+      "status": "OPEN",
+      "modelProbability": 0.435727,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 517.0631,
+      "modelCalibrationError": 0.0024,
+      "modelMinimumOdds": 2.43,
+      "simulationMinimumOdds": 2.43,
+      "simulationOddsLockedAt": 1798770547033,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T02:32:36.285Z",
+      "modelValidationMatches": 1646,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "fsccdLXQ|MODEL_25|13:2:0",
+      "matchId": "fsccdLXQ",
+      "source": "Flashscore",
+      "home": "Mynavi Sendai W",
+      "away": "Albirex Niigata W",
+      "competition": "Empress's Cup Women",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 67,
+      "deadlineMinute": 97,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798770547033,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 6
+        },
+        "shots": {
+          "home": 7,
+          "away": 9
+        },
+        "off": {
+          "home": 4,
+          "away": 3
+        },
+        "corners": {
+          "home": 4,
+          "away": 3
+        },
+        "possession": {
+          "home": 45,
+          "away": 55
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 32,
+        "minutes": 1.915,
+        "ready": true
+      },
+      "pressureHome": 47,
+      "pressureAway": 100,
+      "pressure": 100,
+      "pressureSide": "Albirex Niigata W",
+      "status": "OPEN",
+      "modelProbability": 0.671788,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 590.9681,
+      "modelCalibrationError": 0.0004,
+      "modelMinimumOdds": 1.57,
+      "simulationMinimumOdds": 1.57,
+      "simulationOddsLockedAt": 1798770547033,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T02:32:36.285Z",
+      "modelValidationMatches": 1635,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "fsccdLXQ|MODEL_FT|13:2:0",
+      "matchId": "fsccdLXQ",
+      "source": "Flashscore",
+      "home": "Mynavi Sendai W",
+      "away": "Albirex Niigata W",
+      "competition": "Empress's Cup Women",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 67,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798770547033,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 6
+        },
+        "shots": {
+          "home": 7,
+          "away": 9
+        },
+        "off": {
+          "home": 4,
+          "away": 3
+        },
+        "corners": {
+          "home": 4,
+          "away": 3
+        },
+        "possession": {
+          "home": 45,
+          "away": 55
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 32,
+        "minutes": 1.915,
+        "ready": true
+      },
+      "pressureHome": 47,
+      "pressureAway": 100,
+      "pressure": 100,
+      "pressureSide": "Albirex Niigata W",
+      "status": "OPEN",
+      "modelProbability": 0.55394,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 291.55,
+      "modelCalibrationError": 0.023,
+      "modelMinimumOdds": 1.98,
+      "simulationMinimumOdds": 1.98,
+      "simulationOddsLockedAt": 1798770547033,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T02:33:10.624Z",
+      "modelValidationMatches": 1428,
+      "modelRelativeLogLossGain": 0.1018,
+      "modelRelativeBrierGain": 0.1332,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "fsccdLXQ|15|13:2:0",
+      "matchId": "fsccdLXQ",
+      "source": "Flashscore",
+      "home": "Mynavi Sendai W",
+      "away": "Albirex Niigata W",
+      "competition": "Empress's Cup Women",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 67,
+      "deadlineMinute": 87,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798770547033,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 6
+        },
+        "shots": {
+          "home": 7,
+          "away": 9
+        },
+        "off": {
+          "home": 4,
+          "away": 3
+        },
+        "corners": {
+          "home": 4,
+          "away": 3
+        },
+        "possession": {
+          "home": 45,
+          "away": 55
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 32,
+        "minutes": 1.915,
+        "ready": true
+      },
+      "pressureHome": 47,
+      "pressureAway": 100,
+      "pressure": 100,
+      "pressureSide": "Albirex Niigata W",
+      "status": "OPEN"
+    },
+    {
+      "id": "fsccdLXQ|NEXT_TEAM|13:2:0",
+      "matchId": "fsccdLXQ",
+      "source": "Flashscore",
+      "home": "Mynavi Sendai W",
+      "away": "Albirex Niigata W",
+      "competition": "Empress's Cup Women",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 67,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 72,
+      "createdAt": 1798770547033,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 6
+        },
+        "shots": {
+          "home": 7,
+          "away": 9
+        },
+        "off": {
+          "home": 4,
+          "away": 3
+        },
+        "corners": {
+          "home": 4,
+          "away": 3
+        },
+        "possession": {
+          "home": 45,
+          "away": 55
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 32,
+        "minutes": 1.915,
+        "ready": true
+      },
+      "pressureHome": 47,
+      "pressureAway": 100,
+      "pressure": 100,
+      "pressureSide": "Albirex Niigata W",
+      "status": "OPEN",
+      "predictedTeam": "Albirex Niigata W"
+    },
     {
       "id": "fsccdLXQ|MODEL_15|12:2:0",
       "matchId": "fsccdLXQ",
@@ -1693,74 +2009,6 @@
       "scorelessPressure": 38
     },
     {
-      "id": "fsccdLXQ|MODEL_15|9:2:0",
-      "matchId": "fsccdLXQ",
-      "source": "Flashscore",
-      "home": "Mynavi Sendai W",
-      "away": "Albirex Niigata W",
-      "competition": "Empress's Cup Women",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 46,
-      "deadlineMinute": 66,
-      "actionableAfterMinute": 51,
-      "createdAt": 1798768302497,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 1
-        },
-        "shots": {
-          "home": 5,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 47,
-          "away": 53
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.3373833333333334,
-        "ready": true
-      },
-      "pressureHome": 31,
-      "pressureAway": 18,
-      "pressure": 31,
-      "pressureSide": "Mynavi Sendai W",
-      "status": "OPEN",
-      "modelProbability": 0.385143,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1109.9288,
-      "modelCalibrationError": 0.0042,
-      "modelMinimumOdds": 2.76,
-      "simulationMinimumOdds": 2.76,
-      "simulationOddsLockedAt": 1798768302497,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T01:54:57.899Z",
-      "modelValidationMatches": 1646,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "fsccdLXQ|MODEL_25|9:2:0",
       "matchId": "fsccdLXQ",
       "source": "Flashscore",
@@ -1901,6 +2149,76 @@
       "captureWindow": "45-55",
       "separateTracking": true,
       "historicalAuditSamples": 3437
+    },
+    {
+      "id": "fsccdLXQ|MODEL_15|9:2:0",
+      "matchId": "fsccdLXQ",
+      "source": "Flashscore",
+      "home": "Mynavi Sendai W",
+      "away": "Albirex Niigata W",
+      "competition": "Empress's Cup Women",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 46,
+      "deadlineMinute": 66,
+      "actionableAfterMinute": 51,
+      "createdAt": 1798768302497,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 1
+        },
+        "shots": {
+          "home": 5,
+          "away": 3
+        },
+        "off": {
+          "home": 3,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 47,
+          "away": 53
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.3373833333333334,
+        "ready": true
+      },
+      "pressureHome": 31,
+      "pressureAway": 18,
+      "pressure": 31,
+      "pressureSide": "Mynavi Sendai W",
+      "status": "MISS",
+      "modelProbability": 0.385143,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1109.9288,
+      "modelCalibrationError": 0.0042,
+      "modelMinimumOdds": 2.76,
+      "simulationMinimumOdds": 2.76,
+      "simulationOddsLockedAt": 1798768302497,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T01:54:57.899Z",
+      "modelValidationMatches": 1646,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798770547033,
+      "resultScore": "2:0"
     },
     {
       "id": "fsccdLXQ|MODEL_25|8:2:0",
@@ -2179,74 +2497,6 @@
       "resultScore": "2:0"
     },
     {
-      "id": "fsccdLXQ|MODEL_25|6:2:0",
-      "matchId": "fsccdLXQ",
-      "source": "Flashscore",
-      "home": "Mynavi Sendai W",
-      "away": "Albirex Niigata W",
-      "competition": "Empress's Cup Women",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 34,
-      "deadlineMinute": 64,
-      "actionableAfterMinute": 39,
-      "createdAt": 1798767585653,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 1
-        },
-        "shots": {
-          "home": 5,
-          "away": 2
-        },
-        "off": {
-          "home": 3,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 32,
-      "pressureAway": 14,
-      "pressure": 32,
-      "pressureSide": "Mynavi Sendai W",
-      "status": "OPEN",
-      "modelProbability": 0.591357,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 963.1052,
-      "modelCalibrationError": 0.0065,
-      "modelMinimumOdds": 1.8,
-      "simulationMinimumOdds": 1.8,
-      "simulationOddsLockedAt": 1798767585653,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T01:42:02.828Z",
-      "modelValidationMatches": 1635,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0291
-    },
-    {
       "id": "fsccdLXQ|MODEL_15|6:2:0",
       "matchId": "fsccdLXQ",
       "source": "Flashscore",
@@ -2314,6 +2564,76 @@
       "modelRelativeLogLossGain": 0.0116,
       "modelRelativeBrierGain": 0.0156,
       "checkedAt": 1798769712825,
+      "resultScore": "2:0"
+    },
+    {
+      "id": "fsccdLXQ|MODEL_25|6:2:0",
+      "matchId": "fsccdLXQ",
+      "source": "Flashscore",
+      "home": "Mynavi Sendai W",
+      "away": "Albirex Niigata W",
+      "competition": "Empress's Cup Women",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 34,
+      "deadlineMinute": 64,
+      "actionableAfterMinute": 39,
+      "createdAt": 1798767585653,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 1
+        },
+        "shots": {
+          "home": 5,
+          "away": 2
+        },
+        "off": {
+          "home": 3,
+          "away": 1
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 53,
+          "away": 47
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 32,
+      "pressureAway": 14,
+      "pressure": 32,
+      "pressureSide": "Mynavi Sendai W",
+      "status": "MISS",
+      "modelProbability": 0.591357,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 963.1052,
+      "modelCalibrationError": 0.0065,
+      "modelMinimumOdds": 1.8,
+      "simulationMinimumOdds": 1.8,
+      "simulationOddsLockedAt": 1798767585653,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T01:42:02.828Z",
+      "modelValidationMatches": 1635,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291,
+      "checkedAt": 1798770547033,
       "resultScore": "2:0"
     },
     {
@@ -8213,347 +8533,6 @@
       "checkedAt": 1798753293786,
       "resultMinute": 79,
       "resultScore": "2:1"
-    },
-    {
-      "id": "61hyA4Hc|MODEL_15|14:1:1",
-      "matchId": "61hyA4Hc",
-      "source": "Flashscore",
-      "home": "Tivoli",
-      "away": "Tru-Juice",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 72,
-      "deadlineMinute": 92,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798752824525,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 3
-        },
-        "shots": {
-          "home": 7,
-          "away": 7
-        },
-        "off": {
-          "home": 4,
-          "away": 4
-        },
-        "corners": {
-          "home": 3,
-          "away": 1
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 45,
-      "pressureAway": 42,
-      "pressure": 45,
-      "pressureSide": "Tivoli",
-      "status": "MISS",
-      "modelProbability": 0.415559,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 517.7906,
-      "modelCalibrationError": 0.0028,
-      "modelMinimumOdds": 2.55,
-      "simulationMinimumOdds": 2.55,
-      "simulationOddsLockedAt": 1798752824525,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T21:36:34.585Z",
-      "modelValidationMatches": 1646,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798754138920,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "61hyA4Hc|MODEL_25|14:1:1",
-      "matchId": "61hyA4Hc",
-      "source": "Flashscore",
-      "home": "Tivoli",
-      "away": "Tru-Juice",
-      "competition": "Premier League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 72,
-      "deadlineMinute": 102,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798752824525,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 3
-        },
-        "shots": {
-          "home": 7,
-          "away": 7
-        },
-        "off": {
-          "home": 4,
-          "away": 4
-        },
-        "corners": {
-          "home": 3,
-          "away": 1
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 45,
-      "pressureAway": 42,
-      "pressure": 45,
-      "pressureSide": "Tivoli",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.646725,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 592.1949,
-      "modelCalibrationError": 0.0004,
-      "modelMinimumOdds": 1.63,
-      "simulationMinimumOdds": 1.63,
-      "simulationOddsLockedAt": 1798752824525,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T21:36:34.585Z",
-      "modelValidationMatches": 1635,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0291,
-      "resultScore": "1:1",
-      "checkedAt": 1798754631691
-    },
-    {
-      "id": "61hyA4Hc|MODEL_FT|14:1:1",
-      "matchId": "61hyA4Hc",
-      "source": "Flashscore",
-      "home": "Tivoli",
-      "away": "Tru-Juice",
-      "competition": "Premier League",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 72,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798752824525,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 3
-        },
-        "shots": {
-          "home": 7,
-          "away": 7
-        },
-        "off": {
-          "home": 4,
-          "away": 4
-        },
-        "corners": {
-          "home": 3,
-          "away": 1
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 45,
-      "pressureAway": 42,
-      "pressure": 45,
-      "pressureSide": "Tivoli",
-      "status": "MISS",
-      "modelProbability": 0.442352,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 253.3667,
-      "modelCalibrationError": 0.0082,
-      "modelMinimumOdds": 2.42,
-      "simulationMinimumOdds": 2.42,
-      "simulationOddsLockedAt": 1798752824525,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T21:37:20.960Z",
-      "modelValidationMatches": 1428,
-      "modelRelativeLogLossGain": 0.1018,
-      "modelRelativeBrierGain": 0.1332,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "1:1",
-      "checkedAt": 1798754631691
-    },
-    {
-      "id": "61hyA4Hc|MODEL_FT_69|14:1:1",
-      "matchId": "61hyA4Hc",
-      "source": "Flashscore",
-      "home": "Tivoli",
-      "away": "Tru-Juice",
-      "competition": "Premier League",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 72,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798752824525,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 3
-        },
-        "shots": {
-          "home": 7,
-          "away": 7
-        },
-        "off": {
-          "home": 4,
-          "away": 4
-        },
-        "corners": {
-          "home": 3,
-          "away": 1
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 45,
-      "pressureAway": 42,
-      "pressure": 45,
-      "pressureSide": "Tivoli",
-      "status": "MISS",
-      "modelProbability": 0.442352,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 253.3667,
-      "modelCalibrationError": 0.0082,
-      "modelMinimumOdds": 2.42,
-      "simulationMinimumOdds": 2.42,
-      "simulationOddsLockedAt": 1798752824525,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-12-31T21:37:20.960Z",
-      "modelValidationMatches": 1428,
-      "modelRelativeLogLossGain": 0.1018,
-      "modelRelativeBrierGain": 0.1332,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "resultScore": "1:1",
-      "checkedAt": 1798754631691
-    },
-    {
-      "id": "61hyA4Hc|15|14:1:1",
-      "matchId": "61hyA4Hc",
-      "source": "Flashscore",
-      "home": "Tivoli",
-      "away": "Tru-Juice",
-      "competition": "Premier League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 72,
-      "deadlineMinute": 92,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798752824525,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 3
-        },
-        "shots": {
-          "home": 7,
-          "away": 7
-        },
-        "off": {
-          "home": 4,
-          "away": 4
-        },
-        "corners": {
-          "home": 3,
-          "away": 1
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 45,
-      "pressureAway": 42,
-      "pressure": 45,
-      "pressureSide": "Tivoli",
-      "status": "MISS",
-      "checkedAt": 1798754138920,
-      "resultScore": "1:1"
     }
   ]
 }
