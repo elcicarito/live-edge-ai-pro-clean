@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-01T11:16:09.950Z",
-  "feed_collected_at": "2027-01-01T11:11:25.771Z",
-  "total_predictions": 475740,
+  "updated_at": "2027-01-01T11:19:35.449Z",
+  "feed_collected_at": "2027-01-01T11:15:07.613Z",
+  "total_predictions": 475749,
   "counts": {
     "HIT": 225787,
-    "MISS": 209317,
+    "MISS": 209319,
     "UNRESOLVED": 40574,
-    "OPEN": 62
+    "OPEN": 69
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 64713,
+      "total": 64714,
       "HIT": 25071,
       "MISS": 33638,
       "UNRESOLVED": 6000,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 58709,
       "accuracy": 0.4270384438501763,
       "match_level": {
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 63242,
+      "total": 63243,
       "HIT": 34424,
       "MISS": 24190,
       "UNRESOLVED": 4621,
-      "OPEN": 7,
+      "OPEN": 8,
       "decided": 58614,
       "accuracy": 0.587299962466305,
       "match_level": {
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 43930,
+      "total": 43933,
       "HIT": 14507,
-      "MISS": 20932,
+      "MISS": 20933,
       "UNRESOLVED": 8474,
-      "OPEN": 17,
-      "decided": 35439,
-      "accuracy": 0.40935127966364737,
+      "OPEN": 19,
+      "decided": 35440,
+      "accuracy": 0.40933972911963884,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 3018,
@@ -95,13 +95,13 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 114601,
+      "total": 114604,
       "HIT": 58335,
-      "MISS": 42637,
+      "MISS": 42638,
       "UNRESOLVED": 13608,
-      "OPEN": 21,
-      "decided": 100972,
-      "accuracy": 0.5777344214237611,
+      "OPEN": 23,
+      "decided": 100973,
+      "accuracy": 0.5777286997514187,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8451,
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 80593,
+      "total": 80594,
       "HIT": 30340,
       "MISS": 46909,
       "UNRESOLVED": 3337,
-      "OPEN": 7,
+      "OPEN": 8,
       "decided": 77249,
       "accuracy": 0.3927558932801719,
       "match_level": {
@@ -585,6 +585,580 @@
     }
   },
   "predictions": [
+    {
+      "id": "bRogZj0f|MODEL_15|3:1:0",
+      "matchId": "bRogZj0f",
+      "source": "Flashscore",
+      "home": "Hapoel Karmiel",
+      "away": "Araba",
+      "competition": "Liga Alef North",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 15,
+      "deadlineMinute": 35,
+      "actionableAfterMinute": 20,
+      "createdAt": 1798802107613,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 2,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 3,
+          "away": 0
+        },
+        "possession": {
+          "home": 76,
+          "away": 24
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.8622166666666666,
+        "ready": true
+      },
+      "pressureHome": 31,
+      "pressureAway": 0,
+      "pressure": 31,
+      "pressureSide": "Hapoel Karmiel",
+      "status": "OPEN",
+      "modelProbability": 0.354007,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1109.4105,
+      "modelCalibrationError": 0.0045,
+      "modelMinimumOdds": 3.01,
+      "simulationMinimumOdds": 3.01,
+      "simulationOddsLockedAt": 1798802107613,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T11:18:34.966Z",
+      "modelValidationMatches": 1648,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0161
+    },
+    {
+      "id": "bRogZj0f|MODEL_25|3:1:0",
+      "matchId": "bRogZj0f",
+      "source": "Flashscore",
+      "home": "Hapoel Karmiel",
+      "away": "Araba",
+      "competition": "Liga Alef North",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 15,
+      "deadlineMinute": 45,
+      "actionableAfterMinute": 20,
+      "createdAt": 1798802107613,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 2,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 3,
+          "away": 0
+        },
+        "possession": {
+          "home": 76,
+          "away": 24
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.8622166666666666,
+        "ready": true
+      },
+      "pressureHome": 31,
+      "pressureAway": 0,
+      "pressure": 31,
+      "pressureSide": "Hapoel Karmiel",
+      "status": "OPEN",
+      "modelProbability": 0.551326,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 962.6388,
+      "modelCalibrationError": 0.0064,
+      "modelMinimumOdds": 1.93,
+      "simulationMinimumOdds": 1.93,
+      "simulationOddsLockedAt": 1798802107613,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T11:18:34.966Z",
+      "modelValidationMatches": 1637,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "6BLDgLo9|MODEL_15|2:0:2",
+      "matchId": "6BLDgLo9",
+      "source": "Flashscore",
+      "home": "Ironi Baka",
+      "away": "Hapoel Bnei Musmus",
+      "competition": "Liga Alef North",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 14,
+      "deadlineMinute": 34,
+      "actionableAfterMinute": 19,
+      "createdAt": 1798802107613,
+      "startHome": 0,
+      "startAway": 2,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 1,
+          "away": 3
+        },
+        "off": {
+          "home": 1,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.8622166666666666,
+        "ready": true
+      },
+      "pressureHome": 3,
+      "pressureAway": 27,
+      "pressure": 27,
+      "pressureSide": "Hapoel Bnei Musmus",
+      "status": "OPEN",
+      "modelProbability": 0.363341,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1109.4105,
+      "modelCalibrationError": 0.0045,
+      "modelMinimumOdds": 2.93,
+      "simulationMinimumOdds": 2.93,
+      "simulationOddsLockedAt": 1798802107613,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T11:18:34.966Z",
+      "modelValidationMatches": 1648,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0161
+    },
+    {
+      "id": "6BLDgLo9|MODEL_25|2:0:2",
+      "matchId": "6BLDgLo9",
+      "source": "Flashscore",
+      "home": "Ironi Baka",
+      "away": "Hapoel Bnei Musmus",
+      "competition": "Liga Alef North",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 14,
+      "deadlineMinute": 44,
+      "actionableAfterMinute": 19,
+      "createdAt": 1798802107613,
+      "startHome": 0,
+      "startAway": 2,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 3
+        },
+        "shots": {
+          "home": 1,
+          "away": 3
+        },
+        "off": {
+          "home": 1,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.8622166666666666,
+        "ready": true
+      },
+      "pressureHome": 3,
+      "pressureAway": 27,
+      "pressure": 27,
+      "pressureSide": "Hapoel Bnei Musmus",
+      "status": "OPEN",
+      "modelProbability": 0.563779,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 962.6388,
+      "modelCalibrationError": 0.0064,
+      "modelMinimumOdds": 1.89,
+      "simulationMinimumOdds": 1.89,
+      "simulationOddsLockedAt": 1798802107613,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T11:18:34.966Z",
+      "modelValidationMatches": 1637,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "CSKPZXy8|MODEL_15|11:1:0",
+      "matchId": "CSKPZXy8",
+      "source": "Flashscore",
+      "home": "Hapoel Azor",
+      "away": "Nordia Jerusalem",
+      "competition": "Liga Alef South",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 56,
+      "deadlineMinute": 76,
+      "actionableAfterMinute": 61,
+      "createdAt": 1798802107613,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 5
+        },
+        "shots": {
+          "home": 6,
+          "away": 8
+        },
+        "off": {
+          "home": 2,
+          "away": 3
+        },
+        "corners": {
+          "home": 4,
+          "away": 3
+        },
+        "possession": {
+          "home": 58,
+          "away": 42
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.8622166666666666,
+        "ready": true
+      },
+      "pressureHome": 51,
+      "pressureAway": 60,
+      "pressure": 60,
+      "pressureSide": "Nordia Jerusalem",
+      "status": "OPEN",
+      "modelProbability": 0.417144,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 519.4942,
+      "modelCalibrationError": 0.0034,
+      "modelMinimumOdds": 2.54,
+      "simulationMinimumOdds": 2.54,
+      "simulationOddsLockedAt": 1798802107613,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T11:18:34.966Z",
+      "modelValidationMatches": 1648,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0161
+    },
+    {
+      "id": "CSKPZXy8|MODEL_25|11:1:0",
+      "matchId": "CSKPZXy8",
+      "source": "Flashscore",
+      "home": "Hapoel Azor",
+      "away": "Nordia Jerusalem",
+      "competition": "Liga Alef South",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 56,
+      "deadlineMinute": 86,
+      "actionableAfterMinute": 61,
+      "createdAt": 1798802107613,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 5
+        },
+        "shots": {
+          "home": 6,
+          "away": 8
+        },
+        "off": {
+          "home": 2,
+          "away": 3
+        },
+        "corners": {
+          "home": 4,
+          "away": 3
+        },
+        "possession": {
+          "home": 58,
+          "away": 42
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.8622166666666666,
+        "ready": true
+      },
+      "pressureHome": 51,
+      "pressureAway": 60,
+      "pressure": 60,
+      "pressureSide": "Nordia Jerusalem",
+      "status": "OPEN",
+      "modelProbability": 0.647621,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 593.0965,
+      "modelCalibrationError": 0.0004,
+      "modelMinimumOdds": 1.63,
+      "simulationMinimumOdds": 1.63,
+      "simulationOddsLockedAt": 1798802107613,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T11:18:34.966Z",
+      "modelValidationMatches": 1637,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "CSKPZXy8|15|11:1:0",
+      "matchId": "CSKPZXy8",
+      "source": "Flashscore",
+      "home": "Hapoel Azor",
+      "away": "Nordia Jerusalem",
+      "competition": "Liga Alef South",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 56,
+      "deadlineMinute": 76,
+      "actionableAfterMinute": 61,
+      "createdAt": 1798802107613,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 5
+        },
+        "shots": {
+          "home": 6,
+          "away": 8
+        },
+        "off": {
+          "home": 2,
+          "away": 3
+        },
+        "corners": {
+          "home": 4,
+          "away": 3
+        },
+        "possession": {
+          "home": 58,
+          "away": 42
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.8622166666666666,
+        "ready": true
+      },
+      "pressureHome": 51,
+      "pressureAway": 60,
+      "pressure": 60,
+      "pressureSide": "Nordia Jerusalem",
+      "status": "OPEN"
+    },
+    {
+      "id": "CSKPZXy8|25|11:1:0",
+      "matchId": "CSKPZXy8",
+      "source": "Flashscore",
+      "home": "Hapoel Azor",
+      "away": "Nordia Jerusalem",
+      "competition": "Liga Alef South",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 56,
+      "deadlineMinute": 86,
+      "actionableAfterMinute": 61,
+      "createdAt": 1798802107613,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 5
+        },
+        "shots": {
+          "home": 6,
+          "away": 8
+        },
+        "off": {
+          "home": 2,
+          "away": 3
+        },
+        "corners": {
+          "home": 4,
+          "away": 3
+        },
+        "possession": {
+          "home": 58,
+          "away": 42
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.8622166666666666,
+        "ready": true
+      },
+      "pressureHome": 51,
+      "pressureAway": 60,
+      "pressure": 60,
+      "pressureSide": "Nordia Jerusalem",
+      "status": "OPEN"
+    },
+    {
+      "id": "CSKPZXy8|NEXT_TEAM|11:1:0",
+      "matchId": "CSKPZXy8",
+      "source": "Flashscore",
+      "home": "Hapoel Azor",
+      "away": "Nordia Jerusalem",
+      "competition": "Liga Alef South",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 56,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 61,
+      "createdAt": 1798802107613,
+      "startHome": 1,
+      "startAway": 0,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 5
+        },
+        "shots": {
+          "home": 6,
+          "away": 8
+        },
+        "off": {
+          "home": 2,
+          "away": 3
+        },
+        "corners": {
+          "home": 4,
+          "away": 3
+        },
+        "possession": {
+          "home": 58,
+          "away": 42
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.8622166666666666,
+        "ready": true
+      },
+      "pressureHome": 51,
+      "pressureAway": 60,
+      "pressure": 60,
+      "pressureSide": "Nordia Jerusalem",
+      "status": "OPEN",
+      "predictedTeam": "Nordia Jerusalem"
+    },
     {
       "id": "bRogZj0f|MODEL_15|2:1:0",
       "matchId": "bRogZj0f",
@@ -3818,74 +4392,6 @@
       "resultScore": "0:1"
     },
     {
-      "id": "6iVJXwPk|MODEL_15|4:0:0",
-      "matchId": "6iVJXwPk",
-      "source": "Flashscore",
-      "home": "Nof Hagalil",
-      "away": "Ironi Nesher",
-      "competition": "Liga Alef North",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 22,
-      "deadlineMinute": 42,
-      "actionableAfterMinute": 27,
-      "createdAt": 1798800820764,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 0
-        },
-        "shots": {
-          "home": 2,
-          "away": 0
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 43,
-          "away": 57
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 18,
-      "pressureAway": 1,
-      "pressure": 18,
-      "pressureSide": "Nof Hagalil",
-      "status": "OPEN",
-      "modelProbability": 0.342252,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1110.927,
-      "modelCalibrationError": 0.0042,
-      "modelMinimumOdds": 3.11,
-      "simulationMinimumOdds": 3.11,
-      "simulationOddsLockedAt": 1798800820764,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T10:56:48.949Z",
-      "modelValidationMatches": 1648,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0161
-    },
-    {
       "id": "6iVJXwPk|MODEL_25|4:0:0",
       "matchId": "6iVJXwPk",
       "source": "Flashscore",
@@ -4230,6 +4736,76 @@
       "checkedAt": 1798801542055,
       "resultMinute": 39,
       "resultScore": "0:1"
+    },
+    {
+      "id": "6iVJXwPk|MODEL_15|4:0:0",
+      "matchId": "6iVJXwPk",
+      "source": "Flashscore",
+      "home": "Nof Hagalil",
+      "away": "Ironi Nesher",
+      "competition": "Liga Alef North",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 22,
+      "deadlineMinute": 42,
+      "actionableAfterMinute": 27,
+      "createdAt": 1798800820764,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 2,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 18,
+      "pressureAway": 1,
+      "pressure": 18,
+      "pressureSide": "Nof Hagalil",
+      "status": "MISS",
+      "modelProbability": 0.342252,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1110.927,
+      "modelCalibrationError": 0.0042,
+      "modelMinimumOdds": 3.11,
+      "simulationMinimumOdds": 3.11,
+      "simulationOddsLockedAt": 1798800820764,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T10:56:48.949Z",
+      "modelValidationMatches": 1648,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0161,
+      "checkedAt": 1798802107613,
+      "resultScore": "0:0"
     },
     {
       "id": "6iVJXwPk|MODEL_25|3:0:0",
@@ -4652,74 +5228,6 @@
       "checkedAt": 1798800820764,
       "resultMinute": 32,
       "resultScore": "1:1"
-    },
-    {
-      "id": "6iVJXwPk|MODEL_25|2:0:0",
-      "matchId": "6iVJXwPk",
-      "source": "Flashscore",
-      "home": "Nof Hagalil",
-      "away": "Ironi Nesher",
-      "competition": "Liga Alef North",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 12,
-      "deadlineMinute": 42,
-      "actionableAfterMinute": 17,
-      "createdAt": 1798800205593,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 0
-        },
-        "shots": {
-          "home": 1,
-          "away": 0
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 31,
-          "away": 69
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.7445833333333334,
-        "ready": true
-      },
-      "pressureHome": 9,
-      "pressureAway": 3,
-      "pressure": 9,
-      "pressureSide": "Nof Hagalil",
-      "status": "OPEN",
-      "modelProbability": 0.52023,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 963.169,
-      "modelCalibrationError": 0.0064,
-      "modelMinimumOdds": 2.05,
-      "simulationMinimumOdds": 2.05,
-      "simulationOddsLockedAt": 1798800205593,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T10:46:44.969Z",
-      "modelValidationMatches": 1637,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0287
     },
     {
       "id": "CSKPZXy8|MODEL_15|8:1:0",
@@ -5233,6 +5741,76 @@
       "modelRelativeLogLossGain": 0.0116,
       "modelRelativeBrierGain": 0.0161,
       "checkedAt": 1798801542055,
+      "resultScore": "0:0"
+    },
+    {
+      "id": "6iVJXwPk|MODEL_25|2:0:0",
+      "matchId": "6iVJXwPk",
+      "source": "Flashscore",
+      "home": "Nof Hagalil",
+      "away": "Ironi Nesher",
+      "competition": "Liga Alef North",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 12,
+      "deadlineMinute": 42,
+      "actionableAfterMinute": 17,
+      "createdAt": 1798800205593,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 0
+        },
+        "shots": {
+          "home": 1,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 31,
+          "away": 69
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.7445833333333334,
+        "ready": true
+      },
+      "pressureHome": 9,
+      "pressureAway": 3,
+      "pressure": 9,
+      "pressureSide": "Nof Hagalil",
+      "status": "MISS",
+      "modelProbability": 0.52023,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 963.169,
+      "modelCalibrationError": 0.0064,
+      "modelMinimumOdds": 2.05,
+      "simulationMinimumOdds": 2.05,
+      "simulationOddsLockedAt": 1798800205593,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T10:46:44.969Z",
+      "modelValidationMatches": 1637,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287,
+      "checkedAt": 1798802107613,
       "resultScore": "0:0"
     },
     {
@@ -8083,493 +8661,6 @@
       "modelRelativeBrierGain": 0.0291,
       "checkedAt": 1798801142500,
       "resultScore": "0:0"
-    },
-    {
-      "id": "CSKPZXy8|MODEL_15|5:1:0",
-      "matchId": "CSKPZXy8",
-      "source": "Flashscore",
-      "home": "Hapoel Azor",
-      "away": "Nordia Jerusalem",
-      "competition": "Liga Alef South",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 27,
-      "deadlineMinute": 47,
-      "actionableAfterMinute": 32,
-      "createdAt": 1798799352696,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 3,
-          "away": 4
-        },
-        "off": {
-          "home": 0,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 0
-        },
-        "possession": {
-          "home": 68,
-          "away": 32
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 15,
-        "minutes": 2.112033333333333,
-        "ready": true
-      },
-      "pressureHome": 34,
-      "pressureAway": 39,
-      "pressure": 39,
-      "pressureSide": "Nordia Jerusalem",
-      "status": "MISS",
-      "modelProbability": 0.374553,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1110.4514,
-      "modelCalibrationError": 0.0041,
-      "modelMinimumOdds": 2.84,
-      "simulationMinimumOdds": 2.84,
-      "simulationOddsLockedAt": 1798799352696,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T10:33:48.600Z",
-      "modelValidationMatches": 1647,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798801542055,
-      "resultScore": "1:0"
-    },
-    {
-      "id": "IqhlfNvK|MODEL_15|1:0:0",
-      "matchId": "IqhlfNvK",
-      "source": "Flashscore",
-      "home": "Hapoel Hadera",
-      "away": "Holon Yermiyahu",
-      "competition": "Liga Alef South",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 8,
-      "deadlineMinute": 28,
-      "actionableAfterMinute": 13,
-      "createdAt": 1798799352696,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 1
-        },
-        "shots": {
-          "home": 1,
-          "away": 1
-        },
-        "off": {
-          "home": 1,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 43,
-          "away": 57
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.112033333333333,
-        "ready": true
-      },
-      "pressureHome": 3,
-      "pressureAway": 10,
-      "pressure": 10,
-      "pressureSide": "Holon Yermiyahu",
-      "status": "HIT",
-      "modelProbability": 0.334127,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1110.4514,
-      "modelCalibrationError": 0.0041,
-      "modelMinimumOdds": 3.19,
-      "simulationMinimumOdds": 3.19,
-      "simulationOddsLockedAt": 1798799352696,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T10:33:48.600Z",
-      "modelValidationMatches": 1647,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798800100918,
-      "resultMinute": 20,
-      "resultScore": "0:1"
-    },
-    {
-      "id": "IqhlfNvK|MODEL_25|1:0:0",
-      "matchId": "IqhlfNvK",
-      "source": "Flashscore",
-      "home": "Hapoel Hadera",
-      "away": "Holon Yermiyahu",
-      "competition": "Liga Alef South",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 8,
-      "deadlineMinute": 38,
-      "actionableAfterMinute": 13,
-      "createdAt": 1798799352696,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 1
-        },
-        "shots": {
-          "home": 1,
-          "away": 1
-        },
-        "off": {
-          "home": 1,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 43,
-          "away": 57
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.112033333333333,
-        "ready": true
-      },
-      "pressureHome": 3,
-      "pressureAway": 10,
-      "pressure": 10,
-      "pressureSide": "Holon Yermiyahu",
-      "status": "HIT",
-      "modelProbability": 0.519916,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 962.8237,
-      "modelCalibrationError": 0.0064,
-      "modelMinimumOdds": 2.05,
-      "simulationMinimumOdds": 2.05,
-      "simulationOddsLockedAt": 1798799352696,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T10:33:48.600Z",
-      "modelValidationMatches": 1636,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0291,
-      "checkedAt": 1798800100918,
-      "resultMinute": 20,
-      "resultScore": "0:1"
-    },
-    {
-      "id": "YiSGNyde|MODEL_15|14:1:4",
-      "matchId": "YiSGNyde",
-      "source": "Flashscore",
-      "home": "Sagaing Utd",
-      "away": "Yangon Utd",
-      "competition": "M League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 71,
-      "deadlineMinute": 91,
-      "actionableAfterMinute": 76,
-      "createdAt": 1798799352696,
-      "startHome": 1,
-      "startAway": 4,
-      "startGoals": 5,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 6
-        },
-        "shots": {
-          "home": 10,
-          "away": 12
-        },
-        "off": {
-          "home": 8,
-          "away": 6
-        },
-        "corners": {
-          "home": 4,
-          "away": 3
-        },
-        "possession": {
-          "home": 51,
-          "away": 49
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.112033333333333,
-        "ready": true
-      },
-      "pressureHome": 50,
-      "pressureAway": 78,
-      "pressure": 78,
-      "pressureSide": "Yangon Utd",
-      "status": "HIT",
-      "modelProbability": 0.467943,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 517.6616,
-      "modelCalibrationError": 0.0022,
-      "modelMinimumOdds": 2.26,
-      "simulationMinimumOdds": 2.26,
-      "simulationOddsLockedAt": 1798799352696,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T10:33:48.600Z",
-      "modelValidationMatches": 1647,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798799743836,
-      "resultMinute": 78,
-      "resultScore": "1:5"
-    },
-    {
-      "id": "YiSGNyde|MODEL_FT|14:1:4",
-      "matchId": "YiSGNyde",
-      "source": "Flashscore",
-      "home": "Sagaing Utd",
-      "away": "Yangon Utd",
-      "competition": "M League",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 71,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 76,
-      "createdAt": 1798799352696,
-      "startHome": 1,
-      "startAway": 4,
-      "startGoals": 5,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 6
-        },
-        "shots": {
-          "home": 10,
-          "away": 12
-        },
-        "off": {
-          "home": 8,
-          "away": 6
-        },
-        "corners": {
-          "home": 4,
-          "away": 3
-        },
-        "possession": {
-          "home": 51,
-          "away": 49
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.112033333333333,
-        "ready": true
-      },
-      "pressureHome": 50,
-      "pressureAway": 78,
-      "pressure": 78,
-      "pressureSide": "Yangon Utd",
-      "status": "HIT",
-      "modelProbability": 0.490025,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 253.5667,
-      "modelCalibrationError": 0.0081,
-      "modelMinimumOdds": 2.18,
-      "simulationMinimumOdds": 2.18,
-      "simulationOddsLockedAt": 1798799352696,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T10:34:33.805Z",
-      "modelValidationMatches": 1429,
-      "modelRelativeLogLossGain": 0.1017,
-      "modelRelativeBrierGain": 0.1329,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "checkedAt": 1798799743836,
-      "resultMinute": 78,
-      "resultScore": "1:5"
-    },
-    {
-      "id": "YiSGNyde|MODEL_FT_69|14:1:4",
-      "matchId": "YiSGNyde",
-      "source": "Flashscore",
-      "home": "Sagaing Utd",
-      "away": "Yangon Utd",
-      "competition": "M League",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 71,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 76,
-      "createdAt": 1798799352696,
-      "startHome": 1,
-      "startAway": 4,
-      "startGoals": 5,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 6
-        },
-        "shots": {
-          "home": 10,
-          "away": 12
-        },
-        "off": {
-          "home": 8,
-          "away": 6
-        },
-        "corners": {
-          "home": 4,
-          "away": 3
-        },
-        "possession": {
-          "home": 51,
-          "away": 49
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.112033333333333,
-        "ready": true
-      },
-      "pressureHome": 50,
-      "pressureAway": 78,
-      "pressure": 78,
-      "pressureSide": "Yangon Utd",
-      "status": "HIT",
-      "modelProbability": 0.490025,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 253.5667,
-      "modelCalibrationError": 0.0081,
-      "modelMinimumOdds": 2.18,
-      "simulationMinimumOdds": 2.18,
-      "simulationOddsLockedAt": 1798799352696,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T10:34:33.805Z",
-      "modelValidationMatches": 1429,
-      "modelRelativeLogLossGain": 0.1017,
-      "modelRelativeBrierGain": 0.1329,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "checkedAt": 1798799743836,
-      "resultMinute": 78,
-      "resultScore": "1:5"
-    },
-    {
-      "id": "YiSGNyde|15|14:1:4",
-      "matchId": "YiSGNyde",
-      "source": "Flashscore",
-      "home": "Sagaing Utd",
-      "away": "Yangon Utd",
-      "competition": "M League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 71,
-      "deadlineMinute": 91,
-      "actionableAfterMinute": 76,
-      "createdAt": 1798799352696,
-      "startHome": 1,
-      "startAway": 4,
-      "startGoals": 5,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 6
-        },
-        "shots": {
-          "home": 10,
-          "away": 12
-        },
-        "off": {
-          "home": 8,
-          "away": 6
-        },
-        "corners": {
-          "home": 4,
-          "away": 3
-        },
-        "possession": {
-          "home": 51,
-          "away": 49
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.112033333333333,
-        "ready": true
-      },
-      "pressureHome": 50,
-      "pressureAway": 78,
-      "pressure": 78,
-      "pressureSide": "Yangon Utd",
-      "status": "HIT",
-      "checkedAt": 1798799743836,
-      "resultMinute": 78,
-      "resultScore": "1:5"
     },
     {
       "id": "CSKPZXy8|FT|FT",
