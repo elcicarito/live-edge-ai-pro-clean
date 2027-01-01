@@ -3,14 +3,14 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-01T21:56:08.563Z",
-  "feed_collected_at": "2027-01-01T21:51:42.680Z",
+  "updated_at": "2027-01-01T22:00:19.695Z",
+  "feed_collected_at": "2027-01-01T21:55:23.662Z",
   "total_predictions": 479598,
   "counts": {
-    "HIT": 227396,
-    "MISS": 211331,
-    "UNRESOLVED": 40861,
-    "OPEN": 10
+    "HIT": 227398,
+    "MISS": 211337,
+    "UNRESOLVED": 40863,
+    "OPEN": 0
   },
   "by_target": {
     "15": {
@@ -62,8 +62,8 @@
       "total": 44819,
       "HIT": 14786,
       "MISS": 21411,
-      "UNRESOLVED": 8620,
-      "OPEN": 2,
+      "UNRESOLVED": 8622,
+      "OPEN": 0,
       "decided": 36197,
       "accuracy": 0.40848689117882697,
       "match_level": {
@@ -133,11 +133,11 @@
       "label": "AI Edge · gól do konca zápasu (60–85)",
       "total": 35784,
       "HIT": 14810,
-      "MISS": 19182,
+      "MISS": 19184,
       "UNRESOLVED": 1790,
-      "OPEN": 2,
-      "decided": 33992,
-      "accuracy": 0.43569075076488584,
+      "OPEN": 0,
+      "decided": 33994,
+      "accuracy": 0.43566511737365415,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 7578,
@@ -298,11 +298,11 @@
       "label": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
       "total": 15951,
       "HIT": 5517,
-      "MISS": 9520,
+      "MISS": 9522,
       "UNRESOLVED": 912,
-      "OPEN": 2,
-      "decided": 15037,
-      "accuracy": 0.3668949923521979,
+      "OPEN": 0,
+      "decided": 15039,
+      "accuracy": 0.3668461998803112,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 4830,
@@ -521,11 +521,11 @@
       "label": "Ďalší skórujúci tím",
       "total": 81109,
       "HIT": 30497,
-      "MISS": 47270,
+      "MISS": 47272,
       "UNRESOLVED": 3340,
-      "OPEN": 2,
-      "decided": 77767,
-      "accuracy": 0.3921586276955521,
+      "OPEN": 0,
+      "decided": 77769,
+      "accuracy": 0.3921485424783654,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8639,
@@ -564,12 +564,12 @@
     "RESULT_1X2": {
       "label": "1X2 · konečný výsledok",
       "total": 27306,
-      "HIT": 23795,
+      "HIT": 23797,
       "MISS": 3284,
       "UNRESOLVED": 225,
-      "OPEN": 2,
-      "decided": 27079,
-      "accuracy": 0.8787252114184423,
+      "OPEN": 0,
+      "decided": 27081,
+      "accuracy": 0.87873416786677,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8592,
@@ -653,7 +653,7 @@
       "pressureAway": 44,
       "pressure": 100,
       "pressureSide": "Leeds",
-      "status": "OPEN",
+      "status": "UNRESOLVED",
       "modelProbability": 0.497906,
       "modelStatus": "SHADOW_VALIDATED",
       "modelCalibrationBin": "40-50",
@@ -666,7 +666,9 @@
       "modelUpdatedAt": "2027-01-01T21:49:29.446Z",
       "modelValidationMatches": 1658,
       "modelRelativeLogLossGain": 0.0117,
-      "modelRelativeBrierGain": 0.0156
+      "modelRelativeBrierGain": 0.0156,
+      "resultScore": "3:1",
+      "checkedAt": 1798840523662
     },
     {
       "id": "EVuRHc6j|MODEL_FT|17:3:1",
@@ -736,7 +738,7 @@
       "pressureAway": 44,
       "pressure": 100,
       "pressureSide": "Leeds",
-      "status": "OPEN",
+      "status": "MISS",
       "modelProbability": 0.23219,
       "modelStatus": "SHADOW_VALIDATED",
       "modelCalibrationBin": "20-30",
@@ -750,7 +752,9 @@
       "modelValidationMatches": 1440,
       "modelRelativeLogLossGain": 0.1017,
       "modelRelativeBrierGain": 0.1329,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "resultScore": "3:1",
+      "checkedAt": 1798840523662
     },
     {
       "id": "EVuRHc6j|MODEL_FT_69|17:3:1",
@@ -820,7 +824,7 @@
       "pressureAway": 44,
       "pressure": 100,
       "pressureSide": "Leeds",
-      "status": "OPEN",
+      "status": "MISS",
       "modelProbability": 0.23219,
       "modelStatus": "SHADOW_VALIDATED",
       "modelCalibrationBin": "20-30",
@@ -836,7 +840,9 @@
       "modelRelativeBrierGain": 0.1329,
       "modelTarget": "GOAL_UNTIL_REGULATION_FT",
       "captureWindow": "69-85",
-      "separateTracking": true
+      "separateTracking": true,
+      "resultScore": "3:1",
+      "checkedAt": 1798840523662
     },
     {
       "id": "EVuRHc6j|NEXT_TEAM|17:3:1",
@@ -906,8 +912,10 @@
       "pressureAway": 44,
       "pressure": 100,
       "pressureSide": "Leeds",
-      "status": "OPEN",
-      "predictedTeam": "Leeds"
+      "status": "MISS",
+      "predictedTeam": "Leeds",
+      "resultScore": "3:1",
+      "checkedAt": 1798840523662
     },
     {
       "id": "EVuRHc6j|RESULT_1X2|8:3:1",
@@ -977,10 +985,13 @@
       "pressureAway": 44,
       "pressure": 100,
       "pressureSide": "Leeds",
-      "status": "OPEN",
+      "status": "HIT",
       "predictedOutcome": "HOME",
       "rule": "aktuálne vedenie",
-      "pressureGap": 56
+      "pressureGap": 56,
+      "resultScore": "3:1",
+      "checkedAt": 1798840523662,
+      "actualOutcome": "HOME"
     },
     {
       "id": "EVuRHc6j|MODEL_15|16:3:0",
@@ -1050,7 +1061,7 @@
       "pressureAway": 58,
       "pressure": 100,
       "pressureSide": "Leeds",
-      "status": "OPEN",
+      "status": "UNRESOLVED",
       "modelProbability": 0.481643,
       "modelStatus": "SHADOW_VALIDATED",
       "modelCalibrationBin": "40-50",
@@ -1063,7 +1074,9 @@
       "modelUpdatedAt": "2027-01-01T21:45:37.985Z",
       "modelValidationMatches": 1658,
       "modelRelativeLogLossGain": 0.0117,
-      "modelRelativeBrierGain": 0.0156
+      "modelRelativeBrierGain": 0.0156,
+      "resultScore": "3:1",
+      "checkedAt": 1798840523662
     },
     {
       "id": "EVuRHc6j|MODEL_FT|16:3:0",
@@ -1133,7 +1146,7 @@
       "pressureAway": 58,
       "pressure": 100,
       "pressureSide": "Leeds",
-      "status": "OPEN",
+      "status": "MISS",
       "modelProbability": 0.251882,
       "modelStatus": "SHADOW_VALIDATED",
       "modelCalibrationBin": "20-30",
@@ -1147,7 +1160,9 @@
       "modelValidationMatches": 1440,
       "modelRelativeLogLossGain": 0.1017,
       "modelRelativeBrierGain": 0.1329,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "resultScore": "3:1",
+      "checkedAt": 1798840523662
     },
     {
       "id": "EVuRHc6j|MODEL_FT_69|16:3:0",
@@ -1217,7 +1232,7 @@
       "pressureAway": 58,
       "pressure": 100,
       "pressureSide": "Leeds",
-      "status": "OPEN",
+      "status": "MISS",
       "modelProbability": 0.251882,
       "modelStatus": "SHADOW_VALIDATED",
       "modelCalibrationBin": "20-30",
@@ -1233,7 +1248,9 @@
       "modelRelativeBrierGain": 0.1329,
       "modelTarget": "GOAL_UNTIL_REGULATION_FT",
       "captureWindow": "69-85",
-      "separateTracking": true
+      "separateTracking": true,
+      "resultScore": "3:1",
+      "checkedAt": 1798840523662
     },
     {
       "id": "EVuRHc6j|NEXT_TEAM|16:3:0",
@@ -1303,8 +1320,10 @@
       "pressureAway": 58,
       "pressure": 100,
       "pressureSide": "Leeds",
-      "status": "OPEN",
-      "predictedTeam": "Leeds"
+      "status": "MISS",
+      "predictedTeam": "Leeds",
+      "resultScore": "3:1",
+      "checkedAt": 1798840523662
     },
     {
       "id": "EVuRHc6j|RESULT_1X2|8:3:0",
@@ -1374,10 +1393,13 @@
       "pressureAway": 58,
       "pressure": 100,
       "pressureSide": "Leeds",
-      "status": "OPEN",
+      "status": "HIT",
       "predictedOutcome": "HOME",
       "rule": "aktuálne vedenie",
-      "pressureGap": 42
+      "pressureGap": 42,
+      "resultScore": "3:1",
+      "checkedAt": 1798840523662,
+      "actualOutcome": "HOME"
     },
     {
       "id": "EVuRHc6j|MODEL_15|15:3:0",
