@@ -3,25 +3,25 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-01T07:40:12.345Z",
-  "feed_collected_at": "2027-01-01T07:36:03.081Z",
-  "total_predictions": 475180,
+  "updated_at": "2027-01-01T07:43:41.037Z",
+  "feed_collected_at": "2027-01-01T07:39:51.732Z",
+  "total_predictions": 475187,
   "counts": {
     "HIT": 225496,
-    "MISS": 209097,
+    "MISS": 209101,
     "UNRESOLVED": 40548,
-    "OPEN": 39
+    "OPEN": 42
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
       "total": 64669,
       "HIT": 25049,
-      "MISS": 33616,
+      "MISS": 33617,
       "UNRESOLVED": 6000,
-      "OPEN": 4,
-      "decided": 58665,
-      "accuracy": 0.42698372112844113,
+      "OPEN": 3,
+      "decided": 58666,
+      "accuracy": 0.426976442914124,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8330,
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 43776,
+      "total": 43778,
       "HIT": 14445,
-      "MISS": 20865,
+      "MISS": 20867,
       "UNRESOLVED": 8457,
       "OPEN": 9,
-      "decided": 35310,
-      "accuracy": 0.4090909090909091,
+      "decided": 35312,
+      "accuracy": 0.4090677390122338,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 3005,
@@ -95,13 +95,13 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 114472,
+      "total": 114473,
       "HIT": 58264,
-      "MISS": 42598,
+      "MISS": 42599,
       "UNRESOLVED": 13600,
       "OPEN": 10,
-      "decided": 100862,
-      "accuracy": 0.5776605659217545,
+      "decided": 100863,
+      "accuracy": 0.5776548387416595,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8438,
@@ -131,11 +131,11 @@
     },
     "MODEL_FT": {
       "label": "AI Edge · gól do konca zápasu (60–85)",
-      "total": 35453,
+      "total": 35454,
       "HIT": 14674,
       "MISS": 18995,
       "UNRESOLVED": 1780,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 33669,
       "accuracy": 0.43583118001722654,
       "match_level": {
@@ -296,11 +296,11 @@
     },
     "MODEL_FT_69": {
       "label": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "total": 15726,
+      "total": 15727,
       "HIT": 5437,
       "MISS": 9383,
       "UNRESOLVED": 904,
-      "OPEN": 2,
+      "OPEN": 3,
       "decided": 14820,
       "accuracy": 0.36686909581646426,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 80533,
+      "total": 80534,
       "HIT": 30310,
       "MISS": 46880,
       "UNRESOLVED": 3337,
-      "OPEN": 6,
+      "OPEN": 7,
       "decided": 77190,
       "accuracy": 0.3926674439694261,
       "match_level": {
@@ -563,11 +563,11 @@
     },
     "RESULT_1X2": {
       "label": "1X2 · konečný výsledok",
-      "total": 27102,
+      "total": 27103,
       "HIT": 23616,
       "MISS": 3259,
       "UNRESOLVED": 225,
-      "OPEN": 2,
+      "OPEN": 3,
       "decided": 26875,
       "accuracy": 0.8787348837209302,
       "match_level": {
@@ -585,6 +585,539 @@
     }
   },
   "predictions": [
+    {
+      "id": "tbF42Y3L|MODEL_15|16:1:2",
+      "matchId": "tbF42Y3L",
+      "source": "Flashscore",
+      "home": "Newcastle W",
+      "away": "Wellington Phoenix W",
+      "competition": "A-League Women",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 81,
+      "deadlineMinute": 101,
+      "actionableAfterMinute": 86,
+      "createdAt": 1798789191732,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 4
+        },
+        "shots": {
+          "home": 4,
+          "away": 15
+        },
+        "off": {
+          "home": 2,
+          "away": 6
+        },
+        "corners": {
+          "home": 3,
+          "away": 2
+        },
+        "possession": {
+          "home": 49,
+          "away": 51
+        },
+        "xg": {
+          "home": 1.2,
+          "away": 1.66
+        },
+        "xgot": {
+          "home": 0.77,
+          "away": 1.52
+        },
+        "box": {
+          "home": 3,
+          "away": 8
+        },
+        "touches": {
+          "home": 6,
+          "away": 22
+        },
+        "big": {
+          "home": 2,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 1.6571,
+        "ready": true
+      },
+      "pressureHome": 59,
+      "pressureAway": 94,
+      "pressure": 94,
+      "pressureSide": "Wellington Phoenix W",
+      "status": "OPEN",
+      "modelProbability": 0.45545,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 517.274,
+      "modelCalibrationError": 0.0024,
+      "modelMinimumOdds": 2.32,
+      "simulationMinimumOdds": 2.32,
+      "simulationOddsLockedAt": 1798789191732,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T07:42:42.097Z",
+      "modelValidationMatches": 1646,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "tbF42Y3L|MODEL_FT|16:1:2",
+      "matchId": "tbF42Y3L",
+      "source": "Flashscore",
+      "home": "Newcastle W",
+      "away": "Wellington Phoenix W",
+      "competition": "A-League Women",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 81,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 86,
+      "createdAt": 1798789191732,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 4
+        },
+        "shots": {
+          "home": 4,
+          "away": 15
+        },
+        "off": {
+          "home": 2,
+          "away": 6
+        },
+        "corners": {
+          "home": 3,
+          "away": 2
+        },
+        "possession": {
+          "home": 49,
+          "away": 51
+        },
+        "xg": {
+          "home": 1.2,
+          "away": 1.66
+        },
+        "xgot": {
+          "home": 0.77,
+          "away": 1.52
+        },
+        "box": {
+          "home": 3,
+          "away": 8
+        },
+        "touches": {
+          "home": 6,
+          "away": 22
+        },
+        "big": {
+          "home": 2,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 1.6571,
+        "ready": true
+      },
+      "pressureHome": 59,
+      "pressureAway": 94,
+      "pressure": 94,
+      "pressureSide": "Wellington Phoenix W",
+      "status": "OPEN",
+      "modelProbability": 0.242212,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 586.2667,
+      "modelCalibrationError": 0.0055,
+      "modelMinimumOdds": 4.45,
+      "simulationMinimumOdds": 4.45,
+      "simulationOddsLockedAt": 1798789191732,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T07:43:13.884Z",
+      "modelValidationMatches": 1428,
+      "modelRelativeLogLossGain": 0.1018,
+      "modelRelativeBrierGain": 0.1332,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "tbF42Y3L|MODEL_FT_69|16:1:2",
+      "matchId": "tbF42Y3L",
+      "source": "Flashscore",
+      "home": "Newcastle W",
+      "away": "Wellington Phoenix W",
+      "competition": "A-League Women",
+      "target": "MODEL_FT_69",
+      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
+      "startMinute": 81,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 86,
+      "createdAt": 1798789191732,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 4
+        },
+        "shots": {
+          "home": 4,
+          "away": 15
+        },
+        "off": {
+          "home": 2,
+          "away": 6
+        },
+        "corners": {
+          "home": 3,
+          "away": 2
+        },
+        "possession": {
+          "home": 49,
+          "away": 51
+        },
+        "xg": {
+          "home": 1.2,
+          "away": 1.66
+        },
+        "xgot": {
+          "home": 0.77,
+          "away": 1.52
+        },
+        "box": {
+          "home": 3,
+          "away": 8
+        },
+        "touches": {
+          "home": 6,
+          "away": 22
+        },
+        "big": {
+          "home": 2,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 1.6571,
+        "ready": true
+      },
+      "pressureHome": 59,
+      "pressureAway": 94,
+      "pressure": 94,
+      "pressureSide": "Wellington Phoenix W",
+      "status": "OPEN",
+      "modelProbability": 0.242212,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 586.2667,
+      "modelCalibrationError": 0.0055,
+      "modelMinimumOdds": 4.45,
+      "simulationMinimumOdds": 4.45,
+      "simulationOddsLockedAt": 1798789191732,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T07:43:13.884Z",
+      "modelValidationMatches": 1428,
+      "modelRelativeLogLossGain": 0.1018,
+      "modelRelativeBrierGain": 0.1332,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "69-85",
+      "separateTracking": true
+    },
+    {
+      "id": "tbF42Y3L|NEXT_TEAM|16:1:2",
+      "matchId": "tbF42Y3L",
+      "source": "Flashscore",
+      "home": "Newcastle W",
+      "away": "Wellington Phoenix W",
+      "competition": "A-League Women",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 81,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 86,
+      "createdAt": 1798789191732,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 4
+        },
+        "shots": {
+          "home": 4,
+          "away": 15
+        },
+        "off": {
+          "home": 2,
+          "away": 6
+        },
+        "corners": {
+          "home": 3,
+          "away": 2
+        },
+        "possession": {
+          "home": 49,
+          "away": 51
+        },
+        "xg": {
+          "home": 1.2,
+          "away": 1.66
+        },
+        "xgot": {
+          "home": 0.77,
+          "away": 1.52
+        },
+        "box": {
+          "home": 3,
+          "away": 8
+        },
+        "touches": {
+          "home": 6,
+          "away": 22
+        },
+        "big": {
+          "home": 2,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 1.6571,
+        "ready": true
+      },
+      "pressureHome": 59,
+      "pressureAway": 94,
+      "pressure": 94,
+      "pressureSide": "Wellington Phoenix W",
+      "status": "OPEN",
+      "predictedTeam": "Wellington Phoenix W"
+    },
+    {
+      "id": "tbF42Y3L|RESULT_1X2|8:1:2",
+      "matchId": "tbF42Y3L",
+      "source": "Flashscore",
+      "home": "Newcastle W",
+      "away": "Wellington Phoenix W",
+      "competition": "A-League Women",
+      "target": "RESULT_1X2",
+      "targetLabel": "1X2 · konečný výsledok",
+      "startMinute": 81,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 86,
+      "createdAt": 1798789191732,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 4
+        },
+        "shots": {
+          "home": 4,
+          "away": 15
+        },
+        "off": {
+          "home": 2,
+          "away": 6
+        },
+        "corners": {
+          "home": 3,
+          "away": 2
+        },
+        "possession": {
+          "home": 49,
+          "away": 51
+        },
+        "xg": {
+          "home": 1.2,
+          "away": 1.66
+        },
+        "xgot": {
+          "home": 0.77,
+          "away": 1.52
+        },
+        "box": {
+          "home": 3,
+          "away": 8
+        },
+        "touches": {
+          "home": 6,
+          "away": 22
+        },
+        "big": {
+          "home": 2,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 3,
+        "minutes": 1.6571,
+        "ready": true
+      },
+      "pressureHome": 59,
+      "pressureAway": 94,
+      "pressure": 94,
+      "pressureSide": "Wellington Phoenix W",
+      "status": "OPEN",
+      "predictedOutcome": "AWAY",
+      "rule": "aktuálne vedenie",
+      "pressureGap": -35
+    },
+    {
+      "id": "KOpL903t|MODEL_15|7:0:0",
+      "matchId": "KOpL903t",
+      "source": "Flashscore",
+      "home": "North District",
+      "away": "Eastern AA",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 38,
+      "deadlineMinute": 58,
+      "actionableAfterMinute": 43,
+      "createdAt": 1798789191732,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 1
+        },
+        "shots": {
+          "home": 3,
+          "away": 3
+        },
+        "off": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 0,
+          "away": 2
+        },
+        "possession": {
+          "home": 47,
+          "away": 53
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.6571,
+        "ready": true
+      },
+      "pressureHome": 15,
+      "pressureAway": 20,
+      "pressure": 20,
+      "pressureSide": "Eastern AA",
+      "status": "OPEN",
+      "modelProbability": 0.356254,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1109.8006,
+      "modelCalibrationError": 0.0042,
+      "modelMinimumOdds": 2.99,
+      "simulationMinimumOdds": 2.99,
+      "simulationOddsLockedAt": 1798789191732,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T07:42:42.097Z",
+      "modelValidationMatches": 1646,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "KOpL903t|MODEL_25|7:0:0",
+      "matchId": "KOpL903t",
+      "source": "Flashscore",
+      "home": "North District",
+      "away": "Eastern AA",
+      "competition": "Premier League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 38,
+      "deadlineMinute": 68,
+      "actionableAfterMinute": 43,
+      "createdAt": 1798789191732,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 1
+        },
+        "shots": {
+          "home": 3,
+          "away": 3
+        },
+        "off": {
+          "home": 2,
+          "away": 2
+        },
+        "corners": {
+          "home": 0,
+          "away": 2
+        },
+        "possession": {
+          "home": 47,
+          "away": 53
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.6571,
+        "ready": true
+      },
+      "pressureHome": 15,
+      "pressureAway": 20,
+      "pressure": 20,
+      "pressureSide": "Eastern AA",
+      "status": "OPEN",
+      "modelProbability": 0.559291,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 962.5133,
+      "modelCalibrationError": 0.0066,
+      "modelMinimumOdds": 1.9,
+      "simulationMinimumOdds": 1.9,
+      "simulationOddsLockedAt": 1798789191732,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T07:42:42.097Z",
+      "modelValidationMatches": 1635,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291
+    },
     {
       "id": "tbF42Y3L|MODEL_15|15:1:2",
       "matchId": "tbF42Y3L",
@@ -2793,89 +3326,6 @@
       "modelRelativeBrierGain": 0.0291
     },
     {
-      "id": "tbF42Y3L|MODEL_15|11:1:2",
-      "matchId": "tbF42Y3L",
-      "source": "Flashscore",
-      "home": "Newcastle W",
-      "away": "Wellington Phoenix W",
-      "competition": "A-League Women",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 58,
-      "deadlineMinute": 78,
-      "actionableAfterMinute": 63,
-      "createdAt": 1798787825484,
-      "startHome": 1,
-      "startAway": 2,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 4
-        },
-        "shots": {
-          "home": 3,
-          "away": 12
-        },
-        "off": {
-          "home": 1,
-          "away": 4
-        },
-        "corners": {
-          "home": 2,
-          "away": 2
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": {
-          "home": 0.87,
-          "away": 1.49
-        },
-        "xgot": {
-          "home": 0.77,
-          "away": 1.52
-        },
-        "box": {
-          "home": 2,
-          "away": 6
-        },
-        "touches": {
-          "home": 5,
-          "away": 15
-        },
-        "big": {
-          "home": 1,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 2,
-        "away": 0,
-        "minutes": 1.6519166666666667,
-        "ready": true
-      },
-      "pressureHome": 41,
-      "pressureAway": 82,
-      "pressure": 82,
-      "pressureSide": "Wellington Phoenix W",
-      "status": "OPEN",
-      "modelProbability": 0.435074,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 517.274,
-      "modelCalibrationError": 0.0024,
-      "modelMinimumOdds": 2.43,
-      "simulationMinimumOdds": 2.43,
-      "simulationOddsLockedAt": 1798787825484,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T07:20:45.949Z",
-      "modelValidationMatches": 1646,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "tbF42Y3L|MODEL_25|11:1:2",
       "matchId": "tbF42Y3L",
       "source": "Flashscore",
@@ -2957,76 +3407,6 @@
       "modelValidationMatches": 1635,
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0291
-    },
-    {
-      "id": "tbF42Y3L|15|11:1:2",
-      "matchId": "tbF42Y3L",
-      "source": "Flashscore",
-      "home": "Newcastle W",
-      "away": "Wellington Phoenix W",
-      "competition": "A-League Women",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 58,
-      "deadlineMinute": 78,
-      "actionableAfterMinute": 63,
-      "createdAt": 1798787825484,
-      "startHome": 1,
-      "startAway": 2,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 4
-        },
-        "shots": {
-          "home": 3,
-          "away": 12
-        },
-        "off": {
-          "home": 1,
-          "away": 4
-        },
-        "corners": {
-          "home": 2,
-          "away": 2
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": {
-          "home": 0.87,
-          "away": 1.49
-        },
-        "xgot": {
-          "home": 0.77,
-          "away": 1.52
-        },
-        "box": {
-          "home": 2,
-          "away": 6
-        },
-        "touches": {
-          "home": 5,
-          "away": 15
-        },
-        "big": {
-          "home": 1,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 2,
-        "away": 0,
-        "minutes": 1.6519166666666667,
-        "ready": true
-      },
-      "pressureHome": 41,
-      "pressureAway": 82,
-      "pressure": 82,
-      "pressureSide": "Wellington Phoenix W",
-      "status": "OPEN"
     },
     {
       "id": "tbF42Y3L|25|11:1:2",
@@ -3170,74 +3550,6 @@
       "predictedTeam": "Wellington Phoenix W"
     },
     {
-      "id": "KOpL903t|MODEL_15|3:0:0",
-      "matchId": "KOpL903t",
-      "source": "Flashscore",
-      "home": "North District",
-      "away": "Eastern AA",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 15,
-      "deadlineMinute": 35,
-      "actionableAfterMinute": 20,
-      "createdAt": 1798787825484,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 0
-        },
-        "shots": {
-          "home": 0,
-          "away": 2
-        },
-        "off": {
-          "home": 0,
-          "away": 2
-        },
-        "corners": {
-          "home": 0,
-          "away": 2
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.6519166666666667,
-        "ready": true
-      },
-      "pressureHome": 0,
-      "pressureAway": 11,
-      "pressure": 11,
-      "pressureSide": "Eastern AA",
-      "status": "OPEN",
-      "modelProbability": 0.336324,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1109.8006,
-      "modelCalibrationError": 0.0042,
-      "modelMinimumOdds": 3.17,
-      "simulationMinimumOdds": 3.17,
-      "simulationOddsLockedAt": 1798787825484,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T07:20:45.949Z",
-      "modelValidationMatches": 1646,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "KOpL903t|MODEL_25|3:0:0",
       "matchId": "KOpL903t",
       "source": "Flashscore",
@@ -3304,6 +3616,233 @@
       "modelValidationMatches": 1635,
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0291
+    },
+    {
+      "id": "tbF42Y3L|MODEL_15|11:1:2",
+      "matchId": "tbF42Y3L",
+      "source": "Flashscore",
+      "home": "Newcastle W",
+      "away": "Wellington Phoenix W",
+      "competition": "A-League Women",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 58,
+      "deadlineMinute": 78,
+      "actionableAfterMinute": 63,
+      "createdAt": 1798787825484,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 4
+        },
+        "shots": {
+          "home": 3,
+          "away": 12
+        },
+        "off": {
+          "home": 1,
+          "away": 4
+        },
+        "corners": {
+          "home": 2,
+          "away": 2
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": {
+          "home": 0.87,
+          "away": 1.49
+        },
+        "xgot": {
+          "home": 0.77,
+          "away": 1.52
+        },
+        "box": {
+          "home": 2,
+          "away": 6
+        },
+        "touches": {
+          "home": 5,
+          "away": 15
+        },
+        "big": {
+          "home": 1,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.6519166666666667,
+        "ready": true
+      },
+      "pressureHome": 41,
+      "pressureAway": 82,
+      "pressure": 82,
+      "pressureSide": "Wellington Phoenix W",
+      "status": "MISS",
+      "modelProbability": 0.435074,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 517.274,
+      "modelCalibrationError": 0.0024,
+      "modelMinimumOdds": 2.43,
+      "simulationMinimumOdds": 2.43,
+      "simulationOddsLockedAt": 1798787825484,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T07:20:45.949Z",
+      "modelValidationMatches": 1646,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798789191732,
+      "resultScore": "1:2"
+    },
+    {
+      "id": "tbF42Y3L|15|11:1:2",
+      "matchId": "tbF42Y3L",
+      "source": "Flashscore",
+      "home": "Newcastle W",
+      "away": "Wellington Phoenix W",
+      "competition": "A-League Women",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 58,
+      "deadlineMinute": 78,
+      "actionableAfterMinute": 63,
+      "createdAt": 1798787825484,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 4
+        },
+        "shots": {
+          "home": 3,
+          "away": 12
+        },
+        "off": {
+          "home": 1,
+          "away": 4
+        },
+        "corners": {
+          "home": 2,
+          "away": 2
+        },
+        "possession": {
+          "home": 52,
+          "away": 48
+        },
+        "xg": {
+          "home": 0.87,
+          "away": 1.49
+        },
+        "xgot": {
+          "home": 0.77,
+          "away": 1.52
+        },
+        "box": {
+          "home": 2,
+          "away": 6
+        },
+        "touches": {
+          "home": 5,
+          "away": 15
+        },
+        "big": {
+          "home": 1,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.6519166666666667,
+        "ready": true
+      },
+      "pressureHome": 41,
+      "pressureAway": 82,
+      "pressure": 82,
+      "pressureSide": "Wellington Phoenix W",
+      "status": "MISS",
+      "checkedAt": 1798789191732,
+      "resultScore": "1:2"
+    },
+    {
+      "id": "KOpL903t|MODEL_15|3:0:0",
+      "matchId": "KOpL903t",
+      "source": "Flashscore",
+      "home": "North District",
+      "away": "Eastern AA",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 15,
+      "deadlineMinute": 35,
+      "actionableAfterMinute": 20,
+      "createdAt": 1798787825484,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 0,
+          "away": 2
+        },
+        "off": {
+          "home": 0,
+          "away": 2
+        },
+        "corners": {
+          "home": 0,
+          "away": 2
+        },
+        "possession": {
+          "home": 44,
+          "away": 56
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.6519166666666667,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 11,
+      "pressure": 11,
+      "pressureSide": "Eastern AA",
+      "status": "MISS",
+      "modelProbability": 0.336324,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1109.8006,
+      "modelCalibrationError": 0.0042,
+      "modelMinimumOdds": 3.17,
+      "simulationMinimumOdds": 3.17,
+      "simulationOddsLockedAt": 1798787825484,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T07:20:45.949Z",
+      "modelValidationMatches": 1646,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798789191732,
+      "resultScore": "0:0"
     },
     {
       "id": "tbF42Y3L|NEXT_TEAM|10:1:1",
@@ -3585,74 +4124,6 @@
       "modelRelativeBrierGain": 0.0156,
       "checkedAt": 1798788697844,
       "resultScore": "0:0"
-    },
-    {
-      "id": "KOpL903t|MODEL_25|1:0:0",
-      "matchId": "KOpL903t",
-      "source": "Flashscore",
-      "home": "North District",
-      "away": "Eastern AA",
-      "competition": "Premier League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 8,
-      "deadlineMinute": 38,
-      "actionableAfterMinute": 13,
-      "createdAt": 1798787367673,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 0
-        },
-        "shots": {
-          "home": 0,
-          "away": 0
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 0,
-          "away": 1
-        },
-        "possession": {
-          "home": 56,
-          "away": 44
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 1,
-      "pressureAway": 2,
-      "pressure": 2,
-      "pressureSide": "Eastern AA",
-      "status": "OPEN",
-      "modelProbability": 0.513426,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 962.5133,
-      "modelCalibrationError": 0.0066,
-      "modelMinimumOdds": 2.08,
-      "simulationMinimumOdds": 2.08,
-      "simulationOddsLockedAt": 1798787367673,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T07:11:32.202Z",
-      "modelValidationMatches": 1635,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0291
     },
     {
       "id": "tbF42Y3L|MODEL_15|10:1:1",
@@ -4059,6 +4530,76 @@
       "modelRelativeLogLossGain": 0.0116,
       "modelRelativeBrierGain": 0.0156,
       "checkedAt": 1798788697844,
+      "resultScore": "0:0"
+    },
+    {
+      "id": "KOpL903t|MODEL_25|1:0:0",
+      "matchId": "KOpL903t",
+      "source": "Flashscore",
+      "home": "North District",
+      "away": "Eastern AA",
+      "competition": "Premier League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 8,
+      "deadlineMinute": 38,
+      "actionableAfterMinute": 13,
+      "createdAt": 1798787367673,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 0,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 56,
+          "away": 44
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 1,
+      "pressureAway": 2,
+      "pressure": 2,
+      "pressureSide": "Eastern AA",
+      "status": "MISS",
+      "modelProbability": 0.513426,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 962.5133,
+      "modelCalibrationError": 0.0066,
+      "modelMinimumOdds": 2.08,
+      "simulationMinimumOdds": 2.08,
+      "simulationOddsLockedAt": 1798787367673,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T07:11:32.202Z",
+      "modelValidationMatches": 1635,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0291,
+      "checkedAt": 1798789191732,
       "resultScore": "0:0"
     },
     {
@@ -8924,452 +9465,6 @@
       "status": "MISS",
       "checkedAt": 1798785222541,
       "resultScore": "0:0"
-    },
-    {
-      "id": "29oF3she|NEXT_TEAM|11:0:0",
-      "matchId": "29oF3she",
-      "source": "Flashscore",
-      "home": "Kashima Antlers",
-      "away": "Gamba Osaka",
-      "competition": "Emperors Cup",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 59,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 64,
-      "createdAt": 1798783323992,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 2
-        },
-        "shots": {
-          "home": 13,
-          "away": 5
-        },
-        "off": {
-          "home": 6,
-          "away": 3
-        },
-        "corners": {
-          "home": 4,
-          "away": 1
-        },
-        "possession": {
-          "home": 43,
-          "away": 57
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 80,
-      "pressureAway": 30,
-      "pressure": 80,
-      "pressureSide": "Kashima Antlers",
-      "status": "MISS",
-      "predictedTeam": "Kashima Antlers",
-      "resultScore": "0:0",
-      "checkedAt": 1798788442302
-    },
-    {
-      "id": "29oF3she|MODEL_15|10:0:0",
-      "matchId": "29oF3she",
-      "source": "Flashscore",
-      "home": "Kashima Antlers",
-      "away": "Gamba Osaka",
-      "competition": "Emperors Cup",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 51,
-      "deadlineMinute": 71,
-      "actionableAfterMinute": 56,
-      "createdAt": 1798782804715,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 2
-        },
-        "shots": {
-          "home": 12,
-          "away": 4
-        },
-        "off": {
-          "home": 5,
-          "away": 2
-        },
-        "corners": {
-          "home": 4,
-          "away": 1
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 1.9976833333333333,
-        "ready": true
-      },
-      "pressureHome": 80,
-      "pressureAway": 27,
-      "pressure": 80,
-      "pressureSide": "Kashima Antlers",
-      "status": "MISS",
-      "modelProbability": 0.401819,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 517.1219,
-      "modelCalibrationError": 0.0024,
-      "modelMinimumOdds": 2.64,
-      "simulationMinimumOdds": 2.64,
-      "simulationOddsLockedAt": 1798782804715,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T05:56:32.579Z",
-      "modelValidationMatches": 1646,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798784013495,
-      "resultScore": "0:0"
-    },
-    {
-      "id": "29oF3she|MODEL_25|10:0:0",
-      "matchId": "29oF3she",
-      "source": "Flashscore",
-      "home": "Kashima Antlers",
-      "away": "Gamba Osaka",
-      "competition": "Emperors Cup",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 51,
-      "deadlineMinute": 81,
-      "actionableAfterMinute": 56,
-      "createdAt": 1798782804715,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 2
-        },
-        "shots": {
-          "home": 12,
-          "away": 4
-        },
-        "off": {
-          "home": 5,
-          "away": 2
-        },
-        "corners": {
-          "home": 4,
-          "away": 1
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 1.9976833333333333,
-        "ready": true
-      },
-      "pressureHome": 80,
-      "pressureAway": 27,
-      "pressure": 80,
-      "pressureSide": "Kashima Antlers",
-      "status": "MISS",
-      "modelProbability": 0.626855,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 591.5322,
-      "modelCalibrationError": 0.0004,
-      "modelMinimumOdds": 1.68,
-      "simulationMinimumOdds": 1.68,
-      "simulationOddsLockedAt": 1798782804715,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T05:56:32.579Z",
-      "modelValidationMatches": 1635,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0291,
-      "checkedAt": 1798784708673,
-      "resultScore": "0:0"
-    },
-    {
-      "id": "29oF3she|FT_EARLY_45_55|10:0:0",
-      "matchId": "29oF3she",
-      "source": "Flashscore",
-      "home": "Kashima Antlers",
-      "away": "Gamba Osaka",
-      "competition": "Emperors Cup",
-      "target": "FT_EARLY_45_55",
-      "targetLabel": "FT EARLY · gól do konca zápasu (45–55)",
-      "startMinute": 51,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 56,
-      "createdAt": 1798782804715,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 2
-        },
-        "shots": {
-          "home": 12,
-          "away": 4
-        },
-        "off": {
-          "home": 5,
-          "away": 2
-        },
-        "corners": {
-          "home": 4,
-          "away": 1
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 1.9976833333333333,
-        "ready": true
-      },
-      "pressureHome": 80,
-      "pressureAway": 27,
-      "pressure": 80,
-      "pressureSide": "Kashima Antlers",
-      "status": "UNRESOLVED",
-      "modelProbability": 0.765507,
-      "modelFairOdds": 1.31,
-      "modelStatus": "SHADOW_VALIDATED",
-      "experimentalModel": false,
-      "modelCalibrationBin": "70-80",
-      "modelCalibrationMatchesWeight": 127.5,
-      "modelCalibrationError": 0.0359,
-      "modelMinimumOdds": 1.44,
-      "simulationMinimumOdds": 1.44,
-      "simulationOddsLockedAt": 1798782804715,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-11-27T17:32:46.676Z",
-      "modelValidationMatches": 364,
-      "modelRelativeLogLossGain": 0.0301,
-      "modelRelativeBrierGain": 0.0347,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "45-55",
-      "separateTracking": true,
-      "historicalAuditSamples": 3437,
-      "resultScore": "0:0",
-      "checkedAt": 1798788442302
-    },
-    {
-      "id": "29oF3she|15|10:0:0",
-      "matchId": "29oF3she",
-      "source": "Flashscore",
-      "home": "Kashima Antlers",
-      "away": "Gamba Osaka",
-      "competition": "Emperors Cup",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 51,
-      "deadlineMinute": 71,
-      "actionableAfterMinute": 56,
-      "createdAt": 1798782804715,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 2
-        },
-        "shots": {
-          "home": 12,
-          "away": 4
-        },
-        "off": {
-          "home": 5,
-          "away": 2
-        },
-        "corners": {
-          "home": 4,
-          "away": 1
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 1.9976833333333333,
-        "ready": true
-      },
-      "pressureHome": 80,
-      "pressureAway": 27,
-      "pressure": 80,
-      "pressureSide": "Kashima Antlers",
-      "status": "MISS",
-      "checkedAt": 1798784013495,
-      "resultScore": "0:0"
-    },
-    {
-      "id": "29oF3she|25|10:0:0",
-      "matchId": "29oF3she",
-      "source": "Flashscore",
-      "home": "Kashima Antlers",
-      "away": "Gamba Osaka",
-      "competition": "Emperors Cup",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 51,
-      "deadlineMinute": 81,
-      "actionableAfterMinute": 56,
-      "createdAt": 1798782804715,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 2
-        },
-        "shots": {
-          "home": 12,
-          "away": 4
-        },
-        "off": {
-          "home": 5,
-          "away": 2
-        },
-        "corners": {
-          "home": 4,
-          "away": 1
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 1.9976833333333333,
-        "ready": true
-      },
-      "pressureHome": 80,
-      "pressureAway": 27,
-      "pressure": 80,
-      "pressureSide": "Kashima Antlers",
-      "status": "MISS",
-      "checkedAt": 1798784708673,
-      "resultScore": "0:0"
-    },
-    {
-      "id": "29oF3she|NEXT_TEAM|10:0:0",
-      "matchId": "29oF3she",
-      "source": "Flashscore",
-      "home": "Kashima Antlers",
-      "away": "Gamba Osaka",
-      "competition": "Emperors Cup",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 51,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 56,
-      "createdAt": 1798782804715,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 6,
-          "away": 2
-        },
-        "shots": {
-          "home": 12,
-          "away": 4
-        },
-        "off": {
-          "home": 5,
-          "away": 2
-        },
-        "corners": {
-          "home": 4,
-          "away": 1
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 1.9976833333333333,
-        "ready": true
-      },
-      "pressureHome": 80,
-      "pressureAway": 27,
-      "pressure": 80,
-      "pressureSide": "Kashima Antlers",
-      "status": "MISS",
-      "predictedTeam": "Kashima Antlers",
-      "resultScore": "0:0",
-      "checkedAt": 1798788442302
     }
   ]
 }
