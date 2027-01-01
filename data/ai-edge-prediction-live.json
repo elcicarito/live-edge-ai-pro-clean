@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-01T18:56:13.205Z",
-  "feed_collected_at": "2027-01-01T18:51:29.893Z",
-  "total_predictions": 479487,
+  "updated_at": "2027-01-01T19:00:36.389Z",
+  "feed_collected_at": "2027-01-01T18:57:10.285Z",
+  "total_predictions": 479496,
   "counts": {
     "HIT": 227306,
-    "MISS": 211284,
+    "MISS": 211288,
     "UNRESOLVED": 40854,
-    "OPEN": 43
+    "OPEN": 48
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 65132,
+      "total": 65133,
       "HIT": 25200,
       "MISS": 33903,
       "UNRESOLVED": 6024,
-      "OPEN": 5,
+      "OPEN": 6,
       "decided": 59103,
       "accuracy": 0.4263742957210294,
       "match_level": {
@@ -39,11 +39,11 @@
       "label": "Gól do 25 min",
       "total": 63642,
       "HIT": 34610,
-      "MISS": 24385,
+      "MISS": 24387,
       "UNRESOLVED": 4641,
-      "OPEN": 6,
-      "decided": 58995,
-      "accuracy": 0.5866598864310535,
+      "OPEN": 4,
+      "decided": 58997,
+      "accuracy": 0.5866399986439989,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8535,
@@ -59,11 +59,11 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 44796,
+      "total": 44798,
       "HIT": 14773,
       "MISS": 21404,
       "UNRESOLVED": 8614,
-      "OPEN": 5,
+      "OPEN": 7,
       "decided": 36177,
       "accuracy": 0.4083533736904663,
       "match_level": {
@@ -97,11 +97,11 @@
       "label": "AI Edge · gól do 25 min (tieňový model)",
       "total": 115304,
       "HIT": 58675,
-      "MISS": 42946,
+      "MISS": 42948,
       "UNRESOLVED": 13675,
-      "OPEN": 8,
-      "decided": 101621,
-      "accuracy": 0.5773904999950797,
+      "OPEN": 6,
+      "decided": 101623,
+      "accuracy": 0.5773791366127746,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8499,
@@ -131,11 +131,11 @@
     },
     "MODEL_FT": {
       "label": "AI Edge · gól do konca zápasu (60–85)",
-      "total": 35770,
+      "total": 35772,
       "HIT": 14797,
       "MISS": 19179,
       "UNRESOLVED": 1790,
-      "OPEN": 4,
+      "OPEN": 6,
       "decided": 33976,
       "accuracy": 0.4355133035083588,
       "match_level": {
@@ -296,30 +296,30 @@
     },
     "MODEL_FT_69": {
       "label": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "total": 15939,
+      "total": 15941,
       "HIT": 5509,
       "MISS": 9517,
       "UNRESOLVED": 912,
-      "OPEN": 1,
+      "OPEN": 3,
       "decided": 15026,
       "accuracy": 0.3666311726341009,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 4828,
+        "total": 4829,
         "HIT": 2271,
         "MISS": 2332,
         "UNRESOLVED": 224,
-        "OPEN": 1,
+        "OPEN": 2,
         "decided": 4603,
         "accuracy": 0.4933738865956985
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
-        "total": 4828,
+        "total": 4829,
         "HIT": 2271,
         "MISS": 2332,
         "UNRESOLVED": 224,
-        "OPEN": 1,
+        "OPEN": 2,
         "decided": 4603,
         "accuracy": 0.4933738865956985,
         "stake_per_pick": 1,
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 81090,
+      "total": 81092,
       "HIT": 30484,
       "MISS": 47258,
       "UNRESOLVED": 3340,
-      "OPEN": 8,
+      "OPEN": 10,
       "decided": 77742,
       "accuracy": 0.39211751691492375,
       "match_level": {
@@ -585,6 +585,664 @@
     }
   },
   "predictions": [
+    {
+      "id": "v9ZF2mB4|MODEL_15|13:2:2",
+      "matchId": "v9ZF2mB4",
+      "source": "Flashscore",
+      "home": "Burnley",
+      "away": "Sheffield Utd",
+      "competition": "Championship",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 69,
+      "deadlineMinute": 89,
+      "actionableAfterMinute": 74,
+      "createdAt": 1798829830285,
+      "startHome": 2,
+      "startAway": 2,
+      "startGoals": 4,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 2
+        },
+        "shots": {
+          "home": 12,
+          "away": 6
+        },
+        "off": {
+          "home": 5,
+          "away": 2
+        },
+        "corners": {
+          "home": 7,
+          "away": 3
+        },
+        "possession": {
+          "home": 67,
+          "away": 33
+        },
+        "xg": {
+          "home": 0.43,
+          "away": 0.78
+        },
+        "xgot": {
+          "home": 0.68,
+          "away": 0.76
+        },
+        "box": {
+          "home": 3,
+          "away": 5
+        },
+        "touches": {
+          "home": 11,
+          "away": 6
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 74,
+      "pressureAway": 62,
+      "pressure": 74,
+      "pressureSide": "Burnley",
+      "status": "OPEN",
+      "modelProbability": 0.462251,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 518.9665,
+      "modelCalibrationError": 0.0028,
+      "modelMinimumOdds": 2.29,
+      "simulationMinimumOdds": 2.29,
+      "simulationOddsLockedAt": 1798829830285,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T18:59:26.298Z",
+      "modelValidationMatches": 1658,
+      "modelRelativeLogLossGain": 0.0117,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "v9ZF2mB4|MODEL_FT|13:2:2",
+      "matchId": "v9ZF2mB4",
+      "source": "Flashscore",
+      "home": "Burnley",
+      "away": "Sheffield Utd",
+      "competition": "Championship",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 69,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 74,
+      "createdAt": 1798829830285,
+      "startHome": 2,
+      "startAway": 2,
+      "startGoals": 4,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 2
+        },
+        "shots": {
+          "home": 12,
+          "away": 6
+        },
+        "off": {
+          "home": 5,
+          "away": 2
+        },
+        "corners": {
+          "home": 7,
+          "away": 3
+        },
+        "possession": {
+          "home": 67,
+          "away": 33
+        },
+        "xg": {
+          "home": 0.43,
+          "away": 0.78
+        },
+        "xgot": {
+          "home": 0.68,
+          "away": 0.76
+        },
+        "box": {
+          "home": 3,
+          "away": 5
+        },
+        "touches": {
+          "home": 11,
+          "away": 6
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 74,
+      "pressureAway": 62,
+      "pressure": 74,
+      "pressureSide": "Burnley",
+      "status": "OPEN",
+      "modelProbability": 0.536397,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 294.2333,
+      "modelCalibrationError": 0.0231,
+      "modelMinimumOdds": 2.05,
+      "simulationMinimumOdds": 2.05,
+      "simulationOddsLockedAt": 1798829830285,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T19:00:02.739Z",
+      "modelValidationMatches": 1440,
+      "modelRelativeLogLossGain": 0.1017,
+      "modelRelativeBrierGain": 0.1329,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "v9ZF2mB4|MODEL_FT_69|13:2:2",
+      "matchId": "v9ZF2mB4",
+      "source": "Flashscore",
+      "home": "Burnley",
+      "away": "Sheffield Utd",
+      "competition": "Championship",
+      "target": "MODEL_FT_69",
+      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
+      "startMinute": 69,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 74,
+      "createdAt": 1798829830285,
+      "startHome": 2,
+      "startAway": 2,
+      "startGoals": 4,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 2
+        },
+        "shots": {
+          "home": 12,
+          "away": 6
+        },
+        "off": {
+          "home": 5,
+          "away": 2
+        },
+        "corners": {
+          "home": 7,
+          "away": 3
+        },
+        "possession": {
+          "home": 67,
+          "away": 33
+        },
+        "xg": {
+          "home": 0.43,
+          "away": 0.78
+        },
+        "xgot": {
+          "home": 0.68,
+          "away": 0.76
+        },
+        "box": {
+          "home": 3,
+          "away": 5
+        },
+        "touches": {
+          "home": 11,
+          "away": 6
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 74,
+      "pressureAway": 62,
+      "pressure": 74,
+      "pressureSide": "Burnley",
+      "status": "OPEN",
+      "modelProbability": 0.536397,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 294.2333,
+      "modelCalibrationError": 0.0231,
+      "modelMinimumOdds": 2.05,
+      "simulationMinimumOdds": 2.05,
+      "simulationOddsLockedAt": 1798829830285,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T19:00:02.739Z",
+      "modelValidationMatches": 1440,
+      "modelRelativeLogLossGain": 0.1017,
+      "modelRelativeBrierGain": 0.1329,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "69-85",
+      "separateTracking": true
+    },
+    {
+      "id": "v9ZF2mB4|15|13:2:2",
+      "matchId": "v9ZF2mB4",
+      "source": "Flashscore",
+      "home": "Burnley",
+      "away": "Sheffield Utd",
+      "competition": "Championship",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 69,
+      "deadlineMinute": 89,
+      "actionableAfterMinute": 74,
+      "createdAt": 1798829830285,
+      "startHome": 2,
+      "startAway": 2,
+      "startGoals": 4,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 2
+        },
+        "shots": {
+          "home": 12,
+          "away": 6
+        },
+        "off": {
+          "home": 5,
+          "away": 2
+        },
+        "corners": {
+          "home": 7,
+          "away": 3
+        },
+        "possession": {
+          "home": 67,
+          "away": 33
+        },
+        "xg": {
+          "home": 0.43,
+          "away": 0.78
+        },
+        "xgot": {
+          "home": 0.68,
+          "away": 0.76
+        },
+        "box": {
+          "home": 3,
+          "away": 5
+        },
+        "touches": {
+          "home": 11,
+          "away": 6
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 74,
+      "pressureAway": 62,
+      "pressure": 74,
+      "pressureSide": "Burnley",
+      "status": "OPEN"
+    },
+    {
+      "id": "v9ZF2mB4|NEXT_TEAM|13:2:2",
+      "matchId": "v9ZF2mB4",
+      "source": "Flashscore",
+      "home": "Burnley",
+      "away": "Sheffield Utd",
+      "competition": "Championship",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 69,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 74,
+      "createdAt": 1798829830285,
+      "startHome": 2,
+      "startAway": 2,
+      "startGoals": 4,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 2
+        },
+        "shots": {
+          "home": 12,
+          "away": 6
+        },
+        "off": {
+          "home": 5,
+          "away": 2
+        },
+        "corners": {
+          "home": 7,
+          "away": 3
+        },
+        "possession": {
+          "home": 67,
+          "away": 33
+        },
+        "xg": {
+          "home": 0.43,
+          "away": 0.78
+        },
+        "xgot": {
+          "home": 0.68,
+          "away": 0.76
+        },
+        "box": {
+          "home": 3,
+          "away": 5
+        },
+        "touches": {
+          "home": 11,
+          "away": 6
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 74,
+      "pressureAway": 62,
+      "pressure": 74,
+      "pressureSide": "Burnley",
+      "status": "OPEN",
+      "predictedTeam": "Burnley"
+    },
+    {
+      "id": "rTUxCqx1|MODEL_15|15:2:0",
+      "matchId": "rTUxCqx1",
+      "source": "Flashscore",
+      "home": "Colwyn Bay",
+      "away": "Caernarfon",
+      "competition": "Cymru Premier",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 78,
+      "deadlineMinute": 98,
+      "actionableAfterMinute": 83,
+      "createdAt": 1798829830285,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 2
+        },
+        "shots": {
+          "home": 13,
+          "away": 5
+        },
+        "off": {
+          "home": 9,
+          "away": 3
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        },
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 69,
+      "pressureAway": 29,
+      "pressure": 69,
+      "pressureSide": "Colwyn Bay",
+      "status": "OPEN",
+      "modelProbability": 0.423218,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 518.9665,
+      "modelCalibrationError": 0.0028,
+      "modelMinimumOdds": 2.5,
+      "simulationMinimumOdds": 2.5,
+      "simulationOddsLockedAt": 1798829830285,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T18:59:26.298Z",
+      "modelValidationMatches": 1658,
+      "modelRelativeLogLossGain": 0.0117,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "rTUxCqx1|MODEL_FT|15:2:0",
+      "matchId": "rTUxCqx1",
+      "source": "Flashscore",
+      "home": "Colwyn Bay",
+      "away": "Caernarfon",
+      "competition": "Cymru Premier",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 78,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 83,
+      "createdAt": 1798829830285,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 2
+        },
+        "shots": {
+          "home": 13,
+          "away": 5
+        },
+        "off": {
+          "home": 9,
+          "away": 3
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        },
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 69,
+      "pressureAway": 29,
+      "pressure": 69,
+      "pressureSide": "Colwyn Bay",
+      "status": "OPEN",
+      "modelProbability": 0.238544,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 589.95,
+      "modelCalibrationError": 0.0045,
+      "modelMinimumOdds": 4.5,
+      "simulationMinimumOdds": 4.5,
+      "simulationOddsLockedAt": 1798829830285,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T19:00:02.739Z",
+      "modelValidationMatches": 1440,
+      "modelRelativeLogLossGain": 0.1017,
+      "modelRelativeBrierGain": 0.1329,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "rTUxCqx1|MODEL_FT_69|15:2:0",
+      "matchId": "rTUxCqx1",
+      "source": "Flashscore",
+      "home": "Colwyn Bay",
+      "away": "Caernarfon",
+      "competition": "Cymru Premier",
+      "target": "MODEL_FT_69",
+      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
+      "startMinute": 78,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 83,
+      "createdAt": 1798829830285,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 2
+        },
+        "shots": {
+          "home": 13,
+          "away": 5
+        },
+        "off": {
+          "home": 9,
+          "away": 3
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        },
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 69,
+      "pressureAway": 29,
+      "pressure": 69,
+      "pressureSide": "Colwyn Bay",
+      "status": "OPEN",
+      "modelProbability": 0.238544,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "20-30",
+      "modelCalibrationMatchesWeight": 589.95,
+      "modelCalibrationError": 0.0045,
+      "modelMinimumOdds": 4.5,
+      "simulationMinimumOdds": 4.5,
+      "simulationOddsLockedAt": 1798829830285,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T19:00:02.739Z",
+      "modelValidationMatches": 1440,
+      "modelRelativeLogLossGain": 0.1017,
+      "modelRelativeBrierGain": 0.1329,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
+      "captureWindow": "69-85",
+      "separateTracking": true
+    },
+    {
+      "id": "rTUxCqx1|NEXT_TEAM|15:2:0",
+      "matchId": "rTUxCqx1",
+      "source": "Flashscore",
+      "home": "Colwyn Bay",
+      "away": "Caernarfon",
+      "competition": "Cymru Premier",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 78,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 83,
+      "createdAt": 1798829830285,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 4,
+          "away": 2
+        },
+        "shots": {
+          "home": 13,
+          "away": 5
+        },
+        "off": {
+          "home": 9,
+          "away": 3
+        },
+        "corners": {
+          "home": 3,
+          "away": 1
+        },
+        "possession": {
+          "home": 48,
+          "away": 52
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 69,
+      "pressureAway": 29,
+      "pressure": 69,
+      "pressureSide": "Colwyn Bay",
+      "status": "OPEN",
+      "predictedTeam": "Colwyn Bay"
+    },
     {
       "id": "v9ZF2mB4|MODEL_15|12:2:2",
       "matchId": "v9ZF2mB4",
@@ -4337,74 +4995,6 @@
       "actualTeam": "Burnley"
     },
     {
-      "id": "rTUxCqx1|MODEL_25|9:2:0",
-      "matchId": "rTUxCqx1",
-      "source": "Flashscore",
-      "home": "Colwyn Bay",
-      "away": "Caernarfon",
-      "competition": "Cymru Premier",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 48,
-      "deadlineMinute": 78,
-      "actionableAfterMinute": 53,
-      "createdAt": 1798827015810,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 6,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 1
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.7904166666666668,
-        "ready": true
-      },
-      "pressureHome": 43,
-      "pressureAway": 21,
-      "pressure": 43,
-      "pressureSide": "Colwyn Bay",
-      "status": "OPEN",
-      "modelProbability": 0.614087,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 595.721,
-      "modelCalibrationError": 0.0004,
-      "modelMinimumOdds": 1.72,
-      "simulationMinimumOdds": 1.72,
-      "simulationOddsLockedAt": 1798827015810,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T18:13:33.556Z",
-      "modelValidationMatches": 1646,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0287
-    },
-    {
       "id": "rTUxCqx1|FT_EARLY_45_55|9:2:0",
       "matchId": "rTUxCqx1",
       "source": "Flashscore",
@@ -4477,61 +5067,6 @@
       "captureWindow": "45-55",
       "separateTracking": true,
       "historicalAuditSamples": 3437
-    },
-    {
-      "id": "rTUxCqx1|25|9:2:0",
-      "matchId": "rTUxCqx1",
-      "source": "Flashscore",
-      "home": "Colwyn Bay",
-      "away": "Caernarfon",
-      "competition": "Cymru Premier",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 48,
-      "deadlineMinute": 78,
-      "actionableAfterMinute": 53,
-      "createdAt": 1798827015810,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 6,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 1
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.7904166666666668,
-        "ready": true
-      },
-      "pressureHome": 43,
-      "pressureAway": 21,
-      "pressure": 43,
-      "pressureSide": "Colwyn Bay",
-      "status": "OPEN"
     },
     {
       "id": "rTUxCqx1|NEXT_TEAM|9:2:0",
@@ -4657,6 +5192,133 @@
       "modelRelativeLogLossGain": 0.0116,
       "modelRelativeBrierGain": 0.0156,
       "checkedAt": 1798829232335,
+      "resultScore": "2:0"
+    },
+    {
+      "id": "rTUxCqx1|MODEL_25|9:2:0",
+      "matchId": "rTUxCqx1",
+      "source": "Flashscore",
+      "home": "Colwyn Bay",
+      "away": "Caernarfon",
+      "competition": "Cymru Premier",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 48,
+      "deadlineMinute": 78,
+      "actionableAfterMinute": 53,
+      "createdAt": 1798827015810,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 2
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 3,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 0
+        },
+        "possession": {
+          "home": 54,
+          "away": 46
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.7904166666666668,
+        "ready": true
+      },
+      "pressureHome": 43,
+      "pressureAway": 21,
+      "pressure": 43,
+      "pressureSide": "Colwyn Bay",
+      "status": "MISS",
+      "modelProbability": 0.614087,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 595.721,
+      "modelCalibrationError": 0.0004,
+      "modelMinimumOdds": 1.72,
+      "simulationMinimumOdds": 1.72,
+      "simulationOddsLockedAt": 1798827015810,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T18:13:33.556Z",
+      "modelValidationMatches": 1646,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0287,
+      "checkedAt": 1798829830285,
+      "resultScore": "2:0"
+    },
+    {
+      "id": "rTUxCqx1|25|9:2:0",
+      "matchId": "rTUxCqx1",
+      "source": "Flashscore",
+      "home": "Colwyn Bay",
+      "away": "Caernarfon",
+      "competition": "Cymru Premier",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 48,
+      "deadlineMinute": 78,
+      "actionableAfterMinute": 53,
+      "createdAt": 1798827015810,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 2
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 3,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 0
+        },
+        "possession": {
+          "home": 54,
+          "away": 46
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.7904166666666668,
+        "ready": true
+      },
+      "pressureHome": 43,
+      "pressureAway": 21,
+      "pressure": 43,
+      "pressureSide": "Colwyn Bay",
+      "status": "MISS",
+      "checkedAt": 1798829830285,
       "resultScore": "2:0"
     },
     {
@@ -5066,129 +5728,6 @@
       "resultScore": "0:1",
       "checkedAt": 1798828160680,
       "actualOutcome": "AWAY"
-    },
-    {
-      "id": "rTUxCqx1|MODEL_25|8:2:0",
-      "matchId": "rTUxCqx1",
-      "source": "Flashscore",
-      "home": "Colwyn Bay",
-      "away": "Caernarfon",
-      "competition": "Cymru Premier",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 44,
-      "deadlineMinute": 74,
-      "actionableAfterMinute": 49,
-      "createdAt": 1798826756608,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 6,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 1
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 43,
-      "pressureAway": 21,
-      "pressure": 43,
-      "pressureSide": "Colwyn Bay",
-      "status": "OPEN",
-      "modelProbability": 0.611462,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 595.721,
-      "modelCalibrationError": 0.0004,
-      "modelMinimumOdds": 1.72,
-      "simulationMinimumOdds": 1.72,
-      "simulationOddsLockedAt": 1798826756608,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T18:09:06.057Z",
-      "modelValidationMatches": 1646,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0287
-    },
-    {
-      "id": "rTUxCqx1|25|8:2:0",
-      "matchId": "rTUxCqx1",
-      "source": "Flashscore",
-      "home": "Colwyn Bay",
-      "away": "Caernarfon",
-      "competition": "Cymru Premier",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 44,
-      "deadlineMinute": 74,
-      "actionableAfterMinute": 49,
-      "createdAt": 1798826756608,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 6,
-          "away": 3
-        },
-        "off": {
-          "home": 3,
-          "away": 1
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 43,
-      "pressureAway": 21,
-      "pressure": 43,
-      "pressureSide": "Colwyn Bay",
-      "status": "OPEN"
     },
     {
       "id": "rTUxCqx1|NEXT_TEAM|8:2:0",
@@ -5705,6 +6244,133 @@
       "modelRelativeLogLossGain": 0.0116,
       "modelRelativeBrierGain": 0.0156,
       "checkedAt": 1798828994821,
+      "resultScore": "2:0"
+    },
+    {
+      "id": "rTUxCqx1|MODEL_25|8:2:0",
+      "matchId": "rTUxCqx1",
+      "source": "Flashscore",
+      "home": "Colwyn Bay",
+      "away": "Caernarfon",
+      "competition": "Cymru Premier",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 44,
+      "deadlineMinute": 74,
+      "actionableAfterMinute": 49,
+      "createdAt": 1798826756608,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 2
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 3,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 0
+        },
+        "possession": {
+          "home": 54,
+          "away": 46
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 43,
+      "pressureAway": 21,
+      "pressure": 43,
+      "pressureSide": "Colwyn Bay",
+      "status": "MISS",
+      "modelProbability": 0.611462,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 595.721,
+      "modelCalibrationError": 0.0004,
+      "modelMinimumOdds": 1.72,
+      "simulationMinimumOdds": 1.72,
+      "simulationOddsLockedAt": 1798826756608,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-01T18:09:06.057Z",
+      "modelValidationMatches": 1646,
+      "modelRelativeLogLossGain": 0.0221,
+      "modelRelativeBrierGain": 0.0287,
+      "checkedAt": 1798829830285,
+      "resultScore": "2:0"
+    },
+    {
+      "id": "rTUxCqx1|25|8:2:0",
+      "matchId": "rTUxCqx1",
+      "source": "Flashscore",
+      "home": "Colwyn Bay",
+      "away": "Caernarfon",
+      "competition": "Cymru Premier",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 44,
+      "deadlineMinute": 74,
+      "actionableAfterMinute": 49,
+      "createdAt": 1798826756608,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 2
+        },
+        "shots": {
+          "home": 6,
+          "away": 3
+        },
+        "off": {
+          "home": 3,
+          "away": 1
+        },
+        "corners": {
+          "home": 3,
+          "away": 0
+        },
+        "possession": {
+          "home": 54,
+          "away": 46
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 43,
+      "pressureAway": 21,
+      "pressure": 43,
+      "pressureSide": "Colwyn Bay",
+      "status": "MISS",
+      "checkedAt": 1798829830285,
       "resultScore": "2:0"
     },
     {
@@ -8661,696 +9327,6 @@
       "status": "MISS",
       "checkedAt": 1798828994821,
       "resultScore": "0:2"
-    },
-    {
-      "id": "v9ZF2mB4|NEXT_TEAM|4:0:2",
-      "matchId": "v9ZF2mB4",
-      "source": "Flashscore",
-      "home": "Burnley",
-      "away": "Sheffield Utd",
-      "competition": "Championship",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 23,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 28,
-      "createdAt": 1798826026570,
-      "startHome": 0,
-      "startAway": 2,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 2
-        },
-        "shots": {
-          "home": 3,
-          "away": 3
-        },
-        "off": {
-          "home": 1,
-          "away": 0
-        },
-        "corners": {
-          "home": 2,
-          "away": 0
-        },
-        "possession": {
-          "home": 81,
-          "away": 19
-        },
-        "xg": {
-          "home": 0.06,
-          "away": 0.58
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.64
-        },
-        "box": {
-          "home": 0,
-          "away": 3
-        },
-        "touches": {
-          "home": 3,
-          "away": 4
-        },
-        "big": {
-          "home": 0,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 13,
-      "pressureAway": 48,
-      "pressure": 48,
-      "pressureSide": "Sheffield Utd",
-      "status": "MISS",
-      "predictedTeam": "Sheffield Utd",
-      "checkedAt": 1798829115362,
-      "resultMinute": 57,
-      "resultScore": "1:2",
-      "actualTeam": "Burnley"
-    },
-    {
-      "id": "rTUxCqx1|MODEL_15|6:1:0",
-      "matchId": "rTUxCqx1",
-      "source": "Flashscore",
-      "home": "Colwyn Bay",
-      "away": "Caernarfon",
-      "competition": "Cymru Premier",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 31,
-      "deadlineMinute": 51,
-      "actionableAfterMinute": 36,
-      "createdAt": 1798826026570,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 2
-        },
-        "shots": {
-          "home": 4,
-          "away": 3
-        },
-        "off": {
-          "home": 2,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 0
-        },
-        "possession": {
-          "home": 51,
-          "away": 49
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 28,
-      "pressureAway": 21,
-      "pressure": 28,
-      "pressureSide": "Colwyn Bay",
-      "status": "HIT",
-      "modelProbability": 0.370985,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1119.3865,
-      "modelCalibrationError": 0.0041,
-      "modelMinimumOdds": 2.87,
-      "simulationMinimumOdds": 2.87,
-      "simulationOddsLockedAt": 1798826026570,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T17:55:58.894Z",
-      "modelValidationMatches": 1657,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798826514061,
-      "resultMinute": 39,
-      "resultScore": "2:0"
-    },
-    {
-      "id": "rTUxCqx1|MODEL_25|6:1:0",
-      "matchId": "rTUxCqx1",
-      "source": "Flashscore",
-      "home": "Colwyn Bay",
-      "away": "Caernarfon",
-      "competition": "Cymru Premier",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 31,
-      "deadlineMinute": 61,
-      "actionableAfterMinute": 36,
-      "createdAt": 1798826026570,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 2
-        },
-        "shots": {
-          "home": 4,
-          "away": 3
-        },
-        "off": {
-          "home": 2,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 0
-        },
-        "possession": {
-          "home": 51,
-          "away": 49
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 28,
-      "pressureAway": 21,
-      "pressure": 28,
-      "pressureSide": "Colwyn Bay",
-      "status": "HIT",
-      "modelProbability": 0.579153,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 970.3421,
-      "modelCalibrationError": 0.0061,
-      "modelMinimumOdds": 1.84,
-      "simulationMinimumOdds": 1.84,
-      "simulationOddsLockedAt": 1798826026570,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T17:55:58.894Z",
-      "modelValidationMatches": 1646,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0287,
-      "checkedAt": 1798826514061,
-      "resultMinute": 39,
-      "resultScore": "2:0"
-    },
-    {
-      "id": "lMVFbuEt|MODEL_15|12:0:1",
-      "matchId": "lMVFbuEt",
-      "source": "Flashscore",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "competition": "Saudi Professional League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 63,
-      "deadlineMinute": 83,
-      "actionableAfterMinute": 68,
-      "createdAt": 1798826026570,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 2
-        },
-        "shots": {
-          "home": 8,
-          "away": 4
-        },
-        "off": {
-          "home": 5,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": {
-          "home": 0.86,
-          "away": 0.44
-        },
-        "xgot": {
-          "home": 0.91,
-          "away": 0.64
-        },
-        "box": {
-          "home": 5,
-          "away": 3
-        },
-        "touches": {
-          "home": 14,
-          "away": 9
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 70,
-      "pressureAway": 56,
-      "pressure": 70,
-      "pressureSide": "Al Nassr",
-      "status": "MISS",
-      "modelProbability": 0.41099,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 519.078,
-      "modelCalibrationError": 0.0031,
-      "modelMinimumOdds": 2.58,
-      "simulationMinimumOdds": 2.58,
-      "simulationOddsLockedAt": 1798826026570,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T17:55:58.894Z",
-      "modelValidationMatches": 1657,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798827258739,
-      "resultScore": "0:1"
-    },
-    {
-      "id": "lMVFbuEt|MODEL_25|12:0:1",
-      "matchId": "lMVFbuEt",
-      "source": "Flashscore",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "competition": "Saudi Professional League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 63,
-      "deadlineMinute": 93,
-      "actionableAfterMinute": 68,
-      "createdAt": 1798826026570,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 2
-        },
-        "shots": {
-          "home": 8,
-          "away": 4
-        },
-        "off": {
-          "home": 5,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": {
-          "home": 0.86,
-          "away": 0.44
-        },
-        "xgot": {
-          "home": 0.91,
-          "away": 0.64
-        },
-        "box": {
-          "home": 5,
-          "away": 3
-        },
-        "touches": {
-          "home": 14,
-          "away": 9
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 70,
-      "pressureAway": 56,
-      "pressure": 70,
-      "pressureSide": "Al Nassr",
-      "status": "MISS",
-      "modelProbability": 0.640619,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 595.8834,
-      "modelCalibrationError": 0.0002,
-      "modelMinimumOdds": 1.64,
-      "simulationMinimumOdds": 1.64,
-      "simulationOddsLockedAt": 1798826026570,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T17:55:58.894Z",
-      "modelValidationMatches": 1646,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0287,
-      "checkedAt": 1798827911431,
-      "resultScore": "0:1"
-    },
-    {
-      "id": "lMVFbuEt|MODEL_FT|12:0:1",
-      "matchId": "lMVFbuEt",
-      "source": "Flashscore",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "competition": "Saudi Professional League",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 63,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 68,
-      "createdAt": 1798826026570,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 2
-        },
-        "shots": {
-          "home": 8,
-          "away": 4
-        },
-        "off": {
-          "home": 5,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": {
-          "home": 0.86,
-          "away": 0.44
-        },
-        "xgot": {
-          "home": 0.91,
-          "away": 0.64
-        },
-        "box": {
-          "home": 5,
-          "away": 3
-        },
-        "touches": {
-          "home": 14,
-          "away": 9
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 70,
-      "pressureAway": 56,
-      "pressure": 70,
-      "pressureSide": "Al Nassr",
-      "status": "MISS",
-      "modelProbability": 0.637172,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 290.65,
-      "modelCalibrationError": 0.029,
-      "modelMinimumOdds": 1.73,
-      "simulationMinimumOdds": 1.73,
-      "simulationOddsLockedAt": 1798826026570,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T17:56:35.093Z",
-      "modelValidationMatches": 1439,
-      "modelRelativeLogLossGain": 0.1018,
-      "modelRelativeBrierGain": 0.1332,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "resultScore": "0:1",
-      "checkedAt": 1798828160680
-    },
-    {
-      "id": "lMVFbuEt|15|12:0:1",
-      "matchId": "lMVFbuEt",
-      "source": "Flashscore",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "competition": "Saudi Professional League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 63,
-      "deadlineMinute": 83,
-      "actionableAfterMinute": 68,
-      "createdAt": 1798826026570,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 2
-        },
-        "shots": {
-          "home": 8,
-          "away": 4
-        },
-        "off": {
-          "home": 5,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": {
-          "home": 0.86,
-          "away": 0.44
-        },
-        "xgot": {
-          "home": 0.91,
-          "away": 0.64
-        },
-        "box": {
-          "home": 5,
-          "away": 3
-        },
-        "touches": {
-          "home": 14,
-          "away": 9
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 70,
-      "pressureAway": 56,
-      "pressure": 70,
-      "pressureSide": "Al Nassr",
-      "status": "MISS",
-      "checkedAt": 1798827258739,
-      "resultScore": "0:1"
-    },
-    {
-      "id": "lMVFbuEt|25|12:0:1",
-      "matchId": "lMVFbuEt",
-      "source": "Flashscore",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "competition": "Saudi Professional League",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 63,
-      "deadlineMinute": 93,
-      "actionableAfterMinute": 68,
-      "createdAt": 1798826026570,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 2
-        },
-        "shots": {
-          "home": 8,
-          "away": 4
-        },
-        "off": {
-          "home": 5,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": {
-          "home": 0.86,
-          "away": 0.44
-        },
-        "xgot": {
-          "home": 0.91,
-          "away": 0.64
-        },
-        "box": {
-          "home": 5,
-          "away": 3
-        },
-        "touches": {
-          "home": 14,
-          "away": 9
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 70,
-      "pressureAway": 56,
-      "pressure": 70,
-      "pressureSide": "Al Nassr",
-      "status": "MISS",
-      "checkedAt": 1798827911431,
-      "resultScore": "0:1"
-    },
-    {
-      "id": "lMVFbuEt|NEXT_TEAM|12:0:1",
-      "matchId": "lMVFbuEt",
-      "source": "Flashscore",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "competition": "Saudi Professional League",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 63,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 68,
-      "createdAt": 1798826026570,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 2
-        },
-        "shots": {
-          "home": 8,
-          "away": 4
-        },
-        "off": {
-          "home": 5,
-          "away": 1
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 45,
-          "away": 55
-        },
-        "xg": {
-          "home": 0.86,
-          "away": 0.44
-        },
-        "xgot": {
-          "home": 0.91,
-          "away": 0.64
-        },
-        "box": {
-          "home": 5,
-          "away": 3
-        },
-        "touches": {
-          "home": 14,
-          "away": 9
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 70,
-      "pressureAway": 56,
-      "pressure": 70,
-      "pressureSide": "Al Nassr",
-      "status": "MISS",
-      "predictedTeam": "Al Nassr",
-      "resultScore": "0:1",
-      "checkedAt": 1798828160680
     }
   ]
 }
