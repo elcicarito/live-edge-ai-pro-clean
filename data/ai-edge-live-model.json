@@ -3,7 +3,7 @@
   "source": "Flashscore",
   "mode": "FORWARD_ONLY_LIVE_TRAINING",
   "started_at": "2026-11-12T21:44:46.455Z",
-  "updated_at": "2027-01-02T17:59:02.409Z",
+  "updated_at": "2027-01-02T18:03:24.757Z",
   "lag_minutes": 5,
   "horizons_minutes": [
     15,
@@ -26,7 +26,7 @@
     "max_absolute_error": 0.08,
     "abstain_outside_reliable_bins": true
   },
-  "total_labeled_samples": 255059,
+  "total_labeled_samples": 255061,
   "validated_horizons": 2,
   "status": "SHADOW_VALIDATION_AVAILABLE",
   "models": {
@@ -34,16 +34,16 @@
       "status": "SHADOW_VALIDATED",
       "counts": {
         "train": 105627,
-        "validation": 26362,
+        "validation": 26364,
         "train_matches": 6682,
         "validation_matches": 1675,
         "train_positive": 37139,
         "train_negative": 68488,
         "validation_positive": 9299,
-        "validation_negative": 17063
+        "validation_negative": 17065
       },
       "metrics": {
-        "count": 26362,
+        "count": 26364,
         "matches": 1675,
         "accuracy": 0.62,
         "brier": 0.2329,
@@ -54,21 +54,21 @@
           "method": "equal_width_probability_bins_match_weighted",
           "bin_count": 10,
           "populated_bins": 3,
-          "expected_calibration_error": 0.0059,
+          "expected_calibration_error": 0.0058,
           "maximum_calibration_error": 0.1668,
           "bins": [
             {
               "range": "30-40",
               "count": 17842,
-              "matches_weight": 1116.4999,
+              "matches_weight": 1116.4442,
               "mean_predicted": 0.3603,
-              "observed_rate": 0.3551,
-              "absolute_error": 0.0052
+              "observed_rate": 0.355,
+              "absolute_error": 0.0053
             },
             {
               "range": "40-50",
-              "count": 8280,
-              "matches_weight": 538.6753,
+              "count": 8282,
+              "matches_weight": 538.7309,
               "mean_predicted": 0.4328,
               "observed_rate": 0.434,
               "absolute_error": 0.0012
@@ -93,7 +93,7 @@
         "failed_bins": 1,
         "min_passing_bins": 2,
         "max_reliable_error": 0.1668,
-        "max_passing_error": 0.0052,
+        "max_passing_error": 0.0053,
         "reason": null
       },
       "validation_note": null,
