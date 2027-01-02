@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-02T06:22:31.896Z",
-  "feed_collected_at": "2027-01-02T06:17:26.176Z",
-  "total_predictions": 479699,
+  "updated_at": "2027-01-02T06:26:53.559Z",
+  "feed_collected_at": "2027-01-02T06:23:14.304Z",
+  "total_predictions": 479706,
   "counts": {
     "HIT": 227455,
-    "MISS": 211360,
+    "MISS": 211362,
     "UNRESOLVED": 40865,
-    "OPEN": 19
+    "OPEN": 24
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 65156,
+      "total": 65157,
       "HIT": 25215,
       "MISS": 33914,
       "UNRESOLVED": 6026,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 59129,
       "accuracy": 0.42644049451199917,
       "match_level": {
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 63661,
+      "total": 63662,
       "HIT": 34625,
       "MISS": 24394,
       "UNRESOLVED": 4641,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 59019,
       "accuracy": 0.5866754773886376,
       "match_level": {
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 44844,
+      "total": 44846,
       "HIT": 14798,
-      "MISS": 21416,
+      "MISS": 21418,
       "UNRESOLVED": 8623,
       "OPEN": 7,
-      "decided": 36214,
-      "accuracy": 0.40862649803943224,
+      "decided": 36216,
+      "accuracy": 0.4086039319637729,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 3070,
@@ -95,11 +95,11 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 115338,
+      "total": 115340,
       "HIT": 58700,
       "MISS": 42955,
       "UNRESOLVED": 13675,
-      "OPEN": 8,
+      "OPEN": 10,
       "decided": 101655,
       "accuracy": 0.5774433131670847,
       "match_level": {
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 81123,
+      "total": 81124,
       "HIT": 30500,
       "MISS": 47282,
       "UNRESOLVED": 3340,
-      "OPEN": 1,
+      "OPEN": 2,
       "decided": 77782,
       "accuracy": 0.39212157054331337,
       "match_level": {
@@ -585,6 +585,549 @@
     }
   },
   "predictions": [
+    {
+      "id": "bc4rejde|MODEL_15|4:2:0",
+      "matchId": "bc4rejde",
+      "source": "Flashscore",
+      "home": "Canberra W",
+      "away": "Melbourne Victory W",
+      "competition": "A-League Women",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 21,
+      "deadlineMinute": 41,
+      "actionableAfterMinute": 26,
+      "createdAt": 1798870994304,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 4,
+          "away": 2
+        },
+        "off": {
+          "home": 1,
+          "away": 0
+        },
+        "corners": {
+          "home": 1,
+          "away": 2
+        },
+        "possession": {
+          "home": 38,
+          "away": 62
+        },
+        "xg": {
+          "home": 1.33,
+          "away": 0.07
+        },
+        "xgot": {
+          "home": 0.84,
+          "away": 0
+        },
+        "box": {
+          "home": 4,
+          "away": 1
+        },
+        "touches": {
+          "home": 6,
+          "away": 2
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 51,
+      "pressureAway": 7,
+      "pressure": 51,
+      "pressureSide": "Canberra W",
+      "status": "OPEN",
+      "modelProbability": 0.380509,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1120.3214,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 2.8,
+      "simulationMinimumOdds": 2.8,
+      "simulationOddsLockedAt": 1798870994304,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T06:25:38.776Z",
+      "modelValidationMatches": 1659,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "bc4rejde|MODEL_25|4:2:0",
+      "matchId": "bc4rejde",
+      "source": "Flashscore",
+      "home": "Canberra W",
+      "away": "Melbourne Victory W",
+      "competition": "A-League Women",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 21,
+      "deadlineMinute": 51,
+      "actionableAfterMinute": 26,
+      "createdAt": 1798870994304,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 4,
+          "away": 2
+        },
+        "off": {
+          "home": 1,
+          "away": 0
+        },
+        "corners": {
+          "home": 1,
+          "away": 2
+        },
+        "possession": {
+          "home": 38,
+          "away": 62
+        },
+        "xg": {
+          "home": 1.33,
+          "away": 0.07
+        },
+        "xgot": {
+          "home": 0.84,
+          "away": 0
+        },
+        "box": {
+          "home": 4,
+          "away": 1
+        },
+        "touches": {
+          "home": 6,
+          "away": 2
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 51,
+      "pressureAway": 7,
+      "pressure": 51,
+      "pressureSide": "Canberra W",
+      "status": "OPEN",
+      "modelProbability": 0.589097,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 971.2447,
+      "modelCalibrationError": 0.0061,
+      "modelMinimumOdds": 1.81,
+      "simulationMinimumOdds": 1.81,
+      "simulationOddsLockedAt": 1798870994304,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T06:25:38.776Z",
+      "modelValidationMatches": 1648,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "bc4rejde|15|4:2:0",
+      "matchId": "bc4rejde",
+      "source": "Flashscore",
+      "home": "Canberra W",
+      "away": "Melbourne Victory W",
+      "competition": "A-League Women",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 21,
+      "deadlineMinute": 41,
+      "actionableAfterMinute": 26,
+      "createdAt": 1798870994304,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 4,
+          "away": 2
+        },
+        "off": {
+          "home": 1,
+          "away": 0
+        },
+        "corners": {
+          "home": 1,
+          "away": 2
+        },
+        "possession": {
+          "home": 38,
+          "away": 62
+        },
+        "xg": {
+          "home": 1.33,
+          "away": 0.07
+        },
+        "xgot": {
+          "home": 0.84,
+          "away": 0
+        },
+        "box": {
+          "home": 4,
+          "away": 1
+        },
+        "touches": {
+          "home": 6,
+          "away": 2
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 51,
+      "pressureAway": 7,
+      "pressure": 51,
+      "pressureSide": "Canberra W",
+      "status": "OPEN"
+    },
+    {
+      "id": "bc4rejde|25|4:2:0",
+      "matchId": "bc4rejde",
+      "source": "Flashscore",
+      "home": "Canberra W",
+      "away": "Melbourne Victory W",
+      "competition": "A-League Women",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 21,
+      "deadlineMinute": 51,
+      "actionableAfterMinute": 26,
+      "createdAt": 1798870994304,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 4,
+          "away": 2
+        },
+        "off": {
+          "home": 1,
+          "away": 0
+        },
+        "corners": {
+          "home": 1,
+          "away": 2
+        },
+        "possession": {
+          "home": 38,
+          "away": 62
+        },
+        "xg": {
+          "home": 1.33,
+          "away": 0.07
+        },
+        "xgot": {
+          "home": 0.84,
+          "away": 0
+        },
+        "box": {
+          "home": 4,
+          "away": 1
+        },
+        "touches": {
+          "home": 6,
+          "away": 2
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 51,
+      "pressureAway": 7,
+      "pressure": 51,
+      "pressureSide": "Canberra W",
+      "status": "OPEN"
+    },
+    {
+      "id": "bc4rejde|NEXT_TEAM|4:2:0",
+      "matchId": "bc4rejde",
+      "source": "Flashscore",
+      "home": "Canberra W",
+      "away": "Melbourne Victory W",
+      "competition": "A-League Women",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 21,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 26,
+      "createdAt": 1798870994304,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 4,
+          "away": 2
+        },
+        "off": {
+          "home": 1,
+          "away": 0
+        },
+        "corners": {
+          "home": 1,
+          "away": 2
+        },
+        "possession": {
+          "home": 38,
+          "away": 62
+        },
+        "xg": {
+          "home": 1.33,
+          "away": 0.07
+        },
+        "xgot": {
+          "home": 0.84,
+          "away": 0
+        },
+        "box": {
+          "home": 4,
+          "away": 1
+        },
+        "touches": {
+          "home": 6,
+          "away": 2
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 51,
+      "pressureAway": 7,
+      "pressure": 51,
+      "pressureSide": "Canberra W",
+      "status": "OPEN",
+      "predictedTeam": "Canberra W"
+    },
+    {
+      "id": "jX0zcCRr|MODEL_15|6:0:0",
+      "matchId": "jX0zcCRr",
+      "source": "Flashscore",
+      "home": "Sydney W",
+      "away": "Brisbane Roar W",
+      "competition": "A-League Women",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 32,
+      "deadlineMinute": 52,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798870994304,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 0
+        },
+        "shots": {
+          "home": 6,
+          "away": 2
+        },
+        "off": {
+          "home": 4,
+          "away": 1
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 56,
+          "away": 44
+        },
+        "xg": {
+          "home": 0.49,
+          "away": 0.29
+        },
+        "xgot": {
+          "home": 0.03,
+          "away": 0
+        },
+        "box": {
+          "home": 2,
+          "away": 2
+        },
+        "touches": {
+          "home": 7,
+          "away": 7
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 32,
+      "pressureAway": 13,
+      "pressure": 32,
+      "pressureSide": "Sydney W",
+      "status": "OPEN",
+      "modelProbability": 0.362329,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1120.3214,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 2.94,
+      "simulationMinimumOdds": 2.94,
+      "simulationOddsLockedAt": 1798870994304,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T06:25:38.776Z",
+      "modelValidationMatches": 1659,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "jX0zcCRr|MODEL_25|6:0:0",
+      "matchId": "jX0zcCRr",
+      "source": "Flashscore",
+      "home": "Sydney W",
+      "away": "Brisbane Roar W",
+      "competition": "A-League Women",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 32,
+      "deadlineMinute": 62,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798870994304,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 1,
+          "away": 0
+        },
+        "shots": {
+          "home": 6,
+          "away": 2
+        },
+        "off": {
+          "home": 4,
+          "away": 1
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 56,
+          "away": 44
+        },
+        "xg": {
+          "home": 0.49,
+          "away": 0.29
+        },
+        "xgot": {
+          "home": 0.03,
+          "away": 0
+        },
+        "box": {
+          "home": 2,
+          "away": 2
+        },
+        "touches": {
+          "home": 7,
+          "away": 7
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 32,
+      "pressureAway": 13,
+      "pressure": 32,
+      "pressureSide": "Sydney W",
+      "status": "OPEN",
+      "modelProbability": 0.567867,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 971.2447,
+      "modelCalibrationError": 0.0061,
+      "modelMinimumOdds": 1.87,
+      "simulationMinimumOdds": 1.87,
+      "simulationOddsLockedAt": 1798870994304,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T06:25:38.776Z",
+      "modelValidationMatches": 1648,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287
+    },
     {
       "id": "bc4rejde|MODEL_15|3:2:0",
       "matchId": "bc4rejde",
@@ -1869,89 +2412,6 @@
       "resultScore": "2:0"
     },
     {
-      "id": "jX0zcCRr|MODEL_15|2:0:0",
-      "matchId": "jX0zcCRr",
-      "source": "Flashscore",
-      "home": "Sydney W",
-      "away": "Brisbane Roar W",
-      "competition": "A-League Women",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 12,
-      "deadlineMinute": 32,
-      "actionableAfterMinute": 17,
-      "createdAt": 1798869818132,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 0
-        },
-        "shots": {
-          "home": 1,
-          "away": 1
-        },
-        "off": {
-          "home": 1,
-          "away": 1
-        },
-        "corners": {
-          "home": 0,
-          "away": 0
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": {
-          "home": 0.09,
-          "away": 0.22
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0
-        },
-        "box": {
-          "home": 1,
-          "away": 1
-        },
-        "touches": {
-          "home": 2,
-          "away": 4
-        },
-        "big": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 1.81005,
-        "ready": true
-      },
-      "pressureHome": 5,
-      "pressureAway": 6,
-      "pressure": 6,
-      "pressureSide": "Brisbane Roar W",
-      "status": "OPEN",
-      "modelProbability": 0.332888,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1120.3214,
-      "modelCalibrationError": 0.004,
-      "modelMinimumOdds": 3.2,
-      "simulationMinimumOdds": 3.2,
-      "simulationOddsLockedAt": 1798869818132,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-02T06:07:53.288Z",
-      "modelValidationMatches": 1659,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "jX0zcCRr|MODEL_25|2:0:0",
       "matchId": "jX0zcCRr",
       "source": "Flashscore",
@@ -2035,7 +2495,7 @@
       "modelRelativeBrierGain": 0.0287
     },
     {
-      "id": "jX0zcCRr|MODEL_15|1:0:0",
+      "id": "jX0zcCRr|MODEL_15|2:0:0",
       "matchId": "jX0zcCRr",
       "source": "Flashscore",
       "home": "Sydney W",
@@ -2043,10 +2503,10 @@
       "competition": "A-League Women",
       "target": "MODEL_15",
       "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 8,
-      "deadlineMinute": 28,
-      "actionableAfterMinute": 13,
-      "createdAt": 1798869558955,
+      "startMinute": 12,
+      "deadlineMinute": 32,
+      "actionableAfterMinute": 17,
+      "createdAt": 1798869818132,
       "startHome": 0,
       "startAway": 0,
       "startGoals": 0,
@@ -2056,11 +2516,11 @@
           "away": 0
         },
         "shots": {
-          "home": 0,
+          "home": 1,
           "away": 1
         },
         "off": {
-          "home": 0,
+          "home": 1,
           "away": 1
         },
         "corners": {
@@ -2068,11 +2528,11 @@
           "away": 0
         },
         "possession": {
-          "home": 59,
-          "away": 41
+          "home": 53,
+          "away": 47
         },
         "xg": {
-          "home": 0,
+          "home": 0.09,
           "away": 0.22
         },
         "xgot": {
@@ -2080,11 +2540,11 @@
           "away": 0
         },
         "box": {
-          "home": 0,
+          "home": 1,
           "away": 1
         },
         "touches": {
-          "home": 1,
+          "home": 2,
           "away": 4
         },
         "big": {
@@ -2095,27 +2555,29 @@
       "startDelta": {
         "home": 0,
         "away": 0,
-        "minutes": 1.6498166666666667,
+        "minutes": 1.81005,
         "ready": true
       },
-      "pressureHome": 2,
+      "pressureHome": 5,
       "pressureAway": 6,
       "pressure": 6,
       "pressureSide": "Brisbane Roar W",
-      "status": "OPEN",
-      "modelProbability": 0.329845,
+      "status": "MISS",
+      "modelProbability": 0.332888,
       "modelStatus": "SHADOW_VALIDATED",
       "modelCalibrationBin": "30-40",
       "modelCalibrationMatchesWeight": 1120.3214,
       "modelCalibrationError": 0.004,
-      "modelMinimumOdds": 3.23,
-      "simulationMinimumOdds": 3.23,
-      "simulationOddsLockedAt": 1798869558955,
+      "modelMinimumOdds": 3.2,
+      "simulationMinimumOdds": 3.2,
+      "simulationOddsLockedAt": 1798869818132,
       "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-02T06:02:51.238Z",
+      "modelUpdatedAt": "2027-01-02T06:07:53.288Z",
       "modelValidationMatches": 1659,
       "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798870994304,
+      "resultScore": "0:0"
     },
     {
       "id": "jX0zcCRr|MODEL_25|1:0:0",
@@ -2199,6 +2661,91 @@
       "modelValidationMatches": 1648,
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "jX0zcCRr|MODEL_15|1:0:0",
+      "matchId": "jX0zcCRr",
+      "source": "Flashscore",
+      "home": "Sydney W",
+      "away": "Brisbane Roar W",
+      "competition": "A-League Women",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 8,
+      "deadlineMinute": 28,
+      "actionableAfterMinute": 13,
+      "createdAt": 1798869558955,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 0,
+          "away": 1
+        },
+        "off": {
+          "home": 0,
+          "away": 1
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 59,
+          "away": 41
+        },
+        "xg": {
+          "home": 0,
+          "away": 0.22
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0
+        },
+        "box": {
+          "home": 0,
+          "away": 1
+        },
+        "touches": {
+          "home": 1,
+          "away": 4
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.6498166666666667,
+        "ready": true
+      },
+      "pressureHome": 2,
+      "pressureAway": 6,
+      "pressure": 6,
+      "pressureSide": "Brisbane Roar W",
+      "status": "MISS",
+      "modelProbability": 0.329845,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1120.3214,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 3.23,
+      "simulationMinimumOdds": 3.23,
+      "simulationOddsLockedAt": 1798869558955,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T06:02:51.238Z",
+      "modelValidationMatches": 1659,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798870994304,
+      "resultScore": "0:0"
     },
     {
       "id": "jX0zcCRr|MODEL_25|0:0:0",
@@ -9663,591 +10210,6 @@
       "modelRelativeLogLossGain": 0.1017,
       "modelRelativeBrierGain": 0.1329,
       "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "checkedAt": 1798839967555,
-      "resultMinute": 85,
-      "resultScore": "3:1"
-    },
-    {
-      "id": "EVuRHc6j|MODEL_FT_69|15:3:0",
-      "matchId": "EVuRHc6j",
-      "source": "Flashscore",
-      "home": "Leeds",
-      "away": "Everton",
-      "competition": "Premier League",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 77,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 82,
-      "createdAt": 1798839506646,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 1
-        },
-        "shots": {
-          "home": 10,
-          "away": 7
-        },
-        "off": {
-          "home": 3,
-          "away": 5
-        },
-        "corners": {
-          "home": 9,
-          "away": 1
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": {
-          "home": 2.03,
-          "away": 0.63
-        },
-        "xgot": {
-          "home": 2.15,
-          "away": 0.17
-        },
-        "box": {
-          "home": 8,
-          "away": 5
-        },
-        "touches": {
-          "home": 20,
-          "away": 11
-        },
-        "big": {
-          "home": 4,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 34,
-      "pressure": 100,
-      "pressureSide": "Leeds",
-      "status": "HIT",
-      "modelProbability": 0.264048,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "20-30",
-      "modelCalibrationMatchesWeight": 590.1167,
-      "modelCalibrationError": 0.0046,
-      "modelMinimumOdds": 4.06,
-      "simulationMinimumOdds": 4.06,
-      "simulationOddsLockedAt": 1798839506646,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T21:42:10.899Z",
-      "modelValidationMatches": 1440,
-      "modelRelativeLogLossGain": 0.1017,
-      "modelRelativeBrierGain": 0.1329,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
-      "checkedAt": 1798839967555,
-      "resultMinute": 85,
-      "resultScore": "3:1"
-    },
-    {
-      "id": "EVuRHc6j|NEXT_TEAM|15:3:0",
-      "matchId": "EVuRHc6j",
-      "source": "Flashscore",
-      "home": "Leeds",
-      "away": "Everton",
-      "competition": "Premier League",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 77,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 82,
-      "createdAt": 1798839506646,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 1
-        },
-        "shots": {
-          "home": 10,
-          "away": 7
-        },
-        "off": {
-          "home": 3,
-          "away": 5
-        },
-        "corners": {
-          "home": 9,
-          "away": 1
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": {
-          "home": 2.03,
-          "away": 0.63
-        },
-        "xgot": {
-          "home": 2.15,
-          "away": 0.17
-        },
-        "box": {
-          "home": 8,
-          "away": 5
-        },
-        "touches": {
-          "home": 20,
-          "away": 11
-        },
-        "big": {
-          "home": 4,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 34,
-      "pressure": 100,
-      "pressureSide": "Leeds",
-      "status": "MISS",
-      "predictedTeam": "Leeds",
-      "checkedAt": 1798839967555,
-      "resultMinute": 85,
-      "resultScore": "3:1",
-      "actualTeam": "Everton"
-    },
-    {
-      "id": "EVuRHc6j|BTTS|3:0",
-      "matchId": "EVuRHc6j",
-      "source": "Flashscore",
-      "home": "Leeds",
-      "away": "Everton",
-      "competition": "Premier League",
-      "target": "BTTS",
-      "targetLabel": "BTTS · oba tímy skórujú",
-      "startMinute": 77,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 82,
-      "createdAt": 1798839506646,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 1
-        },
-        "shots": {
-          "home": 10,
-          "away": 7
-        },
-        "off": {
-          "home": 3,
-          "away": 5
-        },
-        "corners": {
-          "home": 9,
-          "away": 1
-        },
-        "possession": {
-          "home": 54,
-          "away": 46
-        },
-        "xg": {
-          "home": 2.03,
-          "away": 0.63
-        },
-        "xgot": {
-          "home": 2.15,
-          "away": 0.17
-        },
-        "box": {
-          "home": 8,
-          "away": 5
-        },
-        "touches": {
-          "home": 20,
-          "away": 11
-        },
-        "big": {
-          "home": 4,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 34,
-      "pressure": 100,
-      "pressureSide": "Leeds",
-      "status": "HIT",
-      "scorelessPressure": 34,
-      "checkedAt": 1798839967555,
-      "resultScore": "3:1"
-    },
-    {
-      "id": "EVuRHc6j|MODEL_15|14:3:0",
-      "matchId": "EVuRHc6j",
-      "source": "Flashscore",
-      "home": "Leeds",
-      "away": "Everton",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 71,
-      "deadlineMinute": 91,
-      "actionableAfterMinute": 76,
-      "createdAt": 1798839104229,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 0
-        },
-        "shots": {
-          "home": 9,
-          "away": 6
-        },
-        "off": {
-          "home": 3,
-          "away": 5
-        },
-        "corners": {
-          "home": 8,
-          "away": 1
-        },
-        "possession": {
-          "home": 57,
-          "away": 43
-        },
-        "xg": {
-          "home": 1.99,
-          "away": 0.52
-        },
-        "xgot": {
-          "home": 2.15,
-          "away": 0
-        },
-        "box": {
-          "home": 8,
-          "away": 4
-        },
-        "touches": {
-          "home": 19,
-          "away": 6
-        },
-        "big": {
-          "home": 4,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.48415,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 24,
-      "pressure": 100,
-      "pressureSide": "Leeds",
-      "status": "HIT",
-      "modelProbability": 0.455695,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 519.3319,
-      "modelCalibrationError": 0.0028,
-      "modelMinimumOdds": 2.32,
-      "simulationMinimumOdds": 2.32,
-      "simulationOddsLockedAt": 1798839104229,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T21:36:21.963Z",
-      "modelValidationMatches": 1658,
-      "modelRelativeLogLossGain": 0.0117,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798839967555,
-      "resultMinute": 85,
-      "resultScore": "3:1"
-    },
-    {
-      "id": "EVuRHc6j|MODEL_25|14:3:0",
-      "matchId": "EVuRHc6j",
-      "source": "Flashscore",
-      "home": "Leeds",
-      "away": "Everton",
-      "competition": "Premier League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 71,
-      "deadlineMinute": 101,
-      "actionableAfterMinute": 76,
-      "createdAt": 1798839104229,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 0
-        },
-        "shots": {
-          "home": 9,
-          "away": 6
-        },
-        "off": {
-          "home": 3,
-          "away": 5
-        },
-        "corners": {
-          "home": 8,
-          "away": 1
-        },
-        "possession": {
-          "home": 57,
-          "away": 43
-        },
-        "xg": {
-          "home": 1.99,
-          "away": 0.52
-        },
-        "xgot": {
-          "home": 2.15,
-          "away": 0
-        },
-        "box": {
-          "home": 8,
-          "away": 4
-        },
-        "touches": {
-          "home": 19,
-          "away": 6
-        },
-        "big": {
-          "home": 4,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.48415,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 24,
-      "pressure": 100,
-      "pressureSide": "Leeds",
-      "status": "HIT",
-      "modelProbability": 0.69559,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 596.166,
-      "modelCalibrationError": 0.0001,
-      "modelMinimumOdds": 1.51,
-      "simulationMinimumOdds": 1.51,
-      "simulationOddsLockedAt": 1798839104229,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T21:36:21.963Z",
-      "modelValidationMatches": 1647,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0287,
-      "checkedAt": 1798839967555,
-      "resultMinute": 85,
-      "resultScore": "3:1"
-    },
-    {
-      "id": "EVuRHc6j|MODEL_FT|14:3:0",
-      "matchId": "EVuRHc6j",
-      "source": "Flashscore",
-      "home": "Leeds",
-      "away": "Everton",
-      "competition": "Premier League",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 71,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 76,
-      "createdAt": 1798839104229,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 0
-        },
-        "shots": {
-          "home": 9,
-          "away": 6
-        },
-        "off": {
-          "home": 3,
-          "away": 5
-        },
-        "corners": {
-          "home": 8,
-          "away": 1
-        },
-        "possession": {
-          "home": 57,
-          "away": 43
-        },
-        "xg": {
-          "home": 1.99,
-          "away": 0.52
-        },
-        "xgot": {
-          "home": 2.15,
-          "away": 0
-        },
-        "box": {
-          "home": 8,
-          "away": 4
-        },
-        "touches": {
-          "home": 19,
-          "away": 6
-        },
-        "big": {
-          "home": 4,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.48415,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 24,
-      "pressure": 100,
-      "pressureSide": "Leeds",
-      "status": "HIT",
-      "modelProbability": 0.496394,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 255.15,
-      "modelCalibrationError": 0.0073,
-      "modelMinimumOdds": 2.15,
-      "simulationMinimumOdds": 2.15,
-      "simulationOddsLockedAt": 1798839104229,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T21:37:18.037Z",
-      "modelValidationMatches": 1440,
-      "modelRelativeLogLossGain": 0.1017,
-      "modelRelativeBrierGain": 0.1329,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "checkedAt": 1798839967555,
-      "resultMinute": 85,
-      "resultScore": "3:1"
-    },
-    {
-      "id": "EVuRHc6j|MODEL_FT_69|14:3:0",
-      "matchId": "EVuRHc6j",
-      "source": "Flashscore",
-      "home": "Leeds",
-      "away": "Everton",
-      "competition": "Premier League",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 71,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 76,
-      "createdAt": 1798839104229,
-      "startHome": 3,
-      "startAway": 0,
-      "startGoals": 3,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 0
-        },
-        "shots": {
-          "home": 9,
-          "away": 6
-        },
-        "off": {
-          "home": 3,
-          "away": 5
-        },
-        "corners": {
-          "home": 8,
-          "away": 1
-        },
-        "possession": {
-          "home": 57,
-          "away": 43
-        },
-        "xg": {
-          "home": 1.99,
-          "away": 0.52
-        },
-        "xgot": {
-          "home": 2.15,
-          "away": 0
-        },
-        "box": {
-          "home": 8,
-          "away": 4
-        },
-        "touches": {
-          "home": 19,
-          "away": 6
-        },
-        "big": {
-          "home": 4,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.48415,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 24,
-      "pressure": 100,
-      "pressureSide": "Leeds",
-      "status": "HIT",
-      "modelProbability": 0.496394,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 255.15,
-      "modelCalibrationError": 0.0073,
-      "modelMinimumOdds": 2.15,
-      "simulationMinimumOdds": 2.15,
-      "simulationOddsLockedAt": 1798839104229,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T21:37:18.037Z",
-      "modelValidationMatches": 1440,
-      "modelRelativeLogLossGain": 0.1017,
-      "modelRelativeBrierGain": 0.1329,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
       "checkedAt": 1798839967555,
       "resultMinute": 85,
       "resultScore": "3:1"
