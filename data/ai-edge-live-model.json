@@ -3,7 +3,7 @@
   "source": "Flashscore",
   "mode": "FORWARD_ONLY_LIVE_TRAINING",
   "started_at": "2026-11-12T21:44:46.455Z",
-  "updated_at": "2027-01-02T17:53:50.233Z",
+  "updated_at": "2027-01-02T17:59:02.409Z",
   "lag_minutes": 5,
   "horizons_minutes": [
     15,
@@ -26,7 +26,7 @@
     "max_absolute_error": 0.08,
     "abstain_outside_reliable_bins": true
   },
-  "total_labeled_samples": 255056,
+  "total_labeled_samples": 255059,
   "validated_horizons": 2,
   "status": "SHADOW_VALIDATION_AVAILABLE",
   "models": {
@@ -34,22 +34,22 @@
       "status": "SHADOW_VALIDATED",
       "counts": {
         "train": 105627,
-        "validation": 26359,
+        "validation": 26362,
         "train_matches": 6682,
         "validation_matches": 1675,
         "train_positive": 37139,
         "train_negative": 68488,
         "validation_positive": 9299,
-        "validation_negative": 17060
+        "validation_negative": 17063
       },
       "metrics": {
-        "count": 26359,
+        "count": 26362,
         "matches": 1675,
-        "accuracy": 0.6199,
+        "accuracy": 0.62,
         "brier": 0.2329,
         "baseline_brier": 0.2366,
         "log_loss": 0.6583,
-        "baseline_log_loss": 0.6662,
+        "baseline_log_loss": 0.6661,
         "calibration": {
           "method": "equal_width_probability_bins_match_weighted",
           "bin_count": 10,
@@ -60,18 +60,18 @@
             {
               "range": "30-40",
               "count": 17842,
-              "matches_weight": 1116.6042,
+              "matches_weight": 1116.4999,
               "mean_predicted": 0.3603,
               "observed_rate": 0.3551,
               "absolute_error": 0.0052
             },
             {
               "range": "40-50",
-              "count": 8277,
-              "matches_weight": 538.5709,
+              "count": 8280,
+              "matches_weight": 538.6753,
               "mean_predicted": 0.4328,
-              "observed_rate": 0.4342,
-              "absolute_error": 0.0014
+              "observed_rate": 0.434,
+              "absolute_error": 0.0012
             },
             {
               "range": "50-60",
@@ -83,7 +83,7 @@
             }
           ]
         },
-        "relative_log_loss_gain": 0.0119,
+        "relative_log_loss_gain": 0.0117,
         "relative_brier_gain": 0.0156
       },
       "calibration_gate": {
