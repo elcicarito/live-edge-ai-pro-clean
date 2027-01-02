@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-02T09:04:09.936Z",
-  "feed_collected_at": "2027-01-02T08:59:11.491Z",
-  "total_predictions": 480004,
+  "updated_at": "2027-01-02T09:07:42.923Z",
+  "feed_collected_at": "2027-01-02T09:03:39.867Z",
+  "total_predictions": 480017,
   "counts": {
     "HIT": 227544,
     "MISS": 211532,
     "UNRESOLVED": 40874,
-    "OPEN": 54
+    "OPEN": 67
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 65187,
+      "total": 65188,
       "HIT": 25219,
       "MISS": 33940,
       "UNRESOLVED": 6026,
-      "OPEN": 2,
+      "OPEN": 3,
       "decided": 59159,
       "accuracy": 0.42629185753646953,
       "match_level": {
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 63692,
+      "total": 63693,
       "HIT": 34633,
       "MISS": 24415,
       "UNRESOLVED": 4642,
-      "OPEN": 2,
+      "OPEN": 3,
       "decided": 59048,
       "accuracy": 0.586522828884975,
       "match_level": {
@@ -59,30 +59,30 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 44921,
+      "total": 44926,
       "HIT": 14815,
       "MISS": 21461,
       "UNRESOLVED": 8629,
-      "OPEN": 16,
+      "OPEN": 21,
       "decided": 36276,
       "accuracy": 0.4083967361340831,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 3076,
+        "total": 3077,
         "HIT": 1000,
         "MISS": 1820,
         "UNRESOLVED": 256,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 2820,
         "accuracy": 0.3546099290780142
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
-        "total": 3005,
+        "total": 3006,
         "HIT": 975,
         "MISS": 1751,
         "UNRESOLVED": 279,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 2726,
         "accuracy": 0.35766691122523847,
         "stake_per_pick": 1,
@@ -95,30 +95,30 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 115400,
+      "total": 115405,
       "HIT": 58719,
       "MISS": 42986,
       "UNRESOLVED": 13677,
-      "OPEN": 18,
+      "OPEN": 23,
       "decided": 101705,
       "accuracy": 0.5773462464972223,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8509,
+        "total": 8510,
         "HIT": 4171,
         "MISS": 3803,
         "UNRESOLVED": 532,
-        "OPEN": 3,
+        "OPEN": 4,
         "decided": 7974,
         "accuracy": 0.5230749937296213
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
-        "total": 8318,
+        "total": 8319,
         "HIT": 4065,
         "MISS": 3707,
         "UNRESOLVED": 543,
-        "OPEN": 3,
+        "OPEN": 4,
         "decided": 7772,
         "accuracy": 0.523031394750386,
         "stake_per_pick": 1,
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 81164,
+      "total": 81165,
       "HIT": 30515,
       "MISS": 47305,
       "UNRESOLVED": 3340,
-      "OPEN": 4,
+      "OPEN": 5,
       "decided": 77820,
       "accuracy": 0.39212284759701876,
       "match_level": {
@@ -585,6 +585,927 @@
     }
   },
   "predictions": [
+    {
+      "id": "Y7zOOhan|MODEL_15|3:0:1",
+      "matchId": "Y7zOOhan",
+      "source": "Flashscore",
+      "home": "Sydney FC",
+      "away": "Brisbane Roar",
+      "competition": "A-League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 17,
+      "deadlineMinute": 37,
+      "actionableAfterMinute": 22,
+      "createdAt": 1798880619867,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 2,
+          "away": 3
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 66,
+          "away": 34
+        },
+        "xg": {
+          "home": 0.1,
+          "away": 0.7
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.87
+        },
+        "box": {
+          "home": 1,
+          "away": 2
+        },
+        "touches": {
+          "home": 6,
+          "away": 3
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.8932,
+        "ready": true
+      },
+      "pressureHome": 7,
+      "pressureAway": 45,
+      "pressure": 45,
+      "pressureSide": "Brisbane Roar",
+      "status": "OPEN",
+      "modelProbability": 0.35882,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1120.3469,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 2.97,
+      "simulationMinimumOdds": 2.97,
+      "simulationOddsLockedAt": 1798880619867,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T09:06:40.230Z",
+      "modelValidationMatches": 1659,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "Y7zOOhan|MODEL_25|3:0:1",
+      "matchId": "Y7zOOhan",
+      "source": "Flashscore",
+      "home": "Sydney FC",
+      "away": "Brisbane Roar",
+      "competition": "A-League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 17,
+      "deadlineMinute": 47,
+      "actionableAfterMinute": 22,
+      "createdAt": 1798880619867,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 2,
+          "away": 3
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 66,
+          "away": 34
+        },
+        "xg": {
+          "home": 0.1,
+          "away": 0.7
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.87
+        },
+        "box": {
+          "home": 1,
+          "away": 2
+        },
+        "touches": {
+          "home": 6,
+          "away": 3
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.8932,
+        "ready": true
+      },
+      "pressureHome": 7,
+      "pressureAway": 45,
+      "pressure": 45,
+      "pressureSide": "Brisbane Roar",
+      "status": "OPEN",
+      "modelProbability": 0.558827,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 971.3356,
+      "modelCalibrationError": 0.0061,
+      "modelMinimumOdds": 1.9,
+      "simulationMinimumOdds": 1.9,
+      "simulationOddsLockedAt": 1798880619867,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T09:06:40.230Z",
+      "modelValidationMatches": 1648,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "Y7zOOhan|15|3:0:1",
+      "matchId": "Y7zOOhan",
+      "source": "Flashscore",
+      "home": "Sydney FC",
+      "away": "Brisbane Roar",
+      "competition": "A-League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 17,
+      "deadlineMinute": 37,
+      "actionableAfterMinute": 22,
+      "createdAt": 1798880619867,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 2,
+          "away": 3
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 66,
+          "away": 34
+        },
+        "xg": {
+          "home": 0.1,
+          "away": 0.7
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.87
+        },
+        "box": {
+          "home": 1,
+          "away": 2
+        },
+        "touches": {
+          "home": 6,
+          "away": 3
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.8932,
+        "ready": true
+      },
+      "pressureHome": 7,
+      "pressureAway": 45,
+      "pressure": 45,
+      "pressureSide": "Brisbane Roar",
+      "status": "OPEN"
+    },
+    {
+      "id": "Y7zOOhan|25|3:0:1",
+      "matchId": "Y7zOOhan",
+      "source": "Flashscore",
+      "home": "Sydney FC",
+      "away": "Brisbane Roar",
+      "competition": "A-League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 17,
+      "deadlineMinute": 47,
+      "actionableAfterMinute": 22,
+      "createdAt": 1798880619867,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 2,
+          "away": 3
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 66,
+          "away": 34
+        },
+        "xg": {
+          "home": 0.1,
+          "away": 0.7
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.87
+        },
+        "box": {
+          "home": 1,
+          "away": 2
+        },
+        "touches": {
+          "home": 6,
+          "away": 3
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.8932,
+        "ready": true
+      },
+      "pressureHome": 7,
+      "pressureAway": 45,
+      "pressure": 45,
+      "pressureSide": "Brisbane Roar",
+      "status": "OPEN"
+    },
+    {
+      "id": "Y7zOOhan|NEXT_TEAM|3:0:1",
+      "matchId": "Y7zOOhan",
+      "source": "Flashscore",
+      "home": "Sydney FC",
+      "away": "Brisbane Roar",
+      "competition": "A-League",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 17,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 22,
+      "createdAt": 1798880619867,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 2,
+          "away": 3
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 66,
+          "away": 34
+        },
+        "xg": {
+          "home": 0.1,
+          "away": 0.7
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.87
+        },
+        "box": {
+          "home": 1,
+          "away": 2
+        },
+        "touches": {
+          "home": 6,
+          "away": 3
+        },
+        "big": {
+          "home": 0,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.8932,
+        "ready": true
+      },
+      "pressureHome": 7,
+      "pressureAway": 45,
+      "pressure": 45,
+      "pressureSide": "Brisbane Roar",
+      "status": "OPEN",
+      "predictedTeam": "Brisbane Roar"
+    },
+    {
+      "id": "tAZqWvmn|MODEL_15|6:0:0",
+      "matchId": "tAZqWvmn",
+      "source": "Flashscore",
+      "home": "Abahani Limited",
+      "away": "Fortis",
+      "competition": "BFL",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 33,
+      "deadlineMinute": 53,
+      "actionableAfterMinute": 38,
+      "createdAt": 1798880619867,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 3,
+          "away": 5
+        },
+        "off": {
+          "home": 3,
+          "away": 4
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 57,
+          "away": 43
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 5,
+        "away": 0,
+        "minutes": 1.8932,
+        "ready": true
+      },
+      "pressureHome": 17,
+      "pressureAway": 21,
+      "pressure": 21,
+      "pressureSide": "Fortis",
+      "status": "OPEN",
+      "modelProbability": 0.351746,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1120.3469,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 3.03,
+      "simulationMinimumOdds": 3.03,
+      "simulationOddsLockedAt": 1798880619867,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T09:06:40.230Z",
+      "modelValidationMatches": 1659,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "tAZqWvmn|MODEL_25|6:0:0",
+      "matchId": "tAZqWvmn",
+      "source": "Flashscore",
+      "home": "Abahani Limited",
+      "away": "Fortis",
+      "competition": "BFL",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 33,
+      "deadlineMinute": 63,
+      "actionableAfterMinute": 38,
+      "createdAt": 1798880619867,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 3,
+          "away": 5
+        },
+        "off": {
+          "home": 3,
+          "away": 4
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 57,
+          "away": 43
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 5,
+        "away": 0,
+        "minutes": 1.8932,
+        "ready": true
+      },
+      "pressureHome": 17,
+      "pressureAway": 21,
+      "pressure": 21,
+      "pressureSide": "Fortis",
+      "status": "OPEN",
+      "modelProbability": 0.552207,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 971.3356,
+      "modelCalibrationError": 0.0061,
+      "modelMinimumOdds": 1.93,
+      "simulationMinimumOdds": 1.93,
+      "simulationOddsLockedAt": 1798880619867,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T09:06:40.230Z",
+      "modelValidationMatches": 1648,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "ENXiUIHb|MODEL_15|6:0:0",
+      "matchId": "ENXiUIHb",
+      "source": "Flashscore",
+      "home": "Dhaka Wanderers",
+      "away": "Rahmatgonj MFS",
+      "competition": "BFL",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 32,
+      "deadlineMinute": 52,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798880619867,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 0,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 50,
+          "away": 50
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.8932,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 0,
+      "pressure": 0,
+      "pressureSide": "Vyrovnaný",
+      "status": "OPEN",
+      "modelProbability": 0.3361,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1120.3469,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 3.17,
+      "simulationMinimumOdds": 3.17,
+      "simulationOddsLockedAt": 1798880619867,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T09:06:40.230Z",
+      "modelValidationMatches": 1659,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "ENXiUIHb|MODEL_25|6:0:0",
+      "matchId": "ENXiUIHb",
+      "source": "Flashscore",
+      "home": "Dhaka Wanderers",
+      "away": "Rahmatgonj MFS",
+      "competition": "BFL",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 32,
+      "deadlineMinute": 62,
+      "actionableAfterMinute": 37,
+      "createdAt": 1798880619867,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 0,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 50,
+          "away": 50
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 1.8932,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 0,
+      "pressure": 0,
+      "pressureSide": "Vyrovnaný",
+      "status": "OPEN",
+      "modelProbability": 0.527088,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 971.3356,
+      "modelCalibrationError": 0.0061,
+      "modelMinimumOdds": 2.02,
+      "simulationMinimumOdds": 2.02,
+      "simulationOddsLockedAt": 1798880619867,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T09:06:40.230Z",
+      "modelValidationMatches": 1648,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "65QOLFQ7|MODEL_15|0:0:0",
+      "matchId": "65QOLFQ7",
+      "source": "Flashscore",
+      "home": "Hantharwady Utd",
+      "away": "Dagon",
+      "competition": "M League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 3,
+      "deadlineMinute": 23,
+      "actionableAfterMinute": 8,
+      "createdAt": 1798880619867,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 0,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 50,
+          "away": 50
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 0,
+      "pressureAway": 0,
+      "pressure": 0,
+      "pressureSide": "Vyrovnaný",
+      "status": "OPEN",
+      "modelProbability": 0.326309,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1120.3469,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 3.27,
+      "simulationMinimumOdds": 3.27,
+      "simulationOddsLockedAt": 1798880619867,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T09:06:40.230Z",
+      "modelValidationMatches": 1659,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "65QOLFQ7|MODEL_25|0:0:0",
+      "matchId": "65QOLFQ7",
+      "source": "Flashscore",
+      "home": "Hantharwady Utd",
+      "away": "Dagon",
+      "competition": "M League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 3,
+      "deadlineMinute": 33,
+      "actionableAfterMinute": 8,
+      "createdAt": 1798880619867,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 0,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 0,
+          "away": 0
+        },
+        "possession": {
+          "home": 50,
+          "away": 50
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 0,
+      "pressureAway": 0,
+      "pressure": 0,
+      "pressureSide": "Vyrovnaný",
+      "status": "OPEN",
+      "modelProbability": 0.507045,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 971.3356,
+      "modelCalibrationError": 0.0061,
+      "modelMinimumOdds": 2.1,
+      "simulationMinimumOdds": 2.1,
+      "simulationOddsLockedAt": 1798880619867,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T09:06:40.230Z",
+      "modelValidationMatches": 1648,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "YBIAqJIE|MODEL_15|6:0:0",
+      "matchId": "YBIAqJIE",
+      "source": "Flashscore",
+      "home": "Shan Utd",
+      "away": "Yangon City",
+      "competition": "M League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 33,
+      "deadlineMinute": 53,
+      "actionableAfterMinute": 38,
+      "createdAt": 1798880619867,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 3,
+          "away": 0
+        },
+        "off": {
+          "home": 3,
+          "away": 0
+        },
+        "corners": {
+          "home": 5,
+          "away": 1
+        },
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 5,
+        "away": 0,
+        "minutes": 1.8932,
+        "ready": true
+      },
+      "pressureHome": 25,
+      "pressureAway": 2,
+      "pressure": 25,
+      "pressureSide": "Shan Utd",
+      "status": "OPEN",
+      "modelProbability": 0.351526,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1120.3469,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 3.03,
+      "simulationMinimumOdds": 3.03,
+      "simulationOddsLockedAt": 1798880619867,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T09:06:40.230Z",
+      "modelValidationMatches": 1659,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "YBIAqJIE|MODEL_25|6:0:0",
+      "matchId": "YBIAqJIE",
+      "source": "Flashscore",
+      "home": "Shan Utd",
+      "away": "Yangon City",
+      "competition": "M League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 33,
+      "deadlineMinute": 63,
+      "actionableAfterMinute": 38,
+      "createdAt": 1798880619867,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 3,
+          "away": 0
+        },
+        "off": {
+          "home": 3,
+          "away": 0
+        },
+        "corners": {
+          "home": 5,
+          "away": 1
+        },
+        "possession": {
+          "home": 55,
+          "away": 45
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 5,
+        "away": 0,
+        "minutes": 1.8932,
+        "ready": true
+      },
+      "pressureHome": 25,
+      "pressureAway": 2,
+      "pressure": 25,
+      "pressureSide": "Shan Utd",
+      "status": "OPEN",
+      "modelProbability": 0.552945,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 971.3356,
+      "modelCalibrationError": 0.0061,
+      "modelMinimumOdds": 1.92,
+      "simulationMinimumOdds": 1.92,
+      "simulationOddsLockedAt": 1798880619867,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T09:06:40.230Z",
+      "modelValidationMatches": 1648,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287
+    },
     {
       "id": "Y7zOOhan|MODEL_15|2:0:1",
       "matchId": "Y7zOOhan",
@@ -8338,940 +9259,6 @@
       "status": "MISS",
       "checkedAt": 1798879749960,
       "resultScore": "0:0"
-    },
-    {
-      "id": "vgsy6I25|NEXT_TEAM|11:0:0",
-      "matchId": "vgsy6I25",
-      "source": "Flashscore",
-      "home": "Eastern District",
-      "away": "Lee Man Warriors",
-      "competition": "Premier League",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 58,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 63,
-      "createdAt": 1798877845573,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 5
-        },
-        "shots": {
-          "home": 6,
-          "away": 9
-        },
-        "off": {
-          "home": 3,
-          "away": 4
-        },
-        "corners": {
-          "home": 1,
-          "away": 1
-        },
-        "possession": {
-          "home": 35,
-          "away": 65
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 38,
-      "pressureAway": 62,
-      "pressure": 62,
-      "pressureSide": "Lee Man Warriors",
-      "status": "HIT",
-      "predictedTeam": "Lee Man Warriors",
-      "checkedAt": 1798880103516,
-      "resultMinute": 96,
-      "resultScore": "0:1",
-      "actualTeam": "Lee Man Warriors"
-    },
-    {
-      "id": "WA2jgUQ7|MODEL_15|10:0:1",
-      "matchId": "WA2jgUQ7",
-      "source": "Flashscore",
-      "home": "WS Wanderers W",
-      "away": "Adelaide W",
-      "competition": "A-League Women",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 53,
-      "deadlineMinute": 73,
-      "actionableAfterMinute": 58,
-      "createdAt": 1798877499880,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 1
-        },
-        "shots": {
-          "home": 8,
-          "away": 7
-        },
-        "off": {
-          "home": 4,
-          "away": 5
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 59,
-          "away": 41
-        },
-        "xg": {
-          "home": 0.38,
-          "away": 0.52
-        },
-        "xgot": {
-          "home": 0.02,
-          "away": 0.31
-        },
-        "box": {
-          "home": 6,
-          "away": 3
-        },
-        "touches": {
-          "home": 18,
-          "away": 10
-        },
-        "big": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 0,
-        "minutes": 2.472183333333333,
-        "ready": true
-      },
-      "pressureHome": 58,
-      "pressureAway": 42,
-      "pressure": 58,
-      "pressureSide": "WS Wanderers W",
-      "status": "MISS",
-      "modelProbability": 0.394647,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1120.3469,
-      "modelCalibrationError": 0.004,
-      "modelMinimumOdds": 2.69,
-      "simulationMinimumOdds": 2.69,
-      "simulationOddsLockedAt": 1798877499880,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-02T08:15:52.826Z",
-      "modelValidationMatches": 1659,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798878699635,
-      "resultScore": "0:1"
-    },
-    {
-      "id": "WA2jgUQ7|MODEL_25|10:0:1",
-      "matchId": "WA2jgUQ7",
-      "source": "Flashscore",
-      "home": "WS Wanderers W",
-      "away": "Adelaide W",
-      "competition": "A-League Women",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 53,
-      "deadlineMinute": 83,
-      "actionableAfterMinute": 58,
-      "createdAt": 1798877499880,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 1
-        },
-        "shots": {
-          "home": 8,
-          "away": 7
-        },
-        "off": {
-          "home": 4,
-          "away": 5
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 59,
-          "away": 41
-        },
-        "xg": {
-          "home": 0.38,
-          "away": 0.52
-        },
-        "xgot": {
-          "home": 0.02,
-          "away": 0.31
-        },
-        "box": {
-          "home": 6,
-          "away": 3
-        },
-        "touches": {
-          "home": 18,
-          "away": 10
-        },
-        "big": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 0,
-        "minutes": 2.472183333333333,
-        "ready": true
-      },
-      "pressureHome": 58,
-      "pressureAway": 42,
-      "pressure": 58,
-      "pressureSide": "WS Wanderers W",
-      "status": "HIT",
-      "modelProbability": 0.615483,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 596.7788,
-      "modelCalibrationError": 0,
-      "modelMinimumOdds": 1.71,
-      "simulationMinimumOdds": 1.71,
-      "simulationOddsLockedAt": 1798877499880,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-02T08:15:52.826Z",
-      "modelValidationMatches": 1648,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0287,
-      "checkedAt": 1798878921958,
-      "resultMinute": 77,
-      "resultScore": "0:2"
-    },
-    {
-      "id": "WA2jgUQ7|FT_EARLY_45_55|10:0:1",
-      "matchId": "WA2jgUQ7",
-      "source": "Flashscore",
-      "home": "WS Wanderers W",
-      "away": "Adelaide W",
-      "competition": "A-League Women",
-      "target": "FT_EARLY_45_55",
-      "targetLabel": "FT EARLY · gól do konca zápasu (45–55)",
-      "startMinute": 53,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 58,
-      "createdAt": 1798877499880,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 1
-        },
-        "shots": {
-          "home": 8,
-          "away": 7
-        },
-        "off": {
-          "home": 4,
-          "away": 5
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 59,
-          "away": 41
-        },
-        "xg": {
-          "home": 0.38,
-          "away": 0.52
-        },
-        "xgot": {
-          "home": 0.02,
-          "away": 0.31
-        },
-        "box": {
-          "home": 6,
-          "away": 3
-        },
-        "touches": {
-          "home": 18,
-          "away": 10
-        },
-        "big": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 0,
-        "minutes": 2.472183333333333,
-        "ready": true
-      },
-      "pressureHome": 58,
-      "pressureAway": 42,
-      "pressure": 58,
-      "pressureSide": "WS Wanderers W",
-      "status": "HIT",
-      "modelProbability": 0.626374,
-      "modelFairOdds": 1.6,
-      "modelStatus": "SHADOW_VALIDATED",
-      "experimentalModel": false,
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 173,
-      "modelCalibrationError": 0.0181,
-      "modelMinimumOdds": 1.73,
-      "simulationMinimumOdds": 1.73,
-      "simulationOddsLockedAt": 1798877499880,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-11-27T17:32:46.676Z",
-      "modelValidationMatches": 364,
-      "modelRelativeLogLossGain": 0.0301,
-      "modelRelativeBrierGain": 0.0347,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "45-55",
-      "separateTracking": true,
-      "historicalAuditSamples": 3437,
-      "checkedAt": 1798878921958,
-      "resultMinute": 77,
-      "resultScore": "0:2"
-    },
-    {
-      "id": "WA2jgUQ7|15|10:0:1",
-      "matchId": "WA2jgUQ7",
-      "source": "Flashscore",
-      "home": "WS Wanderers W",
-      "away": "Adelaide W",
-      "competition": "A-League Women",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 53,
-      "deadlineMinute": 73,
-      "actionableAfterMinute": 58,
-      "createdAt": 1798877499880,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 1
-        },
-        "shots": {
-          "home": 8,
-          "away": 7
-        },
-        "off": {
-          "home": 4,
-          "away": 5
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 59,
-          "away": 41
-        },
-        "xg": {
-          "home": 0.38,
-          "away": 0.52
-        },
-        "xgot": {
-          "home": 0.02,
-          "away": 0.31
-        },
-        "box": {
-          "home": 6,
-          "away": 3
-        },
-        "touches": {
-          "home": 18,
-          "away": 10
-        },
-        "big": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 0,
-        "minutes": 2.472183333333333,
-        "ready": true
-      },
-      "pressureHome": 58,
-      "pressureAway": 42,
-      "pressure": 58,
-      "pressureSide": "WS Wanderers W",
-      "status": "MISS",
-      "checkedAt": 1798878699635,
-      "resultScore": "0:1"
-    },
-    {
-      "id": "WA2jgUQ7|25|10:0:1",
-      "matchId": "WA2jgUQ7",
-      "source": "Flashscore",
-      "home": "WS Wanderers W",
-      "away": "Adelaide W",
-      "competition": "A-League Women",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 53,
-      "deadlineMinute": 83,
-      "actionableAfterMinute": 58,
-      "createdAt": 1798877499880,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 1
-        },
-        "shots": {
-          "home": 8,
-          "away": 7
-        },
-        "off": {
-          "home": 4,
-          "away": 5
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 59,
-          "away": 41
-        },
-        "xg": {
-          "home": 0.38,
-          "away": 0.52
-        },
-        "xgot": {
-          "home": 0.02,
-          "away": 0.31
-        },
-        "box": {
-          "home": 6,
-          "away": 3
-        },
-        "touches": {
-          "home": 18,
-          "away": 10
-        },
-        "big": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 0,
-        "minutes": 2.472183333333333,
-        "ready": true
-      },
-      "pressureHome": 58,
-      "pressureAway": 42,
-      "pressure": 58,
-      "pressureSide": "WS Wanderers W",
-      "status": "HIT",
-      "checkedAt": 1798878921958,
-      "resultMinute": 77,
-      "resultScore": "0:2"
-    },
-    {
-      "id": "WA2jgUQ7|NEXT_TEAM|10:0:1",
-      "matchId": "WA2jgUQ7",
-      "source": "Flashscore",
-      "home": "WS Wanderers W",
-      "away": "Adelaide W",
-      "competition": "A-League Women",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 53,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 58,
-      "createdAt": 1798877499880,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 1
-        },
-        "shots": {
-          "home": 8,
-          "away": 7
-        },
-        "off": {
-          "home": 4,
-          "away": 5
-        },
-        "corners": {
-          "home": 3,
-          "away": 0
-        },
-        "possession": {
-          "home": 59,
-          "away": 41
-        },
-        "xg": {
-          "home": 0.38,
-          "away": 0.52
-        },
-        "xgot": {
-          "home": 0.02,
-          "away": 0.31
-        },
-        "box": {
-          "home": 6,
-          "away": 3
-        },
-        "touches": {
-          "home": 18,
-          "away": 10
-        },
-        "big": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 0,
-        "minutes": 2.472183333333333,
-        "ready": true
-      },
-      "pressureHome": 58,
-      "pressureAway": 42,
-      "pressure": 58,
-      "pressureSide": "WS Wanderers W",
-      "status": "MISS",
-      "predictedTeam": "WS Wanderers W",
-      "checkedAt": 1798878921958,
-      "resultMinute": 77,
-      "resultScore": "0:2",
-      "actualTeam": "Adelaide W"
-    },
-    {
-      "id": "vgsy6I25|MODEL_15|10:0:0",
-      "matchId": "vgsy6I25",
-      "source": "Flashscore",
-      "home": "Eastern District",
-      "away": "Lee Man Warriors",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 53,
-      "deadlineMinute": 73,
-      "actionableAfterMinute": 58,
-      "createdAt": 1798877499880,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 5
-        },
-        "shots": {
-          "home": 6,
-          "away": 8
-        },
-        "off": {
-          "home": 3,
-          "away": 3
-        },
-        "corners": {
-          "home": 1,
-          "away": 1
-        },
-        "possession": {
-          "home": 35,
-          "away": 65
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.472183333333333,
-        "ready": true
-      },
-      "pressureHome": 38,
-      "pressureAway": 59,
-      "pressure": 59,
-      "pressureSide": "Lee Man Warriors",
-      "status": "MISS",
-      "modelProbability": 0.393243,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1120.3469,
-      "modelCalibrationError": 0.004,
-      "modelMinimumOdds": 2.7,
-      "simulationMinimumOdds": 2.7,
-      "simulationOddsLockedAt": 1798877499880,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-02T08:15:52.826Z",
-      "modelValidationMatches": 1659,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798878699635,
-      "resultScore": "0:0"
-    },
-    {
-      "id": "vgsy6I25|MODEL_25|10:0:0",
-      "matchId": "vgsy6I25",
-      "source": "Flashscore",
-      "home": "Eastern District",
-      "away": "Lee Man Warriors",
-      "competition": "Premier League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 53,
-      "deadlineMinute": 83,
-      "actionableAfterMinute": 58,
-      "createdAt": 1798877499880,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 5
-        },
-        "shots": {
-          "home": 6,
-          "away": 8
-        },
-        "off": {
-          "home": 3,
-          "away": 3
-        },
-        "corners": {
-          "home": 1,
-          "away": 1
-        },
-        "possession": {
-          "home": 35,
-          "away": 65
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.472183333333333,
-        "ready": true
-      },
-      "pressureHome": 38,
-      "pressureAway": 59,
-      "pressure": 59,
-      "pressureSide": "Lee Man Warriors",
-      "status": "MISS",
-      "modelProbability": 0.61486,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 596.7788,
-      "modelCalibrationError": 0,
-      "modelMinimumOdds": 1.71,
-      "simulationMinimumOdds": 1.71,
-      "simulationOddsLockedAt": 1798877499880,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-02T08:15:52.826Z",
-      "modelValidationMatches": 1648,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0287,
-      "checkedAt": 1798879511169,
-      "resultScore": "0:0"
-    },
-    {
-      "id": "vgsy6I25|FT_EARLY_45_55|10:0:0",
-      "matchId": "vgsy6I25",
-      "source": "Flashscore",
-      "home": "Eastern District",
-      "away": "Lee Man Warriors",
-      "competition": "Premier League",
-      "target": "FT_EARLY_45_55",
-      "targetLabel": "FT EARLY · gól do konca zápasu (45–55)",
-      "startMinute": 53,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 58,
-      "createdAt": 1798877499880,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 5
-        },
-        "shots": {
-          "home": 6,
-          "away": 8
-        },
-        "off": {
-          "home": 3,
-          "away": 3
-        },
-        "corners": {
-          "home": 1,
-          "away": 1
-        },
-        "possession": {
-          "home": 35,
-          "away": 65
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.472183333333333,
-        "ready": true
-      },
-      "pressureHome": 38,
-      "pressureAway": 59,
-      "pressure": 59,
-      "pressureSide": "Lee Man Warriors",
-      "status": "HIT",
-      "modelProbability": 0.765016,
-      "modelFairOdds": 1.31,
-      "modelStatus": "SHADOW_VALIDATED",
-      "experimentalModel": false,
-      "modelCalibrationBin": "70-80",
-      "modelCalibrationMatchesWeight": 127.5,
-      "modelCalibrationError": 0.0359,
-      "modelMinimumOdds": 1.44,
-      "simulationMinimumOdds": 1.44,
-      "simulationOddsLockedAt": 1798877499880,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2026-11-27T17:32:46.676Z",
-      "modelValidationMatches": 364,
-      "modelRelativeLogLossGain": 0.0301,
-      "modelRelativeBrierGain": 0.0347,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "45-55",
-      "separateTracking": true,
-      "historicalAuditSamples": 3437,
-      "checkedAt": 1798880103516,
-      "resultMinute": 96,
-      "resultScore": "0:1"
-    },
-    {
-      "id": "vgsy6I25|15|10:0:0",
-      "matchId": "vgsy6I25",
-      "source": "Flashscore",
-      "home": "Eastern District",
-      "away": "Lee Man Warriors",
-      "competition": "Premier League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 53,
-      "deadlineMinute": 73,
-      "actionableAfterMinute": 58,
-      "createdAt": 1798877499880,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 5
-        },
-        "shots": {
-          "home": 6,
-          "away": 8
-        },
-        "off": {
-          "home": 3,
-          "away": 3
-        },
-        "corners": {
-          "home": 1,
-          "away": 1
-        },
-        "possession": {
-          "home": 35,
-          "away": 65
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.472183333333333,
-        "ready": true
-      },
-      "pressureHome": 38,
-      "pressureAway": 59,
-      "pressure": 59,
-      "pressureSide": "Lee Man Warriors",
-      "status": "MISS",
-      "checkedAt": 1798878699635,
-      "resultScore": "0:0"
-    },
-    {
-      "id": "vgsy6I25|25|10:0:0",
-      "matchId": "vgsy6I25",
-      "source": "Flashscore",
-      "home": "Eastern District",
-      "away": "Lee Man Warriors",
-      "competition": "Premier League",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 53,
-      "deadlineMinute": 83,
-      "actionableAfterMinute": 58,
-      "createdAt": 1798877499880,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 5
-        },
-        "shots": {
-          "home": 6,
-          "away": 8
-        },
-        "off": {
-          "home": 3,
-          "away": 3
-        },
-        "corners": {
-          "home": 1,
-          "away": 1
-        },
-        "possession": {
-          "home": 35,
-          "away": 65
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.472183333333333,
-        "ready": true
-      },
-      "pressureHome": 38,
-      "pressureAway": 59,
-      "pressure": 59,
-      "pressureSide": "Lee Man Warriors",
-      "status": "MISS",
-      "checkedAt": 1798879511169,
-      "resultScore": "0:0"
-    },
-    {
-      "id": "vgsy6I25|NEXT_TEAM|10:0:0",
-      "matchId": "vgsy6I25",
-      "source": "Flashscore",
-      "home": "Eastern District",
-      "away": "Lee Man Warriors",
-      "competition": "Premier League",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 53,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 58,
-      "createdAt": 1798877499880,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 5
-        },
-        "shots": {
-          "home": 6,
-          "away": 8
-        },
-        "off": {
-          "home": 3,
-          "away": 3
-        },
-        "corners": {
-          "home": 1,
-          "away": 1
-        },
-        "possession": {
-          "home": 35,
-          "away": 65
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": 2.472183333333333,
-        "ready": true
-      },
-      "pressureHome": 38,
-      "pressureAway": 59,
-      "pressure": 59,
-      "pressureSide": "Lee Man Warriors",
-      "status": "HIT",
-      "predictedTeam": "Lee Man Warriors",
-      "checkedAt": 1798880103516,
-      "resultMinute": 96,
-      "resultScore": "0:1",
-      "actualTeam": "Lee Man Warriors"
     },
     {
       "id": "WA2jgUQ7|BTTS|0:1",
