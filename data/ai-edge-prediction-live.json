@@ -3,23 +3,23 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-02T05:19:55.186Z",
-  "feed_collected_at": "2027-01-02T05:15:58.375Z",
-  "total_predictions": 479654,
+  "updated_at": "2027-01-02T05:24:32.315Z",
+  "feed_collected_at": "2027-01-02T05:20:12.889Z",
+  "total_predictions": 479660,
   "counts": {
     "HIT": 227432,
     "MISS": 211341,
     "UNRESOLVED": 40865,
-    "OPEN": 16
+    "OPEN": 22
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 65152,
+      "total": 65153,
       "HIT": 25213,
       "MISS": 33910,
       "UNRESOLVED": 6026,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 59123,
       "accuracy": 0.42644994333846387,
       "match_level": {
@@ -37,11 +37,11 @@
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 63659,
+      "total": 63660,
       "HIT": 34623,
       "MISS": 24392,
       "UNRESOLVED": 4641,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 59015,
       "accuracy": 0.5866813521985936,
       "match_level": {
@@ -59,11 +59,11 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 44831,
+      "total": 44832,
       "HIT": 14794,
       "MISS": 21411,
       "UNRESOLVED": 8623,
-      "OPEN": 3,
+      "OPEN": 4,
       "decided": 36205,
       "accuracy": 0.40861759425493716,
       "match_level": {
@@ -131,30 +131,30 @@
     },
     "MODEL_FT": {
       "label": "AI Edge · gól do konca zápasu (60–85)",
-      "total": 35784,
+      "total": 35785,
       "HIT": 14810,
       "MISS": 19184,
       "UNRESOLVED": 1790,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 33994,
       "accuracy": 0.43566511737365415,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 7578,
+        "total": 7579,
         "HIT": 4322,
         "MISS": 2960,
         "UNRESOLVED": 296,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 7282,
         "accuracy": 0.5935182642131283
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
-        "total": 7578,
+        "total": 7579,
         "HIT": 4322,
         "MISS": 2960,
         "UNRESOLVED": 296,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 7282,
         "accuracy": 0.5935182642131283,
         "stake_per_pick": 1,
@@ -167,10 +167,10 @@
         {
           "threshold": 60,
           "method": "first_prediction_per_match_and_model",
-          "total": 4054,
+          "total": 4055,
           "HIT": 2471,
           "MISS": 1428,
-          "OPEN": 0,
+          "OPEN": 1,
           "UNRESOLVED": 155,
           "decided": 3899,
           "accuracy": 0.633752,
@@ -519,11 +519,11 @@
     },
     "NEXT_TEAM": {
       "label": "Ďalší skórujúci tím",
-      "total": 81118,
+      "total": 81119,
       "HIT": 30500,
       "MISS": 47276,
       "UNRESOLVED": 3340,
-      "OPEN": 2,
+      "OPEN": 3,
       "decided": 77776,
       "accuracy": 0.3921518206130426,
       "match_level": {
@@ -563,20 +563,20 @@
     },
     "RESULT_1X2": {
       "label": "1X2 · konečný výsledok",
-      "total": 27306,
+      "total": 27307,
       "HIT": 23797,
       "MISS": 3284,
       "UNRESOLVED": 225,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 27081,
       "accuracy": 0.87873416786677,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8592,
+        "total": 8593,
         "HIT": 7550,
         "MISS": 976,
         "UNRESOLVED": 66,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 8526,
         "accuracy": 0.8855266244428805
       },
@@ -585,6 +585,457 @@
     }
   },
   "predictions": [
+    {
+      "id": "pCeE4kEU|MODEL_15|12:1:2",
+      "matchId": "pCeE4kEU",
+      "source": "Flashscore",
+      "home": "Wellington Phoenix",
+      "away": "Newcastle Jets",
+      "competition": "A-League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 62,
+      "deadlineMinute": 82,
+      "actionableAfterMinute": 67,
+      "createdAt": 1798867212889,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 3
+        },
+        "shots": {
+          "home": 17,
+          "away": 9
+        },
+        "off": {
+          "home": 7,
+          "away": 4
+        },
+        "corners": {
+          "home": 2,
+          "away": 4
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 1.03,
+          "away": 1.07
+        },
+        "xgot": {
+          "home": 1.02,
+          "away": 2.01
+        },
+        "box": {
+          "home": 10,
+          "away": 7
+        },
+        "touches": {
+          "home": 16,
+          "away": 21
+        },
+        "big": {
+          "home": 4,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 73,
+      "pressure": 100,
+      "pressureSide": "Wellington Phoenix",
+      "status": "OPEN",
+      "modelProbability": 0.466737,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 520.1145,
+      "modelCalibrationError": 0.0028,
+      "modelMinimumOdds": 2.27,
+      "simulationMinimumOdds": 2.27,
+      "simulationOddsLockedAt": 1798867212889,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T05:23:02.243Z",
+      "modelValidationMatches": 1659,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "pCeE4kEU|MODEL_FT|12:1:2",
+      "matchId": "pCeE4kEU",
+      "source": "Flashscore",
+      "home": "Wellington Phoenix",
+      "away": "Newcastle Jets",
+      "competition": "A-League",
+      "target": "MODEL_FT",
+      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
+      "startMinute": 62,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 67,
+      "createdAt": 1798867212889,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 3
+        },
+        "shots": {
+          "home": 17,
+          "away": 9
+        },
+        "off": {
+          "home": 7,
+          "away": 4
+        },
+        "corners": {
+          "home": 2,
+          "away": 4
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 1.03,
+          "away": 1.07
+        },
+        "xgot": {
+          "home": 1.02,
+          "away": 2.01
+        },
+        "box": {
+          "home": 10,
+          "away": 7
+        },
+        "touches": {
+          "home": 16,
+          "away": 21
+        },
+        "big": {
+          "home": 4,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 73,
+      "pressure": 100,
+      "pressureSide": "Wellington Phoenix",
+      "status": "OPEN",
+      "modelProbability": 0.644869,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 291.25,
+      "modelCalibrationError": 0.0282,
+      "modelMinimumOdds": 1.71,
+      "simulationMinimumOdds": 1.71,
+      "simulationOddsLockedAt": 1798867212889,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T05:23:49.078Z",
+      "modelValidationMatches": 1441,
+      "modelRelativeLogLossGain": 0.102,
+      "modelRelativeBrierGain": 0.1333,
+      "modelTarget": "GOAL_UNTIL_REGULATION_FT"
+    },
+    {
+      "id": "pCeE4kEU|15|12:1:2",
+      "matchId": "pCeE4kEU",
+      "source": "Flashscore",
+      "home": "Wellington Phoenix",
+      "away": "Newcastle Jets",
+      "competition": "A-League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 62,
+      "deadlineMinute": 82,
+      "actionableAfterMinute": 67,
+      "createdAt": 1798867212889,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 3
+        },
+        "shots": {
+          "home": 17,
+          "away": 9
+        },
+        "off": {
+          "home": 7,
+          "away": 4
+        },
+        "corners": {
+          "home": 2,
+          "away": 4
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 1.03,
+          "away": 1.07
+        },
+        "xgot": {
+          "home": 1.02,
+          "away": 2.01
+        },
+        "box": {
+          "home": 10,
+          "away": 7
+        },
+        "touches": {
+          "home": 16,
+          "away": 21
+        },
+        "big": {
+          "home": 4,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 73,
+      "pressure": 100,
+      "pressureSide": "Wellington Phoenix",
+      "status": "OPEN"
+    },
+    {
+      "id": "pCeE4kEU|25|12:1:2",
+      "matchId": "pCeE4kEU",
+      "source": "Flashscore",
+      "home": "Wellington Phoenix",
+      "away": "Newcastle Jets",
+      "competition": "A-League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 62,
+      "deadlineMinute": 92,
+      "actionableAfterMinute": 67,
+      "createdAt": 1798867212889,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 3
+        },
+        "shots": {
+          "home": 17,
+          "away": 9
+        },
+        "off": {
+          "home": 7,
+          "away": 4
+        },
+        "corners": {
+          "home": 2,
+          "away": 4
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 1.03,
+          "away": 1.07
+        },
+        "xgot": {
+          "home": 1.02,
+          "away": 2.01
+        },
+        "box": {
+          "home": 10,
+          "away": 7
+        },
+        "touches": {
+          "home": 16,
+          "away": 21
+        },
+        "big": {
+          "home": 4,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 73,
+      "pressure": 100,
+      "pressureSide": "Wellington Phoenix",
+      "status": "OPEN"
+    },
+    {
+      "id": "pCeE4kEU|NEXT_TEAM|12:1:2",
+      "matchId": "pCeE4kEU",
+      "source": "Flashscore",
+      "home": "Wellington Phoenix",
+      "away": "Newcastle Jets",
+      "competition": "A-League",
+      "target": "NEXT_TEAM",
+      "targetLabel": "Ďalší skórujúci tím",
+      "startMinute": 62,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 67,
+      "createdAt": 1798867212889,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 3
+        },
+        "shots": {
+          "home": 17,
+          "away": 9
+        },
+        "off": {
+          "home": 7,
+          "away": 4
+        },
+        "corners": {
+          "home": 2,
+          "away": 4
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 1.03,
+          "away": 1.07
+        },
+        "xgot": {
+          "home": 1.02,
+          "away": 2.01
+        },
+        "box": {
+          "home": 10,
+          "away": 7
+        },
+        "touches": {
+          "home": 16,
+          "away": 21
+        },
+        "big": {
+          "home": 4,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 73,
+      "pressure": 100,
+      "pressureSide": "Wellington Phoenix",
+      "status": "OPEN",
+      "predictedTeam": "Wellington Phoenix"
+    },
+    {
+      "id": "pCeE4kEU|RESULT_1X2|6:1:2",
+      "matchId": "pCeE4kEU",
+      "source": "Flashscore",
+      "home": "Wellington Phoenix",
+      "away": "Newcastle Jets",
+      "competition": "A-League",
+      "target": "RESULT_1X2",
+      "targetLabel": "1X2 · konečný výsledok",
+      "startMinute": 62,
+      "deadlineMinute": 120,
+      "actionableAfterMinute": 67,
+      "createdAt": 1798867212889,
+      "startHome": 1,
+      "startAway": 2,
+      "startGoals": 3,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 3
+        },
+        "shots": {
+          "home": 17,
+          "away": 9
+        },
+        "off": {
+          "home": 7,
+          "away": 4
+        },
+        "corners": {
+          "home": 2,
+          "away": 4
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": {
+          "home": 1.03,
+          "away": 1.07
+        },
+        "xgot": {
+          "home": 1.02,
+          "away": 2.01
+        },
+        "box": {
+          "home": 10,
+          "away": 7
+        },
+        "touches": {
+          "home": 16,
+          "away": 21
+        },
+        "big": {
+          "home": 4,
+          "away": 1
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 73,
+      "pressure": 100,
+      "pressureSide": "Wellington Phoenix",
+      "status": "OPEN",
+      "predictedOutcome": "AWAY",
+      "rule": "aktuálne vedenie",
+      "pressureGap": 27
+    },
     {
       "id": "pCeE4kEU|MODEL_15|11:1:2",
       "matchId": "pCeE4kEU",
@@ -9661,470 +10112,6 @@
       "modelRelativeBrierGain": 0.0287,
       "checkedAt": 1798838829628,
       "resultScore": "3:0"
-    },
-    {
-      "id": "EVuRHc6j|15|6:2:0",
-      "matchId": "EVuRHc6j",
-      "source": "Flashscore",
-      "home": "Leeds",
-      "away": "Everton",
-      "competition": "Premier League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 34,
-      "deadlineMinute": 54,
-      "actionableAfterMinute": 39,
-      "createdAt": 1798835724967,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 0
-        },
-        "shots": {
-          "home": 5,
-          "away": 0
-        },
-        "off": {
-          "home": 2,
-          "away": 0
-        },
-        "corners": {
-          "home": 5,
-          "away": 1
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": {
-          "home": 1.3,
-          "away": 0
-        },
-        "xgot": {
-          "home": 1.2,
-          "away": 0
-        },
-        "box": {
-          "home": 4,
-          "away": 0
-        },
-        "touches": {
-          "home": 11,
-          "away": 2
-        },
-        "big": {
-          "home": 3,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 93,
-      "pressureAway": 2,
-      "pressure": 93,
-      "pressureSide": "Leeds",
-      "status": "MISS",
-      "checkedAt": 1798838260319,
-      "resultScore": "3:0"
-    },
-    {
-      "id": "EVuRHc6j|25|6:2:0",
-      "matchId": "EVuRHc6j",
-      "source": "Flashscore",
-      "home": "Leeds",
-      "away": "Everton",
-      "competition": "Premier League",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 34,
-      "deadlineMinute": 64,
-      "actionableAfterMinute": 39,
-      "createdAt": 1798835724967,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 0
-        },
-        "shots": {
-          "home": 5,
-          "away": 0
-        },
-        "off": {
-          "home": 2,
-          "away": 0
-        },
-        "corners": {
-          "home": 5,
-          "away": 1
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": {
-          "home": 1.3,
-          "away": 0
-        },
-        "xgot": {
-          "home": 1.2,
-          "away": 0
-        },
-        "box": {
-          "home": 4,
-          "away": 0
-        },
-        "touches": {
-          "home": 11,
-          "away": 2
-        },
-        "big": {
-          "home": 3,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 93,
-      "pressureAway": 2,
-      "pressure": 93,
-      "pressureSide": "Leeds",
-      "status": "MISS",
-      "checkedAt": 1798838829628,
-      "resultScore": "3:0"
-    },
-    {
-      "id": "EVuRHc6j|NEXT_TEAM|6:2:0",
-      "matchId": "EVuRHc6j",
-      "source": "Flashscore",
-      "home": "Leeds",
-      "away": "Everton",
-      "competition": "Premier League",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 34,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 39,
-      "createdAt": 1798835724967,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 0
-        },
-        "shots": {
-          "home": 5,
-          "away": 0
-        },
-        "off": {
-          "home": 2,
-          "away": 0
-        },
-        "corners": {
-          "home": 5,
-          "away": 1
-        },
-        "possession": {
-          "home": 52,
-          "away": 48
-        },
-        "xg": {
-          "home": 1.3,
-          "away": 0
-        },
-        "xgot": {
-          "home": 1.2,
-          "away": 0
-        },
-        "box": {
-          "home": 4,
-          "away": 0
-        },
-        "touches": {
-          "home": 11,
-          "away": 2
-        },
-        "big": {
-          "home": 3,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 93,
-      "pressureAway": 2,
-      "pressure": 93,
-      "pressureSide": "Leeds",
-      "status": "MISS",
-      "predictedTeam": "Leeds",
-      "checkedAt": 1798839967555,
-      "resultMinute": 85,
-      "resultScore": "3:1",
-      "actualTeam": "Everton"
-    },
-    {
-      "id": "EVuRHc6j|MODEL_15|4:1:0",
-      "matchId": "EVuRHc6j",
-      "source": "Flashscore",
-      "home": "Leeds",
-      "away": "Everton",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 22,
-      "deadlineMinute": 42,
-      "actionableAfterMinute": 27,
-      "createdAt": 1798834991037,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 0
-        },
-        "shots": {
-          "home": 3,
-          "away": 0
-        },
-        "off": {
-          "home": 2,
-          "away": 0
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": {
-          "home": 0.98,
-          "away": 0
-        },
-        "xgot": {
-          "home": 0.63,
-          "away": 0
-        },
-        "box": {
-          "home": 3,
-          "away": 0
-        },
-        "touches": {
-          "home": 9,
-          "away": 2
-        },
-        "big": {
-          "home": 2,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 3.4483166666666665,
-        "ready": true
-      },
-      "pressureHome": 57,
-      "pressureAway": 3,
-      "pressure": 57,
-      "pressureSide": "Leeds",
-      "status": "HIT",
-      "modelProbability": 0.364029,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1120.104,
-      "modelCalibrationError": 0.0041,
-      "modelMinimumOdds": 2.92,
-      "simulationMinimumOdds": 2.92,
-      "simulationOddsLockedAt": 1798834991037,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T20:27:39.481Z",
-      "modelValidationMatches": 1658,
-      "modelRelativeLogLossGain": 0.0117,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798835724967,
-      "resultMinute": 34,
-      "resultScore": "2:0"
-    },
-    {
-      "id": "EVuRHc6j|MODEL_25|4:1:0",
-      "matchId": "EVuRHc6j",
-      "source": "Flashscore",
-      "home": "Leeds",
-      "away": "Everton",
-      "competition": "Premier League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 22,
-      "deadlineMinute": 52,
-      "actionableAfterMinute": 27,
-      "createdAt": 1798834991037,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 0
-        },
-        "shots": {
-          "home": 3,
-          "away": 0
-        },
-        "off": {
-          "home": 2,
-          "away": 0
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": {
-          "home": 0.98,
-          "away": 0
-        },
-        "xgot": {
-          "home": 0.63,
-          "away": 0
-        },
-        "box": {
-          "home": 3,
-          "away": 0
-        },
-        "touches": {
-          "home": 9,
-          "away": 2
-        },
-        "big": {
-          "home": 2,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 3.4483166666666665,
-        "ready": true
-      },
-      "pressureHome": 57,
-      "pressureAway": 3,
-      "pressure": 57,
-      "pressureSide": "Leeds",
-      "status": "HIT",
-      "modelProbability": 0.566651,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 971.0595,
-      "modelCalibrationError": 0.0061,
-      "modelMinimumOdds": 1.88,
-      "simulationMinimumOdds": 1.88,
-      "simulationOddsLockedAt": 1798834991037,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T20:27:39.481Z",
-      "modelValidationMatches": 1647,
-      "modelRelativeLogLossGain": 0.0221,
-      "modelRelativeBrierGain": 0.0287,
-      "checkedAt": 1798835724967,
-      "resultMinute": 34,
-      "resultScore": "2:0"
-    },
-    {
-      "id": "EVuRHc6j|15|4:1:0",
-      "matchId": "EVuRHc6j",
-      "source": "Flashscore",
-      "home": "Leeds",
-      "away": "Everton",
-      "competition": "Premier League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 22,
-      "deadlineMinute": 42,
-      "actionableAfterMinute": 27,
-      "createdAt": 1798834991037,
-      "startHome": 1,
-      "startAway": 0,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 1,
-          "away": 0
-        },
-        "shots": {
-          "home": 3,
-          "away": 0
-        },
-        "off": {
-          "home": 2,
-          "away": 0
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 44,
-          "away": 56
-        },
-        "xg": {
-          "home": 0.98,
-          "away": 0
-        },
-        "xgot": {
-          "home": 0.63,
-          "away": 0
-        },
-        "box": {
-          "home": 3,
-          "away": 0
-        },
-        "touches": {
-          "home": 9,
-          "away": 2
-        },
-        "big": {
-          "home": 2,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 3,
-        "away": 0,
-        "minutes": 3.4483166666666665,
-        "ready": true
-      },
-      "pressureHome": 57,
-      "pressureAway": 3,
-      "pressure": 57,
-      "pressureSide": "Leeds",
-      "status": "HIT",
-      "checkedAt": 1798835724967,
-      "resultMinute": 34,
-      "resultScore": "2:0"
     }
   ]
 }
