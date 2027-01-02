@@ -3,45 +3,45 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-02T06:39:03.591Z",
-  "feed_collected_at": "2027-01-02T06:35:22.279Z",
-  "total_predictions": 479725,
+  "updated_at": "2027-01-02T06:42:10.574Z",
+  "feed_collected_at": "2027-01-02T06:39:15.509Z",
+  "total_predictions": 479729,
   "counts": {
     "HIT": 227457,
-    "MISS": 211367,
+    "MISS": 211369,
     "UNRESOLVED": 40865,
-    "OPEN": 36
+    "OPEN": 38
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
-      "total": 65159,
+      "total": 65160,
       "HIT": 25215,
-      "MISS": 33914,
+      "MISS": 33915,
       "UNRESOLVED": 6026,
       "OPEN": 4,
-      "decided": 59129,
-      "accuracy": 0.42644049451199917,
+      "decided": 59130,
+      "accuracy": 0.42643328259766616,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8392,
         "HIT": 3098,
-        "MISS": 4666,
+        "MISS": 4667,
         "UNRESOLVED": 627,
-        "OPEN": 1,
-        "decided": 7764,
-        "accuracy": 0.39902112313240595
+        "OPEN": 0,
+        "decided": 7765,
+        "accuracy": 0.3989697359948487
       },
       "minimum_odds_simulation": null,
       "probability_thresholds": null
     },
     "25": {
       "label": "Gól do 25 min",
-      "total": 63666,
+      "total": 63667,
       "HIT": 34625,
       "MISS": 24394,
       "UNRESOLVED": 4641,
-      "OPEN": 6,
+      "OPEN": 7,
       "decided": 59019,
       "accuracy": 0.5866754773886376,
       "match_level": {
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 44850,
+      "total": 44851,
       "HIT": 14799,
-      "MISS": 21420,
+      "MISS": 21421,
       "UNRESOLVED": 8623,
       "OPEN": 8,
-      "decided": 36219,
-      "accuracy": 0.4085976973411745,
+      "decided": 36220,
+      "accuracy": 0.408586416344561,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 3070,
@@ -95,11 +95,11 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 115344,
+      "total": 115345,
       "HIT": 58701,
       "MISS": 42958,
       "UNRESOLVED": 13675,
-      "OPEN": 10,
+      "OPEN": 11,
       "decided": 101659,
       "accuracy": 0.5774304291799054,
       "match_level": {
@@ -585,6 +585,312 @@
     }
   },
   "predictions": [
+    {
+      "id": "bc4rejde|MODEL_15|7:2:0",
+      "matchId": "bc4rejde",
+      "source": "Flashscore",
+      "home": "Canberra W",
+      "away": "Melbourne Victory W",
+      "competition": "A-League Women",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 37,
+      "deadlineMinute": 57,
+      "actionableAfterMinute": 42,
+      "createdAt": 1798871955509,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 1
+        },
+        "shots": {
+          "home": 4,
+          "away": 6
+        },
+        "off": {
+          "home": 1,
+          "away": 2
+        },
+        "corners": {
+          "home": 1,
+          "away": 2
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": {
+          "home": 1.33,
+          "away": 0.54
+        },
+        "xgot": {
+          "home": 0.84,
+          "away": 0.58
+        },
+        "box": {
+          "home": 4,
+          "away": 3
+        },
+        "touches": {
+          "home": 7,
+          "away": 7
+        },
+        "big": {
+          "home": 1,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 51,
+      "pressureAway": 49,
+      "pressure": 51,
+      "pressureSide": "Canberra W",
+      "status": "OPEN",
+      "modelProbability": 0.400732,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 520.1145,
+      "modelCalibrationError": 0.0028,
+      "modelMinimumOdds": 2.65,
+      "simulationMinimumOdds": 2.65,
+      "simulationOddsLockedAt": 1798871955509,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T06:41:15.409Z",
+      "modelValidationMatches": 1659,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "bc4rejde|MODEL_25|7:2:0",
+      "matchId": "bc4rejde",
+      "source": "Flashscore",
+      "home": "Canberra W",
+      "away": "Melbourne Victory W",
+      "competition": "A-League Women",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 37,
+      "deadlineMinute": 67,
+      "actionableAfterMinute": 42,
+      "createdAt": 1798871955509,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 1
+        },
+        "shots": {
+          "home": 4,
+          "away": 6
+        },
+        "off": {
+          "home": 1,
+          "away": 2
+        },
+        "corners": {
+          "home": 1,
+          "away": 2
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": {
+          "home": 1.33,
+          "away": 0.54
+        },
+        "xgot": {
+          "home": 0.84,
+          "away": 0.58
+        },
+        "box": {
+          "home": 4,
+          "away": 3
+        },
+        "touches": {
+          "home": 7,
+          "away": 7
+        },
+        "big": {
+          "home": 1,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 51,
+      "pressureAway": 49,
+      "pressure": 51,
+      "pressureSide": "Canberra W",
+      "status": "OPEN",
+      "modelProbability": 0.6206,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 596.8697,
+      "modelCalibrationError": 0.0001,
+      "modelMinimumOdds": 1.7,
+      "simulationMinimumOdds": 1.7,
+      "simulationOddsLockedAt": 1798871955509,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T06:41:15.409Z",
+      "modelValidationMatches": 1648,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "bc4rejde|15|7:2:0",
+      "matchId": "bc4rejde",
+      "source": "Flashscore",
+      "home": "Canberra W",
+      "away": "Melbourne Victory W",
+      "competition": "A-League Women",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 37,
+      "deadlineMinute": 57,
+      "actionableAfterMinute": 42,
+      "createdAt": 1798871955509,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 1
+        },
+        "shots": {
+          "home": 4,
+          "away": 6
+        },
+        "off": {
+          "home": 1,
+          "away": 2
+        },
+        "corners": {
+          "home": 1,
+          "away": 2
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": {
+          "home": 1.33,
+          "away": 0.54
+        },
+        "xgot": {
+          "home": 0.84,
+          "away": 0.58
+        },
+        "box": {
+          "home": 4,
+          "away": 3
+        },
+        "touches": {
+          "home": 7,
+          "away": 7
+        },
+        "big": {
+          "home": 1,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 51,
+      "pressureAway": 49,
+      "pressure": 51,
+      "pressureSide": "Canberra W",
+      "status": "OPEN"
+    },
+    {
+      "id": "bc4rejde|25|7:2:0",
+      "matchId": "bc4rejde",
+      "source": "Flashscore",
+      "home": "Canberra W",
+      "away": "Melbourne Victory W",
+      "competition": "A-League Women",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 37,
+      "deadlineMinute": 67,
+      "actionableAfterMinute": 42,
+      "createdAt": 1798871955509,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 1
+        },
+        "shots": {
+          "home": 4,
+          "away": 6
+        },
+        "off": {
+          "home": 1,
+          "away": 2
+        },
+        "corners": {
+          "home": 1,
+          "away": 2
+        },
+        "possession": {
+          "home": 43,
+          "away": 57
+        },
+        "xg": {
+          "home": 1.33,
+          "away": 0.54
+        },
+        "xgot": {
+          "home": 0.84,
+          "away": 0.58
+        },
+        "box": {
+          "home": 4,
+          "away": 3
+        },
+        "touches": {
+          "home": 7,
+          "away": 7
+        },
+        "big": {
+          "home": 1,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 51,
+      "pressureAway": 49,
+      "pressure": 51,
+      "pressureSide": "Canberra W",
+      "status": "OPEN"
+    },
     {
       "id": "bc4rejde|MODEL_15|6:2:0",
       "matchId": "bc4rejde",
@@ -2567,89 +2873,6 @@
       "modelRelativeBrierGain": 0.0287
     },
     {
-      "id": "bc4rejde|MODEL_15|3:2:0",
-      "matchId": "bc4rejde",
-      "source": "Flashscore",
-      "home": "Canberra W",
-      "away": "Melbourne Victory W",
-      "competition": "A-League Women",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 15,
-      "deadlineMinute": 35,
-      "actionableAfterMinute": 20,
-      "createdAt": 1798870646176,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 0
-        },
-        "shots": {
-          "home": 2,
-          "away": 2
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 1,
-          "away": 2
-        },
-        "possession": {
-          "home": 39,
-          "away": 61
-        },
-        "xg": {
-          "home": 0.85,
-          "away": 0.07
-        },
-        "xgot": {
-          "home": 0.84,
-          "away": 0
-        },
-        "box": {
-          "home": 2,
-          "away": 1
-        },
-        "touches": {
-          "home": 3,
-          "away": 2
-        },
-        "big": {
-          "home": 1,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 0,
-        "minutes": 1.70425,
-        "ready": true
-      },
-      "pressureHome": 57,
-      "pressureAway": 7,
-      "pressure": 57,
-      "pressureSide": "Canberra W",
-      "status": "OPEN",
-      "modelProbability": 0.374347,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1120.3214,
-      "modelCalibrationError": 0.004,
-      "modelMinimumOdds": 2.84,
-      "simulationMinimumOdds": 2.84,
-      "simulationOddsLockedAt": 1798870646176,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-02T06:21:08.730Z",
-      "modelValidationMatches": 1659,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "bc4rejde|MODEL_25|3:2:0",
       "matchId": "bc4rejde",
       "source": "Flashscore",
@@ -2731,76 +2954,6 @@
       "modelValidationMatches": 1648,
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0287
-    },
-    {
-      "id": "bc4rejde|15|3:2:0",
-      "matchId": "bc4rejde",
-      "source": "Flashscore",
-      "home": "Canberra W",
-      "away": "Melbourne Victory W",
-      "competition": "A-League Women",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 15,
-      "deadlineMinute": 35,
-      "actionableAfterMinute": 20,
-      "createdAt": 1798870646176,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 2,
-          "away": 0
-        },
-        "shots": {
-          "home": 2,
-          "away": 2
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 1,
-          "away": 2
-        },
-        "possession": {
-          "home": 39,
-          "away": 61
-        },
-        "xg": {
-          "home": 0.85,
-          "away": 0.07
-        },
-        "xgot": {
-          "home": 0.84,
-          "away": 0
-        },
-        "box": {
-          "home": 2,
-          "away": 1
-        },
-        "touches": {
-          "home": 3,
-          "away": 2
-        },
-        "big": {
-          "home": 1,
-          "away": 0
-        }
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 0,
-        "minutes": 1.70425,
-        "ready": true
-      },
-      "pressureHome": 57,
-      "pressureAway": 7,
-      "pressure": 57,
-      "pressureSide": "Canberra W",
-      "status": "OPEN"
     },
     {
       "id": "bc4rejde|25|3:2:0",
@@ -3178,6 +3331,163 @@
       "modelValidationMatches": 1648,
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "bc4rejde|MODEL_15|3:2:0",
+      "matchId": "bc4rejde",
+      "source": "Flashscore",
+      "home": "Canberra W",
+      "away": "Melbourne Victory W",
+      "competition": "A-League Women",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 15,
+      "deadlineMinute": 35,
+      "actionableAfterMinute": 20,
+      "createdAt": 1798870646176,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 2,
+          "away": 2
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 1,
+          "away": 2
+        },
+        "possession": {
+          "home": 39,
+          "away": 61
+        },
+        "xg": {
+          "home": 0.85,
+          "away": 0.07
+        },
+        "xgot": {
+          "home": 0.84,
+          "away": 0
+        },
+        "box": {
+          "home": 2,
+          "away": 1
+        },
+        "touches": {
+          "home": 3,
+          "away": 2
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 15,
+        "away": 0,
+        "minutes": 1.70425,
+        "ready": true
+      },
+      "pressureHome": 57,
+      "pressureAway": 7,
+      "pressure": 57,
+      "pressureSide": "Canberra W",
+      "status": "MISS",
+      "modelProbability": 0.374347,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1120.3214,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 2.84,
+      "simulationMinimumOdds": 2.84,
+      "simulationOddsLockedAt": 1798870646176,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T06:21:08.730Z",
+      "modelValidationMatches": 1659,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798871955509,
+      "resultScore": "2:0"
+    },
+    {
+      "id": "bc4rejde|15|3:2:0",
+      "matchId": "bc4rejde",
+      "source": "Flashscore",
+      "home": "Canberra W",
+      "away": "Melbourne Victory W",
+      "competition": "A-League Women",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 15,
+      "deadlineMinute": 35,
+      "actionableAfterMinute": 20,
+      "createdAt": 1798870646176,
+      "startHome": 2,
+      "startAway": 0,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 2,
+          "away": 0
+        },
+        "shots": {
+          "home": 2,
+          "away": 2
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 1,
+          "away": 2
+        },
+        "possession": {
+          "home": 39,
+          "away": 61
+        },
+        "xg": {
+          "home": 0.85,
+          "away": 0.07
+        },
+        "xgot": {
+          "home": 0.84,
+          "away": 0
+        },
+        "box": {
+          "home": 2,
+          "away": 1
+        },
+        "touches": {
+          "home": 3,
+          "away": 2
+        },
+        "big": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 15,
+        "away": 0,
+        "minutes": 1.70425,
+        "ready": true
+      },
+      "pressureHome": 57,
+      "pressureAway": 7,
+      "pressure": 57,
+      "pressureSide": "Canberra W",
+      "status": "MISS",
+      "checkedAt": 1798871955509,
+      "resultScore": "2:0"
     },
     {
       "id": "jX0zcCRr|MODEL_25|4:0:0",
@@ -9788,326 +10098,6 @@
       "pressureHome": 7,
       "pressureAway": 48,
       "pressure": 48,
-      "pressureSide": "Newcastle Jets",
-      "status": "HIT",
-      "checkedAt": 1798864418875,
-      "resultMinute": 33,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "pCeE4kEU|NEXT_TEAM|3:0:1",
-      "matchId": "pCeE4kEU",
-      "source": "Flashscore",
-      "home": "Wellington Phoenix",
-      "away": "Newcastle Jets",
-      "competition": "A-League",
-      "target": "NEXT_TEAM",
-      "targetLabel": "Ďalší skórujúci tím",
-      "startMinute": 18,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 23,
-      "createdAt": 1798863547163,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 2
-        },
-        "shots": {
-          "home": 3,
-          "away": 5
-        },
-        "off": {
-          "home": 1,
-          "away": 3
-        },
-        "corners": {
-          "home": 1,
-          "away": 2
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": {
-          "home": 0.11,
-          "away": 0.21
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.42
-        },
-        "box": {
-          "home": 0,
-          "away": 3
-        },
-        "touches": {
-          "home": 1,
-          "away": 8
-        },
-        "big": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 3,
-        "minutes": 1.9731,
-        "ready": true
-      },
-      "pressureHome": 7,
-      "pressureAway": 48,
-      "pressure": 48,
-      "pressureSide": "Newcastle Jets",
-      "status": "HIT",
-      "predictedTeam": "Newcastle Jets",
-      "checkedAt": 1798864418875,
-      "resultMinute": 33,
-      "resultScore": "1:1",
-      "actualTeam": "Newcastle Jets"
-    },
-    {
-      "id": "pCeE4kEU|MODEL_15|3:0:0",
-      "matchId": "pCeE4kEU",
-      "source": "Flashscore",
-      "home": "Wellington Phoenix",
-      "away": "Newcastle Jets",
-      "competition": "A-League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 16,
-      "deadlineMinute": 36,
-      "actionableAfterMinute": 21,
-      "createdAt": 1798863428777,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 2
-        },
-        "shots": {
-          "home": 3,
-          "away": 4
-        },
-        "off": {
-          "home": 1,
-          "away": 2
-        },
-        "corners": {
-          "home": 1,
-          "away": 2
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": {
-          "home": 0.11,
-          "away": 0.11
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.26
-        },
-        "box": {
-          "home": 0,
-          "away": 4
-        },
-        "touches": {
-          "home": 0,
-          "away": 8
-        },
-        "big": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 15,
-        "minutes": 2.07825,
-        "ready": true
-      },
-      "pressureHome": 7,
-      "pressureAway": 55,
-      "pressure": 55,
-      "pressureSide": "Newcastle Jets",
-      "status": "HIT",
-      "modelProbability": 0.35585,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1120.3214,
-      "modelCalibrationError": 0.004,
-      "modelMinimumOdds": 2.99,
-      "simulationMinimumOdds": 2.99,
-      "simulationOddsLockedAt": 1798863428777,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-02T04:19:40.175Z",
-      "modelValidationMatches": 1659,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156,
-      "checkedAt": 1798864418875,
-      "resultMinute": 33,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "pCeE4kEU|MODEL_25|3:0:0",
-      "matchId": "pCeE4kEU",
-      "source": "Flashscore",
-      "home": "Wellington Phoenix",
-      "away": "Newcastle Jets",
-      "competition": "A-League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 16,
-      "deadlineMinute": 46,
-      "actionableAfterMinute": 21,
-      "createdAt": 1798863428777,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 2
-        },
-        "shots": {
-          "home": 3,
-          "away": 4
-        },
-        "off": {
-          "home": 1,
-          "away": 2
-        },
-        "corners": {
-          "home": 1,
-          "away": 2
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": {
-          "home": 0.11,
-          "away": 0.11
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.26
-        },
-        "box": {
-          "home": 0,
-          "away": 4
-        },
-        "touches": {
-          "home": 0,
-          "away": 8
-        },
-        "big": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 15,
-        "minutes": 2.07825,
-        "ready": true
-      },
-      "pressureHome": 7,
-      "pressureAway": 55,
-      "pressure": 55,
-      "pressureSide": "Newcastle Jets",
-      "status": "HIT",
-      "modelProbability": 0.554854,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "50-60",
-      "modelCalibrationMatchesWeight": 971.2447,
-      "modelCalibrationError": 0.0061,
-      "modelMinimumOdds": 1.92,
-      "simulationMinimumOdds": 1.92,
-      "simulationOddsLockedAt": 1798863428777,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-02T04:19:40.175Z",
-      "modelValidationMatches": 1648,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0287,
-      "checkedAt": 1798864418875,
-      "resultMinute": 33,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "pCeE4kEU|15|3:0:0",
-      "matchId": "pCeE4kEU",
-      "source": "Flashscore",
-      "home": "Wellington Phoenix",
-      "away": "Newcastle Jets",
-      "competition": "A-League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 16,
-      "deadlineMinute": 36,
-      "actionableAfterMinute": 21,
-      "createdAt": 1798863428777,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 2
-        },
-        "shots": {
-          "home": 3,
-          "away": 4
-        },
-        "off": {
-          "home": 1,
-          "away": 2
-        },
-        "corners": {
-          "home": 1,
-          "away": 2
-        },
-        "possession": {
-          "home": 53,
-          "away": 47
-        },
-        "xg": {
-          "home": 0.11,
-          "away": 0.11
-        },
-        "xgot": {
-          "home": 0,
-          "away": 0.26
-        },
-        "box": {
-          "home": 0,
-          "away": 4
-        },
-        "touches": {
-          "home": 0,
-          "away": 8
-        },
-        "big": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 15,
-        "minutes": 2.07825,
-        "ready": true
-      },
-      "pressureHome": 7,
-      "pressureAway": 55,
-      "pressure": 55,
       "pressureSide": "Newcastle Jets",
       "status": "HIT",
       "checkedAt": 1798864418875,
