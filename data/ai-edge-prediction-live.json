@@ -3,25 +3,25 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-02T10:37:58.437Z",
-  "feed_collected_at": "2027-01-02T10:33:31.308Z",
-  "total_predictions": 480293,
+  "updated_at": "2027-01-02T10:43:06.528Z",
+  "feed_collected_at": "2027-01-02T10:37:34.777Z",
+  "total_predictions": 480295,
   "counts": {
     "HIT": 227637,
-    "MISS": 211687,
+    "MISS": 211696,
     "UNRESOLVED": 40894,
-    "OPEN": 75
+    "OPEN": 68
   },
   "by_target": {
     "15": {
       "label": "Gól do 15 min",
       "total": 65212,
       "HIT": 25225,
-      "MISS": 33954,
+      "MISS": 33956,
       "UNRESOLVED": 6027,
-      "OPEN": 6,
-      "decided": 59179,
-      "accuracy": 0.42624917622805386,
+      "OPEN": 4,
+      "decided": 59181,
+      "accuracy": 0.4262347712948413,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8399,
@@ -39,11 +39,11 @@
       "label": "Gól do 25 min",
       "total": 63715,
       "HIT": 34643,
-      "MISS": 24425,
+      "MISS": 24427,
       "UNRESOLVED": 4642,
-      "OPEN": 5,
-      "decided": 59068,
-      "accuracy": 0.5864935328773617,
+      "OPEN": 3,
+      "decided": 59070,
+      "accuracy": 0.586473675300491,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8544,
@@ -59,13 +59,13 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 44992,
+      "total": 44993,
       "HIT": 14832,
-      "MISS": 21507,
+      "MISS": 21510,
       "UNRESOLVED": 8641,
-      "OPEN": 12,
-      "decided": 36339,
-      "accuracy": 0.4081565260463964,
+      "OPEN": 10,
+      "decided": 36342,
+      "accuracy": 0.408122833085686,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 3078,
@@ -95,13 +95,13 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 115462,
+      "total": 115463,
       "HIT": 58744,
-      "MISS": 43020,
+      "MISS": 43022,
       "UNRESOLVED": 13684,
-      "OPEN": 14,
-      "decided": 101764,
-      "accuracy": 0.5772571832868205,
+      "OPEN": 13,
+      "decided": 101766,
+      "accuracy": 0.5772458384922272,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
         "total": 8511,
@@ -585,6 +585,142 @@
     }
   },
   "predictions": [
+    {
+      "id": "hxqT7vYh|MODEL_15|7:0:1",
+      "matchId": "hxqT7vYh",
+      "source": "Flashscore",
+      "home": "Kowloon City",
+      "away": "Shatin",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 36,
+      "deadlineMinute": 56,
+      "actionableAfterMinute": 41,
+      "createdAt": 1798886254777,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 1,
+          "away": 2
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 2,
+          "away": 2
+        },
+        "possession": {
+          "home": 68,
+          "away": 32
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.212466666666667,
+        "ready": true
+      },
+      "pressureHome": 10,
+      "pressureAway": 16,
+      "pressure": 16,
+      "pressureSide": "Shatin",
+      "status": "OPEN",
+      "modelProbability": 0.3607,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1121.4051,
+      "modelCalibrationError": 0.0042,
+      "modelMinimumOdds": 2.95,
+      "simulationMinimumOdds": 2.95,
+      "simulationOddsLockedAt": 1798886254777,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T10:41:19.706Z",
+      "modelValidationMatches": 1660,
+      "modelRelativeLogLossGain": 0.0117,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "hxqT7vYh|MODEL_25|7:0:1",
+      "matchId": "hxqT7vYh",
+      "source": "Flashscore",
+      "home": "Kowloon City",
+      "away": "Shatin",
+      "competition": "Premier League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 36,
+      "deadlineMinute": 66,
+      "actionableAfterMinute": 41,
+      "createdAt": 1798886254777,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 1,
+          "away": 2
+        },
+        "off": {
+          "home": 1,
+          "away": 1
+        },
+        "corners": {
+          "home": 2,
+          "away": 2
+        },
+        "possession": {
+          "home": 68,
+          "away": 32
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.212466666666667,
+        "ready": true
+      },
+      "pressureHome": 10,
+      "pressureAway": 16,
+      "pressure": 16,
+      "pressureSide": "Shatin",
+      "status": "OPEN",
+      "modelProbability": 0.564623,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 972.768,
+      "modelCalibrationError": 0.0062,
+      "modelMinimumOdds": 1.89,
+      "simulationMinimumOdds": 1.89,
+      "simulationOddsLockedAt": 1798886254777,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T10:41:19.706Z",
+      "modelValidationMatches": 1649,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287
+    },
     {
       "id": "65QOLFQ7|MODEL_15|15:1:1",
       "matchId": "65QOLFQ7",
@@ -3292,89 +3428,6 @@
       "predictedTeam": "Hantharwady Utd"
     },
     {
-      "id": "Y7zOOhan|MODEL_15|14:1:1",
-      "matchId": "Y7zOOhan",
-      "source": "Flashscore",
-      "home": "Sydney FC",
-      "away": "Brisbane Roar",
-      "competition": "A-League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 72,
-      "deadlineMinute": 92,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798885030334,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 1
-        },
-        "shots": {
-          "home": 18,
-          "away": 4
-        },
-        "off": {
-          "home": 8,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 75,
-          "away": 25
-        },
-        "xg": {
-          "home": 1.23,
-          "away": 0.72
-        },
-        "xgot": {
-          "home": 1.45,
-          "away": 0.87
-        },
-        "box": {
-          "home": 10,
-          "away": 2
-        },
-        "touches": {
-          "home": 38,
-          "away": 5
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 48,
-      "pressure": 100,
-      "pressureSide": "Sydney FC",
-      "status": "OPEN",
-      "modelProbability": 0.446632,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 520.0147,
-      "modelCalibrationError": 0.0032,
-      "modelMinimumOdds": 2.37,
-      "simulationMinimumOdds": 2.37,
-      "simulationOddsLockedAt": 1798885030334,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-02T10:19:29.663Z",
-      "modelValidationMatches": 1659,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "Y7zOOhan|MODEL_25|14:1:1",
       "matchId": "Y7zOOhan",
       "source": "Flashscore",
@@ -3628,76 +3681,6 @@
       "separateTracking": true
     },
     {
-      "id": "Y7zOOhan|15|14:1:1",
-      "matchId": "Y7zOOhan",
-      "source": "Flashscore",
-      "home": "Sydney FC",
-      "away": "Brisbane Roar",
-      "competition": "A-League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 72,
-      "deadlineMinute": 92,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798885030334,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 1
-        },
-        "shots": {
-          "home": 18,
-          "away": 4
-        },
-        "off": {
-          "home": 8,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 75,
-          "away": 25
-        },
-        "xg": {
-          "home": 1.23,
-          "away": 0.72
-        },
-        "xgot": {
-          "home": 1.45,
-          "away": 0.87
-        },
-        "box": {
-          "home": 10,
-          "away": 2
-        },
-        "touches": {
-          "home": 38,
-          "away": 5
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 100,
-      "pressureAway": 48,
-      "pressure": 100,
-      "pressureSide": "Sydney FC",
-      "status": "OPEN"
-    },
-    {
       "id": "Y7zOOhan|NEXT_TEAM|14:1:1",
       "matchId": "Y7zOOhan",
       "source": "Flashscore",
@@ -3842,74 +3825,6 @@
       "pressureGap": 52
     },
     {
-      "id": "65QOLFQ7|MODEL_15|11:1:1",
-      "matchId": "65QOLFQ7",
-      "source": "Flashscore",
-      "home": "Hantharwady Utd",
-      "away": "Dagon",
-      "competition": "M League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 59,
-      "deadlineMinute": 79,
-      "actionableAfterMinute": 64,
-      "createdAt": 1798885030334,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 10,
-          "away": 8
-        },
-        "off": {
-          "home": 7,
-          "away": 6
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 46,
-          "away": 54
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 52,
-      "pressureAway": 43,
-      "pressure": 52,
-      "pressureSide": "Hantharwady Utd",
-      "status": "OPEN",
-      "modelProbability": 0.413925,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 520.0147,
-      "modelCalibrationError": 0.0032,
-      "modelMinimumOdds": 2.56,
-      "simulationMinimumOdds": 2.56,
-      "simulationOddsLockedAt": 1798885030334,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-02T10:19:29.663Z",
-      "modelValidationMatches": 1659,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "65QOLFQ7|MODEL_25|11:1:1",
       "matchId": "65QOLFQ7",
       "source": "Flashscore",
@@ -3976,61 +3891,6 @@
       "modelValidationMatches": 1648,
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0287
-    },
-    {
-      "id": "65QOLFQ7|15|11:1:1",
-      "matchId": "65QOLFQ7",
-      "source": "Flashscore",
-      "home": "Hantharwady Utd",
-      "away": "Dagon",
-      "competition": "M League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 59,
-      "deadlineMinute": 79,
-      "actionableAfterMinute": 64,
-      "createdAt": 1798885030334,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 10,
-          "away": 8
-        },
-        "off": {
-          "home": 7,
-          "away": 6
-        },
-        "corners": {
-          "home": 2,
-          "away": 3
-        },
-        "possession": {
-          "home": 46,
-          "away": 54
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 52,
-      "pressureAway": 43,
-      "pressure": 52,
-      "pressureSide": "Hantharwady Utd",
-      "status": "OPEN"
     },
     {
       "id": "65QOLFQ7|25|11:1:1",
@@ -4144,74 +4004,6 @@
       "predictedTeam": "Hantharwady Utd"
     },
     {
-      "id": "hxqT7vYh|MODEL_15|3:0:0",
-      "matchId": "hxqT7vYh",
-      "source": "Flashscore",
-      "home": "Kowloon City",
-      "away": "Shatin",
-      "competition": "Premier League",
-      "target": "MODEL_15",
-      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
-      "startMinute": 15,
-      "deadlineMinute": 35,
-      "actionableAfterMinute": 20,
-      "createdAt": 1798885030334,
-      "startHome": 0,
-      "startAway": 0,
-      "startGoals": 0,
-      "startStats": {
-        "sot": {
-          "home": 0,
-          "away": 0
-        },
-        "shots": {
-          "home": 0,
-          "away": 0
-        },
-        "off": {
-          "home": 0,
-          "away": 0
-        },
-        "corners": {
-          "home": 1,
-          "away": 0
-        },
-        "possession": {
-          "home": 82,
-          "away": 18
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 8,
-      "pressureAway": 0,
-      "pressure": 8,
-      "pressureSide": "Kowloon City",
-      "status": "OPEN",
-      "modelProbability": 0.332394,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "30-40",
-      "modelCalibrationMatchesWeight": 1120.4212,
-      "modelCalibrationError": 0.0041,
-      "modelMinimumOdds": 3.21,
-      "simulationMinimumOdds": 3.21,
-      "simulationOddsLockedAt": 1798885030334,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-02T10:19:29.663Z",
-      "modelValidationMatches": 1659,
-      "modelRelativeLogLossGain": 0.0116,
-      "modelRelativeBrierGain": 0.0156
-    },
-    {
       "id": "hxqT7vYh|MODEL_25|3:0:0",
       "matchId": "hxqT7vYh",
       "source": "Flashscore",
@@ -4278,6 +4070,163 @@
       "modelValidationMatches": 1648,
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0287
+    },
+    {
+      "id": "Y7zOOhan|MODEL_15|14:1:1",
+      "matchId": "Y7zOOhan",
+      "source": "Flashscore",
+      "home": "Sydney FC",
+      "away": "Brisbane Roar",
+      "competition": "A-League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 72,
+      "deadlineMinute": 92,
+      "actionableAfterMinute": 77,
+      "createdAt": 1798885030334,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 1
+        },
+        "shots": {
+          "home": 18,
+          "away": 4
+        },
+        "off": {
+          "home": 8,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 75,
+          "away": 25
+        },
+        "xg": {
+          "home": 1.23,
+          "away": 0.72
+        },
+        "xgot": {
+          "home": 1.45,
+          "away": 0.87
+        },
+        "box": {
+          "home": 10,
+          "away": 2
+        },
+        "touches": {
+          "home": 38,
+          "away": 5
+        },
+        "big": {
+          "home": 2,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 48,
+      "pressure": 100,
+      "pressureSide": "Sydney FC",
+      "status": "MISS",
+      "modelProbability": 0.446632,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 520.0147,
+      "modelCalibrationError": 0.0032,
+      "modelMinimumOdds": 2.37,
+      "simulationMinimumOdds": 2.37,
+      "simulationOddsLockedAt": 1798885030334,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T10:19:29.663Z",
+      "modelValidationMatches": 1659,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798886254777,
+      "resultScore": "1:1"
+    },
+    {
+      "id": "Y7zOOhan|15|14:1:1",
+      "matchId": "Y7zOOhan",
+      "source": "Flashscore",
+      "home": "Sydney FC",
+      "away": "Brisbane Roar",
+      "competition": "A-League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 72,
+      "deadlineMinute": 92,
+      "actionableAfterMinute": 77,
+      "createdAt": 1798885030334,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 1
+        },
+        "shots": {
+          "home": 18,
+          "away": 4
+        },
+        "off": {
+          "home": 8,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 75,
+          "away": 25
+        },
+        "xg": {
+          "home": 1.23,
+          "away": 0.72
+        },
+        "xgot": {
+          "home": 1.45,
+          "away": 0.87
+        },
+        "box": {
+          "home": 10,
+          "away": 2
+        },
+        "touches": {
+          "home": 38,
+          "away": 5
+        },
+        "big": {
+          "home": 2,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 100,
+      "pressureAway": 48,
+      "pressure": 100,
+      "pressureSide": "Sydney FC",
+      "status": "MISS",
+      "checkedAt": 1798886254777,
+      "resultScore": "1:1"
     },
     {
       "id": "tAZqWvmn|MODEL_15|17:2:0",
@@ -4683,6 +4632,133 @@
       "checkedAt": 1798885776915
     },
     {
+      "id": "65QOLFQ7|MODEL_15|11:1:1",
+      "matchId": "65QOLFQ7",
+      "source": "Flashscore",
+      "home": "Hantharwady Utd",
+      "away": "Dagon",
+      "competition": "M League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 59,
+      "deadlineMinute": 79,
+      "actionableAfterMinute": 64,
+      "createdAt": 1798885030334,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 2
+        },
+        "shots": {
+          "home": 10,
+          "away": 8
+        },
+        "off": {
+          "home": 7,
+          "away": 6
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 52,
+      "pressureAway": 43,
+      "pressure": 52,
+      "pressureSide": "Hantharwady Utd",
+      "status": "MISS",
+      "modelProbability": 0.413925,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "40-50",
+      "modelCalibrationMatchesWeight": 520.0147,
+      "modelCalibrationError": 0.0032,
+      "modelMinimumOdds": 2.56,
+      "simulationMinimumOdds": 2.56,
+      "simulationOddsLockedAt": 1798885030334,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T10:19:29.663Z",
+      "modelValidationMatches": 1659,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798886254777,
+      "resultScore": "1:1"
+    },
+    {
+      "id": "65QOLFQ7|15|11:1:1",
+      "matchId": "65QOLFQ7",
+      "source": "Flashscore",
+      "home": "Hantharwady Utd",
+      "away": "Dagon",
+      "competition": "M League",
+      "target": 15,
+      "targetLabel": "Gól do 15 min",
+      "startMinute": 59,
+      "deadlineMinute": 79,
+      "actionableAfterMinute": 64,
+      "createdAt": 1798885030334,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 2
+        },
+        "shots": {
+          "home": 10,
+          "away": 8
+        },
+        "off": {
+          "home": 7,
+          "away": 6
+        },
+        "corners": {
+          "home": 2,
+          "away": 3
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 52,
+      "pressureAway": 43,
+      "pressure": 52,
+      "pressureSide": "Hantharwady Utd",
+      "status": "MISS",
+      "checkedAt": 1798886254777,
+      "resultScore": "1:1"
+    },
+    {
       "id": "YBIAqJIE|MODEL_15|17:1:1",
       "matchId": "YBIAqJIE",
       "source": "Flashscore",
@@ -4751,6 +4827,76 @@
       "modelRelativeBrierGain": 0.0156,
       "resultScore": "1:1",
       "checkedAt": 1798885776915
+    },
+    {
+      "id": "hxqT7vYh|MODEL_15|3:0:0",
+      "matchId": "hxqT7vYh",
+      "source": "Flashscore",
+      "home": "Kowloon City",
+      "away": "Shatin",
+      "competition": "Premier League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 15,
+      "deadlineMinute": 35,
+      "actionableAfterMinute": 20,
+      "createdAt": 1798885030334,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 0
+        },
+        "shots": {
+          "home": 0,
+          "away": 0
+        },
+        "off": {
+          "home": 0,
+          "away": 0
+        },
+        "corners": {
+          "home": 1,
+          "away": 0
+        },
+        "possession": {
+          "home": 82,
+          "away": 18
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": null,
+        "ready": false
+      },
+      "pressureHome": 8,
+      "pressureAway": 0,
+      "pressure": 8,
+      "pressureSide": "Kowloon City",
+      "status": "MISS",
+      "modelProbability": 0.332394,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1120.4212,
+      "modelCalibrationError": 0.0041,
+      "modelMinimumOdds": 3.21,
+      "simulationMinimumOdds": 3.21,
+      "simulationOddsLockedAt": 1798885030334,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T10:19:29.663Z",
+      "modelValidationMatches": 1659,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156,
+      "checkedAt": 1798886254777,
+      "resultScore": "0:1"
     },
     {
       "id": "Y7zOOhan|MODEL_25|13:1:1",
@@ -6623,89 +6769,6 @@
       "resultScore": "0:1"
     },
     {
-      "id": "Y7zOOhan|MODEL_25|12:0:1",
-      "matchId": "Y7zOOhan",
-      "source": "Flashscore",
-      "home": "Sydney FC",
-      "away": "Brisbane Roar",
-      "competition": "A-League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 61,
-      "deadlineMinute": 91,
-      "actionableAfterMinute": 66,
-      "createdAt": 1798884350170,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 1
-        },
-        "shots": {
-          "home": 15,
-          "away": 4
-        },
-        "off": {
-          "home": 6,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 76,
-          "away": 24
-        },
-        "xg": {
-          "home": 0.83,
-          "away": 0.72
-        },
-        "xgot": {
-          "home": 0.52,
-          "away": 0.87
-        },
-        "box": {
-          "home": 9,
-          "away": 2
-        },
-        "touches": {
-          "home": 35,
-          "away": 5
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 18,
-        "away": 0,
-        "minutes": 1.9192,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 48,
-      "pressure": 100,
-      "pressureSide": "Sydney FC",
-      "status": "OPEN",
-      "modelProbability": 0.657668,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 596.6258,
-      "modelCalibrationError": 0.0002,
-      "modelMinimumOdds": 1.6,
-      "simulationMinimumOdds": 1.6,
-      "simulationOddsLockedAt": 1798884350170,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-02T10:09:37.181Z",
-      "modelValidationMatches": 1648,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0287
-    },
-    {
       "id": "Y7zOOhan|MODEL_FT|12:0:1",
       "matchId": "Y7zOOhan",
       "source": "Flashscore",
@@ -6788,76 +6851,6 @@
       "modelRelativeLogLossGain": 0.102,
       "modelRelativeBrierGain": 0.1333,
       "modelTarget": "GOAL_UNTIL_REGULATION_FT"
-    },
-    {
-      "id": "Y7zOOhan|25|12:0:1",
-      "matchId": "Y7zOOhan",
-      "source": "Flashscore",
-      "home": "Sydney FC",
-      "away": "Brisbane Roar",
-      "competition": "A-League",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 61,
-      "deadlineMinute": 91,
-      "actionableAfterMinute": 66,
-      "createdAt": 1798884350170,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 5,
-          "away": 1
-        },
-        "shots": {
-          "home": 15,
-          "away": 4
-        },
-        "off": {
-          "home": 6,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 76,
-          "away": 24
-        },
-        "xg": {
-          "home": 0.83,
-          "away": 0.72
-        },
-        "xgot": {
-          "home": 0.52,
-          "away": 0.87
-        },
-        "box": {
-          "home": 9,
-          "away": 2
-        },
-        "touches": {
-          "home": 35,
-          "away": 5
-        },
-        "big": {
-          "home": 2,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 18,
-        "away": 0,
-        "minutes": 1.9192,
-        "ready": true
-      },
-      "pressureHome": 100,
-      "pressureAway": 48,
-      "pressure": 100,
-      "pressureSide": "Sydney FC",
-      "status": "OPEN"
     },
     {
       "id": "Y7zOOhan|NEXT_TEAM|12:0:1",
@@ -7004,74 +6997,6 @@
       "pressureGap": 52
     },
     {
-      "id": "65QOLFQ7|MODEL_25|9:1:1",
-      "matchId": "65QOLFQ7",
-      "source": "Flashscore",
-      "home": "Hantharwady Utd",
-      "away": "Dagon",
-      "competition": "M League",
-      "target": "MODEL_25",
-      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
-      "startMinute": 48,
-      "deadlineMinute": 78,
-      "actionableAfterMinute": 53,
-      "createdAt": 1798884350170,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 10,
-          "away": 7
-        },
-        "off": {
-          "home": 7,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 0
-        },
-        "possession": {
-          "home": 46,
-          "away": 54
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 2,
-        "away": 0,
-        "minutes": 1.9192,
-        "ready": true
-      },
-      "pressureHome": 54,
-      "pressureAway": 34,
-      "pressure": 54,
-      "pressureSide": "Hantharwady Utd",
-      "status": "OPEN",
-      "modelProbability": 0.626646,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "60-70",
-      "modelCalibrationMatchesWeight": 596.6258,
-      "modelCalibrationError": 0.0002,
-      "modelMinimumOdds": 1.68,
-      "simulationMinimumOdds": 1.68,
-      "simulationOddsLockedAt": 1798884350170,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-02T10:09:37.181Z",
-      "modelValidationMatches": 1648,
-      "modelRelativeLogLossGain": 0.0222,
-      "modelRelativeBrierGain": 0.0287
-    },
-    {
       "id": "65QOLFQ7|FT_EARLY_45_55|9:1:1",
       "matchId": "65QOLFQ7",
       "source": "Flashscore",
@@ -7144,61 +7069,6 @@
       "captureWindow": "45-55",
       "separateTracking": true,
       "historicalAuditSamples": 3437
-    },
-    {
-      "id": "65QOLFQ7|25|9:1:1",
-      "matchId": "65QOLFQ7",
-      "source": "Flashscore",
-      "home": "Hantharwady Utd",
-      "away": "Dagon",
-      "competition": "M League",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 48,
-      "deadlineMinute": 78,
-      "actionableAfterMinute": 53,
-      "createdAt": 1798884350170,
-      "startHome": 1,
-      "startAway": 1,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 10,
-          "away": 7
-        },
-        "off": {
-          "home": 7,
-          "away": 5
-        },
-        "corners": {
-          "home": 2,
-          "away": 0
-        },
-        "possession": {
-          "home": 46,
-          "away": 54
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 2,
-        "away": 0,
-        "minutes": 1.9192,
-        "ready": true
-      },
-      "pressureHome": 54,
-      "pressureAway": 34,
-      "pressure": 54,
-      "pressureSide": "Hantharwady Utd",
-      "status": "OPEN"
     },
     {
       "id": "65QOLFQ7|NEXT_TEAM|9:1:1",
@@ -7342,6 +7212,91 @@
       "resultScore": "1:1"
     },
     {
+      "id": "Y7zOOhan|MODEL_25|12:0:1",
+      "matchId": "Y7zOOhan",
+      "source": "Flashscore",
+      "home": "Sydney FC",
+      "away": "Brisbane Roar",
+      "competition": "A-League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 61,
+      "deadlineMinute": 91,
+      "actionableAfterMinute": 66,
+      "createdAt": 1798884350170,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 1
+        },
+        "shots": {
+          "home": 15,
+          "away": 4
+        },
+        "off": {
+          "home": 6,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 76,
+          "away": 24
+        },
+        "xg": {
+          "home": 0.83,
+          "away": 0.72
+        },
+        "xgot": {
+          "home": 0.52,
+          "away": 0.87
+        },
+        "box": {
+          "home": 9,
+          "away": 2
+        },
+        "touches": {
+          "home": 35,
+          "away": 5
+        },
+        "big": {
+          "home": 2,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 18,
+        "away": 0,
+        "minutes": 1.9192,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 48,
+      "pressure": 100,
+      "pressureSide": "Sydney FC",
+      "status": "MISS",
+      "modelProbability": 0.657668,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 596.6258,
+      "modelCalibrationError": 0.0002,
+      "modelMinimumOdds": 1.6,
+      "simulationMinimumOdds": 1.6,
+      "simulationOddsLockedAt": 1798884350170,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T10:09:37.181Z",
+      "modelValidationMatches": 1648,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287,
+      "checkedAt": 1798886254777,
+      "resultScore": "1:1"
+    },
+    {
       "id": "Y7zOOhan|15|12:0:1",
       "matchId": "Y7zOOhan",
       "source": "Flashscore",
@@ -7411,6 +7366,78 @@
       "pressureSide": "Sydney FC",
       "status": "MISS",
       "checkedAt": 1798885530101,
+      "resultScore": "1:1"
+    },
+    {
+      "id": "Y7zOOhan|25|12:0:1",
+      "matchId": "Y7zOOhan",
+      "source": "Flashscore",
+      "home": "Sydney FC",
+      "away": "Brisbane Roar",
+      "competition": "A-League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 61,
+      "deadlineMinute": 91,
+      "actionableAfterMinute": 66,
+      "createdAt": 1798884350170,
+      "startHome": 0,
+      "startAway": 1,
+      "startGoals": 1,
+      "startStats": {
+        "sot": {
+          "home": 5,
+          "away": 1
+        },
+        "shots": {
+          "home": 15,
+          "away": 4
+        },
+        "off": {
+          "home": 6,
+          "away": 2
+        },
+        "corners": {
+          "home": 2,
+          "away": 1
+        },
+        "possession": {
+          "home": 76,
+          "away": 24
+        },
+        "xg": {
+          "home": 0.83,
+          "away": 0.72
+        },
+        "xgot": {
+          "home": 0.52,
+          "away": 0.87
+        },
+        "box": {
+          "home": 9,
+          "away": 2
+        },
+        "touches": {
+          "home": 35,
+          "away": 5
+        },
+        "big": {
+          "home": 2,
+          "away": 2
+        }
+      },
+      "startDelta": {
+        "home": 18,
+        "away": 0,
+        "minutes": 1.9192,
+        "ready": true
+      },
+      "pressureHome": 100,
+      "pressureAway": 48,
+      "pressure": 100,
+      "pressureSide": "Sydney FC",
+      "status": "MISS",
+      "checkedAt": 1798886254777,
       "resultScore": "1:1"
     },
     {
@@ -8002,6 +8029,76 @@
       "resultScore": "1:1"
     },
     {
+      "id": "65QOLFQ7|MODEL_25|9:1:1",
+      "matchId": "65QOLFQ7",
+      "source": "Flashscore",
+      "home": "Hantharwady Utd",
+      "away": "Dagon",
+      "competition": "M League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 48,
+      "deadlineMinute": 78,
+      "actionableAfterMinute": 53,
+      "createdAt": 1798884350170,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 2
+        },
+        "shots": {
+          "home": 10,
+          "away": 7
+        },
+        "off": {
+          "home": 7,
+          "away": 5
+        },
+        "corners": {
+          "home": 2,
+          "away": 0
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.9192,
+        "ready": true
+      },
+      "pressureHome": 54,
+      "pressureAway": 34,
+      "pressure": 54,
+      "pressureSide": "Hantharwady Utd",
+      "status": "MISS",
+      "modelProbability": 0.626646,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "60-70",
+      "modelCalibrationMatchesWeight": 596.6258,
+      "modelCalibrationError": 0.0002,
+      "modelMinimumOdds": 1.68,
+      "simulationMinimumOdds": 1.68,
+      "simulationOddsLockedAt": 1798884350170,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T10:09:37.181Z",
+      "modelValidationMatches": 1648,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287,
+      "checkedAt": 1798886254777,
+      "resultScore": "1:1"
+    },
+    {
       "id": "65QOLFQ7|15|9:1:1",
       "matchId": "65QOLFQ7",
       "source": "Flashscore",
@@ -8056,6 +8153,63 @@
       "pressureSide": "Hantharwady Utd",
       "status": "MISS",
       "checkedAt": 1798885770534,
+      "resultScore": "1:1"
+    },
+    {
+      "id": "65QOLFQ7|25|9:1:1",
+      "matchId": "65QOLFQ7",
+      "source": "Flashscore",
+      "home": "Hantharwady Utd",
+      "away": "Dagon",
+      "competition": "M League",
+      "target": 25,
+      "targetLabel": "Gól do 25 min",
+      "startMinute": 48,
+      "deadlineMinute": 78,
+      "actionableAfterMinute": 53,
+      "createdAt": 1798884350170,
+      "startHome": 1,
+      "startAway": 1,
+      "startGoals": 2,
+      "startStats": {
+        "sot": {
+          "home": 3,
+          "away": 2
+        },
+        "shots": {
+          "home": 10,
+          "away": 7
+        },
+        "off": {
+          "home": 7,
+          "away": 5
+        },
+        "corners": {
+          "home": 2,
+          "away": 0
+        },
+        "possession": {
+          "home": 46,
+          "away": 54
+        },
+        "xg": null,
+        "xgot": null,
+        "box": null,
+        "touches": null,
+        "big": null
+      },
+      "startDelta": {
+        "home": 2,
+        "away": 0,
+        "minutes": 1.9192,
+        "ready": true
+      },
+      "pressureHome": 54,
+      "pressureAway": 34,
+      "pressure": 54,
+      "pressureSide": "Hantharwady Utd",
+      "status": "MISS",
+      "checkedAt": 1798886254777,
       "resultScore": "1:1"
     },
     {
@@ -8706,152 +8860,6 @@
       "modelValidationMatches": 1648,
       "modelRelativeLogLossGain": 0.0222,
       "modelRelativeBrierGain": 0.0287,
-      "checkedAt": 1798884450701,
-      "resultMinute": 63,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "Y7zOOhan|15|11:0:1",
-      "matchId": "Y7zOOhan",
-      "source": "Flashscore",
-      "home": "Sydney FC",
-      "away": "Brisbane Roar",
-      "competition": "A-League",
-      "target": 15,
-      "targetLabel": "Gól do 15 min",
-      "startMinute": 57,
-      "deadlineMinute": 77,
-      "actionableAfterMinute": 62,
-      "createdAt": 1798884122701,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 1
-        },
-        "shots": {
-          "home": 13,
-          "away": 4
-        },
-        "off": {
-          "home": 5,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 77,
-          "away": 23
-        },
-        "xg": {
-          "home": 0.67,
-          "away": 0.72
-        },
-        "xgot": {
-          "home": 0.52,
-          "away": 0.87
-        },
-        "box": {
-          "home": 7,
-          "away": 2
-        },
-        "touches": {
-          "home": 32,
-          "away": 3
-        },
-        "big": {
-          "home": 1,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 0,
-        "minutes": 2.712283333333333,
-        "ready": true
-      },
-      "pressureHome": 95,
-      "pressureAway": 48,
-      "pressure": 95,
-      "pressureSide": "Sydney FC",
-      "status": "HIT",
-      "checkedAt": 1798884450701,
-      "resultMinute": 63,
-      "resultScore": "1:1"
-    },
-    {
-      "id": "Y7zOOhan|25|11:0:1",
-      "matchId": "Y7zOOhan",
-      "source": "Flashscore",
-      "home": "Sydney FC",
-      "away": "Brisbane Roar",
-      "competition": "A-League",
-      "target": 25,
-      "targetLabel": "Gól do 25 min",
-      "startMinute": 57,
-      "deadlineMinute": 87,
-      "actionableAfterMinute": 62,
-      "createdAt": 1798884122701,
-      "startHome": 0,
-      "startAway": 1,
-      "startGoals": 1,
-      "startStats": {
-        "sot": {
-          "home": 4,
-          "away": 1
-        },
-        "shots": {
-          "home": 13,
-          "away": 4
-        },
-        "off": {
-          "home": 5,
-          "away": 2
-        },
-        "corners": {
-          "home": 2,
-          "away": 1
-        },
-        "possession": {
-          "home": 77,
-          "away": 23
-        },
-        "xg": {
-          "home": 0.67,
-          "away": 0.72
-        },
-        "xgot": {
-          "home": 0.52,
-          "away": 0.87
-        },
-        "box": {
-          "home": 7,
-          "away": 2
-        },
-        "touches": {
-          "home": 32,
-          "away": 3
-        },
-        "big": {
-          "home": 1,
-          "away": 2
-        }
-      },
-      "startDelta": {
-        "home": 15,
-        "away": 0,
-        "minutes": 2.712283333333333,
-        "ready": true
-      },
-      "pressureHome": 95,
-      "pressureAway": 48,
-      "pressure": 95,
-      "pressureSide": "Sydney FC",
-      "status": "HIT",
       "checkedAt": 1798884450701,
       "resultMinute": 63,
       "resultScore": "1:1"
