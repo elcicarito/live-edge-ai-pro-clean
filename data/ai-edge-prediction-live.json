@@ -3,14 +3,14 @@
   "source": "Flashscore",
   "mode": "LIVE_PREDICTION_LEDGER_VIEW",
   "retention_policy": "summary_and_recent_open_rows;full_permanent_history_in_ai-edge-prediction-history.json.gz",
-  "updated_at": "2027-01-02T04:07:59.148Z",
-  "feed_collected_at": "2027-01-02T04:03:18.008Z",
-  "total_predictions": 479598,
+  "updated_at": "2027-01-02T04:12:15.864Z",
+  "feed_collected_at": "2027-01-02T04:07:08.420Z",
+  "total_predictions": 479600,
   "counts": {
     "HIT": 227398,
     "MISS": 211337,
     "UNRESOLVED": 40863,
-    "OPEN": 0
+    "OPEN": 2
   },
   "by_target": {
     "15": {
@@ -59,30 +59,30 @@
     },
     "MODEL_15": {
       "label": "AI Edge · gól do 15 min (tieňový model)",
-      "total": 44819,
+      "total": 44820,
       "HIT": 14786,
       "MISS": 21411,
       "UNRESOLVED": 8622,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 36197,
       "accuracy": 0.40848689117882697,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 3067,
+        "total": 3068,
         "HIT": 996,
         "MISS": 1815,
         "UNRESOLVED": 256,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 2811,
         "accuracy": 0.35432230522945574
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
-        "total": 2996,
+        "total": 2997,
         "HIT": 971,
         "MISS": 1746,
         "UNRESOLVED": 279,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 2717,
         "accuracy": 0.35737946264262055,
         "stake_per_pick": 1,
@@ -95,30 +95,30 @@
     },
     "MODEL_25": {
       "label": "AI Edge · gól do 25 min (tieňový model)",
-      "total": 115317,
+      "total": 115318,
       "HIT": 58689,
       "MISS": 42953,
       "UNRESOLVED": 13675,
-      "OPEN": 0,
+      "OPEN": 1,
       "decided": 101642,
       "accuracy": 0.5774089451211114,
       "match_level": {
         "method": "first_prediction_per_match_and_target",
-        "total": 8500,
+        "total": 8501,
         "HIT": 4167,
         "MISS": 3801,
         "UNRESOLVED": 532,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 7968,
         "accuracy": 0.5229668674698795
       },
       "minimum_odds_simulation": {
         "method": "first_eligible_prediction_per_match_and_model",
-        "total": 8309,
+        "total": 8310,
         "HIT": 4061,
         "MISS": 3705,
         "UNRESOLVED": 543,
-        "OPEN": 0,
+        "OPEN": 1,
         "decided": 7766,
         "accuracy": 0.5229204223538502,
         "stake_per_pick": 1,
@@ -585,6 +585,172 @@
     }
   },
   "predictions": [
+    {
+      "id": "pCeE4kEU|MODEL_15|1:0:0",
+      "matchId": "pCeE4kEU",
+      "source": "Flashscore",
+      "home": "Wellington Phoenix",
+      "away": "Newcastle Jets",
+      "competition": "A-League",
+      "target": "MODEL_15",
+      "targetLabel": "AI Edge · gól do 15 min (tieňový model)",
+      "startMinute": 6,
+      "deadlineMinute": 26,
+      "actionableAfterMinute": 11,
+      "createdAt": 1798862828420,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 0,
+          "away": 2
+        },
+        "off": {
+          "home": 0,
+          "away": 1
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 45,
+          "away": 55
+        },
+        "xg": {
+          "home": 0,
+          "away": 0.07
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.26
+        },
+        "box": {
+          "home": 0,
+          "away": 1
+        },
+        "touches": {
+          "home": 0,
+          "away": 3
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.07075,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 16,
+      "pressure": 16,
+      "pressureSide": "Newcastle Jets",
+      "status": "OPEN",
+      "modelProbability": 0.335678,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "30-40",
+      "modelCalibrationMatchesWeight": 1120.3214,
+      "modelCalibrationError": 0.004,
+      "modelMinimumOdds": 3.17,
+      "simulationMinimumOdds": 3.17,
+      "simulationOddsLockedAt": 1798862828420,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T04:10:54.084Z",
+      "modelValidationMatches": 1659,
+      "modelRelativeLogLossGain": 0.0116,
+      "modelRelativeBrierGain": 0.0156
+    },
+    {
+      "id": "pCeE4kEU|MODEL_25|1:0:0",
+      "matchId": "pCeE4kEU",
+      "source": "Flashscore",
+      "home": "Wellington Phoenix",
+      "away": "Newcastle Jets",
+      "competition": "A-League",
+      "target": "MODEL_25",
+      "targetLabel": "AI Edge · gól do 25 min (tieňový model)",
+      "startMinute": 6,
+      "deadlineMinute": 36,
+      "actionableAfterMinute": 11,
+      "createdAt": 1798862828420,
+      "startHome": 0,
+      "startAway": 0,
+      "startGoals": 0,
+      "startStats": {
+        "sot": {
+          "home": 0,
+          "away": 1
+        },
+        "shots": {
+          "home": 0,
+          "away": 2
+        },
+        "off": {
+          "home": 0,
+          "away": 1
+        },
+        "corners": {
+          "home": 0,
+          "away": 1
+        },
+        "possession": {
+          "home": 45,
+          "away": 55
+        },
+        "xg": {
+          "home": 0,
+          "away": 0.07
+        },
+        "xgot": {
+          "home": 0,
+          "away": 0.26
+        },
+        "box": {
+          "home": 0,
+          "away": 1
+        },
+        "touches": {
+          "home": 0,
+          "away": 3
+        },
+        "big": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "startDelta": {
+        "home": 0,
+        "away": 0,
+        "minutes": 2.07075,
+        "ready": true
+      },
+      "pressureHome": 0,
+      "pressureAway": 16,
+      "pressure": 16,
+      "pressureSide": "Newcastle Jets",
+      "status": "OPEN",
+      "modelProbability": 0.522358,
+      "modelStatus": "SHADOW_VALIDATED",
+      "modelCalibrationBin": "50-60",
+      "modelCalibrationMatchesWeight": 971.2447,
+      "modelCalibrationError": 0.0061,
+      "modelMinimumOdds": 2.04,
+      "simulationMinimumOdds": 2.04,
+      "simulationOddsLockedAt": 1798862828420,
+      "modelOddsSafetyMargin": 0.05,
+      "modelUpdatedAt": "2027-01-02T04:10:54.084Z",
+      "modelValidationMatches": 1648,
+      "modelRelativeLogLossGain": 0.0222,
+      "modelRelativeBrierGain": 0.0287
+    },
     {
       "id": "EVuRHc6j|MODEL_15|17:3:1",
       "matchId": "EVuRHc6j",
@@ -9916,152 +10082,6 @@
       "modelValidationMatches": 1647,
       "modelRelativeLogLossGain": 0.0221,
       "modelRelativeBrierGain": 0.0287,
-      "checkedAt": 1798830100935,
-      "resultMinute": 82,
-      "resultScore": "3:0"
-    },
-    {
-      "id": "rTUxCqx1|MODEL_FT|14:2:0",
-      "matchId": "rTUxCqx1",
-      "source": "Flashscore",
-      "home": "Colwyn Bay",
-      "away": "Caernarfon",
-      "competition": "Cymru Premier",
-      "target": "MODEL_FT",
-      "targetLabel": "AI Edge · gól do konca zápasu (60–85)",
-      "startMinute": 72,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798829489893,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 8,
-          "away": 5
-        },
-        "off": {
-          "home": 5,
-          "away": 3
-        },
-        "corners": {
-          "home": 3,
-          "away": 1
-        },
-        "possession": {
-          "home": 47,
-          "away": 53
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 48,
-      "pressureAway": 30,
-      "pressure": 48,
-      "pressureSide": "Colwyn Bay",
-      "status": "HIT",
-      "modelProbability": 0.455206,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 255.5667,
-      "modelCalibrationError": 0.007,
-      "modelMinimumOdds": 2.35,
-      "simulationMinimumOdds": 2.35,
-      "simulationOddsLockedAt": 1798829489893,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T18:55:26.700Z",
-      "modelValidationMatches": 1440,
-      "modelRelativeLogLossGain": 0.1017,
-      "modelRelativeBrierGain": 0.1329,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "checkedAt": 1798830100935,
-      "resultMinute": 82,
-      "resultScore": "3:0"
-    },
-    {
-      "id": "rTUxCqx1|MODEL_FT_69|14:2:0",
-      "matchId": "rTUxCqx1",
-      "source": "Flashscore",
-      "home": "Colwyn Bay",
-      "away": "Caernarfon",
-      "competition": "Cymru Premier",
-      "target": "MODEL_FT_69",
-      "targetLabel": "FT 69+ · gól do konca zápasu (podskupina modelu 60+)",
-      "startMinute": 72,
-      "deadlineMinute": 120,
-      "actionableAfterMinute": 77,
-      "createdAt": 1798829489893,
-      "startHome": 2,
-      "startAway": 0,
-      "startGoals": 2,
-      "startStats": {
-        "sot": {
-          "home": 3,
-          "away": 2
-        },
-        "shots": {
-          "home": 8,
-          "away": 5
-        },
-        "off": {
-          "home": 5,
-          "away": 3
-        },
-        "corners": {
-          "home": 3,
-          "away": 1
-        },
-        "possession": {
-          "home": 47,
-          "away": 53
-        },
-        "xg": null,
-        "xgot": null,
-        "box": null,
-        "touches": null,
-        "big": null
-      },
-      "startDelta": {
-        "home": 0,
-        "away": 0,
-        "minutes": null,
-        "ready": false
-      },
-      "pressureHome": 48,
-      "pressureAway": 30,
-      "pressure": 48,
-      "pressureSide": "Colwyn Bay",
-      "status": "HIT",
-      "modelProbability": 0.455206,
-      "modelStatus": "SHADOW_VALIDATED",
-      "modelCalibrationBin": "40-50",
-      "modelCalibrationMatchesWeight": 255.5667,
-      "modelCalibrationError": 0.007,
-      "modelMinimumOdds": 2.35,
-      "simulationMinimumOdds": 2.35,
-      "simulationOddsLockedAt": 1798829489893,
-      "modelOddsSafetyMargin": 0.05,
-      "modelUpdatedAt": "2027-01-01T18:55:26.700Z",
-      "modelValidationMatches": 1440,
-      "modelRelativeLogLossGain": 0.1017,
-      "modelRelativeBrierGain": 0.1329,
-      "modelTarget": "GOAL_UNTIL_REGULATION_FT",
-      "captureWindow": "69-85",
-      "separateTracking": true,
       "checkedAt": 1798830100935,
       "resultMinute": 82,
       "resultScore": "3:0"
