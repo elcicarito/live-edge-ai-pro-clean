@@ -4,7 +4,7 @@
   "mode": "FORWARD_ONLY_LIVE_TRAINING_LATE_FT",
   "target": "At least one goal after the 5-minute effective decision lag until confirmed regular-time full-time",
   "started_at": "2026-11-15T19:35:08.077Z",
-  "updated_at": "2027-01-02T17:45:31.026Z",
+  "updated_at": "2027-01-02T17:50:06.077Z",
   "lag_minutes": 5,
   "observation_minute_range": [
     60,
@@ -27,33 +27,33 @@
     "max_absolute_error": 0.08,
     "abstain_outside_reliable_bins": true
   },
-  "total_labeled_samples": 31604,
-  "total_labeled_matches": 7212,
+  "total_labeled_samples": 31605,
+  "total_labeled_matches": 7213,
   "model": {
     "status": "SHADOW_VALIDATED",
     "counts": {
       "train": 25265,
-      "validation": 6339,
+      "validation": 6340,
       "train_matches": 5756,
-      "validation_matches": 1456,
+      "validation_matches": 1457,
       "train_positive": 9387,
       "train_negative": 15878,
-      "validation_positive": 2417,
+      "validation_positive": 2418,
       "validation_negative": 3922
     },
     "metrics": {
-      "count": 6339,
-      "matches": 1456,
-      "accuracy": 0.6669,
+      "count": 6340,
+      "matches": 1457,
+      "accuracy": 0.6671,
       "brier": 0.2118,
       "baseline_brier": 0.2446,
-      "log_loss": 0.6124,
-      "baseline_log_loss": 0.6823,
+      "log_loss": 0.6123,
+      "baseline_log_loss": 0.6824,
       "calibration": {
         "method": "equal_width_probability_bins_match_weighted",
         "bin_count": 10,
         "populated_bins": 6,
-        "expected_calibration_error": 0.0145,
+        "expected_calibration_error": 0.0147,
         "maximum_calibration_error": 0.6993,
         "bins": [
           {
@@ -98,15 +98,15 @@
           },
           {
             "range": "60-70",
-            "count": 1220,
-            "matches_weight": 292.5333,
+            "count": 1221,
+            "matches_weight": 293.5333,
             "mean_predicted": 0.6305,
-            "observed_rate": 0.6588,
-            "absolute_error": 0.0284
+            "observed_rate": 0.66,
+            "absolute_error": 0.0295
           }
         ]
       },
-      "relative_log_loss_gain": 0.1024,
+      "relative_log_loss_gain": 0.1027,
       "relative_brier_gain": 0.1341
     },
     "calibration_gate": {
@@ -116,7 +116,7 @@
       "failed_bins": 1,
       "min_passing_bins": 2,
       "max_reliable_error": 0.0844,
-      "max_passing_error": 0.0284,
+      "max_passing_error": 0.0295,
       "reason": null
     },
     "validation_note": null,
